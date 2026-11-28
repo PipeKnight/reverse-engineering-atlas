@@ -4093,5 +4093,26 @@
     "zh-TW": "把 1993 年世嘉 System 32 街機遊戲《世嘉索尼克》從零反編譯成可讀 C 程式碼，並做了不需要模擬器的原生移植（需自備 ROM）。",
     "ja": "1993 年のセガ System 32 アーケードゲーム『セガソニック・ザ・ヘッジホッグ』をゼロから可読な C にデコンパイルし、エミュレータなしのネイティブポートも用意（ROM は自分で用意）。",
     "ko": "1993년 세가 System 32 아케이드 게임 『세가소닉 더 헤지혹』을 처음부터 읽기 쉬운 C로 디컴파일하고, 에뮬레이터 없이 네이티브 포트도 제공(ROM은 직접 준비)."
+  },
+  "Mario Party: Recompiled": {
+    "en": "Turns the original Nintendo 64 Mario Party into a native PC and browser game by translating its code ahead of time. You supply your own ROM.",
+    "zh-CN": "把原版任天堂64的马里奥派对用静态重编译变成能在电脑和浏览器里直接跑的游戏。需要自己提供ROM。",
+    "zh-TW": "把原版任天堂64的瑪利歐派對用靜態重編譯變成能在電腦和瀏覽器裡直接跑的遊戲。需要自己提供ROM。",
+    "ja": "オリジナルのN64マリオパーティを、コードを事前に変換してPCやブラウザで動くネイティブゲームにする。ROMは自分で用意。",
+    "ko": "오리지널 닌텐도 64 마리오 파티를 코드를 미리 변환해서 PC와 브라우저에서 바로 돌아가는 게임으로 만듭니다. ROM은 직접 준비하세요."
+  },
+  "DKR-R": {
+    "en": "Recompiles the original N64 Diddy Kong Racing into a native desktop game that supports online multiplayer. Bring your own ROM.",
+    "zh-CN": "把原版N64的迪迪刚赛车静态重编译成支持在线多人的电脑游戏。需要自己的ROM。",
+    "zh-TW": "把原版N64的迪迪剛賽車靜態重編譯成支持線上多人的電腦遊戲。需要自己的ROM。",
+    "ja": "オリジナルのN64ディディーコングレーシングを静的リコンパイルして、オンライン対戦ができるデスクトップゲームにする。ROMは自分で。",
+    "ko": "오리지널 N64 디디콩 레이싱을 정적으로 재컴파일해서 온라인 멀티플레이가 되는 데스크톱 게임으로 만듭니다. ROM은 직접 준비."
+  },
+  "nv-rs": {
+    "en": "Rebuilds the closed-source Fallout: New Vegas in modern Rust so it plays like the original but runs as a 64-bit engine. Uses your own game files.",
+    "zh-CN": "用现代Rust从零重写闭源的辐射：新维加斯，尽量玩起来跟原版一模一样，但变成64位引擎。需要自己的游戏文件。",
+    "zh-TW": "用現代Rust從零重寫閉源的異塵餘生：新維加斯，盡量玩起來跟原版一模一樣，但變成64位引擎。需要自己的遊戲檔案。",
+    "ja": "クローズドソースのFallout: New VegasをモダンなRustで作り直し、オリジナル通りに遊べる64ビットエンジンにする。自分のゲームファイルを使う。",
+    "ko": "클로즈드 소스인 폴아웃: 뉴 베가스를 현대적인 Rust로 다시 만들어, 원본처럼 플레이되면서 64비트 엔진이 되게 합니다. 자신의 게임 파일을 사용."
   }
 }

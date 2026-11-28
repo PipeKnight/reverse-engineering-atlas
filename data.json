@@ -4678,5 +4678,29 @@
     "https://github.com/cheviman/segasonic-decomp",
     "No",
     "Decompilation of the 1993 Sega System 32 arcade game SegaSonic The Hedgehog into readable C, with a native port that runs without emulation; bring your own ROM."
+  ],
+  [
+    "n64",
+    "recomp",
+    "Mario Party: Recompiled",
+    "https://github.com/n64hub/mario-party-recomp",
+    "No",
+    "AI-written static recompilation of Mario Party (N64 USA) to native PC and browser. Bring your own ROM."
+  ],
+  [
+    "n64",
+    "recomp",
+    "DKR-R",
+    "https://github.com/ThatGuyMcd/DKR-R",
+    "No",
+    "Static recompilation of Diddy Kong Racing (N64) for desktop with online multiplayer. Bring your own ROM."
+  ],
+  [
+    "pc",
+    "remake",
+    "nv-rs",
+    "https://github.com/slaterain/nv-rs",
+    "No",
+    "Fallout: New Vegas rebuilt in Rust from the original game code, aiming for exact play. Requires your own copy."
   ]
 ]
