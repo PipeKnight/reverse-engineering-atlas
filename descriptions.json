@@ -4135,5 +4135,26 @@
     "zh-TW": "把 2003 年 Xbox 賽車遊戲《汽車模型家》重編譯成能在現代 Windows 上原生執行的程式。需要自己提供原版光碟。",
     "ja": "2003年の Xbox レーシングゲーム『オートモデリスト』を静的再コンパイルして、現代の Windows でネイティブに動くようにしたもの。自分の正規ディスクが必要。",
     "ko": "2003년 Xbox 레이싱 게임 오토 모델리스타를 정적 재컴파일하여 현대 Windows에서 네이티브로 실행되게 한 프로젝트. 자신의 오리지널 디스크 필요."
+  },
+  "metis-reverse": {
+    "en": "An open-source MCP tool that lets AI coding agents reverse-engineer closed-source binaries and keep the evidence attached.",
+    "zh-CN": "给 AI 编程助手用的开源 MCP 工具，可以分析闭源二进制、反编译函数，并把证据一起带上。",
+    "zh-TW": "給 AI 程式助手用的開源 MCP 工具，可以分析閉源二進位、反編譯函式，並把證據一起帶上。",
+    "ja": "AI コーディングエージェントがクローズドソースのバイナリを解析し、証拠付きで関数を逆コンパイルできるオープンソースの MCP ツール。",
+    "ko": "AI 코딩 에이전트가 클로즈드 소스 바이너리를 분석하고 증거를 붙여 함수를 디컴파일할 수 있는 오픈소스 MCP 도구."
+  },
+  "reversing-mcp": {
+    "en": "A FastMCP server that gives AI agents a unified way to do static reverse engineering on apps and hardware using tools like Ghidra and IDA.",
+    "zh-CN": "一个 FastMCP 服务器，让 AI 助手可以用 Ghidra、IDA 等工具统一做应用和硬件的静态逆向。",
+    "zh-TW": "一個 FastMCP 伺服器，讓 AI 助手可以用 Ghidra、IDA 等工具統一做應用程式和硬體的靜態逆向。",
+    "ja": "Ghidra や IDA などのツールを使ってアプリやハードウェアの静的リバースエンジニアリングを AI エージェントに統一的に提供する FastMCP サーバー。",
+    "ko": "Ghidra, IDA 같은 도구로 앱과 하드웨어의 정적 리버스 엔지니어링을 AI 에이전트에게 통합적으로 제공하는 FastMCP 서버."
+  },
+  "dejared-mcp": {
+    "en": "An MCP server that lets AI coding agents open Java JAR/WAR/AAR files, search the bytecode, and decompile classes with CFR, Vineflower or Procyon.",
+    "zh-CN": "让 AI 编程助手打开 Java 的 JAR/WAR/AAR 文件、搜索字节码，并用 CFR、Vineflower 或 Procyon 反编译类的 MCP 服务器。",
+    "zh-TW": "讓 AI 程式助手打開 Java 的 JAR/WAR/AAR 檔案、搜尋位元組碼，並用 CFR、Vineflower 或 Procyon 反編譯類別的 MCP 伺服器。",
+    "ja": "AI コーディングエージェントが Java の JAR/WAR/AAR を開き、バイトコードを検索し、CFR・Vineflower・Procyon でクラスを逆コンパイルできる MCP サーバー。",
+    "ko": "AI 코딩 에이전트가 Java JAR/WAR/AAR 파일을 열고 바이트코드를 검색한 뒤 CFR, Vineflower, Procyon으로 클래스를 디컴파일할 수 있는 MCP 서버."
   }
 }

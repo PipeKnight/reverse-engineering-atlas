@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 591개 · GitHub 저장소 585개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 594개 · GitHub 저장소 588개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -929,7 +929,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+130)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+133)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th><th>rea 사용</th><th>이미지 출처</th></tr>
@@ -1001,6 +1001,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/isledecomp/reccmp"><img src="images/reccmp-og.png" width="160" alt="isledecomp/reccmp"></a></td><td><a href="https://github.com/isledecomp/reccmp"><b>reccmp</b></a><br><sub>isledecomp</sub></td><td>다시 작성한 게임 코드가 원본 바이너리와 일치하는지 확인하는 도구 모음. LEGO Island 디컴파일 프로젝트에서 시작되었습니다.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/crowdere/Awesome-RE-MCP"><b>Awesome-RE-MCP</b></a><br><sub>crowdere</sub></td><td>MCP 서버가 있는 리버스 엔지니어링 도구의 엄선된 목록으로, AI 어시스턴트가 Ghidra나 IDA 등을 구동할 수 있게 함.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/SwitchRECOMP-Dev/Switch2RECOMP"><img src="https://opengraph.githubassets.com/1/SwitchRECOMP-Dev/Switch2RECOMP" width="160" alt="SwitchRECOMP-Dev/Switch2RECOMP"></a></td><td><a href="https://github.com/SwitchRECOMP-Dev/Switch2RECOMP"><b>Switch2RECOMP</b></a><br><sub>SwitchRECOMP-Dev</sub></td><td>닌텐도 스위치와 스위치 2 게임의 기계 코드를 한 번 번역해 네이티브 Windows 또는 Linux 프로그램으로 만드는 무료 오픈소스 도구. 자신의 게임 복사본을 에뮬레이터 없이 PC에서 플레이할 수 있습니다.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/Wholiver/metis-reverse"><b>metis-reverse</b></a></td><td>AI 코딩 에이전트가 클로즈드 소스 바이너리를 분석하고 증거를 붙여 함수를 디컴파일할 수 있는 오픈소스 MCP 도구.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/ShadowSwaps/REA-Reconstruction-Companion"><img src="https://opengraph.githubassets.com/1/ShadowSwaps/REA-Reconstruction-Companion" width="160" alt="ShadowSwaps/REA-Reconstruction-Companion"></a></td><td><a href="https://github.com/ShadowSwaps/REA-Reconstruction-Companion"><b>REA-Reconstruction-Companion</b></a><br><sub>ShadowSwaps</sub></td><td>재구성을 항상 증거와 연결하는 에이전트 스킬</td><td>✅ 예</td><td><sub>저장소 카드</sub></td></tr>
 <tr><td><a href="https://github.com/GF007/game-rebuild-kit"><img src="https://opengraph.githubassets.com/1/GF007/game-rebuild-kit" width="160" alt="GF007/game-rebuild-kit"></a></td><td><a href="https://github.com/GF007/game-rebuild-kit"><b>game-rebuild-kit</b></a><br><sub>GF007</sub></td><td>어떤 폐쇄형 소스 게임이든 AI 에이전트가 분해해서 로직, 애니메이션, 그래픽이 어떻게 작동하는지 이해하고 흥미로운 부분을 다시 만들 수 있게 도와주는 툴킷과 스킬.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
 <tr><td><a href="https://github.com/seifhassine/REasy"><img src="images/reasy-og.png" width="160" alt="seifhassine/REasy"></a></td><td><a href="https://github.com/seifhassine/REasy"><b>REasy</b></a><br><sub>seifhassine</sub></td><td>캡콤 RE 엔진 게임(레지던트 이블, 몬스터 헌터 등)의 파일을 열고 편집·재포장할 수 있는 무료 툴킷.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
@@ -1024,6 +1025,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/T4ctica1YT/UEWASM"><b>UEWASM</b></a><br><sub>T4ctica1YT</sub></td><td>Windows x64 Unreal Engine 4/5 게임을 정적 재컴파일로 WebAssembly로 바꿔 브라우저에서 실행할 수 있게 합니다.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/DatanoiseTV/revenant"><img src="images/revenant-card.png" width="160" alt="DatanoiseTV/revenant"></a></td><td><a href="https://github.com/DatanoiseTV/revenant"><b>revenant</b></a><br><sub>DatanoiseTV</sub></td><td>버려진 펌웨어와 바이너리를 LLM으로 자동 역공학하고 핀맵이나 재구현을 생성.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
 <tr><td><a href="https://github.com/RetroReversing/decompdecomp"><img src="https://opengraph.githubassets.com/1/RetroReversing/decompdecomp" width="160" alt="RetroReversing/decompdecomp"></a></td><td><a href="https://github.com/RetroReversing/decompdecomp"><b>decompdecomp</b></a><br><sub>RetroReversing</sub></td><td>소유한 게임을 AI 에이전트가 원본 바이너리를 바이트 단위로 재현하는 C/C++로 디컴파일하게 해주는 데스크톱 앱.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/hqkh4nh/dejared-mcp"><b>dejared-mcp</b></a></td><td>AI 코딩 에이전트가 Java JAR/WAR/AAR 파일을 열고 바이트코드를 검색한 뒤 CFR, Vineflower, Procyon으로 클래스를 디컴파일할 수 있는 MCP 서버.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/Nowng/rea-mcp"><img src="https://opengraph.githubassets.com/1/Nowng/rea-mcp" width="160" alt="Nowng/rea-mcp"></a></td><td><a href="https://github.com/Nowng/rea-mcp"><b>rea-mcp</b></a><br><sub>Nowng</sub></td><td>LM Studio 로컬 모델로 REA 사용</td><td>✅ 예</td><td><sub>저장소 카드</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/ValveResourceFormat/Source2Mcp"><b>Source2Mcp</b></a><br><sub>ValveResourceFormat</sub></td><td>CS2, Dota 2, Deadlock 같은 Source 2 게임을 AI가 실행하고 제어할 수 있게 하는 MCP 서버. 콘솔 명령, 카메라 이동, 스크린샷.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/lingbol088-spec/local-binary-index"><img src="https://opengraph.githubassets.com/1/lingbol088-spec/local-binary-index" width="160" alt="lingbol088-spec/local-binary-index"></a></td><td><a href="https://github.com/lingbol088-spec/local-binary-index"><b>local-binary-index</b></a><br><sub>lingbol088-spec</sub></td><td>Windows 프로그램 파일 안의 패커, 원래 진입점, 임포트 테이블, 안티디버그 기법을 찾아내고 MCP로 AI 에이전트와 대화할 수 있는 무료 오프라인 도구.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
@@ -1033,6 +1035,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/andrewnakas/recompsoftware"><img src="images/recompsoftware-og.png" width="160" alt="andrewnakas/recompsoftware"></a></td><td><a href="https://github.com/andrewnakas/recompsoftware"><b>recompsoftware</b></a><br><sub>andrewnakas</sub></td><td>기계 코드에서 오래된 게임과 소프트웨어를 재구축하는 수천 개 프로젝트를 실시간으로 추적하는 사이트. 진행 차트와 릴리스 정보 포함.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/Producdevity/gc-recomp"><b>gc-recomp</b></a><br><sub>Producdevity</sub></td><td>클로즈드 소스 게임큐브 게임을 Linux AArch64 네이티브 코드로 변환하는 오픈소스 정적 리컴파일러와 런타임. 첫 실행 시 플레이어의 디스크를 번역. 게임 코드는 포함하지 않음.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/DanimanX/Taitof3Decomp"><img src="images/taitof3-banner.png" width="160" alt="DanimanX/Taitof3Decomp"></a></td><td><a href="https://github.com/DanimanX/Taitof3Decomp"><b>Taitof3Decomp</b></a><br><sub>DanimanX</sub></td><td>Taito F3 아케이드 게임(Darius Gaiden 등)을 원본 바이트와 일치하는 읽기 쉬운 C 코드로 되돌리는 프레임워크. Ghidra와 실시간 MAME 검증 사용.</td><td>아니요</td><td><sub>프로젝트 README</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/sandraschi/reversing-mcp"><b>reversing-mcp</b></a></td><td>Ghidra, IDA 같은 도구로 앱과 하드웨어의 정적 리버스 엔지니어링을 AI 에이전트에게 통합적으로 제공하는 FastMCP 서버.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/pablodiazjorge/rea-casebook"><img src="https://raw.githubusercontent.com/pablodiazjorge/rea-casebook/main/media/session-dark.png" width="160" alt="pablodiazjorge/rea-casebook"></a></td><td><a href="https://github.com/pablodiazjorge/rea-casebook"><b>rea-casebook</b></a><br><sub>pablodiazjorge</sub></td><td>Claude Code의 모든 결론에 실제 REA 증거를 인용하게</td><td>✅ 예</td><td><sub>프로젝트 README</sub></td></tr>
 <tr><td><a href="https://github.com/sheilacraig/dsh-rea-mcp"><img src="https://opengraph.githubassets.com/1/sheilacraig/dsh-rea-mcp" width="160" alt="sheilacraig/dsh-rea-mcp"></a></td><td><a href="https://github.com/sheilacraig/dsh-rea-mcp"><b>dsh-rea-mcp</b></a><br><sub>sheilacraig</sub></td><td>설정만으로 DeepSeek Harness에 REA 연결</td><td>✅ 예</td><td><sub>저장소 카드</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/jaenster/setup-msvc"><b>setup-msvc</b></a><br><sub>jaenster</sub></td><td>CI에서 정확한 역사적 Microsoft Visual C++ 툴체인(6.0~2010)을 설치해주는 도우미. 디컴파일/재컴파일 프로젝트가 원본 컴파일러와 바이트 단위로 일치할 수 있게 함.</td><td>아니요</td><td><sub>—</sub></td></tr>

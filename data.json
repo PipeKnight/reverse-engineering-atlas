@@ -4726,5 +4726,29 @@
     "https://github.com/dalves408/automodellista-recomp",
     "No",
     "Native Windows recompilation of Auto Modellista (Xbox). Bring your own disc."
+  ],
+  [
+    "tooling",
+    "",
+    "metis-reverse",
+    "https://github.com/Wholiver/metis-reverse",
+    "No",
+    "MCP server that gives AI coding agents tools to inspect binaries, decompile functions, and keep evidence attached."
+  ],
+  [
+    "tooling",
+    "",
+    "reversing-mcp",
+    "https://github.com/sandraschi/reversing-mcp",
+    "No",
+    "FastMCP server for static binary analysis and reverse engineering of apps and hardware, integrating tools like Ghidra and IDA."
+  ],
+  [
+    "tooling",
+    "",
+    "dejared-mcp",
+    "https://github.com/hqkh4nh/dejared-mcp",
+    "No",
+    "MCP server that lets AI agents explore and decompile Java JAR/WAR/AAR bytecode using CFR, Vineflower or Procyon."
   ]
 ]
