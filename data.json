@@ -4750,5 +4750,21 @@
     "https://github.com/hqkh4nh/dejared-mcp",
     "No",
     "MCP server that lets AI agents explore and decompile Java JAR/WAR/AAR bytecode using CFR, Vineflower or Procyon."
+  ],
+  [
+    "tooling",
+    "",
+    "RetroReversing/decomp-assets",
+    "https://github.com/RetroReversing/decomp-assets",
+    "No",
+    "Recognise and preview game assets by structure, with no per-game offset lists."
+  ],
+  [
+    "n64",
+    "decomp",
+    "Asteroids Hyper 64 decompilation",
+    "https://github.com/RetroReversing/asteroids-hyper-64-decomp",
+    "No",
+    "Matching decompilation of Asteroids Hyper 64 (N64)."
   ]
 ]

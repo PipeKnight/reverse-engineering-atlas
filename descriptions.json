@@ -4156,5 +4156,19 @@
     "zh-TW": "讓 AI 程式助手打開 Java 的 JAR/WAR/AAR 檔案、搜尋位元組碼，並用 CFR、Vineflower 或 Procyon 反編譯類別的 MCP 伺服器。",
     "ja": "AI コーディングエージェントが Java の JAR/WAR/AAR を開き、バイトコードを検索し、CFR・Vineflower・Procyon でクラスを逆コンパイルできる MCP サーバー。",
     "ko": "AI 코딩 에이전트가 Java JAR/WAR/AAR 파일을 열고 바이트코드를 검색한 뒤 CFR, Vineflower, Procyon으로 클래스를 디컴파일할 수 있는 MCP 서버."
+  },
+  "RetroReversing/decomp-assets": {
+    "en": "A tool that recognises and previews game assets by their structure, without needing per-game offset lists.",
+    "zh-CN": "一个按文件结构识别并预览游戏资源的工具，不需要为每个游戏单独写偏移表。",
+    "zh-TW": "一個按檔案結構辨識並預覽遊戲資源的工具，不需要為每個遊戲單獨寫偏移表。",
+    "ja": "ゲームごとにオフセット表を用意しなくても、ファイル構造からアセットを認識してプレビューできるツール。",
+    "ko": "게임별 오프셋 목록 없이 파일 구조로 게임 에셋을 인식하고 미리 볼 수 있는 도구."
+  },
+  "Asteroids Hyper 64 decompilation": {
+    "en": "A matching decompilation of the Nintendo 64 game Asteroids Hyper 64.",
+    "zh-CN": "把任天堂64游戏《Asteroids Hyper 64》还原成能编译出一模一样机器码的C代码。",
+    "zh-TW": "把任天堂64遊戲《Asteroids Hyper 64》還原成能編譯出一模一樣機器碼的C程式碼。",
+    "ja": "N64用ゲーム『Asteroids Hyper 64』を、元の機械語と一致するCコードに戻すデコンパイル。",
+    "ko": "닌텐도 64 게임 『Asteroids Hyper 64』를 원본 기계어와 일치하는 C 코드로 되돌리는 디컴파일."
   }
 }

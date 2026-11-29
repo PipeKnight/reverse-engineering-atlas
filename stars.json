@@ -604,5 +604,7 @@
   "zinja-coder/jadx-ai-mcp": 3041,
   "zinja-coder/jadx-mcp-server": 860,
   "zladx/LADX-Disassembly": 922,
-  "zonehammer/darksector-recomp": 0
+  "zonehammer/darksector-recomp": 0,
+  "RetroReversing/decomp-assets": 0,
+  "RetroReversing/asteroids-hyper-64-decomp": 0
 }
