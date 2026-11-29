@@ -4702,5 +4702,29 @@
     "https://github.com/slaterain/nv-rs",
     "No",
     "Fallout: New Vegas rebuilt in Rust from the original game code, aiming for exact play. Requires your own copy."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "jamescoward/ff8-decomp",
+    "https://github.com/jamescoward/ff8-decomp",
+    "No",
+    "Work-in-progress decompilation of Final Fantasy VIII (PS1 USA). Bring your own disc."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "possessed1911/AATS-XEXRecomp",
+    "https://github.com/possessed1911/AATS-XEXRecomp",
+    "No",
+    "Native PC port of America's Army: True Soldiers (Xbox 360) via static recompilation. Bring your own game files."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "dalves408/automodellista-recomp",
+    "https://github.com/dalves408/automodellista-recomp",
+    "No",
+    "Native Windows recompilation of Auto Modellista (Xbox). Bring your own disc."
   ]
 ]

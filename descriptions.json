@@ -4114,5 +4114,26 @@
     "zh-TW": "用現代Rust從零重寫閉源的異塵餘生：新維加斯，盡量玩起來跟原版一模一樣，但變成64位引擎。需要自己的遊戲檔案。",
     "ja": "クローズドソースのFallout: New VegasをモダンなRustで作り直し、オリジナル通りに遊べる64ビットエンジンにする。自分のゲームファイルを使う。",
     "ko": "클로즈드 소스인 폴아웃: 뉴 베가스를 현대적인 Rust로 다시 만들어, 원본처럼 플레이되면서 64비트 엔진이 되게 합니다. 자신의 게임 파일을 사용."
+  },
+  "jamescoward/ff8-decomp": {
+    "en": "Free open-source project that is reverse-engineering and rewriting the code of the classic PS1 game Final Fantasy VIII from scratch so it can be rebuilt and understood.",
+    "zh-CN": "从零重写经典 PS1 游戏《最终幻想 VIII》代码的开源项目，正在进行反编译，方便重建和研究。",
+    "zh-TW": "從零重寫經典 PS1 遊戲《最終幻想 VIII》程式碼的開源專案，正在進行反編譯，方便重建和研究。",
+    "ja": "クラシックな PS1 ゲーム『ファイナルファンタジー VIII』のコードをゼロから書き直すオープンソースの逆アセンブル／デコンパイルプロジェクト。",
+    "ko": "클래식 PS1 게임 파이널 판타지 VIII의 코드를 처음부터 다시 작성하는 오픈소스 역공학/디컴파일 프로젝트."
+  },
+  "possessed1911/AATS-XEXRecomp": {
+    "en": "Turns the original Xbox 360 version of America's Army: True Soldiers into a native Windows program by statically recompiling its code. You need your own legal copy of the game.",
+    "zh-CN": "把 Xbox 360 上的《美国陆军：真正的士兵》用静态重编译做成能在 Windows 上原生运行的程序。需要自己提供合法游戏文件。",
+    "zh-TW": "把 Xbox 360 上的《美國陸軍：真正的士兵》用靜態重編譯做成能在 Windows 上原生執行的程式。需要自己提供合法遊戲檔案。",
+    "ja": "Xbox 360 版『アメリカの陸軍：トゥルー・ソルジャーズ』のコードを静的再コンパイルして、Windows でネイティブに動くプログラムにしたもの。自分の正規コピーが必要。",
+    "ko": "Xbox 360 버전의 아메리카스 아미: 트루 솔저스 코드를 정적 재컴파일하여 Windows에서 네이티브로 실행되게 한 프로젝트. 자신의 합법 게임 복사본이 필요함."
+  },
+  "dalves408/automodellista-recomp": {
+    "en": "Recompiles the 2003 Xbox racing game Auto Modellista into a native Windows program so you can play it on modern PCs. Bring your own original disc.",
+    "zh-CN": "把 2003 年 Xbox 赛车游戏《汽车模型家》重编译成能在现代 Windows 上原生运行的程序。需要自己提供原版光盘。",
+    "zh-TW": "把 2003 年 Xbox 賽車遊戲《汽車模型家》重編譯成能在現代 Windows 上原生執行的程式。需要自己提供原版光碟。",
+    "ja": "2003年の Xbox レーシングゲーム『オートモデリスト』を静的再コンパイルして、現代の Windows でネイティブに動くようにしたもの。自分の正規ディスクが必要。",
+    "ko": "2003년 Xbox 레이싱 게임 오토 모델리스타를 정적 재컴파일하여 현대 Windows에서 네이티브로 실행되게 한 프로젝트. 자신의 오리지널 디스크 필요."
   }
 }
