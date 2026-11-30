@@ -4798,5 +4798,29 @@
     "https://github.com/williamlavant7-dev/LM2-Recomp",
     "No",
     "Native PC port of Luigi's Mansion 2 HD built from your own game files via static recompilation."
+  ],
+  [
+    "tooling",
+    "",
+    "ReverseForge",
+    "https://github.com/johnathanwbranson-commits/ReverseForge",
+    "Yes",
+    "Windows desktop frontend that wraps REA and other RE tools into a GUI for analyzing software and generating agent handoffs."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "Midnight Club: Los Angeles Recomp",
+    "https://github.com/holdmysocks/mcla-recomp",
+    "No",
+    "Native PC and PS5 port of the Xbox 360 racing game Midnight Club: Los Angeles, made by static recompilation of the original PowerPC code."
+  ],
+  [
+    "firmware",
+    "",
+    "Lumix UPD Toolkit",
+    "https://github.com/iampaulc/lumix-upd-toolkit",
+    "No",
+    "Command-line tool to decrypt, unpack, repack and fully decompile Panasonic Lumix camera firmwares that use the UPD Mode 2 format."
   ]
 ]

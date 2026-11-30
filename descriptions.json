@@ -4198,5 +4198,26 @@
     "zh-TW": "用你自己合法擁有的遊戲檔案，透過靜態重編譯做出的路易吉洋館2 HD 的原生 PC 移植版。",
     "ja": "自分で合法的に入手したゲームファイルから静的リコンパイルで作る、ルイージマンション2 HD のネイティブ PC 移植版。",
     "ko": "자신이 합법적으로 소유한 게임 파일로 정적 리컴파일을 통해 만든 루이지 맨션 2 HD의 네이티브 PC 포트."
+  },
+  "ReverseForge": {
+    "en": "A free Windows program that puts REA and other reverse-engineering tools into one easy graphical window, so you can examine closed-source software and hand the findings to a coding AI.",
+    "zh-CN": "一款免费的 Windows 桌面程序，把 REA 和其他逆向工具整合进一个图形界面，方便你分析闭源软件，然后把结果交给编程 AI。",
+    "zh-TW": "一款免費的 Windows 桌面程式，把 REA 和其他逆向工具整合進一個圖形介面，方便你分析閉源軟體，然後把結果交給程式 AI。",
+    "ja": "REA とその他のリバースエンジニアリングツールを一つのグラフィカルな画面にまとめた無料の Windows アプリ。クローズドソースのソフトを調べて、その結果をコーディング AI に渡せます。",
+    "ko": "REA와 다른 리버스 엔지니어링 도구들을 하나의 그래픽 창에 모아 놓은 무료 Windows 프로그램. 클로즈드 소스 소프트웨어를 분석하고 그 결과를 코딩 AI에게 넘길 수 있습니다."
+  },
+  "Midnight Club: Los Angeles Recomp": {
+    "en": "A native Windows, Linux and PS5 version of the old Xbox 360 racing game Midnight Club: Los Angeles, rebuilt by translating the original game code so you can play it without an emulator.",
+    "zh-CN": "把 Xbox 360 上的经典赛车游戏《午夜俱乐部：洛杉矶》通过静态重编译做成可以在 Windows、Linux 和 PS5 上原生运行的版本，不用模拟器就能玩。",
+    "zh-TW": "把 Xbox 360 上的經典賽車遊戲《午夜俱樂部：洛杉磯》透過靜態重編譯做成可以在 Windows、Linux 和 PS5 上原生執行的版本，不用模擬器就能玩。",
+    "ja": "Xbox 360 のレーシングゲーム『ミッドナイトクラブ：ロサンゼルス』を、元のコードを翻訳して Windows・Linux・PS5 でエミュレーターなしで遊べるようにしたプロジェクト。",
+    "ko": "Xbox 360의 레이싱 게임 《미드나잇 클럽: 로스앤젤레스》를 원래 코드를 번역해 Windows, Linux, PS5에서 에뮬레이터 없이 네이티브로 플레이할 수 있게 만든 프로젝트."
+  },
+  "Lumix UPD Toolkit": {
+    "en": "A command-line tool that decrypts, unpacks and fully decompiles the closed-source firmware of Panasonic Lumix cameras so you can study or modify them.",
+    "zh-CN": "一个命令行工具，用来解密、解包并完整反编译松下 Lumix 相机的闭源固件，方便研究和改装。",
+    "zh-TW": "一個命令列工具，用來解密、解包並完整反編譯 Panasonic Lumix 相機的閉源韌體，方便研究和改裝。",
+    "ja": "パナソニックの Lumix カメラのクローズドソースファームウェアを復号・展開・完全にデコンパイルできるコマンドラインツール。研究や改造に使えます。",
+    "ko": "파나소닉 Lumix 카메라의 클로즈드 소스 펌웨어를 복호화하고 풀어서 완전히 디컴파일할 수 있는 명령줄 도구. 연구나 개조에 쓸 수 있습니다."
   }
 }
