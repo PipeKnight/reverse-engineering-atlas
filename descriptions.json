@@ -4219,5 +4219,47 @@
     "zh-TW": "一個命令列工具，用來解密、解包並完整反編譯 Panasonic Lumix 相機的閉源韌體，方便研究和改裝。",
     "ja": "パナソニックの Lumix カメラのクローズドソースファームウェアを復号・展開・完全にデコンパイルできるコマンドラインツール。研究や改造に使えます。",
     "ko": "파나소닉 Lumix 카메라의 클로즈드 소스 펌웨어를 복호화하고 풀어서 완전히 디컴파일할 수 있는 명령줄 도구. 연구나 개조에 쓸 수 있습니다."
+  },
+  "Crystal Caves clean-room decomp": {
+    "en": "From scratch rebuilt the 1991 Apogee shareware Crystal Caves into pure C and WebAssembly that matches the original frame-by-frame.",
+    "zh-CN": "从零重写了 1991 年 Apogee 的共享版游戏《水晶洞穴》，做成纯 C 和 WebAssembly，逐帧和原版一致。",
+    "zh-TW": "從零重寫了 1991 年 Apogee 的共享版遊戲《水晶洞穴》，做成純 C 和 WebAssembly，逐幀和原版一致。",
+    "ja": "1991年のApogeeシェアウェア『Crystal Caves』をゼロから純CとWebAssemblyで再実装し、元のゲームとフレーム単位で一致させた。",
+    "ko": "1991년 Apogee 셰어웨어 Crystal Caves를 순수 C와 WebAssembly로 처음부터 다시 만들어 원본과 프레임 단위로 일치시켰다."
+  },
+  "Mashed: Fully Loaded recomp": {
+    "en": "Readable C recompilation of the 2004 PC racing game Mashed: Fully Loaded so it runs cleanly on modern Windows.",
+    "zh-CN": "把 2004 年 PC 赛车游戏《Mashed: Fully Loaded》用可读的 C 重新编译出来，在现代 Windows 上能干净运行。",
+    "zh-TW": "把 2004 年 PC 賽車遊戲《Mashed: Fully Loaded》用可讀的 C 重新編譯出來，在現代 Windows 上能乾淨運行。",
+    "ja": "2004年のPCレーシングゲーム『Mashed: Fully Loaded』を読みやすいCで再コンパイルし、現代のWindowsで動くようにした。",
+    "ko": "2004년 PC 레이싱 게임 Mashed: Fully Loaded를 읽기 쉬운 C로 다시 컴파일해 최신 Windows에서 깨끗하게 돌아가게 했다."
+  },
+  "Rugrats in Paris N64 decomp": {
+    "en": "Ongoing decompilation of the Nintendo 64 platformer Rugrats in Paris: The Movie.",
+    "zh-CN": "正在进行的任天堂64平台游戏《Rugrats in Paris》反编译项目。",
+    "zh-TW": "正在進行的任天堂64平台遊戲《Rugrats in Paris》反編譯專案。",
+    "ja": "N64のプラットフォームゲーム『Rugrats in Paris』の進行中の逆コンパイル。",
+    "ko": "닌텐도 64 플랫폼 게임 Rugrats in Paris의 진행 중인 디컴파일 프로젝트."
+  },
+  "Micro Machines 64 Turbo decomp": {
+    "en": "Decompilation of the Nintendo 64 Micro Machines 64 Turbo racing game.",
+    "zh-CN": "任天堂64赛车游戏《Micro Machines 64 Turbo》的反编译项目。",
+    "zh-TW": "任天堂64賽車遊戲《Micro Machines 64 Turbo》的反編譯專案。",
+    "ja": "N64のレーシングゲーム『Micro Machines 64 Turbo』の逆コンパイル。",
+    "ko": "닌텐도 64 레이싱 게임 Micro Machines 64 Turbo의 디컴파일."
+  },
+  "RecompLauncher": {
+    "en": "One launcher that finds, installs, updates and plays all the PC recompilation projects in one place.",
+    "zh-CN": "一个启动器，能一站式查找、安装、更新和游玩各种 PC 重编译项目。",
+    "zh-TW": "一個啟動器，能一站式查找、安裝、更新和遊玩各種 PC 重編譯專案。",
+    "ja": "PCの再コンパイルプロジェクトを一か所で探して、インストールして、更新して、遊べるランチャー。",
+    "ko": "PC 재컴파일 프로젝트를 한곳에서 찾고 설치하고 업데이트하고 실행할 수 있는 런처."
+  },
+  "Lost Odyssey recomp": {
+    "en": "Experimental native PC port of the Xbox 360 JRPG Lost Odyssey made with static recompilation (bring your own dump).",
+    "zh-CN": "用静态重编译把 Xbox 360 JRPG《Lost Odyssey》做成实验性原生 PC 版（需要自备游戏文件）。",
+    "zh-TW": "用靜態重編譯把 Xbox 360 JRPG《Lost Odyssey》做成實驗性原生 PC 版（需要自備遊戲檔）。",
+    "ja": "静的再コンパイルでXbox 360のJRPG『Lost Odyssey』を実験的なネイティブPC版にした（自分のダンプが必要）。",
+    "ko": "정적 재컴파일로 Xbox 360 JRPG Lost Odyssey를 실험적인 네이티브 PC 버전으로 만들었다(본인 덤프 필요)."
   }
 }

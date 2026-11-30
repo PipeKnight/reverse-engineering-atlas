@@ -613,5 +613,11 @@
   "zinja-coder/jadx-ai-mcp": 3046,
   "zinja-coder/jadx-mcp-server": 861,
   "zladx/LADX-Disassembly": 922,
-  "zonehammer/darksector-recomp": 0
+  "zonehammer/darksector-recomp": 0,
+  "vital101/crystal-caves": 1,
+  "mashed-reverse-engineering/MFL-recomp": 12,
+  "RetroReversing/rugrats-in-paris-n64-decomp": 0,
+  "RetroReversing/micromachines64turbo-n64-decomp": 0,
+  "elripalda/RecompLauncher": 3763,
+  "freefrank/LostOdysseyRecomp": 1066
 }
