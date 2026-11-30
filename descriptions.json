@@ -4170,5 +4170,33 @@
     "zh-TW": "把任天堂64遊戲《Asteroids Hyper 64》還原成能編譯出一模一樣機器碼的C程式碼。",
     "ja": "N64用ゲーム『Asteroids Hyper 64』を、元の機械語と一致するCコードに戻すデコンパイル。",
     "ko": "닌텐도 64 게임 『Asteroids Hyper 64』를 원본 기계어와 일치하는 C 코드로 되돌리는 디컴파일."
+  },
+  "gage-marshall/psx-bios-decomp": {
+    "en": "A matching decompilation that rebuilds every version of the original PlayStation BIOS from scratch so the compiled code matches the original bytes exactly.",
+    "zh-CN": "把所有版本的原版 PlayStation BIOS 从零反编译并重写，编译出来的代码和原版二进制逐字节完全一致。",
+    "zh-TW": "把所有版本的原版 PlayStation BIOS 從零反編譯並重寫，編譯出來的程式碼和原版二進位檔逐位元組完全一致。",
+    "ja": "オリジナルの PlayStation BIOS の全バージョンをゼロからデコンパイルし、コンパイル結果が元のバイト列と完全に一致するように再構築したプロジェクト。",
+    "ko": "모든 버전의 오리지널 PlayStation BIOS를 처음부터 디컴파일하고 다시 작성해서 컴파일 결과가 원본 바이트와 완전히 일치하도록 한 프로젝트."
+  },
+  "leonardochappuis/open-recomp": {
+    "en": "A shared knowledge system that lets many people use their own coding agents to work on the same console recompilation projects without a central server, using GitHub as the backend.",
+    "zh-CN": "一个共享知识系统，让很多人用自己的编程 AI 代理一起做主机游戏重编译项目，不需要中央服务器，直接用 GitHub 当后端。",
+    "zh-TW": "一個共享知識系統，讓很多人用自己的程式設計 AI 代理一起做主機遊戲重編譯專案，不需要中央伺服器，直接用 GitHub 當後端。",
+    "ja": "多くの人が自分のコーディングエージェントを使って同じコンソールのリコンパイルプロジェクトに参加できるようにする共有知識システム。中央サーバーなしで GitHub をバックエンドに使う。",
+    "ko": "많은 사람들이 자신의 코딩 에이전트를 사용해 같은 콘솔 리컴파일 프로젝트에 참여할 수 있게 하는 공유 지식 시스템. 중앙 서버 없이 GitHub를 백엔드로 사용."
+  },
+  "nullbrik/RageForge": {
+    "en": "An independent toolkit for reverse-engineering Rockstar's RAGE engine used in GTA V, GTA VI and Red Dead Redemption 2, focusing on file formats and asset inspection.",
+    "zh-CN": "一个独立的工具箱，专门用来逆向 Rockstar 的 RAGE 引擎（GTA V、GTA VI 和荒野大镖客2 用的引擎），重点看文件格式和资源检查。",
+    "zh-TW": "一個獨立的工具箱，專門用來逆向 Rockstar 的 RAGE 引擎（GTA V、GTA VI 和荒野大鏢客2 用的引擎），重點看檔案格式和資源檢查。",
+    "ja": "Rockstar の RAGE エンジン（GTA V、GTA VI、レッド・デッド・リデンプション2 で使われている）をリバースエンジニアリングするための独立したツールキット。ファイル形式とアセット検査に重点。",
+    "ko": "Rockstar의 RAGE 엔진(GTA V, GTA VI, 레드 데드 리뎀션 2에 사용)을 리버스 엔지니어링하기 위한 독립 툴킷. 파일 형식과 에셋 검사에 중점."
+  },
+  "williamlavant7-dev/LM2-Recomp": {
+    "en": "A native PC port of Luigi's Mansion 2 HD that you build from your own legally obtained game files using static recompilation.",
+    "zh-CN": "用你自己合法拥有的游戏文件，通过静态重编译做出的路易吉洋馆2 HD 的原生 PC 移植版。",
+    "zh-TW": "用你自己合法擁有的遊戲檔案，透過靜態重編譯做出的路易吉洋館2 HD 的原生 PC 移植版。",
+    "ja": "自分で合法的に入手したゲームファイルから静的リコンパイルで作る、ルイージマンション2 HD のネイティブ PC 移植版。",
+    "ko": "자신이 합법적으로 소유한 게임 파일로 정적 리컴파일을 통해 만든 루이지 맨션 2 HD의 네이티브 PC 포트."
   }
 }

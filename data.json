@@ -4766,5 +4766,37 @@
     "https://github.com/RetroReversing/asteroids-hyper-64-decomp",
     "No",
     "Matching decompilation of Asteroids Hyper 64 (N64)."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "gage-marshall/psx-bios-decomp",
+    "https://github.com/gage-marshall/psx-bios-decomp",
+    "No",
+    "Matching decompilation of every PlayStation (PS1) BIOS: 25 images built byte-exact from one source tree with Sony's own compiler."
+  ],
+  [
+    "tooling",
+    "",
+    "leonardochappuis/open-recomp",
+    "https://github.com/leonardochappuis/open-recomp",
+    "No",
+    "Shared knowledge system for console recompilation projects using coding agents and GitHub as the backend, with local MCP servers."
+  ],
+  [
+    "tooling",
+    "",
+    "nullbrik/RageForge",
+    "https://github.com/nullbrik/RageForge",
+    "No",
+    "Independent reverse engineering toolkit for Rockstar's RAGE engine (GTA V/VI, RDR2) focusing on file formats, asset inspection, and 3D visualization."
+  ],
+  [
+    "3ds",
+    "recomp",
+    "williamlavant7-dev/LM2-Recomp",
+    "https://github.com/williamlavant7-dev/LM2-Recomp",
+    "No",
+    "Native PC port of Luigi's Mansion 2 HD built from your own game files via static recompilation."
   ]
 ]
