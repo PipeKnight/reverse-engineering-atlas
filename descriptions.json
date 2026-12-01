@@ -4261,5 +4261,33 @@
     "zh-TW": "用靜態重編譯把 Xbox 360 JRPG《Lost Odyssey》做成實驗性原生 PC 版（需要自備遊戲檔）。",
     "ja": "静的再コンパイルでXbox 360のJRPG『Lost Odyssey』を実験的なネイティブPC版にした（自分のダンプが必要）。",
     "ko": "정적 재컴파일로 Xbox 360 JRPG Lost Odyssey를 실험적인 네이티브 PC 버전으로 만들었다(본인 덤프 필요)."
+  },
+  "TGP482/XboxXBERecomp": {
+    "en": "A free tool that turns original Xbox game files into native Windows programs you can run without an emulator.",
+    "zh-CN": "把原版 Xbox 游戏文件转成能直接在 Windows 上跑的原生程序的免费工具，不用模拟器。",
+    "zh-TW": "把原版 Xbox 遊戲檔案轉成能直接在 Windows 上跑的原生程式的免費工具，不用模擬器。",
+    "ja": "オリジナルの Xbox ゲームファイルを、エミュレーターなしで Windows 上で動くネイティブプログラムに変換する無料ツール。",
+    "ko": "오리지널 Xbox 게임 파일을 에뮬레이터 없이 Windows에서 바로 실행되는 네이티브 프로그램으로 바꿔 주는 무료 도구."
+  },
+  "OpenPortroid/ArmyOfTwoRecompilation": {
+    "en": "An unofficial free PC version of the 2008 Xbox 360 game Army of Two, rebuilt so it runs natively on Windows.",
+    "zh-CN": "把 2008 年 Xbox 360 游戏《Army of Two》重做成能直接在 Windows 上跑的免费非官方版本。",
+    "zh-TW": "把 2008 年 Xbox 360 遊戲《Army of Two》重做成能直接在 Windows 上跑的免費非官方版本。",
+    "ja": "2008年の Xbox 360 ゲーム『Army of Two』を、Windows 上でネイティブに動く非公式無料版として作り直したもの。",
+    "ko": "2008년 Xbox 360 게임 Army of Two를 Windows에서 바로 실행되는 비공식 무료 PC 버전으로 다시 만든 것."
+  },
+  "JRickey/gba-recomp": {
+    "en": "A free toolkit that turns Game Boy Advance game cartridges into native programs that run on modern computers.",
+    "zh-CN": "把 Game Boy Advance 游戏卡带转成能在现代电脑上直接运行的原生程序的免费工具包。",
+    "zh-TW": "把 Game Boy Advance 遊戲卡帶轉成能在現代電腦上直接運行的原生程式的免費工具包。",
+    "ja": "ゲームボーイアドバンスのカートリッジを、現代のパソコンで直接動くネイティブプログラムに変換する無料ツールキット。",
+    "ko": "게임보이 어드밴스 카트리지를 현대 컴퓨터에서 바로 실행되는 네이티브 프로그램으로 바꿔 주는 무료 도구 모음."
+  },
+  "bloodborne-native/bloodborne-recomp": {
+    "en": "A free tool that turns your own copy of the PS4 game Bloodborne into native code that runs on a computer without an emulator.",
+    "zh-CN": "把你自己拥有的 PS4 游戏《Bloodborne》转成能在电脑上直接跑的原生代码的免费工具，不用模拟器。",
+    "zh-TW": "把你自己擁有的 PS4 遊戲《Bloodborne》轉成能在電腦上直接跑的原生程式碼的免費工具，不用模擬器。",
+    "ja": "自分の持っている PS4 ゲーム『Bloodborne』を、エミュレーターなしでパソコン上で動くネイティブコードに変換する無料ツール。",
+    "ko": "자신이 소유한 PS4 게임 Bloodborne을 에뮬레이터 없이 컴퓨터에서 바로 실행되는 네이티브 코드로 바꿔 주는 무료 도구."
   }
 }
