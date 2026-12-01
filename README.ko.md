@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 613개 · GitHub 저장소 607개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 622개 · GitHub 저장소 616개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -240,6 +240,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th><th>rea 사용</th><th>이미지 출처</th></tr>
 <tr><td><a href="https://github.com/yaz0r/Azel"><img src="https://github.com/user-attachments/assets/71f6a246-24cc-4d64-9673-53b9e4c3e4df" width="160" alt="yaz0r/Azel"></a></td><td><a href="https://github.com/yaz0r/Azel"><b>Azel</b></a><br><sub>yaz0r</sub></td><td>판처 드라군 사가를 분석·재구현</td><td>아니요</td><td><sub>프로젝트 README</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/indieindie7/congo-decomp"><b>congo-decomp</b></a><br><sub>indieindie7</sub></td><td>비공개 세가 새턴 게임 『콩고: 잃어버린 진지 도시』의 이름만 있는 디컴파일. Ghidra 함수 이름을 제공하며 게임 데이터는 포함하지 않음.</td><td>아니요</td><td><sub>—</sub></td></tr>
+<tr><td><a href="https://github.com/TheShmupDev/terra-diver-recomp"><img src="images/terra-diver-recomp-og.png" width="160" alt="TheShmupDev/terra-diver-recomp"></a></td><td><a href="https://github.com/TheShmupDev/terra-diver-recomp"><b>terra-diver-recomp</b></a><br><sub>TheShmupDev</sub></td><td>세가 새턴과 아케이드 버전의 Terra Diver(蒼穹紅蓮隊)를 네이티브 PC로 정적 재컴파일. 자신의 디스크로 현대 컴퓨터에서 플레이 가능.</td><td>아니요</td><td><sub>자체 스크린샷</sub></td></tr>
 </table>
 
 #### 리메이크 / 포팅
@@ -438,6 +439,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/DQIX/dqix-decomp"><img src="images/dqix-decomp-og.png" width="160" alt="DQIX/dqix-decomp"></a></td><td><a href="https://github.com/DQIX/dqix-decomp"><b>dqix-decomp</b></a><br><sub>DQIX</sub></td><td>닌텐도 DS 게임 드래곤 퀘스트 IX를 매칭 디컴파일하여 원래 ROM을 바이트 단위로 재현하는 C++ 소스로 만들고 있습니다.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/nextcode4u/jEnesisDS-Decomp-REA"><b>jEnesisDS-Decomp-REA</b></a><br><sub>nextcode4u</sub></td><td>REA와 Ghidra를 사용한 폐쇄 소스 jEnesisDS 0.7.4(닌텐도 DS의 세가 제네시스 에뮬레이터) 무료 오픈소스 정적 디컴파일. 바이트 단위 일치 ROM 재빌드 포함.</td><td>✅ 예</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/Pokemon-PC/pokeblack2-pc"><b>pokeblack2-pc</b></a></td><td>폐쇄 소스 DS 게임 포켓몬 블랙2의 디컴파일 결과를 정적 재컴파일로 네이티브 PC 포트로 만든다.</td><td>아니요</td><td><sub>—</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/jwfeniello/Warioware-D.I.Y.-decomp"><b>Warioware-D.I.Y.-decomp</b></a><br><sub>jwfeniello</sub></td><td>닌텐도 DS 게임 WarioWare: D.I.Y.의 초기 매칭 디컴파일. 미국판 ROM에서 소스 재구축.</td><td>아니요</td><td><sub>—</sub></td></tr>
 </table>
 
 #### 리메이크 / 포팅
@@ -524,7 +526,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+6)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+8)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th><th>rea 사용</th><th>이미지 출처</th></tr>
@@ -532,7 +534,9 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/andrewnakas/thug-decomp"><b>thug-decomp</b></a><br><sub>andrewnakas</sub></td><td>플레이스테이션 2 게임 토니 호크 언더그라운드의 매칭 디컴파일. 원본 C++ 소스를 함수별로 복원해 소매판과 바이트 단위로 일치하게 함.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/zanettevini/ProtectorOfEarth-Recomp"><img src="images/protector-title.png" width="160" alt="zanettevini/ProtectorOfEarth-Recomp"></a></td><td><a href="https://github.com/zanettevini/ProtectorOfEarth-Recomp"><b>ProtectorOfEarth-Recomp</b></a><br><sub>zanettevini</sub></td><td>클로즈드 소스인 PS2 게임 《Ben 10: Protector of Earth》를 정적 재컴파일로 PC 네이티브 프로그램으로 만드는 프로젝트.</td><td>아니요</td><td><sub>프로젝트 README</sub></td></tr>
 <tr><td><a href="https://github.com/Megami-Decomps/raidou-decomp"><img src="https://opengraph.githubassets.com/1/Megami-Decomps/raidou-decomp" width="160" alt="Megami-Decomps/raidou-decomp"></a></td><td><a href="https://github.com/Megami-Decomps/raidou-decomp"><b>raidou-decomp</b></a><br><sub>Megami-Decomps</sub></td><td>『진 여신전생 데빌 서머너 쿠즈노하 라이도우』1과 2(PS2)의 비공개 소스를 원본 바이너리와 바이트 단위로 동일한 C 코드로 복원하는 매칭 디컴파일.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/Megami-Decomps/p3fes-decomp"><b>p3fes-decomp</b></a><br><sub>Megami-Decomps</sub></td><td>PlayStation 2용 Persona 3 FES의 매칭 디컴파일. 게임의 C 소스를 복원해 리테일 바이너리와 일치시킴.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/gekoii/grandia_xtreme"><img src="images/grandia-xtreme-og.png" width="160" alt="gekoii/grandia_xtreme"></a></td><td><a href="https://github.com/gekoii/grandia_xtreme"><b>grandia_xtreme</b></a><br><sub>gekoii</sub></td><td>클로즈드 소스 PS2 게임 『그란디아 익스트림』을 처음부터 디컴파일해 거의 전체를 C로 복원. Windows 네이티브 포트도 포함. 본인 디스크 필요.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/KushagraSingh78/MotorStormAEPS2Recomp"><b>MotorStormAEPS2Recomp</b></a><br><sub>KushagraSingh78</sub></td><td>PlayStation 2용 MotorStorm: Arctic Edge를 네이티브 Windows 프로그램으로 정적 재컴파일. 현대 그래픽과 높은 프레임레이트 지원.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/ManoloEightBits/whirl-tour-ps2-decomp"><b>whirl-tour-ps2-decomp</b></a><br><sub>ManoloEightBits</sub></td><td>PS2 게임 《Whirl Tour》의 바이너리를 읽기 쉬운 C++ 소스로 되돌리는 초기 취미 프로젝트. 자신의 디스크를 준비하세요. 게임 파일은 포함되지 않습니다.</td><td>아니요</td><td><sub>—</sub></td></tr>
 </table>
 
@@ -660,7 +664,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+40)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+42)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th><th>rea 사용</th><th>이미지 출처</th></tr>
@@ -697,6 +701,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/OpenSCCT/scct-decomp"><b>scct-decomp</b></a><br><sub>OpenSCCT</sub></td><td>클로즈드 소스인 《스플린터 셀: 카오스 시어리》(PC·PS2)를 원본과 바이트 단위로 같은 읽기 쉬운 C/C++로 되돌리는 프로젝트.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/LostArtefacts/tr01"><img src="https://opengraph.githubassets.com/c3468ed1535c650ff7a109a6497529f084b0a6421f089b4a5fa835a2069a851a/LostArtefacts/tr01" width="160" alt="LostArtefacts/tr01"></a></td><td><a href="https://github.com/LostArtefacts/tr01"><b>tr01</b></a><br><sub>LostArtefacts</sub></td><td>1996년 DOS 버전 『툼 레이더』의 매칭 디컴파일. C와 어셈블리가 원본 TOMB.EXE와 바이트 단위로 일치하게 복원</td><td>아니요</td><td><sub>프로젝트 README</sub></td></tr>
 <tr><td><a href="https://github.com/bmbelo87/decomp-it-up-Perfect-Collection"><img src="https://raw.githubusercontent.com/bmbelo87/decomp-it-up-Perfect-Collection/main/LogoIA.png" width="160" alt="bmbelo87/decomp-it-up-Perfect-Collection"></a></td><td><a href="https://github.com/bmbelo87/decomp-it-up-Perfect-Collection"><b>decomp-it-up-Perfect-Collection</b></a><br><sub>bmbelo87</sub></td><td>비공개 DOS 버전 『Pump It Up Perfect Collection』(2000년 PIU.EXE)을 C로 처음부터 다시 구현해 원본처럼 플레이할 수 있게 한 프로젝트.</td><td>아니요</td><td><sub>프로젝트 README</sub></td></tr>
+<tr><td><a href="https://github.com/smokingonthatgeorgebush/morrowind-decomp"><img src="images/morrowind-decomp-og.png" width="160" alt="smokingonthatgeorgebush/morrowind-decomp"></a></td><td><a href="https://github.com/smokingonthatgeorgebush/morrowind-decomp"><b>morrowind-decomp</b></a><br><sub>smokingonthatgeorgebush</sub></td><td>Morrowind의 C++ 소스를 함수별로 재구축해 원본 바이너리와 바이트 단위로 일치시키는 매칭 디컴파일.</td><td>아니요</td><td><sub>자체 스크린샷</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/LostArtefacts/tr04"><b>tr04</b></a><br><sub>LostArtefacts</sub></td><td>폐쇄 소스 Windows 게임 Tomb Raider IV: The Last Revelation(1999)의 매칭 디컴파일. Linux에서 Wine과 원본 MSVC 6으로 빌드 및 검증. 자신의 게임 필요.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/vital101/crystal-caves"><b>Crystal Caves clean-room decomp</b></a></td><td>1991년 Apogee 셰어웨어 Crystal Caves를 순수 C와 WebAssembly로 처음부터 다시 만들어 원본과 프레임 단위로 일치시켰다.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/albovsky/nd-blackmoor-decomp"><b>nd-blackmoor-decomp</b></a><br><sub>albovsky</sub></td><td>PC 어드벤처 게임 낸시 드류: 블랙무어 저택의 저주를 실행 파일에서 매칭되는 네이티브 C 코드로 재구성하고 macOS ARM64 포트도 제공하는 프로젝트.</td><td>아니요</td><td><sub>—</sub></td></tr>
@@ -704,6 +709,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/smurflabs/league_decomp"><b>league_decomp</b></a><br><sub>smurflabs</sub></td><td>구버전 리그 오브 레전드 클라이언트(패치 4.20)를 바이트 단위로 일치하는 C/C++ 소스로 되돌린 디컴파일. CC0.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/Syn34/openTIT"><b>openTIT</b></a><br><sub>Syn34</sub></td><td>PS3 게임 《Sly Cooper: Thieves in Time》를 읽기 쉬운 C++로 되돌리고 PC에서 빌드해 실행할 수 있게 하는 디컴파일. 진행률 약 29%. 게임 데이터 없음.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp"><b>Carnage-Heart-EXA-Decomp</b></a><br><sub>ComfyShorts</sub></td><td>폐쇄형 PSP 게임 Carnage Heart EXA를 소스 코드로 디컴파일했다. 본인 덤프가 필요하다.</td><td>아니요</td><td><sub>—</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/biggestsonicfan/vf2-decomp"><b>Virtua Fighter 2 decomp</b></a></td><td>버추어 파이터 2를 처음부터 다시 작성한 클린룸 C 코드. 세가 Model 2 바이너리에서 원래 게임 로직을 복원.</td><td>아니요</td><td><sub>—</sub></td></tr>
 </table>
 
 </details>
@@ -942,7 +948,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+140)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+142)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th><th>rea 사용</th><th>이미지 출처</th></tr>
@@ -1029,6 +1035,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/NightSightProductions/Recomp-Framework"><b>Recomp-Framework</b></a><br><sub>NightSightProductions</sub></td><td>Windows 게임과 오래된 Mac 게임을 정적으로 재컴파일하여 Apple Silicon Mac에서 네이티브로 실행되게 하는 오픈소스 도구. DOOM (2016) Recomp 같은 포트 제작에 사용됩니다.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/dav1dngy/era-agent"><img src="https://raw.githubusercontent.com/dav1dngy/era-agent/main/docs/assets/screenshots/01-main-workspace.png" width="160" alt="dav1dngy/era-agent"></a></td><td><a href="https://github.com/dav1dngy/era-agent"><b>era-agent</b></a><br><sub>dav1dngy</sub></td><td>증거 기반으로 스스로 개선을 시도하는 리버싱 에이전트</td><td>❔ 미확인</td><td><sub>프로젝트 README</sub></td></tr>
 <tr><td><a href="https://github.com/bloodborne-native/bloodborne-recomp"><img src="https://opengraph.githubassets.com/63258707a7e013050b276ecbff0bd2b5e5e4255f40a90cde2cff85163246831a/bloodborne-native/bloodborne-recomp" width="160" alt="bloodborne-native/bloodborne-recomp"></a></td><td><a href="https://github.com/bloodborne-native/bloodborne-recomp"><b>bloodborne-recomp</b></a><br><sub>bloodborne-native</sub></td><td>자신이 소유한 PS4 게임 Bloodborne을 에뮬레이터 없이 컴퓨터에서 바로 실행되는 네이티브 코드로 바꿔 주는 무료 도구.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/praydog/re-engine-mcp"><b>re-engine-mcp</b></a><br><sub>praydog</sub></td><td>REFramework를 통해 실행 중인 RE Engine 게임(레지던트 이블, 몬스터 헌터 등)을 AI 코딩 에이전트가 검사·수정할 수 있는 MCP 서버.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/gryszzz/reverse-engineer-everything"><b>reverse-engineer-everything</b></a><br><sub>gryszzz</sub></td><td>REA 엔진 위에 구축된 로컬 워크벤치 및 조사 스튜디오로, 파일을 업로드하지 않고 증거 기반 소프트웨어 분석을 수행함.</td><td>✅ 예</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/ratman-bit/Rewind-IL2CPP-Decompiler"><img src="https://opengraph.githubassets.com/1/ratman-bit/Rewind-IL2CPP-Decompiler" width="160" alt="ratman-bit/Rewind-IL2CPP-Decompiler"></a></td><td><a href="https://github.com/ratman-bit/Rewind-IL2CPP-Decompiler"><b>Rewind-IL2CPP-Decompiler</b></a><br><sub>ratman-bit</sub></td><td>IL2CPP로 네이티브 코드로 컴파일된 Unity 게임을 실제 메서드 본문이 복원된 읽을 수 있는 C#으로 되돌리는 도구.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/tanepiper/game-frame"><b>game-frame</b></a><br><sub>tanepiper</sub></td><td>배포 파일로 에이전트가 게임을 역공학하는 프레임워크</td><td>✅ 예</td><td><sub>—</sub></td></tr>
@@ -1086,6 +1093,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/JidouGhost-TL/gbakit"><b>gbakit</b></a><br><sub>JidouGhost-TL</sub></td><td>닌텐도 코드를 전혀 보지 않고 GBA의 ROM, 세이브, 그래픽, 사운드 형식을 읽고 쓰는 클린룸 오픈소스 툴킷.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/sirebacon/psxrecomp-decomp-bridge"><b>psxrecomp-decomp-bridge</b></a></td><td>PlayStation 게임 디컴파일의 함수 이름과 경계를 psxrecomp 정적 리컴파일에 넣어 생성된 코드가 func_80191B94 대신 실제 이름을 갖도록 하는 도구.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/RetroReversing/decomp-assets"><b>decomp-assets</b></a><br><sub>RetroReversing</sub></td><td>게임별 오프셋 목록 없이 파일 구조로 게임 에셋을 인식하고 미리 볼 수 있는 도구.</td><td>아니요</td><td><sub>—</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/clang-retro/softgfx"><b>softgfx</b></a><br><sub>clang-retro</sub></td><td>오래된 WinG, DirectDraw 등 그래픽 API를 클린룸으로 재구현해 클래식 PC 게임을 현대 Unix·Mac·DOS에서 실행할 수 있게 함.</td><td>아니요</td><td><sub>—</sub></td></tr>
 </table>
 
 </details>

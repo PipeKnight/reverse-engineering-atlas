@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**613 catalog entries · 607 GitHub repositories · 10 skill workflows · 5 README languages**
+**622 catalog entries · 616 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -240,6 +240,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th><th>Uses rea</th><th>Image source</th></tr>
 <tr><td><a href="https://github.com/yaz0r/Azel"><img src="https://github.com/user-attachments/assets/71f6a246-24cc-4d64-9673-53b9e4c3e4df" width="160" alt="yaz0r/Azel"></a></td><td><a href="https://github.com/yaz0r/Azel"><b>Azel</b></a><br><sub>yaz0r</sub></td><td>Panzer Dragoon Saga, reverse-engineered and reimplemented</td><td>No</td><td><sub>Project README</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/indieindie7/congo-decomp"><b>congo-decomp</b></a><br><sub>indieindie7</sub></td><td>Names-only decompilation of the closed-source Sega Saturn game Congo The Movie: The Lost City of Zinj, providing Ghidra function names without including any game data.</td><td>No</td><td><sub>—</sub></td></tr>
+<tr><td><a href="https://github.com/TheShmupDev/terra-diver-recomp"><img src="images/terra-diver-recomp-og.png" width="160" alt="TheShmupDev/terra-diver-recomp"></a></td><td><a href="https://github.com/TheShmupDev/terra-diver-recomp"><b>terra-diver-recomp</b></a><br><sub>TheShmupDev</sub></td><td>Native PC recompilation of the Saturn and arcade versions of Terra Diver (Soukyugurentai), so you can play the shoot-&#x27;em-up on modern computers from your own disc.</td><td>No</td><td><sub>Our screenshot</sub></td></tr>
 </table>
 
 #### Remake / Port
@@ -438,6 +439,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/DQIX/dqix-decomp"><img src="images/dqix-decomp-og.png" width="160" alt="DQIX/dqix-decomp"></a></td><td><a href="https://github.com/DQIX/dqix-decomp"><b>dqix-decomp</b></a><br><sub>DQIX</sub></td><td>A matching decompilation of the Nintendo DS game Dragon Quest IX, turning its machine code back into C++ that rebuilds the original ROM byte for byte.</td><td>No</td><td><sub>Repo card</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/nextcode4u/jEnesisDS-Decomp-REA"><b>jEnesisDS-Decomp-REA</b></a><br><sub>nextcode4u</sub></td><td>A free open-source static decompilation of the closed-source jEnesisDS 0.7.4 Nintendo DS Sega Genesis emulator, done with REA and Ghidra, including a byte-for-byte matching ROM rebuild.</td><td>✅ Yes</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/Pokemon-PC/pokeblack2-pc"><b>pokeblack2-pc</b></a></td><td>Native PC port of the closed-source DS game Pokémon Black 2 made by statically recompiling its decompilation.</td><td>No</td><td><sub>—</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/jwfeniello/Warioware-D.I.Y.-decomp"><b>Warioware-D.I.Y.-decomp</b></a><br><sub>jwfeniello</sub></td><td>Early matching decompilation of the Nintendo DS game WarioWare: D.I.Y., reconstructing its source from the USA ROM.</td><td>No</td><td><sub>—</sub></td></tr>
 </table>
 
 #### Remake / Port
@@ -524,7 +526,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+6)</summary>
+<summary>Browse the complete category (+8)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th><th>Uses rea</th><th>Image source</th></tr>
@@ -532,7 +534,9 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/andrewnakas/thug-decomp"><b>thug-decomp</b></a><br><sub>andrewnakas</sub></td><td>A matching decompilation of the PlayStation 2 game Tony Hawk&#x27;s Underground. It rebuilds the original C++ source so it compiles to the exact same bytes as the retail disc.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/zanettevini/ProtectorOfEarth-Recomp"><img src="images/protector-title.png" width="160" alt="zanettevini/ProtectorOfEarth-Recomp"></a></td><td><a href="https://github.com/zanettevini/ProtectorOfEarth-Recomp"><b>ProtectorOfEarth-Recomp</b></a><br><sub>zanettevini</sub></td><td>Turning the closed-source PS2 game Ben 10: Protector of Earth into a native PC program via static recompilation.</td><td>No</td><td><sub>Project README</sub></td></tr>
 <tr><td><a href="https://github.com/Megami-Decomps/raidou-decomp"><img src="https://opengraph.githubassets.com/1/Megami-Decomps/raidou-decomp" width="160" alt="Megami-Decomps/raidou-decomp"></a></td><td><a href="https://github.com/Megami-Decomps/raidou-decomp"><b>raidou-decomp</b></a><br><sub>Megami-Decomps</sub></td><td>Matching decompilation that rebuilds the original PS2 source of Shin Megami Tensei: Devil Summoner Raidou 1 and 2 so it compiles back to the exact retail binaries.</td><td>No</td><td><sub>Repo card</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/Megami-Decomps/p3fes-decomp"><b>p3fes-decomp</b></a><br><sub>Megami-Decomps</sub></td><td>Matching decompilation of Persona 3 FES for PlayStation 2, recovering the game&#x27;s C source so it matches the retail binary.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/gekoii/grandia_xtreme"><img src="images/grandia-xtreme-og.png" width="160" alt="gekoii/grandia_xtreme"></a></td><td><a href="https://github.com/gekoii/grandia_xtreme"><b>grandia_xtreme</b></a><br><sub>gekoii</sub></td><td>From-scratch decompilation of the closed-source PS2 game Grandia Xtreme that rebuilds almost the whole game in C, plus a native Windows port. Bring your own disc.</td><td>No</td><td><sub>Repo card</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/KushagraSingh78/MotorStormAEPS2Recomp"><b>MotorStormAEPS2Recomp</b></a><br><sub>KushagraSingh78</sub></td><td>Static recompilation of MotorStorm: Arctic Edge for PlayStation 2 into a native Windows program with modern graphics and higher frame rates.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/ManoloEightBits/whirl-tour-ps2-decomp"><b>whirl-tour-ps2-decomp</b></a><br><sub>ManoloEightBits</sub></td><td>Early hobby project reverse-engineering the PS2 game Whirl Tour back into readable C++ source. Bring your own disc; no game files included.</td><td>No</td><td><sub>—</sub></td></tr>
 </table>
 
@@ -660,7 +664,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+40)</summary>
+<summary>Browse the complete category (+42)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th><th>Uses rea</th><th>Image source</th></tr>
@@ -697,6 +701,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/OpenSCCT/scct-decomp"><b>scct-decomp</b></a><br><sub>OpenSCCT</sub></td><td>Turning the closed-source Splinter Cell: Chaos Theory (PC and PS2) back into readable C/C++ that compiles to the exact same bytes as the original.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/LostArtefacts/tr01"><img src="https://opengraph.githubassets.com/c3468ed1535c650ff7a109a6497529f084b0a6421f089b4a5fa835a2069a851a/LostArtefacts/tr01" width="160" alt="LostArtefacts/tr01"></a></td><td><a href="https://github.com/LostArtefacts/tr01"><b>tr01</b></a><br><sub>LostArtefacts</sub></td><td>Matching decompilation of the original 1996 DOS Tomb Raider so C and assembly compile back to the exact retail TOMB.EXE bytes</td><td>No</td><td><sub>Project README</sub></td></tr>
 <tr><td><a href="https://github.com/bmbelo87/decomp-it-up-Perfect-Collection"><img src="https://raw.githubusercontent.com/bmbelo87/decomp-it-up-Perfect-Collection/main/LogoIA.png" width="160" alt="bmbelo87/decomp-it-up-Perfect-Collection"></a></td><td><a href="https://github.com/bmbelo87/decomp-it-up-Perfect-Collection"><b>decomp-it-up-Perfect-Collection</b></a><br><sub>bmbelo87</sub></td><td>From-scratch C recompilation of the closed-source DOS Pump It Up Perfect Collection (PIU.EXE, Dec 2000) that plays like the original.</td><td>No</td><td><sub>Project README</sub></td></tr>
+<tr><td><a href="https://github.com/smokingonthatgeorgebush/morrowind-decomp"><img src="images/morrowind-decomp-og.png" width="160" alt="smokingonthatgeorgebush/morrowind-decomp"></a></td><td><a href="https://github.com/smokingonthatgeorgebush/morrowind-decomp"><b>morrowind-decomp</b></a><br><sub>smokingonthatgeorgebush</sub></td><td>Matching decompilation that rebuilds Morrowind&#x27;s C++ source function by function until it matches the original binary byte for byte.</td><td>No</td><td><sub>Our screenshot</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/LostArtefacts/tr04"><b>tr04</b></a><br><sub>LostArtefacts</sub></td><td>Matching decompilation of the closed-source Windows game Tomb Raider IV: The Last Revelation (1999). Builds and verifies under Wine with the original MSVC 6. Bring your own game.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/vital101/crystal-caves"><b>Crystal Caves clean-room decomp</b></a></td><td>From scratch rebuilt the 1991 Apogee shareware Crystal Caves into pure C and WebAssembly that matches the original frame-by-frame.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/albovsky/nd-blackmoor-decomp"><b>nd-blackmoor-decomp</b></a><br><sub>albovsky</sub></td><td>Reverse-engineering project that reconstructs the PC adventure game Nancy Drew: Curse of Blackmoor Manor from its executable into matching native C code, plus a macOS ARM64 port.</td><td>No</td><td><sub>—</sub></td></tr>
@@ -704,6 +709,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/smurflabs/league_decomp"><b>league_decomp</b></a><br><sub>smurflabs</sub></td><td>Decompilation of the old League of Legends client (patch 4.20) into matching C/C++ source that rebuilds byte-for-byte. CC0.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/Syn34/openTIT"><b>openTIT</b></a><br><sub>Syn34</sub></td><td>Decompilation of the PS3 game Sly Cooper: Thieves in Time into readable C++ that can build as a PC app. Progress around 29%. No game data.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp"><b>Carnage-Heart-EXA-Decomp</b></a><br><sub>ComfyShorts</sub></td><td>Decompilation of the closed-source PSP game Carnage Heart EXA. Bring your own dump.</td><td>No</td><td><sub>—</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/biggestsonicfan/vf2-decomp"><b>Virtua Fighter 2 decomp</b></a></td><td>Clean-room C rewrite of Virtua Fighter 2 that recovers the original game logic from the Sega Model 2 binary.</td><td>No</td><td><sub>—</sub></td></tr>
 </table>
 
 </details>
@@ -942,7 +948,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+140)</summary>
+<summary>Browse the complete category (+142)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th><th>Uses rea</th><th>Image source</th></tr>
@@ -1029,6 +1035,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/NightSightProductions/Recomp-Framework"><b>Recomp-Framework</b></a><br><sub>NightSightProductions</sub></td><td>An open-source tool that statically recompiles Windows games and old Mac games so they run natively on Apple Silicon Macs. Used to create ports like DOOM (2016) Recomp.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/dav1dngy/era-agent"><img src="https://raw.githubusercontent.com/dav1dngy/era-agent/main/docs/assets/screenshots/01-main-workspace.png" width="160" alt="dav1dngy/era-agent"></a></td><td><a href="https://github.com/dav1dngy/era-agent"><b>era-agent</b></a><br><sub>dav1dngy</sub></td><td>An evidence-driven RE agent that tries to improve itself</td><td>❔ Unverified</td><td><sub>Project README</sub></td></tr>
 <tr><td><a href="https://github.com/bloodborne-native/bloodborne-recomp"><img src="https://opengraph.githubassets.com/63258707a7e013050b276ecbff0bd2b5e5e4255f40a90cde2cff85163246831a/bloodborne-native/bloodborne-recomp" width="160" alt="bloodborne-native/bloodborne-recomp"></a></td><td><a href="https://github.com/bloodborne-native/bloodborne-recomp"><b>bloodborne-recomp</b></a><br><sub>bloodborne-native</sub></td><td>A free tool that turns your own copy of the PS4 game Bloodborne into native code that runs on a computer without an emulator.</td><td>No</td><td><sub>Repo card</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/praydog/re-engine-mcp"><b>re-engine-mcp</b></a><br><sub>praydog</sub></td><td>MCP server that lets AI coding agents inspect and modify live RE Engine games (Resident Evil, Monster Hunter and others) through REFramework.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/gryszzz/reverse-engineer-everything"><b>reverse-engineer-everything</b></a><br><sub>gryszzz</sub></td><td>A local workbench and investigation studio built on the REA engine for evidence-backed software analysis without uploading files.</td><td>✅ Yes</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/ratman-bit/Rewind-IL2CPP-Decompiler"><img src="https://opengraph.githubassets.com/1/ratman-bit/Rewind-IL2CPP-Decompiler" width="160" alt="ratman-bit/Rewind-IL2CPP-Decompiler"></a></td><td><a href="https://github.com/ratman-bit/Rewind-IL2CPP-Decompiler"><b>Rewind-IL2CPP-Decompiler</b></a><br><sub>ratman-bit</sub></td><td>Turns Unity games that were compiled to native code back into readable C# with the actual method bodies restored.</td><td>No</td><td><sub>Repo card</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/tanepiper/game-frame"><b>game-frame</b></a><br><sub>tanepiper</sub></td><td>A framework for agents to reverse engineer games from shipped files</td><td>✅ Yes</td><td><sub>—</sub></td></tr>
@@ -1086,6 +1093,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/JidouGhost-TL/gbakit"><b>gbakit</b></a><br><sub>JidouGhost-TL</sub></td><td>A clean-room open-source toolkit to read and write Game Boy Advance ROM formats, saves, graphics and sound without using Nintendo&#x27;s code.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/sirebacon/psxrecomp-decomp-bridge"><b>psxrecomp-decomp-bridge</b></a></td><td>A tool that takes function names from a PlayStation game decompilation and puts them into a psxrecomp recompilation so the generated code has real names instead of func_80191B94.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/RetroReversing/decomp-assets"><b>decomp-assets</b></a><br><sub>RetroReversing</sub></td><td>A tool that recognises and previews game assets by their structure, without needing per-game offset lists.</td><td>No</td><td><sub>—</sub></td></tr>
+<tr><td>—</td><td><a href="https://github.com/clang-retro/softgfx"><b>softgfx</b></a><br><sub>clang-retro</sub></td><td>Clean-room reimplementation of the old WinG, DirectDraw and related graphics APIs so classic PC games can run on modern Unix, Mac and DOS systems.</td><td>No</td><td><sub>—</sub></td></tr>
 </table>
 
 </details>

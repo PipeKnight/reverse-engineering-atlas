@@ -4289,5 +4289,68 @@
     "zh-TW": "把你自己擁有的 PS4 遊戲《Bloodborne》轉成能在電腦上直接跑的原生程式碼的免費工具，不用模擬器。",
     "ja": "自分の持っている PS4 ゲーム『Bloodborne』を、エミュレーターなしでパソコン上で動くネイティブコードに変換する無料ツール。",
     "ko": "자신이 소유한 PS4 게임 Bloodborne을 에뮬레이터 없이 컴퓨터에서 바로 실행되는 네이티브 코드로 바꿔 주는 무료 도구."
+  },
+  "smokingonthatgeorgebush/morrowind-decomp": {
+    "en": "Matching decompilation that rebuilds Morrowind's C++ source function by function until it matches the original binary byte for byte.",
+    "zh-CN": "逐函数匹配反编译，把《上古卷轴3：晨风》的 C++ 源码重建到与原版可执行文件字节级一致。",
+    "zh-TW": "逐函式匹配反編譯，把《上古卷軸3：晨風》的 C++ 原始碼重建到與原版執行檔位元組級一致。",
+    "ja": "Morrowind の C++ ソースを関数ごとに再構築し、元のバイナリとバイト単位で一致させるマッチングデコンパイル。",
+    "ko": "Morrowind의 C++ 소스를 함수별로 재구축해 원본 바이너리와 바이트 단위로 일치시키는 매칭 디컴파일."
+  },
+  "clang-retro/softgfx": {
+    "en": "Clean-room reimplementation of the old WinG, DirectDraw and related graphics APIs so classic PC games can run on modern Unix, Mac and DOS systems.",
+    "zh-CN": "从零重写老式 WinG、DirectDraw 等图形 API，让经典 PC 游戏能在现代 Unix、Mac 和 DOS 系统上运行。",
+    "zh-TW": "從零重寫老式 WinG、DirectDraw 等圖形 API，讓經典 PC 遊戲能在現代 Unix、Mac 和 DOS 系統上執行。",
+    "ja": "古い WinG や DirectDraw などのグラフィックス API をクリーンルームで再実装し、クラシック PC ゲームを現代の Unix・Mac・DOS で動かせるようにする。",
+    "ko": "오래된 WinG, DirectDraw 등 그래픽 API를 클린룸으로 재구현해 클래식 PC 게임을 현대 Unix·Mac·DOS에서 실행할 수 있게 함."
+  },
+  "Megami-Decomps/p3fes-decomp": {
+    "en": "Matching decompilation of Persona 3 FES for PlayStation 2, recovering the game's C source so it matches the retail binary.",
+    "zh-CN": "《女神异闻录3 FES》PS2 版的匹配反编译，把游戏的 C 源码恢复到与零售版可执行文件一致。",
+    "zh-TW": "《女神異聞錄3 FES》PS2 版的匹配反編譯，把遊戲的 C 原始碼恢復到與零售版執行檔一致。",
+    "ja": "PlayStation 2 版ペルソナ3 FES のマッチングデコンパイル。ゲームの C ソースを復元し、リテールバイナリと一致させる。",
+    "ko": "PlayStation 2용 Persona 3 FES의 매칭 디컴파일. 게임의 C 소스를 복원해 리테일 바이너리와 일치시킴."
+  },
+  "TheShmupDev/terra-diver-recomp": {
+    "en": "Native PC recompilation of the Saturn and arcade versions of Terra Diver (Soukyugurentai), so you can play the shoot-'em-up on modern computers from your own disc.",
+    "zh-CN": "把世嘉土星和街机版《苍穹红莲队》（Terra Diver）静态重编译成原生 PC 程序，用自己的盘就能在现代电脑上玩这款射击游戏。",
+    "zh-TW": "把世嘉土星和街機版《蒼穹紅蓮隊》（Terra Diver）靜態重編譯成原生 PC 程式，用自己的碟就能在現代電腦上玩這款射擊遊戲。",
+    "ja": "セガサターンとアーケード版の Terra Diver（蒼穹紅蓮隊）をネイティブ PC に静的再コンパイル。自分のディスクから現代のパソコンで遊べる。",
+    "ko": "세가 새턴과 아케이드 버전의 Terra Diver(蒼穹紅蓮隊)를 네이티브 PC로 정적 재컴파일. 자신의 디스크로 현대 컴퓨터에서 플레이 가능."
+  },
+  "KushagraSingh78/MotorStormAEPS2Recomp": {
+    "en": "Static recompilation of MotorStorm: Arctic Edge for PlayStation 2 into a native Windows program with modern graphics and higher frame rates.",
+    "zh-CN": "把 PS2 版《摩托风暴：极地边缘》静态重编译成原生 Windows 程序，支持现代图形和更高帧率。",
+    "zh-TW": "把 PS2 版《摩托風暴：極地邊緣》靜態重編譯成原生 Windows 程式，支援現代圖形和更高幀率。",
+    "ja": "PlayStation 2 版 MotorStorm: Arctic Edge をネイティブ Windows プログラムに静的再コンパイル。現代的なグラフィックスと高フレームレートに対応。",
+    "ko": "PlayStation 2용 MotorStorm: Arctic Edge를 네이티브 Windows 프로그램으로 정적 재컴파일. 현대 그래픽과 높은 프레임레이트 지원."
+  },
+  "jwfeniello/Warioware-D.I.Y.-decomp": {
+    "en": "Early matching decompilation of the Nintendo DS game WarioWare: D.I.Y., reconstructing its source from the USA ROM.",
+    "zh-CN": "任天堂 DS 游戏《瓦里奥制造：自己做》的早期匹配反编译，从美版 ROM 重建源码。",
+    "zh-TW": "任天堂 DS 遊戲《瓦里歐製造：自己做》的早期匹配反編譯，從美版 ROM 重建原始碼。",
+    "ja": "ニンテンドーDS 版 WarioWare: D.I.Y. の初期マッチングデコンパイル。アメリカ版 ROM からソースを再構築。",
+    "ko": "닌텐도 DS 게임 WarioWare: D.I.Y.의 초기 매칭 디컴파일. 미국판 ROM에서 소스 재구축."
+  },
+  "praydog/re-engine-mcp": {
+    "en": "MCP server that lets AI coding agents inspect and modify live RE Engine games (Resident Evil, Monster Hunter and others) through REFramework.",
+    "zh-CN": "MCP 服务器，让 AI 编程代理通过 REFramework 实时查看和修改正在运行的 RE Engine 游戏（生化危机、怪物猎人等）。",
+    "zh-TW": "MCP 伺服器，讓 AI 程式代理透過 REFramework 即時查看和修改正在執行的 RE Engine 遊戲（惡靈古堡、魔物獵人等）。",
+    "ja": "REFramework を通じて動作中の RE Engine ゲーム（バイオハザード、モンスターハンターなど）を AI コーディングエージェントが検査・改変できる MCP サーバー。",
+    "ko": "REFramework를 통해 실행 중인 RE Engine 게임(레지던트 이블, 몬스터 헌터 등)을 AI 코딩 에이전트가 검사·수정할 수 있는 MCP 서버."
+  },
+  "Virtua Fighter 2 decomp": {
+    "en": "Clean-room C rewrite of Virtua Fighter 2 that recovers the original game logic from the Sega Model 2 binary.",
+    "zh-CN": "从零重写 Virtua Fighter 2 的干净室 C 代码，从世嘉 Model 2 的原始程序还原游戏逻辑。",
+    "zh-TW": "從零重寫 Virtua Fighter 2 的乾淨室 C 程式碼，從世嘉 Model 2 的原始程式還原遊戲邏輯。",
+    "ja": "バーチャファイター2をゼロから書き直したクリーンルームCコード。セガ Model 2 のバイナリから元のゲームロジックを復元。",
+    "ko": "버추어 파이터 2를 처음부터 다시 작성한 클린룸 C 코드. 세가 Model 2 바이너리에서 원래 게임 로직을 복원."
+  },
+  "Call of Mini Squad": {
+    "en": "Unity project that recompiles Call of Mini Squad so it can run and be modified on PC.",
+    "zh-CN": "把 Call of Mini Squad 重新编译成 Unity 项目，让它能在 PC 上运行和修改。",
+    "zh-TW": "把 Call of Mini Squad 重新編譯成 Unity 專案，讓它能在 PC 上執行和修改。",
+    "ja": "Call of Mini Squad を Unity プロジェクトとして再コンパイルし、PC で動かして改造できるようにした。",
+    "ko": "Call of Mini Squad를 Unity 프로젝트로 재컴파일하여 PC에서 실행하고 수정할 수 있게 함."
   }
 }

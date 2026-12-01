@@ -4902,5 +4902,77 @@
     "https://github.com/bloodborne-native/bloodborne-recomp",
     "No",
     "Static recompiler for Bloodborne (PS4). Turns the player's own eboot.bin into native C code that runs without an emulator."
+  ],
+  [
+    "pc",
+    "decomp",
+    "smokingonthatgeorgebush/morrowind-decomp",
+    "https://github.com/smokingonthatgeorgebush/morrowind-decomp",
+    "No",
+    "Matching decompilation of The Elder Scrolls III: Morrowind GOTY; VC6 byte-identical functions. Bring your own copy. CC0."
+  ],
+  [
+    "tooling",
+    "",
+    "clang-retro/softgfx",
+    "https://github.com/clang-retro/softgfx",
+    "No",
+    "Clean-room reimplementation of WinG, DirectDraw and related old graphics APIs for Unix/Mac/DOS. Apache-2.0."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "Megami-Decomps/p3fes-decomp",
+    "https://github.com/Megami-Decomps/p3fes-decomp",
+    "No",
+    "Matching decompilation of Persona 3 FES (PS2 NTSC-U); high progress on game code. Needs your own disc. CC0."
+  ],
+  [
+    "saturn",
+    "decomp",
+    "TheShmupDev/terra-diver-recomp",
+    "https://github.com/TheShmupDev/terra-diver-recomp",
+    "No",
+    "Native recompilation of Terra Diver / Soukyugurentai (Saturn & ST-V). Needs your own disc/cartridge."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "KushagraSingh78/MotorStormAEPS2Recomp",
+    "https://github.com/KushagraSingh78/MotorStormAEPS2Recomp",
+    "No",
+    "Static recompilation of MotorStorm: Arctic Edge (PS2) to native Windows with OpenGL GS. Needs your own disc."
+  ],
+  [
+    "ds",
+    "decomp",
+    "jwfeniello/Warioware-D.I.Y.-decomp",
+    "https://github.com/jwfeniello/Warioware-D.I.Y.-decomp",
+    "No",
+    "WIP matching decompilation of WarioWare: D.I.Y. (NDS USA). Needs your own ROM."
+  ],
+  [
+    "tooling",
+    "",
+    "praydog/re-engine-mcp",
+    "https://github.com/praydog/re-engine-mcp",
+    "No",
+    "MCP server giving AI agents live access to running RE Engine games (Resident Evil, Monster Hunter etc.) via REFramework."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Virtua Fighter 2 decomp",
+    "https://github.com/biggestsonicfan/vf2-decomp",
+    "No",
+    "Clean-room non-matching C decompilation of Virtua Fighter 2 (Sega Model 2)."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Call of Mini Squad",
+    "https://github.com/Decomp-And-Recomp/Call-Of-Mini-Squad",
+    "No",
+    "Unity recompilation of Call of Mini Squad."
   ]
 ]

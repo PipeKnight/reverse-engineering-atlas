@@ -1377,5 +1377,15 @@
     "card",
     "https://opengraph.githubassets.com/63258707a7e013050b276ecbff0bd2b5e5e4255f40a90cde2cff85163246831a/bloodborne-native/bloodborne-recomp",
     "GitHub repository card"
+  ],
+  "smokingonthatgeorgebush/morrowind-decomp": [
+    "shot",
+    "images/morrowind-decomp-og.png",
+    "GitHub opengraph image for the Morrowind decompilation project"
+  ],
+  "TheShmupDev/terra-diver-recomp": [
+    "shot",
+    "images/terra-diver-recomp-og.png",
+    "GitHub opengraph image for the Terra Diver recomp project"
   ]
 }
