@@ -1397,5 +1397,10 @@
     "shot",
     "images/awesome-ai-re-og.jpg",
     "Open Graph social preview image from the GitHub repository page"
+  ],
+  "akitaonrails/rea-launcher-sdk": [
+    "shot",
+    "images/launcher-sdk-og.png",
+    "GitHub opengraph image for the rea-launcher-sdk repository"
   ]
 }

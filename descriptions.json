@@ -4366,5 +4366,33 @@
     "zh-TW": "一份精心整理的 AI 逆向工程工具清單，收錄 MCP 伺服器、技能、外掛與智能體，涵蓋網站、原生二進位、Android/iOS 應用與網路流量。",
     "ja": "ウェブサイト、ネイティブバイナリ、Android/iOS アプリ、ネットワークトラフィックを対象とした AI 支援リバースエンジニアリングツール、MCP サーバー、スキル、エージェントの厳選リスト。",
     "ko": "웹사이트, 네이티브 바이너리, Android/iOS 앱, 네트워크 트래픽을 위한 AI 지원 리버스 엔지니어링 도구, MCP 서버, 스킬, 에이전트의 엄선된 목록."
+  },
+  "peiikai/ReTri": {
+    "en": "Turns the Nintendo Switch game The Legend of Zelda: Echoes of Wisdom into a native program for Windows, Mac, Linux, phones and tablets. You need your own copy of the game.",
+    "zh-CN": "把任天堂 Switch 游戏《塞尔达传说：智慧的回响》变成能在 Windows、Mac、Linux、手机和平板上直接运行的程序。需要自己拥有游戏正版文件。",
+    "zh-TW": "把任天堂 Switch 遊戲《薩爾達傳說：智慧的回響》變成能在 Windows、Mac、Linux、手機和平板上直接執行的程式。需要自己擁有遊戲正版檔案。",
+    "ja": "任天堂Switchのゲーム『ゼルダの伝説 知恵のかりもの』を、Windows・Mac・Linux・スマホ・タブレットで直接動くプログラムに変える。自分のゲームファイルが必要。",
+    "ko": "닌텐도 스위치 게임 『젤다의 전설: 지혜의 메아리』를 Windows, Mac, Linux, 휴대폰, 태블릿에서 바로 실행되는 프로그램으로 바꿉니다. 본인 게임 파일이 필요합니다."
+  },
+  "simonizer2409/EverybodysTennis-Recomp": {
+    "en": "Turns the PSP game Everybody's Tennis (Hot Shots Tennis in North America) into a native Windows program with higher resolution and local two-player support. Bring your own disc image.",
+    "zh-CN": "把 PSP 游戏《大家一起打网球》（北美叫 Hot Shots Tennis）变成能在 Windows 上直接运行的程序，支持更高分辨率和本地双人对战。需要自己的光盘镜像。",
+    "zh-TW": "把 PSP 遊戲《大家一起打網球》（北美叫 Hot Shots Tennis）變成能在 Windows 上直接執行的程式，支援更高解析度和本地雙人對戰。需要自己的光碟映像。",
+    "ja": "PSPのゲーム『みんなのテニス』（北米では Hot Shots Tennis）を、より高解像度でローカル2人対戦もできるWindowsネイティブプログラムに変える。自分のディスクイメージが必要。",
+    "ko": "PSP 게임 『에브리바디즈 테니스』(북미에서는 Hot Shots Tennis)를 더 높은 해상도와 로컬 2인 대전이 가능한 Windows 네이티브 프로그램으로 바꿉니다. 본인 디스크 이미지가 필요합니다."
+  },
+  "akitaonrails/rea-launcher-sdk": {
+    "en": "A toolkit that helps AI coding agents build modern launchers for old PC games. It uses the REA reverse-engineering tools so agents can analyze the original game and make it run better on today's computers.",
+    "zh-CN": "一个帮助 AI 编程助手为老 PC 游戏制作现代启动器的工具包。它配合 REA 逆向工程工具，让 AI 能分析原版游戏并让它在现在的电脑上跑得更好。",
+    "zh-TW": "一個幫助 AI 程式助手為老 PC 遊戲製作現代啟動器的工具包。它配合 REA 逆向工程工具，讓 AI 能分析原版遊戲並讓它在現在的電腦上跑得更好。",
+    "ja": "AIコーディングエージェントが古いPCゲーム用のモダンなランチャーを作るのを助けるツールキット。REAのリバースエンジニアリングツールを使って、AIが元のゲームを解析し、今のパソコンでより良く動くようにする。",
+    "ko": "AI 코딩 에이전트가 오래된 PC 게임용 현대적인 런처를 만들 수 있게 도와주는 툴킷. REA 리버스 엔지니어링 도구를 사용해 AI가 원본 게임을 분석하고 요즘 컴퓨터에서 더 잘 돌아가게 만듭니다."
+  },
+  "spacestate1/albw-native": {
+    "en": "Turns the Nintendo 3DS game The Legend of Zelda: A Link Between Worlds into a native program for Linux, Windows and Android by using decompiled source code. You need your own decrypted game file.",
+    "zh-CN": "把任天堂 3DS 游戏《塞尔达传说：众神的三角力量2》通过反编译源码变成能在 Linux、Windows 和 Android 上直接运行的程序。需要自己的解密游戏文件。",
+    "zh-TW": "把任天堂 3DS 遊戲《薩爾達傳說：眾神的三角力量2》透過反編譯源碼變成能在 Linux、Windows 和 Android 上直接執行的程式。需要自己的解密遊戲檔案。",
+    "ja": "任天堂3DSのゲーム『ゼルダの伝説 神々のトライフォース2』を、逆コンパイルしたソースコードを使ってLinux・Windows・Androidで直接動くプログラムに変える。自分の復号済みゲームファイルが必要。",
+    "ko": "닌텐도 3DS 게임 『젤다의 전설: 신들의 트라이포스 2』를 디컴파일된 소스 코드를 사용해 Linux, Windows, Android에서 바로 실행되는 프로그램으로 바꿉니다. 본인 복호화된 게임 파일이 필요합니다."
   }
 }

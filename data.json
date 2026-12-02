@@ -4990,5 +4990,37 @@
     "https://github.com/DiscoverBox/awesome-ai-reverse-engineering",
     "No",
     "Curated list of AI-assisted RE tools, MCP servers, skills and agents covering web, binaries, mobile and traffic."
+  ],
+  [
+    "switch",
+    "recomp",
+    "peiikai/ReTri",
+    "https://github.com/peiikai/ReTri",
+    "No",
+    "Static recompilation of The Legend of Zelda: Echoes of Wisdom (Switch) to native Windows, macOS, Linux, iOS and Android. Bring your own game files."
+  ],
+  [
+    "pc",
+    "recomp",
+    "simonizer2409/EverybodysTennis-Recomp",
+    "https://github.com/simonizer2409/EverybodysTennis-Recomp",
+    "No",
+    "Static recompilation of Everybody's Tennis / Hot Shots Tennis (PSP European) to native Windows with higher resolution and local multiplayer."
+  ],
+  [
+    "tooling",
+    "",
+    "akitaonrails/rea-launcher-sdk",
+    "https://github.com/akitaonrails/rea-launcher-sdk",
+    "Yes",
+    "SDK and framework for building modern launchers for classic PC games, designed to be driven by AI agents with REA reverse-engineering tools."
+  ],
+  [
+    "3ds",
+    "remake",
+    "spacestate1/albw-native",
+    "https://github.com/spacestate1/albw-native",
+    "No",
+    "Native PC/Linux/Android port of The Legend of Zelda: A Link Between Worlds (3DS) built from matching decompiled code. Bring your own decrypted ROM."
   ]
 ]
