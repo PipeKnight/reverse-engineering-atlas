@@ -1351,5 +1351,51 @@
   "saintiron82/macross30-recomp": [
     "card",
     "https://opengraph.githubassets.com/1/saintiron82/macross30-recomp"
+  ],
+  "Crystal Caves clean-room decomp": "",
+  "Mashed: Fully Loaded recomp": "",
+  "Rugrats in Paris N64 decomp": "",
+  "Micro Machines 64 Turbo decomp": "",
+  "RecompLauncher": "",
+  "Lost Odyssey recomp": "",
+  "TGP482/XboxXBERecomp": [
+    "card",
+    "https://opengraph.githubassets.com/2b79758b5e714943b2cb78b128723b30c24d721fff1df78e36a7bf0a76ce48da/TGP482/XboxXBERecomp",
+    "GitHub repository card"
+  ],
+  "OpenPortroid/ArmyOfTwoRecompilation": [
+    "card",
+    "https://opengraph.githubassets.com/3b0fee632f18e2a3e45ffd2f7e8594fb537c6a5cdd8dacf98aa9bba2a739d768/OpenPortroid/ArmyOfTwoRecompilation",
+    "GitHub repository card"
+  ],
+  "JRickey/gba-recomp": [
+    "card",
+    "https://opengraph.githubassets.com/a6e352b31e5b7d48951e9ab98bc83c43c868913e9c4def1d606aabdf2959054b/JRickey/gba-recomp",
+    "GitHub repository card"
+  ],
+  "bloodborne-native/bloodborne-recomp": [
+    "card",
+    "https://opengraph.githubassets.com/63258707a7e013050b276ecbff0bd2b5e5e4255f40a90cde2cff85163246831a/bloodborne-native/bloodborne-recomp",
+    "GitHub repository card"
+  ],
+  "smokingonthatgeorgebush/morrowind-decomp": [
+    "shot",
+    "images/morrowind-decomp-og.png",
+    "GitHub opengraph image for the Morrowind decompilation project"
+  ],
+  "TheShmupDev/terra-diver-recomp": [
+    "shot",
+    "images/terra-diver-recomp-og.png",
+    "GitHub opengraph image for the Terra Diver recomp project"
+  ],
+  "ruvnet/rudevolution": [
+    "shot",
+    "images/rudevolution-og.jpg",
+    "Open Graph social preview image from the GitHub repository page"
+  ],
+  "DiscoverBox/awesome-ai-reverse-engineering": [
+    "shot",
+    "images/awesome-ai-re-og.jpg",
+    "Open Graph social preview image from the GitHub repository page"
   ]
 }

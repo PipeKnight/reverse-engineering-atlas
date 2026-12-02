@@ -4608,6 +4608,390 @@
     "Windows port of Macross 30: Voices across the Galaxy (PS3) via static recompilation. Bring your own ISO."
   ],
   [
+    "app",
+    "",
+    "ripleyXLR8/basecraft",
+    "https://github.com/ripleyXLR8/basecraft",
+    "No",
+    "Clean-room reimplementation of FileMaker Pro 26 in pure Rust that reads and writes .fmp12 files. Not affiliated with Claris."
+  ],
+  [
+    "n64",
+    "decomp",
+    "sholdee/conker-decomp",
+    "https://github.com/sholdee/conker-decomp",
+    "No",
+    "Byte-matching decompilation of Conker's Bad Fur Day (N64, US release). CPU code fully matched."
+  ],
+  [
+    "pc",
+    "remake",
+    "Buyukcaglar/worms-united",
+    "https://github.com/Buyukcaglar/worms-united",
+    "No",
+    "Static recompilation of Worms United (1996 DOS) to native 64-bit Windows. Bring your own copy."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "verdite-project/sta-decomp",
+    "https://github.com/verdite-project/sta-decomp",
+    "No",
+    "Matching decompilation of Shadow Tower Abyss (PS2, FromSoftware 2003). Build reproduces retail ROM byte-for-byte for covered parts."
+  ],
+  [
+    "pc",
+    "decomp",
+    "ComfyShorts/Carnage-Heart-EXA-Decomp",
+    "https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp",
+    "No",
+    "Decompilation of Carnage Heart EXA for PSP. Bring your own dump."
+  ],
+  [
+    "pc",
+    "remake",
+    "demerest/boogerman-pc",
+    "https://github.com/demerest/boogerman-pc",
+    "No",
+    "Native PC / Steam Deck port of Boogerman (Mega Drive) via static recompilation. Bring your own dump."
+  ],
+  [
+    "tooling",
+    "tools",
+    "psxrecomp-decomp-bridge",
+    "https://github.com/sirebacon/psxrecomp-decomp-bridge",
+    "No",
+    "Tool that feeds function names and boundaries from a PlayStation decompilation into a psxrecomp-based static recompilation so the recompiled code has readable names."
+  ],
+  [
+    "tooling",
+    "",
+    "Open Decomp",
+    "https://github.com/DimitriFourny/open-decomp",
+    "No",
+    "A pure TypeScript decompiler and disassembler for native binaries (Mach-O, PE, ELF) with MCP support, built so AI agents can analyze code without a JVM."
+  ],
+  [
+    "pc",
+    "decomp",
+    "SegaSonic The Hedgehog decomp",
+    "https://github.com/cheviman/segasonic-decomp",
+    "No",
+    "Decompilation of the 1993 Sega System 32 arcade game SegaSonic The Hedgehog into readable C, with a native port that runs without emulation; bring your own ROM."
+  ],
+  [
+    "n64",
+    "recomp",
+    "Mario Party: Recompiled",
+    "https://github.com/n64hub/mario-party-recomp",
+    "No",
+    "AI-written static recompilation of Mario Party (N64 USA) to native PC and browser. Bring your own ROM."
+  ],
+  [
+    "n64",
+    "recomp",
+    "DKR-R",
+    "https://github.com/ThatGuyMcd/DKR-R",
+    "No",
+    "Static recompilation of Diddy Kong Racing (N64) for desktop with online multiplayer. Bring your own ROM."
+  ],
+  [
+    "pc",
+    "remake",
+    "nv-rs",
+    "https://github.com/slaterain/nv-rs",
+    "No",
+    "Fallout: New Vegas rebuilt in Rust from the original game code, aiming for exact play. Requires your own copy."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "jamescoward/ff8-decomp",
+    "https://github.com/jamescoward/ff8-decomp",
+    "No",
+    "Work-in-progress decompilation of Final Fantasy VIII (PS1 USA). Bring your own disc."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "possessed1911/AATS-XEXRecomp",
+    "https://github.com/possessed1911/AATS-XEXRecomp",
+    "No",
+    "Native PC port of America's Army: True Soldiers (Xbox 360) via static recompilation. Bring your own game files."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "dalves408/automodellista-recomp",
+    "https://github.com/dalves408/automodellista-recomp",
+    "No",
+    "Native Windows recompilation of Auto Modellista (Xbox). Bring your own disc."
+  ],
+  [
+    "tooling",
+    "",
+    "metis-reverse",
+    "https://github.com/Wholiver/metis-reverse",
+    "No",
+    "MCP server that gives AI coding agents tools to inspect binaries, decompile functions, and keep evidence attached."
+  ],
+  [
+    "tooling",
+    "",
+    "reversing-mcp",
+    "https://github.com/sandraschi/reversing-mcp",
+    "No",
+    "FastMCP server for static binary analysis and reverse engineering of apps and hardware, integrating tools like Ghidra and IDA."
+  ],
+  [
+    "tooling",
+    "",
+    "dejared-mcp",
+    "https://github.com/hqkh4nh/dejared-mcp",
+    "No",
+    "MCP server that lets AI agents explore and decompile Java JAR/WAR/AAR bytecode using CFR, Vineflower or Procyon."
+  ],
+  [
+    "tooling",
+    "",
+    "RetroReversing/decomp-assets",
+    "https://github.com/RetroReversing/decomp-assets",
+    "No",
+    "Recognise and preview game assets by structure, with no per-game offset lists."
+  ],
+  [
+    "n64",
+    "decomp",
+    "Asteroids Hyper 64 decompilation",
+    "https://github.com/RetroReversing/asteroids-hyper-64-decomp",
+    "No",
+    "Matching decompilation of Asteroids Hyper 64 (N64)."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "gage-marshall/psx-bios-decomp",
+    "https://github.com/gage-marshall/psx-bios-decomp",
+    "No",
+    "Matching decompilation of every PlayStation (PS1) BIOS: 25 images built byte-exact from one source tree with Sony's own compiler."
+  ],
+  [
+    "tooling",
+    "",
+    "leonardochappuis/open-recomp",
+    "https://github.com/leonardochappuis/open-recomp",
+    "No",
+    "Shared knowledge system for console recompilation projects using coding agents and GitHub as the backend, with local MCP servers."
+  ],
+  [
+    "tooling",
+    "",
+    "nullbrik/RageForge",
+    "https://github.com/nullbrik/RageForge",
+    "No",
+    "Independent reverse engineering toolkit for Rockstar's RAGE engine (GTA V/VI, RDR2) focusing on file formats, asset inspection, and 3D visualization."
+  ],
+  [
+    "3ds",
+    "recomp",
+    "williamlavant7-dev/LM2-Recomp",
+    "https://github.com/williamlavant7-dev/LM2-Recomp",
+    "No",
+    "Native PC port of Luigi's Mansion 2 HD built from your own game files via static recompilation."
+  ],
+  [
+    "tooling",
+    "",
+    "ReverseForge",
+    "https://github.com/johnathanwbranson-commits/ReverseForge",
+    "Yes",
+    "Windows desktop frontend that wraps REA and other RE tools into a GUI for analyzing software and generating agent handoffs."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "Midnight Club: Los Angeles Recomp",
+    "https://github.com/holdmysocks/mcla-recomp",
+    "No",
+    "Native PC and PS5 port of the Xbox 360 racing game Midnight Club: Los Angeles, made by static recompilation of the original PowerPC code."
+  ],
+  [
+    "firmware",
+    "",
+    "Lumix UPD Toolkit",
+    "https://github.com/iampaulc/lumix-upd-toolkit",
+    "No",
+    "Command-line tool to decrypt, unpack, repack and fully decompile Panasonic Lumix camera firmwares that use the UPD Mode 2 format."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Crystal Caves clean-room decomp",
+    "https://github.com/vital101/crystal-caves",
+    "No",
+    "Clean-room decompilation of 1991 Apogee Crystal Caves to freestanding C and WebAssembly."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Mashed: Fully Loaded recomp",
+    "https://github.com/mashed-reverse-engineering/MFL-recomp",
+    "No",
+    "Readable C recompilation of the 2004 PC racing game Mashed: Fully Loaded."
+  ],
+  [
+    "n64",
+    "decomp",
+    "Rugrats in Paris N64 decomp",
+    "https://github.com/RetroReversing/rugrats-in-paris-n64-decomp",
+    "No",
+    "Ongoing decompilation of the Nintendo 64 Rugrats in Paris game."
+  ],
+  [
+    "n64",
+    "decomp",
+    "Micro Machines 64 Turbo decomp",
+    "https://github.com/RetroReversing/micromachines64turbo-n64-decomp",
+    "No",
+    "Decompilation project for the N64 Micro Machines 64 Turbo."
+  ],
+  [
+    "tooling",
+    "",
+    "RecompLauncher",
+    "https://github.com/elripalda/RecompLauncher",
+    "No",
+    "All-in-one launcher to find, install, update and play PC recompilation projects."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "Lost Odyssey recomp",
+    "https://github.com/freefrank/LostOdysseyRecomp",
+    "No",
+    "Experimental static recompilation of the Xbox 360 JRPG Lost Odyssey to native PC."
+  ],
+  [
+    "tooling",
+    "",
+    "TGP482/XboxXBERecomp",
+    "https://github.com/TGP482/XboxXBERecomp",
+    "No",
+    "Tool that statically recompiles original Xbox XBE executables into native Windows programs with Direct3D 12/Vulkan. Used for ports like Splinter Cell: Double Agent."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "OpenPortroid/ArmyOfTwoRecompilation",
+    "https://github.com/OpenPortroid/ArmyOfTwoRecompilation",
+    "No",
+    "Unofficial PC port of Army of Two (Xbox 360, 2008) via static recompilation with ReXGlue and native Direct3D 12. Supports online co-op. Bring your own disc."
+  ],
+  [
+    "gba",
+    "tools",
+    "JRickey/gba-recomp",
+    "https://github.com/JRickey/gba-recomp",
+    "No",
+    "Static recompilation toolkit and runtime for Game Boy Advance ROMs. Translates cartridge code ahead of time into native executables."
+  ],
+  [
+    "tooling",
+    "",
+    "bloodborne-native/bloodborne-recomp",
+    "https://github.com/bloodborne-native/bloodborne-recomp",
+    "No",
+    "Static recompiler for Bloodborne (PS4). Turns the player's own eboot.bin into native C code that runs without an emulator."
+  ],
+  [
+    "pc",
+    "decomp",
+    "smokingonthatgeorgebush/morrowind-decomp",
+    "https://github.com/smokingonthatgeorgebush/morrowind-decomp",
+    "No",
+    "Matching decompilation of The Elder Scrolls III: Morrowind GOTY; VC6 byte-identical functions. Bring your own copy. CC0."
+  ],
+  [
+    "tooling",
+    "",
+    "clang-retro/softgfx",
+    "https://github.com/clang-retro/softgfx",
+    "No",
+    "Clean-room reimplementation of WinG, DirectDraw and related old graphics APIs for Unix/Mac/DOS. Apache-2.0."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "Megami-Decomps/p3fes-decomp",
+    "https://github.com/Megami-Decomps/p3fes-decomp",
+    "No",
+    "Matching decompilation of Persona 3 FES (PS2 NTSC-U); high progress on game code. Needs your own disc. CC0."
+  ],
+  [
+    "saturn",
+    "decomp",
+    "TheShmupDev/terra-diver-recomp",
+    "https://github.com/TheShmupDev/terra-diver-recomp",
+    "No",
+    "Native recompilation of Terra Diver / Soukyugurentai (Saturn & ST-V). Needs your own disc/cartridge."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "KushagraSingh78/MotorStormAEPS2Recomp",
+    "https://github.com/KushagraSingh78/MotorStormAEPS2Recomp",
+    "No",
+    "Static recompilation of MotorStorm: Arctic Edge (PS2) to native Windows with OpenGL GS. Needs your own disc."
+  ],
+  [
+    "ds",
+    "decomp",
+    "jwfeniello/Warioware-D.I.Y.-decomp",
+    "https://github.com/jwfeniello/Warioware-D.I.Y.-decomp",
+    "No",
+    "WIP matching decompilation of WarioWare: D.I.Y. (NDS USA). Needs your own ROM."
+  ],
+  [
+    "tooling",
+    "",
+    "praydog/re-engine-mcp",
+    "https://github.com/praydog/re-engine-mcp",
+    "No",
+    "MCP server giving AI agents live access to running RE Engine games (Resident Evil, Monster Hunter etc.) via REFramework."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Virtua Fighter 2 decomp",
+    "https://github.com/biggestsonicfan/vf2-decomp",
+    "No",
+    "Clean-room non-matching C decompilation of Virtua Fighter 2 (Sega Model 2)."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Call of Mini Squad",
+    "https://github.com/Decomp-And-Recomp/Call-Of-Mini-Squad",
+    "No",
+    "Unity recompilation of Call of Mini Squad."
+  ],
+  [
+    "tooling",
+    "",
+    "ruvnet/rudevolution",
+    "https://github.com/ruvnet/rudevolution",
+    "No",
+    "AI semantic decompiler for JavaScript bundles that recovers names, modules and integrity witnesses."
+  ],
+  [
+    "tooling",
+    "",
+    "DiscoverBox/awesome-ai-reverse-engineering",
+    "https://github.com/DiscoverBox/awesome-ai-reverse-engineering",
+    "No",
+    "Curated list of AI-assisted RE tools, MCP servers, skills and agents covering web, binaries, mobile and traffic."
+  ],
+  [
     "pc",
     "remake",
     "PipeKnight/drig-race-driver",
