@@ -1387,5 +1387,15 @@
     "shot",
     "images/terra-diver-recomp-og.png",
     "GitHub opengraph image for the Terra Diver recomp project"
+  ],
+  "ruvnet/rudevolution": [
+    "shot",
+    "images/rudevolution-og.jpg",
+    "Open Graph social preview image from the GitHub repository page"
+  ],
+  "DiscoverBox/awesome-ai-reverse-engineering": [
+    "shot",
+    "images/awesome-ai-re-og.jpg",
+    "Open Graph social preview image from the GitHub repository page"
   ]
 }

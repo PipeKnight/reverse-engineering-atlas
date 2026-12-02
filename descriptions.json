@@ -4352,5 +4352,19 @@
     "zh-TW": "把 Call of Mini Squad 重新編譯成 Unity 專案，讓它能在 PC 上執行和修改。",
     "ja": "Call of Mini Squad を Unity プロジェクトとして再コンパイルし、PC で動かして改造できるようにした。",
     "ko": "Call of Mini Squad를 Unity 프로젝트로 재컴파일하여 PC에서 실행하고 수정할 수 있게 함."
+  },
+  "ruvnet/rudevolution": {
+    "en": "AI tool that decompiles minified JavaScript bundles, recovers readable names and module structure, and adds integrity checks so you can study closed-source web apps more easily.",
+    "zh-CN": "用 AI 把压缩后的 JavaScript 包反编译成可读代码，恢复函数名和模块结构，并带完整性校验，方便研究闭源网页应用。",
+    "zh-TW": "用 AI 把壓縮後的 JavaScript 套件反編譯成可讀程式碼，恢復函式名稱與模組結構，並附完整性檢查，方便研究閉源網頁應用。",
+    "ja": "圧縮された JavaScript バンドルを AI で逆コンパイルし、読みやすい名前やモジュール構造を復元し、完全性チェックを付けて閉じたウェブアプリを調べやすくするツール。",
+    "ko": "압축된 JavaScript 번들을 AI로 디컴파일해 읽기 쉬운 이름과 모듈 구조를 복원하고 무결성 검사를 붙여 클로즈드 소스 웹 앱을 더 쉽게 연구할 수 있게 하는 도구."
+  },
+  "DiscoverBox/awesome-ai-reverse-engineering": {
+    "en": "A big curated list of AI-powered reverse-engineering tools, MCP servers, skills and agents for websites, native binaries, Android/iOS apps and network traffic.",
+    "zh-CN": "一份精心整理的 AI 逆向工程工具清单，收录 MCP 服务器、技能、插件和智能体，覆盖网站、原生二进制、安卓/iOS 应用和网络流量。",
+    "zh-TW": "一份精心整理的 AI 逆向工程工具清單，收錄 MCP 伺服器、技能、外掛與智能體，涵蓋網站、原生二進位、Android/iOS 應用與網路流量。",
+    "ja": "ウェブサイト、ネイティブバイナリ、Android/iOS アプリ、ネットワークトラフィックを対象とした AI 支援リバースエンジニアリングツール、MCP サーバー、スキル、エージェントの厳選リスト。",
+    "ko": "웹사이트, 네이티브 바이너리, Android/iOS 앱, 네트워크 트래픽을 위한 AI 지원 리버스 엔지니어링 도구, MCP 서버, 스킬, 에이전트의 엄선된 목록."
   }
 }

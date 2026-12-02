@@ -4974,5 +4974,21 @@
     "https://github.com/Decomp-And-Recomp/Call-Of-Mini-Squad",
     "No",
     "Unity recompilation of Call of Mini Squad."
+  ],
+  [
+    "tooling",
+    "",
+    "ruvnet/rudevolution",
+    "https://github.com/ruvnet/rudevolution",
+    "No",
+    "AI semantic decompiler for JavaScript bundles that recovers names, modules and integrity witnesses."
+  ],
+  [
+    "tooling",
+    "",
+    "DiscoverBox/awesome-ai-reverse-engineering",
+    "https://github.com/DiscoverBox/awesome-ai-reverse-engineering",
+    "No",
+    "Curated list of AI-assisted RE tools, MCP servers, skills and agents covering web, binaries, mobile and traffic."
   ]
 ]
