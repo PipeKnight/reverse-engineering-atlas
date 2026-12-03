@@ -4992,6 +4992,70 @@
     "Curated list of AI-assisted RE tools, MCP servers, skills and agents covering web, binaries, mobile and traffic."
   ],
   [
+    "switch",
+    "recomp",
+    "peiikai/ReTri",
+    "https://github.com/peiikai/ReTri",
+    "No",
+    "Static recompilation of The Legend of Zelda: Echoes of Wisdom (Switch) to native Windows, macOS, Linux, iOS and Android. Bring your own game files."
+  ],
+  [
+    "pc",
+    "recomp",
+    "simonizer2409/EverybodysTennis-Recomp",
+    "https://github.com/simonizer2409/EverybodysTennis-Recomp",
+    "No",
+    "Static recompilation of Everybody's Tennis / Hot Shots Tennis (PSP European) to native Windows with higher resolution and local multiplayer."
+  ],
+  [
+    "tooling",
+    "",
+    "akitaonrails/rea-launcher-sdk",
+    "https://github.com/akitaonrails/rea-launcher-sdk",
+    "Yes",
+    "SDK and framework for building modern launchers for classic PC games, designed to be driven by AI agents with REA reverse-engineering tools."
+  ],
+  [
+    "3ds",
+    "remake",
+    "spacestate1/albw-native",
+    "https://github.com/spacestate1/albw-native",
+    "No",
+    "Native PC/Linux/Android port of The Legend of Zelda: A Link Between Worlds (3DS) built from matching decompiled code. Bring your own decrypted ROM."
+  ],
+  [
+    "pc",
+    "remake",
+    "Alien Trilogy: Remastered",
+    "https://github.com/Atlantean98/Alien-Trilogy-Remastered",
+    "No",
+    "Native Windows port of Alien Trilogy (1996) recovered from the original executable."
+  ],
+  [
+    "firmware",
+    "",
+    "nvdriver",
+    "https://github.com/QuixiAI/nvdriver",
+    "Yes",
+    "Clean-room open-source Rust Linux kernel driver for NVIDIA GPUs, reverse-engineered with AI assistance including REA."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "Ghost Recon 2 XBE Recomp",
+    "https://github.com/PepperBelly01/GR2-XBERecomp",
+    "No",
+    "Unofficial native PC port of Tom Clancy's Ghost Recon 2 (Xbox) via Xbox XBE Recomp."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Hollywood High decompiled",
+    "https://github.com/mdonaberger/hwh-decompiled",
+    "No",
+    "Preservation-focused decompilation and static recompilation of Hollywood High (1996)."
+  ],
+  [
     "pc",
     "remake",
     "PipeKnight/drig-race-driver",

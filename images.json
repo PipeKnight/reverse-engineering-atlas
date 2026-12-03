@@ -1397,5 +1397,30 @@
     "shot",
     "images/awesome-ai-re-og.jpg",
     "Open Graph social preview image from the GitHub repository page"
+  ],
+  "akitaonrails/rea-launcher-sdk": [
+    "shot",
+    "images/launcher-sdk-og.png",
+    "GitHub opengraph image for the rea-launcher-sdk repository"
+  ],
+  "Alien Trilogy: Remastered": [
+    "shot",
+    "images/alien-trilogy-remastered.png",
+    "GitHub opengraph image for the project"
+  ],
+  "nvdriver": [
+    "shot",
+    "images/nvdriver.png",
+    "GitHub opengraph image for the project"
+  ],
+  "Ghost Recon 2 XBE Recomp": [
+    "shot",
+    "images/gr2-recomp.png",
+    "GitHub opengraph image for the project"
+  ],
+  "Hollywood High decompiled": [
+    "shot",
+    "images/hwh-decompiled.png",
+    "GitHub opengraph image for the project"
   ]
 }
