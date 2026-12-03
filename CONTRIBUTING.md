@@ -2,7 +2,7 @@
 
 1. Add one canonical entry per project to `data.json`: `[section, subsection, name, url, uses_rea, note]`, and matching five-language keys in `descriptions.json`. Use a factual one-sentence summary; do not add duplicate entries just to place a project in another workflow.
 2. **Uses rea: Yes** needs public evidence (README, repo docs, official rea.tools showcase). Link it in the PR.
-3. Put entries under the right platform and type (Decompilation / Recomp, Remake / Port, Asset extraction & tools) or the non-game sections.
+3. Put entries under the right platform and type. Game subcategories use the keys `decomp` (Decompilation / Recomp), `remake` (Remake / Port), and `tools` (Asset extraction & tools).
 4. Not accepted: cracks, DRM bypass, piracy, projects that ship ROMs, game files or other copyrighted assets.
 5. Links must return HTTP 200 (or a valid redirect).
 6. Update the source data and regenerate all five READMEs (en, zh-CN, zh-TW, ja, ko) in the same PR. Every description needs all five language keys; an English summary in each key is an acceptable fallback until reviewed translations are available. Shared navigation and guidance live in `readme_content.py` and are localized in all five languages.
