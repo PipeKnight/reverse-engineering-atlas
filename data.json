@@ -5054,5 +5054,45 @@
     "https://github.com/mdonaberger/hwh-decompiled",
     "No",
     "Preservation-focused decompilation and static recompilation of Hollywood High (1996)."
+  ],
+  [
+    "switch",
+    "remake",
+    "godofknife/TMSRecomp",
+    "https://github.com/godofknife/TMSRecomp",
+    "No",
+    "Static recompilation of Tokyo Mirage Sessions #FE Encore (Switch) to native Windows and experimental Linux with Vulkan. Bring your own dump."
+  ],
+  [
+    "switch2",
+    "remake",
+    "elmonomalvad0/PortWorld-PS5",
+    "https://github.com/elmonomalvad0/PortWorld-PS5",
+    "No",
+    "Static recompilation port of Mario Kart World (Switch 2) to native PlayStation 5 with Vulkan/RADV. Build from your own dump."
+  ],
+  [
+    "switch2",
+    "remake",
+    "Cloudiny/dkb-ps5-recomp",
+    "https://github.com/Cloudiny/dkb-ps5-recomp",
+    "No",
+    "Static recompilation port of Donkey Kong Bananza (Switch 2) to native PlayStation 5 with Vulkan and FSR 3.1. Build from your own dump."
+  ],
+  [
+    "switch2",
+    "remake",
+    "mario-ttide/Inhale",
+    "https://github.com/mario-ttide/Inhale",
+    "No",
+    "Static recompilation of Kirby and the Forgotten Land (Switch 2 Edition) to native Windows and Linux with Vulkan. Bring your own dump."
+  ],
+  [
+    "tooling",
+    "",
+    "Mnehmos/mnehmos.reverse-engineer.mcp",
+    "https://github.com/Mnehmos/mnehmos.reverse-engineer.mcp",
+    "No",
+    "Read-only MCP server for binary analysis: PE/ELF/Mach-O, disassembly, JVM decompilation, crypto identification."
   ]
 ]

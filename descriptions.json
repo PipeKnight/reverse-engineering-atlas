@@ -4422,5 +4422,40 @@
     "zh-TW": "面向保存的《好萊塢高中》（1996 教育遊戲，Theatrix Interactive）反編譯與靜態重編譯。可在現代系統原生運行。",
     "ja": "1996年の教育ゲーム『Hollywood High』（Theatrix Interactive）の保存向け逆コンパイルと静的再コンパイル。現代システムでネイティブ動作。",
     "ko": "1996년 교육 게임 《Hollywood High》(Theatrix Interactive)의 보존 중심 디컴파일 및 정적 재컴파일. 현대 시스템에서 네이티브 실행."
+  },
+  "godofknife/TMSRecomp": {
+    "en": "Turns Tokyo Mirage Sessions #FE Encore into a native PC game that runs without an emulator",
+    "zh-CN": "把《东京幻影会话#FE 安可》做成能在电脑上原生运行的游戏，不需要模拟器",
+    "zh-TW": "把《東京幻影會話#FE 安可》做成能在電腦上原生執行的遊戲，不需要模擬器",
+    "ja": "『東京ミラージュセッションズ#FE アンコール』をエミュレーターなしでPC上でネイティブ動作させる",
+    "ko": "『도쿄 미라주 세션즈 #FE 앵콜』을 에뮬레이터 없이 PC에서 네이티브로 실행되게 만듦"
+  },
+  "elmonomalvad0/PortWorld-PS5": {
+    "en": "Ports Mario Kart World to run natively on a jailbroken PlayStation 5",
+    "zh-CN": "把《马里奥卡丁车世界》移植到已破解的 PlayStation 5 上原生运行",
+    "zh-TW": "把《瑪利歐賽車世界》移植到已破解的 PlayStation 5 上原生執行",
+    "ja": "『マリオカート ワールド』を改造済みPlayStation 5でネイティブ動作させる",
+    "ko": "『마리오 카트 월드』를 해킹된 PlayStation 5에서 네이티브로 실행되게 만듦"
+  },
+  "Cloudiny/dkb-ps5-recomp": {
+    "en": "Ports Donkey Kong Bananza to run natively on a jailbroken PlayStation 5",
+    "zh-CN": "把《大金刚：香蕉》移植到已破解的 PlayStation 5 上原生运行",
+    "zh-TW": "把《大金剛：香蕉》移植到已破解的 PlayStation 5 上原生執行",
+    "ja": "『ドンキーコング バナンザ』を改造済みPlayStation 5でネイティブ動作させる",
+    "ko": "『동키콩 바난자』를 해킹된 PlayStation 5에서 네이티브로 실행되게 만듦"
+  },
+  "mario-ttide/Inhale": {
+    "en": "Turns Kirby and the Forgotten Land (Switch 2) into a native PC game without an emulator",
+    "zh-CN": "把《星之卡比 探索发现》（Switch 2 版）做成能在电脑上原生运行的游戏，不需要模拟器",
+    "zh-TW": "把《星之卡比 探索發現》（Switch 2 版）做成能在電腦上原生執行的遊戲，不需要模擬器",
+    "ja": "『星のカービィ ディスカバリー』（Switch 2版）をエミュレーターなしでPC上でネイティブ動作させる",
+    "ko": "『별의 커비 디스커버리』(Switch 2 버전)를 에뮬레이터 없이 PC에서 네이티브로 실행되게 만듦"
+  },
+  "Mnehmos/mnehmos.reverse-engineer.mcp": {
+    "en": "An AI-friendly tool that lets coding agents inspect binaries and decompile JVM code without changing them",
+    "zh-CN": "一个给 AI 编程助手用的只读逆向工具，能分析二进制文件、反汇编，还能把 JVM 字节码还原成可读 Java",
+    "zh-TW": "一個給 AI 程式助手用的唯讀逆向工具，能分析二進位檔案、反組譯，還能把 JVM 位元組碼還原成可讀 Java",
+    "ja": "コーディングエージェントがバイナリを読み取り専用で解析し、JVMコードを逆コンパイルできるMCPサーバー",
+    "ko": "코딩 에이전트가 바이너리를 읽기 전용으로 분석하고 JVM 코드를 디컴파일할 수 있게 하는 MCP 서버"
   }
 }

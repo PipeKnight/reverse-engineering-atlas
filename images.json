@@ -1422,5 +1422,30 @@
     "shot",
     "images/hwh-decompiled.png",
     "GitHub opengraph image for the project"
+  ],
+  "godofknife/TMSRecomp": [
+    "card",
+    "images/tmsrecomp.png",
+    "GitHub opengraph image for the TMSRecomp repository"
+  ],
+  "elmonomalvad0/PortWorld-PS5": [
+    "card",
+    "images/portworld.png",
+    "GitHub opengraph image for the PortWorld-PS5 repository"
+  ],
+  "Cloudiny/dkb-ps5-recomp": [
+    "card",
+    "images/dkb-ps5.png",
+    "GitHub opengraph image for the dkb-ps5-recomp repository"
+  ],
+  "mario-ttide/Inhale": [
+    "card",
+    "images/inhale.png",
+    "GitHub opengraph image for the Inhale repository"
+  ],
+  "Mnehmos/mnehmos.reverse-engineer.mcp": [
+    "card",
+    "images/remcp.png",
+    "GitHub opengraph image for the remcp repository"
   ]
 }
