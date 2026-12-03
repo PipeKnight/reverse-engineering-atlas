@@ -6,7 +6,7 @@
 
 逆解析プロジェクト、ツール、エージェントのワークフローを対象・プラットフォーム・技術別に整理したカタログです。ゲームの逆コンパイルと再コンパイル、アプリの再実装、Android・JavaScript 解析、プロトコル、ファームウェアの既存成果を探せます。
 
-**628 件の項目 · 622 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
+**632 件の項目 · 626 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
 
 Switch 2 は編集上の優先項目であり、人気の実測順位ではありません。各分類は既存の累計 Star スナップショット順で、リアルタイムのトレンドではありません。取得日時は未記録、件数不明の項目は末尾です。全項目を保持しています。
 
@@ -665,7 +665,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+42)</summary>
+<summary>このカテゴリをすべて表示 (+43)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th><th>rea 使用</th><th>画像の出典</th></tr>
@@ -711,6 +711,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td>—</td><td><a href="https://github.com/vital101/crystal-caves"><b>Crystal Caves clean-room decomp</b></a></td><td>1991年のApogeeシェアウェア『Crystal Caves』をゼロから純CとWebAssemblyで再実装し、元のゲームとフレーム単位で一致させた。</td><td>いいえ</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/smokingonthatgeorgebush/morrowind-decomp"><img src="images/morrowind-decomp-og.png" width="160" alt="smokingonthatgeorgebush/morrowind-decomp"></a></td><td><a href="https://github.com/smokingonthatgeorgebush/morrowind-decomp"><b>morrowind-decomp</b></a><br><sub>smokingonthatgeorgebush</sub></td><td>Morrowind の C++ ソースを関数ごとに再構築し、元のバイナリとバイト単位で一致させるマッチングデコンパイル。</td><td>いいえ</td><td><sub>当リポジトリの撮影</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/biggestsonicfan/vf2-decomp"><b>Virtua Fighter 2 decomp</b></a></td><td>バーチャファイター2をゼロから書き直したクリーンルームCコード。セガ Model 2 のバイナリから元のゲームロジックを復元。</td><td>いいえ</td><td><sub>—</sub></td></tr>
+<tr><td><a href="https://github.com/mdonaberger/hwh-decompiled"><img src="images/hwh-decompiled.png" width="160" alt="Hollywood High decompiled"></a></td><td><a href="https://github.com/mdonaberger/hwh-decompiled"><b>Hollywood High decompiled</b></a></td><td>1996年の教育ゲーム『Hollywood High』（Theatrix Interactive）の保存向け逆コンパイルと静的再コンパイル。現代システムでネイティブ動作。</td><td>いいえ</td><td><sub>当リポジトリの撮影</sub></td></tr>
 </table>
 
 </details>
@@ -738,11 +739,12 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+44)</summary>
+<summary>このカテゴリをすべて表示 (+45)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th><th>rea 使用</th><th>画像の出典</th></tr>
 <tr><td><a href="https://github.com/PQMarine/UnderworldRevisited"><img src="https://opengraph.githubassets.com/1/PQMarine/UnderworldRevisited" width="160" alt="PQMarine/UnderworldRevisited"></a></td><td><a href="https://github.com/PQMarine/UnderworldRevisited"><b>UnderworldRevisited</b></a><br><sub>PQMarine</sub></td><td>1992年のダンジョンRPG『Ultima Underworld: The Stygian Abyss』をUnityでゼロから書き直したもの。自分のゲームデータで完全に遊べます。</td><td>いいえ</td><td><sub>リポジトリカード</sub></td></tr>
+<tr><td><a href="https://github.com/Atlantean98/Alien-Trilogy-Remastered"><img src="images/alien-trilogy-remastered.png" width="160" alt="Alien Trilogy: Remastered"></a></td><td><a href="https://github.com/Atlantean98/Alien-Trilogy-Remastered"><b>Alien Trilogy: Remastered</b></a></td><td>1996年のFPS『エイリアン・トリロジー』の無料オープンソースネイティブWindows版。オリジナル実行ファイルからゲームロジックを復元。PS1ディスクは自前で。</td><td>いいえ</td><td><sub>当リポジトリの撮影</sub></td></tr>
 <tr><td><a href="https://github.com/AsyncFinn/rook"><img src="https://opengraph.githubassets.com/1/AsyncFinn/rook" width="160" alt="AsyncFinn/rook"></a></td><td><a href="https://github.com/AsyncFinn/rook"><b>rook</b></a><br><sub>AsyncFinn</sub></td><td>Studio と照合してテストする Rust 製 Roblox 互換エンジン</td><td>いいえ</td><td><sub>リポジトリカード</sub></td></tr>
 <tr><td><a href="https://github.com/a-barzanti/ai-rebuilds">プレビューを表示できません · 元のプロジェクトへ</a></td><td><a href="https://github.com/a-barzanti/ai-rebuilds"><b>ai-rebuilds</b></a><br><sub>a-barzanti</sub></td><td>見捨てられたゲームをブラウザで復活、元ファイルは含まない</td><td>✅ はい</td><td><sub><a href="https://github.com/a-barzanti/ai-rebuilds">リポジトリカード</a></sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/ccbury/MGSPOStaticRecomp"><b>MGSPOStaticRecomp</b></a><br><sub>ccbury</sub></td><td>PSPゲーム『メタルギアソリッド ポータブル・オプス』をエミュレーターなしのネイティブWindows版に静的再コンパイル。現在ゲーム内まで到達。</td><td>いいえ</td><td><sub>—</sub></td></tr>
@@ -896,6 +898,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/ReFirmLabs/binwalk"><img src="https://raw.githubusercontent.com/ReFirmLabs/binwalk/master/images/output.png" width="160" alt="ReFirmLabs/binwalk"></a></td><td><a href="https://github.com/ReFirmLabs/binwalk"><b>binwalk</b></a><br><sub>ReFirmLabs</sub></td><td>ファームウェアイメージの中身を見つけて取り出す</td><td>いいえ</td><td><sub>プロジェクト README</sub></td></tr>
 <tr><td><a href="https://github.com/qilingframework/qiling"><img src="https://raw.githubusercontent.com/qilingframework/theme.qiling.io/master/source/img/fuzzer.jpg?raw=true" width="160" alt="qilingframework/qiling"></a></td><td><a href="https://github.com/qilingframework/qiling"><b>qiling</b></a><br><sub>qilingframework</sub></td><td>OS や CPU をまたいでバイナリをエミュレート・計測</td><td>いいえ</td><td><sub>プロジェクト README</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/LongSoft/UEFITool"><b>UEFITool</b></a><br><sub>LongSoft</sub></td><td>UEFI ファームウェアイメージの閲覧・編集ツール。新エンジンの編集機能は未完成。</td><td>いいえ</td><td><sub>—</sub></td></tr>
+<tr><td><a href="https://github.com/QuixiAI/nvdriver"><img src="images/nvdriver.png" width="160" alt="nvdriver"></a></td><td><a href="https://github.com/QuixiAI/nvdriver"><b>nvdriver</b></a></td><td>NVIDIA GPU向けオープンソースのRust製Linuxカーネルドライバー。クローズドソースドライバーをAI（REA含む）で逆解析。ドロップイン置換可能。</td><td>✅ はい</td><td><sub>当リポジトリの撮影</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/chipsec/chipsec"><b>chipsec</b></a><br><sub>chipsec</sub></td><td>Intel / AMD システムのプラットフォームファームウェア、BIOS、UEFI セキュリティを評価するフレームワーク。</td><td>いいえ</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/attify/firmware-analysis-toolkit">プレビューを表示できません · 元のプロジェクトへ</a></td><td><a href="https://github.com/attify/firmware-analysis-toolkit"><b>firmware-analysis-toolkit</b></a><br><sub>attify</sub></td><td>IoT ファームをエミュレートして安全に調べる</td><td>いいえ</td><td><sub><a href="https://github.com/attify/firmware-analysis-toolkit">リポジトリカード</a></sub></td></tr>
 <tr><td><a href="https://github.com/travisgoodspeed/md380tools">プレビューを表示できません · 元のプロジェクトへ</a></td><td><a href="https://github.com/travisgoodspeed/md380tools"><b>md380tools</b></a><br><sub>travisgoodspeed</sub></td><td>TYT MD-380 無線機用のカスタムファームパッチ</td><td>いいえ</td><td><sub><a href="https://github.com/travisgoodspeed/md380tools">リポジトリカード</a></sub></td></tr>
@@ -1123,11 +1126,12 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 この根拠付きサブセットは上のプラットフォーム・分野別一覧の項目を再掲します。REA に依存しない独立したツールやプロジェクトも収録しています。
 
 <details>
-<summary>REA タグ付き 65 項目を展開</summary>
+<summary>REA タグ付き 66 項目を展開</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th><th>rea 使用</th><th>画像の出典</th></tr>
 <tr><td><a href="https://github.com/morluto/rea/discussions/2254"><img src="images/rea-discussion-2254.png" width="160" alt="REA discussion #2254"></a></td><td><a href="https://github.com/morluto/rea/discussions/2254"><b>REA discussion #2254</b></a></td><td>シンボルなし bzip2 を解析し、元のビルドと照合</td><td>✅ はい</td><td><sub>当リポジトリの撮影</sub></td></tr>
+<tr><td><a href="https://github.com/QuixiAI/nvdriver"><img src="images/nvdriver.png" width="160" alt="nvdriver"></a></td><td><a href="https://github.com/QuixiAI/nvdriver"><b>nvdriver</b></a></td><td>NVIDIA GPU向けオープンソースのRust製Linuxカーネルドライバー。クローズドソースドライバーをAI（REA含む）で逆解析。ドロップイン置換可能。</td><td>✅ はい</td><td><sub>当リポジトリの撮影</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/cranebeaker/coop-anything"><b>coop-anything</b></a><br><sub>cranebeaker</sub></td><td>REA でエントリポイントを調査し、シングルプレイゲームに協力モードを追加する MCP サーバー</td><td>✅ はい</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/Caho1/open-claude-ui"><b>open-claude-ui</b></a><br><sub>Caho1</sub></td><td>REA で Claude Desktop の UI とインタラクション物理を抽出した高忠実度リビルド</td><td>✅ はい</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/Noelo-Lab/kuna"><b>kuna</b></a><br><sub>Noelo-Lab</sub></td><td>AIエージェント優先のデコンパイラ。元々GhidraからRustに移植され、AIエージェントが自動的に改善し続けられるように設計されている。</td><td>✅ はい</td><td><sub>—</sub></td></tr>

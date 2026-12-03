@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**628 catalog entries · 622 GitHub repositories · 10 skill workflows · 5 README languages**
+**632 catalog entries · 626 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -665,7 +665,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+42)</summary>
+<summary>Browse the complete category (+43)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th><th>Uses rea</th><th>Image source</th></tr>
@@ -711,6 +711,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/vital101/crystal-caves"><b>Crystal Caves clean-room decomp</b></a></td><td>From scratch rebuilt the 1991 Apogee shareware Crystal Caves into pure C and WebAssembly that matches the original frame-by-frame.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/smokingonthatgeorgebush/morrowind-decomp"><img src="images/morrowind-decomp-og.png" width="160" alt="smokingonthatgeorgebush/morrowind-decomp"></a></td><td><a href="https://github.com/smokingonthatgeorgebush/morrowind-decomp"><b>morrowind-decomp</b></a><br><sub>smokingonthatgeorgebush</sub></td><td>Matching decompilation that rebuilds Morrowind&#x27;s C++ source function by function until it matches the original binary byte for byte.</td><td>No</td><td><sub>Our screenshot</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/biggestsonicfan/vf2-decomp"><b>Virtua Fighter 2 decomp</b></a></td><td>Clean-room C rewrite of Virtua Fighter 2 that recovers the original game logic from the Sega Model 2 binary.</td><td>No</td><td><sub>—</sub></td></tr>
+<tr><td><a href="https://github.com/mdonaberger/hwh-decompiled"><img src="images/hwh-decompiled.png" width="160" alt="Hollywood High decompiled"></a></td><td><a href="https://github.com/mdonaberger/hwh-decompiled"><b>Hollywood High decompiled</b></a></td><td>Preservation-focused decompilation and static recompilation of the 1996 educational game Hollywood High by Theatrix Interactive. Runs natively on modern systems.</td><td>No</td><td><sub>Our screenshot</sub></td></tr>
 </table>
 
 </details>
@@ -738,11 +739,12 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+44)</summary>
+<summary>Browse the complete category (+45)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th><th>Uses rea</th><th>Image source</th></tr>
 <tr><td><a href="https://github.com/PQMarine/UnderworldRevisited"><img src="https://opengraph.githubassets.com/1/PQMarine/UnderworldRevisited" width="160" alt="PQMarine/UnderworldRevisited"></a></td><td><a href="https://github.com/PQMarine/UnderworldRevisited"><b>UnderworldRevisited</b></a><br><sub>PQMarine</sub></td><td>Unity rewrite of the 1992 dungeon RPG Ultima Underworld: The Stygian Abyss, fully playable with your own game data.</td><td>No</td><td><sub>Repo card</sub></td></tr>
+<tr><td><a href="https://github.com/Atlantean98/Alien-Trilogy-Remastered"><img src="images/alien-trilogy-remastered.png" width="160" alt="Alien Trilogy: Remastered"></a></td><td><a href="https://github.com/Atlantean98/Alien-Trilogy-Remastered"><b>Alien Trilogy: Remastered</b></a></td><td>A free open-source native Windows version of the 1996 FPS Alien Trilogy, with game logic recovered from the original executable. Bring your own PS1 disc.</td><td>No</td><td><sub>Our screenshot</sub></td></tr>
 <tr><td><a href="https://github.com/AsyncFinn/rook"><img src="https://opengraph.githubassets.com/1/AsyncFinn/rook" width="160" alt="AsyncFinn/rook"></a></td><td><a href="https://github.com/AsyncFinn/rook"><b>rook</b></a><br><sub>AsyncFinn</sub></td><td>A Roblox-compatible engine in Rust, tested against Studio</td><td>No</td><td><sub>Repo card</sub></td></tr>
 <tr><td><a href="https://github.com/a-barzanti/ai-rebuilds">Preview unavailable · view original project</a></td><td><a href="https://github.com/a-barzanti/ai-rebuilds"><b>ai-rebuilds</b></a><br><sub>a-barzanti</sub></td><td>Abandoned games brought back to the browser, no original files included</td><td>✅ Yes</td><td><sub><a href="https://github.com/a-barzanti/ai-rebuilds">Repo card</a></sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/ccbury/MGSPOStaticRecomp"><b>MGSPOStaticRecomp</b></a><br><sub>ccbury</sub></td><td>Static recompilation of the PSP game Metal Gear Solid: Portable Ops so it runs natively on Windows without an emulator. Currently gets into the game.</td><td>No</td><td><sub>—</sub></td></tr>
@@ -896,6 +898,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/ReFirmLabs/binwalk"><img src="https://raw.githubusercontent.com/ReFirmLabs/binwalk/master/images/output.png" width="160" alt="ReFirmLabs/binwalk"></a></td><td><a href="https://github.com/ReFirmLabs/binwalk"><b>binwalk</b></a><br><sub>ReFirmLabs</sub></td><td>Find and extract what&#x27;s hidden inside firmware images</td><td>No</td><td><sub>Project README</sub></td></tr>
 <tr><td><a href="https://github.com/qilingframework/qiling"><img src="https://raw.githubusercontent.com/qilingframework/theme.qiling.io/master/source/img/fuzzer.jpg?raw=true" width="160" alt="qilingframework/qiling"></a></td><td><a href="https://github.com/qilingframework/qiling"><b>qiling</b></a><br><sub>qilingframework</sub></td><td>Emulate and instrument binaries across OSes and CPUs</td><td>No</td><td><sub>Project README</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/LongSoft/UEFITool"><b>UEFITool</b></a><br><sub>LongSoft</sub></td><td>Viewer and editor for UEFI firmware images. New-engine editing is still incomplete.</td><td>No</td><td><sub>—</sub></td></tr>
+<tr><td><a href="https://github.com/QuixiAI/nvdriver"><img src="images/nvdriver.png" width="160" alt="nvdriver"></a></td><td><a href="https://github.com/QuixiAI/nvdriver"><b>nvdriver</b></a></td><td>Open-source Rust Linux kernel driver for NVIDIA GPUs, reverse-engineered from the closed-source driver with AI help (including REA). Works as a drop-in replacement.</td><td>✅ Yes</td><td><sub>Our screenshot</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/chipsec/chipsec"><b>chipsec</b></a><br><sub>chipsec</sub></td><td>Framework for assessing platform firmware, BIOS and UEFI security on Intel and AMD systems.</td><td>No</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/attify/firmware-analysis-toolkit">Preview unavailable · view original project</a></td><td><a href="https://github.com/attify/firmware-analysis-toolkit"><b>firmware-analysis-toolkit</b></a><br><sub>attify</sub></td><td>Emulate IoT firmware to poke at it safely</td><td>No</td><td><sub><a href="https://github.com/attify/firmware-analysis-toolkit">Repo card</a></sub></td></tr>
 <tr><td><a href="https://github.com/travisgoodspeed/md380tools">Preview unavailable · view original project</a></td><td><a href="https://github.com/travisgoodspeed/md380tools"><b>md380tools</b></a><br><sub>travisgoodspeed</sub></td><td>Custom firmware patches for the TYT MD-380 radio</td><td>No</td><td><sub><a href="https://github.com/travisgoodspeed/md380tools">Repo card</a></sub></td></tr>
@@ -1123,11 +1126,12 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 This evidence-tagged subset reuses entries from the platform and topic sections above. The atlas also covers independent tools and projects with no REA dependency.
 
 <details>
-<summary>Expand 65 REA-tagged entries</summary>
+<summary>Expand 66 REA-tagged entries</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th><th>Uses rea</th><th>Image source</th></tr>
 <tr><td><a href="https://github.com/morluto/rea/discussions/2254"><img src="images/rea-discussion-2254.png" width="160" alt="REA discussion #2254"></a></td><td><a href="https://github.com/morluto/rea/discussions/2254"><b>REA discussion #2254</b></a></td><td>A stripped bzip2, analysed and checked against the real build</td><td>✅ Yes</td><td><sub>Our screenshot</sub></td></tr>
+<tr><td><a href="https://github.com/QuixiAI/nvdriver"><img src="images/nvdriver.png" width="160" alt="nvdriver"></a></td><td><a href="https://github.com/QuixiAI/nvdriver"><b>nvdriver</b></a></td><td>Open-source Rust Linux kernel driver for NVIDIA GPUs, reverse-engineered from the closed-source driver with AI help (including REA). Works as a drop-in replacement.</td><td>✅ Yes</td><td><sub>Our screenshot</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/cranebeaker/coop-anything"><b>coop-anything</b></a><br><sub>cranebeaker</sub></td><td>MCP server and skills to add co-op to single-player games by investigating entry points with REA</td><td>✅ Yes</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/Caho1/open-claude-ui"><b>open-claude-ui</b></a><br><sub>Caho1</sub></td><td>High-fidelity rebuild of Claude Desktop UI components and interaction physics, extracted via REA</td><td>✅ Yes</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/Noelo-Lab/kuna"><b>kuna</b></a><br><sub>Noelo-Lab</sub></td><td>An agent-first decompiler written in Rust, originally ported from Ghidra, designed so AI agents can keep improving it automatically.</td><td>✅ Yes</td><td><sub>—</sub></td></tr>

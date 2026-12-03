@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 628개 · GitHub 저장소 622개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 632개 · GitHub 저장소 626개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -665,7 +665,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+42)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+43)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th><th>rea 사용</th><th>이미지 출처</th></tr>
@@ -711,6 +711,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/vital101/crystal-caves"><b>Crystal Caves clean-room decomp</b></a></td><td>1991년 Apogee 셰어웨어 Crystal Caves를 순수 C와 WebAssembly로 처음부터 다시 만들어 원본과 프레임 단위로 일치시켰다.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/smokingonthatgeorgebush/morrowind-decomp"><img src="images/morrowind-decomp-og.png" width="160" alt="smokingonthatgeorgebush/morrowind-decomp"></a></td><td><a href="https://github.com/smokingonthatgeorgebush/morrowind-decomp"><b>morrowind-decomp</b></a><br><sub>smokingonthatgeorgebush</sub></td><td>Morrowind의 C++ 소스를 함수별로 재구축해 원본 바이너리와 바이트 단위로 일치시키는 매칭 디컴파일.</td><td>아니요</td><td><sub>자체 스크린샷</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/biggestsonicfan/vf2-decomp"><b>Virtua Fighter 2 decomp</b></a></td><td>버추어 파이터 2를 처음부터 다시 작성한 클린룸 C 코드. 세가 Model 2 바이너리에서 원래 게임 로직을 복원.</td><td>아니요</td><td><sub>—</sub></td></tr>
+<tr><td><a href="https://github.com/mdonaberger/hwh-decompiled"><img src="images/hwh-decompiled.png" width="160" alt="Hollywood High decompiled"></a></td><td><a href="https://github.com/mdonaberger/hwh-decompiled"><b>Hollywood High decompiled</b></a></td><td>1996년 교육 게임 《Hollywood High》(Theatrix Interactive)의 보존 중심 디컴파일 및 정적 재컴파일. 현대 시스템에서 네이티브 실행.</td><td>아니요</td><td><sub>자체 스크린샷</sub></td></tr>
 </table>
 
 </details>
@@ -738,11 +739,12 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+44)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+45)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th><th>rea 사용</th><th>이미지 출처</th></tr>
 <tr><td><a href="https://github.com/PQMarine/UnderworldRevisited"><img src="https://opengraph.githubassets.com/1/PQMarine/UnderworldRevisited" width="160" alt="PQMarine/UnderworldRevisited"></a></td><td><a href="https://github.com/PQMarine/UnderworldRevisited"><b>UnderworldRevisited</b></a><br><sub>PQMarine</sub></td><td>1992년 던전 RPG 《Ultima Underworld: The Stygian Abyss》를 Unity로 처음부터 다시 만든 것. 자신의 게임 데이터로 완전히 플레이 가능.</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
+<tr><td><a href="https://github.com/Atlantean98/Alien-Trilogy-Remastered"><img src="images/alien-trilogy-remastered.png" width="160" alt="Alien Trilogy: Remastered"></a></td><td><a href="https://github.com/Atlantean98/Alien-Trilogy-Remastered"><b>Alien Trilogy: Remastered</b></a></td><td>1996년 FPS 《에이리언 트릴로지》의 무료 오픈소스 네이티브 Windows 버전. 원본 실행 파일에서 게임 로직을 복원. PS1 디스크는 직접 준비하세요.</td><td>아니요</td><td><sub>자체 스크린샷</sub></td></tr>
 <tr><td><a href="https://github.com/AsyncFinn/rook"><img src="https://opengraph.githubassets.com/1/AsyncFinn/rook" width="160" alt="AsyncFinn/rook"></a></td><td><a href="https://github.com/AsyncFinn/rook"><b>rook</b></a><br><sub>AsyncFinn</sub></td><td>Studio와 대조해 테스트하는 Rust 기반 Roblox 호환 엔진</td><td>아니요</td><td><sub>저장소 카드</sub></td></tr>
 <tr><td><a href="https://github.com/a-barzanti/ai-rebuilds">미리보기를 표시할 수 없음 · 원본 프로젝트 보기</a></td><td><a href="https://github.com/a-barzanti/ai-rebuilds"><b>ai-rebuilds</b></a><br><sub>a-barzanti</sub></td><td>버려진 게임을 브라우저로 되살림, 원본 파일 미포함</td><td>✅ 예</td><td><sub><a href="https://github.com/a-barzanti/ai-rebuilds">저장소 카드</a></sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/ccbury/MGSPOStaticRecomp"><b>MGSPOStaticRecomp</b></a><br><sub>ccbury</sub></td><td>PSP 게임 메탈 기어 솔리드: 포터블 옵스를 에뮬레이터 없이 실행되는 네이티브 Windows로 정적 재컴파일. 현재 게임 내 진입 가능.</td><td>아니요</td><td><sub>—</sub></td></tr>
@@ -896,6 +898,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/ReFirmLabs/binwalk"><img src="https://raw.githubusercontent.com/ReFirmLabs/binwalk/master/images/output.png" width="160" alt="ReFirmLabs/binwalk"></a></td><td><a href="https://github.com/ReFirmLabs/binwalk"><b>binwalk</b></a><br><sub>ReFirmLabs</sub></td><td>펌웨어 이미지 속 내용을 찾아 추출</td><td>아니요</td><td><sub>프로젝트 README</sub></td></tr>
 <tr><td><a href="https://github.com/qilingframework/qiling"><img src="https://raw.githubusercontent.com/qilingframework/theme.qiling.io/master/source/img/fuzzer.jpg?raw=true" width="160" alt="qilingframework/qiling"></a></td><td><a href="https://github.com/qilingframework/qiling"><b>qiling</b></a><br><sub>qilingframework</sub></td><td>여러 OS·CPU의 바이너리를 에뮬레이션·계측</td><td>아니요</td><td><sub>프로젝트 README</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/LongSoft/UEFITool"><b>UEFITool</b></a><br><sub>LongSoft</sub></td><td>UEFI 펌웨어 이미지 보기·편집 도구. 새 엔진의 편집 기능은 아직 미완성.</td><td>아니요</td><td><sub>—</sub></td></tr>
+<tr><td><a href="https://github.com/QuixiAI/nvdriver"><img src="images/nvdriver.png" width="160" alt="nvdriver"></a></td><td><a href="https://github.com/QuixiAI/nvdriver"><b>nvdriver</b></a></td><td>NVIDIA GPU용 오픈소스 Rust Linux 커널 드라이버. 클로즈드 소스 드라이버를 AI(REA 포함)로 역공학. 드롭인 대체 가능.</td><td>✅ 예</td><td><sub>자체 스크린샷</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/chipsec/chipsec"><b>chipsec</b></a><br><sub>chipsec</sub></td><td>Intel/AMD 시스템의 플랫폼 펌웨어, BIOS, UEFI 보안을 평가하는 프레임워크.</td><td>아니요</td><td><sub>—</sub></td></tr>
 <tr><td><a href="https://github.com/attify/firmware-analysis-toolkit">미리보기를 표시할 수 없음 · 원본 프로젝트 보기</a></td><td><a href="https://github.com/attify/firmware-analysis-toolkit"><b>firmware-analysis-toolkit</b></a><br><sub>attify</sub></td><td>IoT 펌웨어를 에뮬레이션해 안전하게 분석</td><td>아니요</td><td><sub><a href="https://github.com/attify/firmware-analysis-toolkit">저장소 카드</a></sub></td></tr>
 <tr><td><a href="https://github.com/travisgoodspeed/md380tools">미리보기를 표시할 수 없음 · 원본 프로젝트 보기</a></td><td><a href="https://github.com/travisgoodspeed/md380tools"><b>md380tools</b></a><br><sub>travisgoodspeed</sub></td><td>TYT MD-380 무전기용 커스텀 펌웨어 패치</td><td>아니요</td><td><sub><a href="https://github.com/travisgoodspeed/md380tools">저장소 카드</a></sub></td></tr>
@@ -1123,11 +1126,12 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 이 근거 표시 하위 목록은 위 플랫폼·주제별 항목을 다시 보여줍니다. REA에 의존하지 않는 독립 도구와 프로젝트도 수록합니다.
 
 <details>
-<summary>REA 태그 항목 65개 펼치기</summary>
+<summary>REA 태그 항목 66개 펼치기</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th><th>rea 사용</th><th>이미지 출처</th></tr>
 <tr><td><a href="https://github.com/morluto/rea/discussions/2254"><img src="images/rea-discussion-2254.png" width="160" alt="REA discussion #2254"></a></td><td><a href="https://github.com/morluto/rea/discussions/2254"><b>REA discussion #2254</b></a></td><td>심볼 없는 bzip2를 분석하고 실제 빌드와 대조</td><td>✅ 예</td><td><sub>자체 스크린샷</sub></td></tr>
+<tr><td><a href="https://github.com/QuixiAI/nvdriver"><img src="images/nvdriver.png" width="160" alt="nvdriver"></a></td><td><a href="https://github.com/QuixiAI/nvdriver"><b>nvdriver</b></a></td><td>NVIDIA GPU용 오픈소스 Rust Linux 커널 드라이버. 클로즈드 소스 드라이버를 AI(REA 포함)로 역공학. 드롭인 대체 가능.</td><td>✅ 예</td><td><sub>자체 스크린샷</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/cranebeaker/coop-anything"><b>coop-anything</b></a><br><sub>cranebeaker</sub></td><td>REA로 진입점을 조사해 싱글 플레이 게임에 협동 모드를 추가하는 MCP 서버</td><td>✅ 예</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/Caho1/open-claude-ui"><b>open-claude-ui</b></a><br><sub>Caho1</sub></td><td>REA로 Claude Desktop UI와 상호작용 물리를 추출한 고충실도 재구현</td><td>✅ 예</td><td><sub>—</sub></td></tr>
 <tr><td>—</td><td><a href="https://github.com/Noelo-Lab/kuna"><b>kuna</b></a><br><sub>Noelo-Lab</sub></td><td>AI 에이전트 우선 디컴파일러. 원래 Ghidra에서 Rust로 포팅되었으며, AI 에이전트가 자동으로 계속 개선할 수 있도록 설계됨.</td><td>✅ 예</td><td><sub>—</sub></td></tr>
