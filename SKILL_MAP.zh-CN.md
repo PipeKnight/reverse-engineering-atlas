@@ -31,7 +31,7 @@
 
 把 Agent 接到原生二进制、Android、JS/Electron、.NET、网站、固件和运行时观察工具，返回反编译、引用、结构与证据局限。CLI 与 MCP 共用工作流。
 
-**补充依据:** [1](https://github.com/morluto/rea/blob/main/docs/reverse-engineering-tools.md) · [2](https://github.com/morluto/rea/blob/main/THIRD_PARTY_NOTICES.md) · [3](https://github.com/morluto/rea/blob/main/docs/javascript-application-workflows.md) · [4](https://github.com/morluto/rea/blob/main/docs/browser-observation.md)
+**补充依据:** [1](https://github.com/morluto/rea/blob/main/docs/reverse-engineering-tools.md) · [2](https://github.com/morluto/rea/blob/main/THIRD_PARTY_NOTICES.md) · [3](https://github.com/morluto/rea/blob/main/docs/javascript-route-inventory.md) · [4](https://github.com/morluto/rea/blob/main/docs/desktop-application-capture.md)
 
 **技术:** CLI / MCP, decompilation, cross-references, evidence
 
@@ -309,7 +309,7 @@
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp/blob/main/README.md) (2026-11-07): 通用浏览器执行层，不是反混淆器；受浏览器会话/页面权限约束。origin allow/block配置明确不构成安全边界。 Apache-2.0
 - [MobSF/Mobile-Security-Framework-MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/README.md) (2026-11-07): 更偏安全评估工作台；动态环境和平台支持需另配，不是通用源码重建工具。
 - [morluto/rea](https://github.com/morluto/rea/blob/main/README.md) (2026-11-07): 不是从任意程序恢复完整原始源码。深度原生分析需要 Hopper/Ghidra/IDA/Kuna，Android 需要 JADX/JDK，能力与平台及发行版本有关。分析在本地，但结果仍会进入所用 Agent/模型供应商的数据流程。 MIT 仅覆盖 REA 自有代码；第三方独立许可证，IDA/Hopper/JEB 等商业引擎另需合法许可证。
-  [补充依据 1](https://github.com/morluto/rea/blob/main/docs/reverse-engineering-tools.md) · [补充依据 2](https://github.com/morluto/rea/blob/main/THIRD_PARTY_NOTICES.md) · [补充依据 3](https://github.com/morluto/rea/blob/main/docs/javascript-application-workflows.md) · [补充依据 4](https://github.com/morluto/rea/blob/main/docs/browser-observation.md)
+  [补充依据 1](https://github.com/morluto/rea/blob/main/docs/reverse-engineering-tools.md) · [补充依据 2](https://github.com/morluto/rea/blob/main/THIRD_PARTY_NOTICES.md) · [补充依据 3](https://github.com/morluto/rea/blob/main/docs/javascript-route-inventory.md) · [补充依据 4](https://github.com/morluto/rea/blob/main/docs/desktop-application-capture.md)
 - [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp/blob/main/README.md) (2026-11-07): 当前 README 首段推荐改用 Hex-Rays 官方 ida-mcp；IDA Free 不支持，IDA Pro/idalib 许可另需满足。
 - [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra/blob/master/README.md) (2026-11-07): 插件与 JDK 版本需匹配；注意官方安全公告；反编译结果不是原始源码。
 - [P4nda0s/IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP/blob/main/README.md) (2026-11-07): 根目录无 LICENSE，GitHub license=null；不得默认是明确开源许可。Rust 版依赖合法 IDA Pro 9.x/idalib，版本和平台需匹配。建议放相关但许可未核实区。

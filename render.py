@@ -1,10 +1,12 @@
 import json
+from pathlib import Path
 from readme_content import CONTENT
 from render_skill_map import load_map, overview, render_details
 SKILLS=load_map()
 E=json.load(open('data.json'))
 IM=json.load(open('images.json'))
 UNAVAILABLE=json.load(open('unavailable-previews.json'))
+GROUPS=json.load(open('game_groups.json'))['groups']
 FALLBACK={
 'en':'Preview unavailable · view original project',
 'zh-CN':'预览暂不可用 · 查看原项目',
@@ -21,8 +23,27 @@ def star_count(e):
   if 'github.com/' in url:
     path=url.split('github.com/')[-1].strip('/').split('/')
     if len(path)>=2:
-      return STARS.get(f"{path[0]}/{path[1]}")
-  return None
+      counted=STARS.get(f"{path[0]}/{path[1]}")
+      if counted is not None:
+        return counted
+  return STARS.get(e[2])
+
+def star_key(e):
+  return (star_count(e) is not None, star_count(e) or 0)
+
+def image_record(name):
+  if name in UNAVAILABLE:
+    return None
+  im=IM.get(name)
+  if not isinstance(im, list) or len(im)<2 or not im[1]:
+    return None
+  src=im[1]
+  if not str(src).startswith('http'):
+    path=Path(src)
+    if not path.is_file() or path.stat().st_size<64:
+      return None
+  kind=im[0] if im[0] in ('readme','site','issue','wiki','publisher','shot','video','card','none') else 'none'
+  return [kind, src, im[2] if len(im)>2 else '']
 L={'en': {'f': 'README.md',
         'sec': {'gc': 'GameCube',
                 'wii': 'Wii',
@@ -185,13 +206,13 @@ def slug(h,seen):
 def table(d,x,es,k):
   r=['<table>',f'<tr><th width="170">{x["img"]}</th><th>{x["proj"]}</th><th>{x["desc"]}</th><th>{x["src"]}</th></tr>']
   for e in es:
-    im=IM.get(e[2]);kind=im[0] if im else 'none'
+    im=image_record(e[2]);kind=im[0] if im else 'none'
     pic=f'<a href="{e[3]}"><img src="{html.escape(im[1])}" width="160" alt="{html.escape(e[2])}"></a>' if im else '—'
-    src=x['K'][kind]
+    src=x['K'].get(kind,x['K']['none'])
     if e[2] in UNAVAILABLE:
       pic=f'<a href="{html.escape(e[3])}">{FALLBACK[k]}</a>'
       src=f'<a href="{html.escape(e[3])}">{src}</a>'
-    if kind in('wiki','video','publisher','issue') and im and kind!='issue': src=f'<a href="{html.escape(im[1])}">{src}</a>'
+    if kind in('wiki','video','publisher') and im: src=f'<a href="{html.escape(im[1])}">{src}</a>'
     nm=e[2].split('/')[-1] if '/' in e[2] and ' ' not in e[2] else e[2]
     own=f'<br><sub>{e[2].split("/")[0]}</sub>' if '/' in e[2] and ' ' not in e[2] else ''
     r.append(f'<tr><td>{pic}</td><td><a href="{e[3]}"><b>{html.escape(nm)}</b></a>{own}</td><td>{html.escape(DS[e[2]][k])}</td><td><sub>{src}</sub></td></tr>')
@@ -236,22 +257,36 @@ for k,d in L.items():
 
   H(2,d['sec']['games'],'atlas-games')
   for p in plats:
-    es=sorted([e for e in E if e[0]==p],key=lambda e: (star_count(e) is not None, star_count(e) or 0),reverse=True)
+    es=sorted([e for e in E if e[0]==p],key=star_key,reverse=True)
     if not es:continue
     H(3,d['sec'].get(p,d['sec'].get('_'+p)))
+    present={e[2]:e for e in es}
+    grouped_names=set()
+    blocks=[]
+    for group in GROUPS:
+      if group['platform']!=p: continue
+      members=[present[name] for name in group['projects'] if name in present]
+      if len(members)<2: continue
+      members=sorted(members,key=star_key,reverse=True)
+      grouped_names.update(e[2] for e in members)
+      top=star_count(members[0])
+      blocks.append(((top is not None, top or 0), group, members))
+    for _, group, members in sorted(blocks,key=lambda item: item[0],reverse=True):
+      title=group['titles'][k];slug(title,seen)
+      body += [f'#### {title}','']+preview_table(d,x,members,k)+['']
     for section in ['decomp','remake','tools']:
-      subset=sorted([e for e in es if e[1]==section],key=lambda e: (star_count(e) is not None, star_count(e) or 0),reverse=True)
+      subset=sorted([e for e in es if e[1]==section and e[2] not in grouped_names],key=star_key,reverse=True)
       if subset:
         title=d['sub'][section];slug(title,seen)
         body += [f'#### {title}','']+preview_table(d,x,subset,k)+['']
 
   for section in ['app','protocol','firmware','security','tooling','official']:
-    es=sorted([e for e in E if e[0]==section],key=lambda e: (star_count(e) is not None, star_count(e) or 0),reverse=True)
+    es=sorted([e for e in E if e[0]==section],key=star_key,reverse=True)
     if es:
       H(2,d['sec'][section],'atlas-'+section)
       body += preview_table(d,x,es,k)+['']
 
-  yes_es=sorted([e for e in E if e[4]=='Yes'],key=lambda e: (star_count(e) is not None, star_count(e) or 0),reverse=True)
+  yes_es=sorted([e for e in E if e[4]=='Yes'],key=star_key,reverse=True)
   if yes_es:
     H(2,text['rea_title'],'atlas-rea')
     body += [text['rea_note'],'','<details>',f"<summary>{text['rea_summary'].format(count=len(yes_es))}</summary>",'']
@@ -263,7 +298,9 @@ for k,d in L.items():
 
   repository_count=sum(bool(re.fullmatch(r'https://github.com/[^/]+/[^/]+/?',e[3])) for e in E)
   stats=text['stats'].format(entries=len(E),repos=repository_count,skills=len(SKILLS['skills']))
-  head=['![Reverse Engineering Atlas](images/atlas-hero.webp)', '', bar,'',f"# {text['title']}",'',text['intro'],'',stats,'',DISCOVERY[k][1],'','> '+text['notice'],'']
+  head=['![Reverse Engineering Atlas](images/atlas-hero.webp)', '', bar,'',f"# {text['title']}",'',text['intro'],'',stats,'',DISCOVERY[k][1],'','> '+text['notice'],'',
+        f'<p align="center"><img src="images/hot-switch2-collage.webp" alt="{html.escape(text["collage_alt"])}" width="900"></p>','',
+        f'<sub>{text["collage_caption"]}</sub>','']
   tl=[f"## {x['toc']}",'']+[("  "*(level-2))+f"- [{title}](#{anchor})" for level,title,anchor in toc]+['']
   output=head+tl+body+['---','',d['thx'],'',d['c'],'']
   open(d['f'],'w',encoding='utf-8').write('\n'.join(output))

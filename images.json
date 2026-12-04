@@ -609,14 +609,6 @@
     "readme",
     "https://raw.githubusercontent.com/lxistired/ledger-reborn/main/docs/screenshots/accounting.png"
   ],
-  "michaelshimeles/terminal-rs": [
-    "readme",
-    "https://raw.githubusercontent.com/michaelshimeles/terminal-rs/master/docs/img/overview.png"
-  ],
-  "GLinnik21/plx-native": [
-    "readme",
-    "https://raw.githubusercontent.com/GLinnik21/plx-native/main/docs/screenshots/home.jpg"
-  ],
   "storytold/photocraft": [
     "readme",
     "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-demo.jpg"
@@ -644,10 +636,6 @@
   "alexmi256/rea-agent-docker": [
     "card",
     "https://opengraph.githubassets.com/1/alexmi256/rea-agent-docker"
-  ],
-  "cognixws/picode-rea": [
-    "card",
-    "https://opengraph.githubassets.com/1/cognixws/picode-rea"
   ],
   "czcdr/dsh-plugin-rea": [
     "readme",
@@ -796,8 +784,8 @@
   ],
   "hk21x/pgr2-recomp": [
     "readme",
-    "https://raw.githubusercontent.com/hk21x/pgr2-recomp/main/docs/images/pgr2-pc-port.webp",
-    "README screenshot of the native PC port"
+    "https://raw.githubusercontent.com/hk21x/pgr2-recomp/main/docs/images/pgr2-hero.webp",
+    "README screenshot of the native PC port (docs/images/pgr2-hero.webp). Verified 2026-12-04 (Beijing)."
   ],
   "OpenRAC/rac1-decomp": [
     "card",
@@ -831,11 +819,6 @@
   "LostArtefacts/tr01": [
     "readme",
     "https://opengraph.githubassets.com/c3468ed1535c650ff7a109a6497529f084b0a6421f089b4a5fa835a2069a851a/LostArtefacts/tr01"
-  ],
-  "NotRexed/Hookshot": [
-    "wiki",
-    "https://upload.wikimedia.org/wikipedia/en/7/7a/OcarinaofTime2026.jpeg",
-    "Cover art of The Legend of Zelda: Ocarina of Time (2026 Nintendo Switch 2 remake) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:OcarinaofTime2026.jpeg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game) and Nintendo eShop https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/. This is the Switch 2 remake key art, not the 1998 N64 box."
   ],
   "peiikai/LASRecomp": [
     "card",
@@ -909,11 +892,6 @@
     "card",
     "images/recompsoftware-og.png",
     "OpenGraph image from the project's GitHub repository"
-  ],
-  "Destinity13/TimeSplitters-2-Native-Linux-Recomp": [
-    "card",
-    "images/ts2-ps2-recomp-og.png",
-    "GitHub opengraph image for the PS2 TimeSplitters 2 native recomp project"
   ],
   "phobos665/split2-recomp": [
     "card",
@@ -1010,11 +988,6 @@
     "shot",
     "images/pinyon-shift-og.png",
     "GitHub opengraph image for the project"
-  ],
-  "Goldoire/fefw-recomp": [
-    "wiki",
-    "https://upload.wikimedia.org/wikipedia/en/a/af/Fire_Emblem_Fortune%27s_Weave_cover.jpg",
-    "Cover art of Fire Emblem: Fortune's Weave (Nintendo Switch 2) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:Fire_Emblem_Fortune%27s_Weave_cover.jpg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/Fire_Emblem:_Fortune%27s_Weave and Nintendo eShop https://www.nintendo.com/us/store/products/fire-emblem-fortunes-weave-switch-2/."
   ],
   "LexLuthorPrimero/rxre-cleanroom": [
     "shot",
@@ -1385,11 +1358,6 @@
     "images/morrowind-decomp-og.png",
     "GitHub opengraph image for the Morrowind decompilation project"
   ],
-  "TheShmupDev/terra-diver-recomp": [
-    "shot",
-    "images/terra-diver-recomp-og.png",
-    "GitHub opengraph image for the Terra Diver recomp project"
-  ],
   "ruvnet/rudevolution": [
     "shot",
     "images/rudevolution-og.jpg",
@@ -1471,6 +1439,43 @@
     "Cover art of Mario Kart World (Nintendo Switch 2) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:Mario_Kart_World_Cover_Artwork.png)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/Mario_Kart_World and Nintendo eShop https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/."
   ],
   "Chiuauaa/oot-pc-recomp": [
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/7/7a/OcarinaofTime2026.jpeg",
+    "Cover art of The Legend of Zelda: Ocarina of Time (2026 Nintendo Switch 2 remake) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:OcarinaofTime2026.jpeg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game) and Nintendo eShop https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/. This is the Switch 2 remake key art, not the 1998 N64 box."
+  ],
+  "ItsNotRexed/Hookshot": [
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/7/7a/OcarinaofTime2026.jpeg",
+    "Cover art of The Legend of Zelda: Ocarina of Time (2026 Nintendo Switch 2 remake) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:OcarinaofTime2026.jpeg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game) and Nintendo eShop https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/. This is the Switch 2 remake key art, not the 1998 N64 box."
+  ],
+  "metrist38/fefw-recomp": [
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/a/af/Fire_Emblem_Fortune%27s_Weave_cover.jpg",
+    "Cover art of Fire Emblem: Fortune's Weave (Nintendo Switch 2) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:Fire_Emblem_Fortune%27s_Weave_cover.jpg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/Fire_Emblem:_Fortune%27s_Weave and Nintendo eShop https://www.nintendo.com/us/store/products/fire-emblem-fortunes-weave-switch-2/."
+  ],
+  "michaelshimeles/terminal": [
+    "readme",
+    "https://raw.githubusercontent.com/michaelshimeles/terminal/master/docs/img/overview.png"
+  ],
+  "plxnative/plx-native": [
+    "readme",
+    "https://raw.githubusercontent.com/plxnative/plx-native/main/docs/screenshots/home.jpg"
+  ],
+  "cognixws/cognix-rea": [
+    "card",
+    "https://opengraph.githubassets.com/1/cognixws/cognix-rea"
+  ],
+  "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck": [
+    "card",
+    "images/ts2-ps2-recomp-og.png",
+    "GitHub opengraph image for the PS2 TimeSplitters 2 native recomp project"
+  ],
+  "TheShmupDev/terra-diver-enhanced-edition": [
+    "shot",
+    "images/terra-diver-recomp-og.png",
+    "GitHub opengraph image for the Terra Diver recomp project"
+  ],
+  "Dimi42FR/OcaDim": [
     "wiki",
     "https://upload.wikimedia.org/wikipedia/en/7/7a/OcarinaofTime2026.jpeg",
     "Cover art of The Legend of Zelda: Ocarina of Time (2026 Nintendo Switch 2 remake) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:OcarinaofTime2026.jpeg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game) and Nintendo eShop https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/. This is the Switch 2 remake key art, not the 1998 N64 box."

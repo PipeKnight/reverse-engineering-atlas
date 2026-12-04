@@ -1114,16 +1114,16 @@
   [
     "app",
     "",
-    "michaelshimeles/terminal-rs",
-    "https://github.com/michaelshimeles/terminal-rs",
+    "michaelshimeles/terminal",
+    "https://github.com/michaelshimeles/terminal",
     "Yes",
     "Bloomberg-style trading terminal in Rust; README mentions REA."
   ],
   [
     "app",
     "",
-    "GLinnik21/plx-native",
-    "https://github.com/GLinnik21/plx-native",
+    "plxnative/plx-native",
+    "https://github.com/plxnative/plx-native",
     "No",
     "Native Plex client for LG TVs (AI-assisted RE, no REA claim). GPL-3.0."
   ],
@@ -1186,8 +1186,8 @@
   [
     "tooling",
     "",
-    "cognixws/picode-rea",
-    "https://github.com/cognixws/picode-rea",
+    "cognixws/cognix-rea",
+    "https://github.com/cognixws/cognix-rea",
     "Yes",
     "PiCode extension exposing REA static-analysis tools. Apache-2.0."
   ],
@@ -1290,8 +1290,8 @@
   [
     "app",
     "",
-    "Xiangyu-CAS/rea-capcut",
-    "https://github.com/Xiangyu-CAS/rea-capcut",
+    "Xiangyu-CAS/ReaCut",
+    "https://github.com/Xiangyu-CAS/ReaCut",
     "Yes",
     "README: video editor informed by REA-assisted research into CapCut/Jianying."
   ],
@@ -1506,8 +1506,8 @@
   [
     "pc",
     "remake",
-    "openage/openage",
-    "https://github.com/openage/openage",
+    "SFTtech/openage",
+    "https://github.com/SFTtech/openage",
     "No",
     "Open-source engine reimplementation for Age of Empires II and other RTS. GPL-3.0."
   ],
@@ -2392,14 +2392,6 @@
     "Experimental native PC static recompilation of Shining Force III (Sega Saturn) Scenarios 1–3. Widescreen preview; needs your own discs."
   ],
   [
-    "tooling",
-    "",
-    "1llu50ry/mcp-reverse",
-    "https://github.com/1llu50ry/mcp-reverse",
-    "No",
-    "MCP server that aggregates reverse-engineering tools (Ghidra, IDA, etc.) and a large skill knowledge base for AI agents."
-  ],
-  [
     "gc",
     "remake",
     "Trick230/DualizeRecomp",
@@ -2410,8 +2402,8 @@
   [
     "switch2",
     "remake",
-    "NotRexed/Hookshot",
-    "https://github.com/NotRexed/Hookshot",
+    "ItsNotRexed/Hookshot",
+    "https://github.com/ItsNotRexed/Hookshot",
     "No",
     "Static recompilation of the Nintendo Switch 2 Ocarina of Time remake to native Windows with Vulkan. Bring your own dump."
   ],
@@ -2826,8 +2818,8 @@
   [
     "ps2",
     "decomp",
-    "Destinity13/TimeSplitters-2-Native-Linux-Recomp",
-    "https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp",
+    "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
+    "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
     "No",
     "Static recompilation of TimeSplitters 2 (PS2 NTSC-U) into a native Linux/Steam Deck executable with PCSX2 GS/SPU2 bridge, 60 FPS, true 16:9, verified against PCSX2."
   ],
@@ -2945,9 +2937,9 @@
   ],
   [
     "wii",
-    "decomp",
-    "frootloops-1/SlopSportsResort",
-    "https://github.com/frootloops-1/SlopSportsResort",
+    "remake",
+    "frootloops-1/resortcompiled",
+    "https://github.com/frootloops-1/resortcompiled",
     "No",
     "AI-assisted decompilation of Wii Sports Resort. Work in progress; bring your own ROM."
   ],
@@ -3090,8 +3082,8 @@
   [
     "pc",
     "decomp",
-    "Subarasheese/pwrstn-decomp",
-    "https://github.com/Subarasheese/pwrstn-decomp",
+    "Subarasheese/powerstone-decomp",
+    "https://github.com/Subarasheese/powerstone-decomp",
     "No",
     "Decompilation of Power Stone (Dreamcast). Rebuilds the executable byte for byte; no game data included."
   ],
@@ -3146,8 +3138,8 @@
   [
     "3ds",
     "decomp",
-    "Tsukimi-Labs/Solstice",
-    "https://github.com/Tsukimi-Labs/Solstice",
+    "ShiromiyaG/Solstice",
+    "https://github.com/ShiromiyaG/Solstice",
     "No",
     "Matching decompilation of Pokémon Ultra Sun and Ultra Moon (3DS). C++ that armcc turns into the game's bytes; no game files included."
   ],
@@ -3194,8 +3186,8 @@
   [
     "switch2",
     "remake",
-    "Goldoire/fefw-recomp",
-    "https://github.com/Goldoire/fefw-recomp",
+    "metrist38/fefw-recomp",
+    "https://github.com/metrist38/fefw-recomp",
     "No",
     "Native PC port of Fire Emblem: Fortune's Weave (Switch 2) via static recompilation. Bring your own dump; no game files included."
   ],
@@ -3328,7 +3320,7 @@
     "One-command triage for Linux ELF and Windows PE binaries: multi-pass strace/ltrace or Speakeasy emulation to reveal expected inputs and real behaviour without raw syscall dumps."
   ],
   [
-    "n64",
+    "switch2",
     "remake",
     "Dimi42FR/OcaDim",
     "https://github.com/Dimi42FR/OcaDim",
@@ -3646,14 +3638,6 @@
     "https://github.com/MaChInEgUn3/tg3000-decomp",
     "No",
     "Top Gear 3000 (SNES) annotated disassembly + readable C verified routine by routine."
-  ],
-  [
-    "pc",
-    "decomp",
-    "awarebayes/skyrim_decomp",
-    "https://github.com/awarebayes/skyrim_decomp",
-    "No",
-    "Matching decompilation of Skyrim Special Edition (Steam 1.7.104) with AI-assisted contributions."
   ],
   [
     "tooling",
@@ -4369,7 +4353,7 @@
   ],
   [
     "ps2",
-    "recomp",
+    "remake",
     "ADHD-TISM/Dave-Mirra-2-Recomp",
     "https://github.com/ADHD-TISM/Dave-Mirra-2-Recomp",
     "No",
@@ -4377,7 +4361,7 @@
   ],
   [
     "3ds",
-    "recomp",
+    "remake",
     "Recoi1/RE-DEX",
     "https://github.com/Recoi1/RE-DEX",
     "No",
@@ -4385,7 +4369,7 @@
   ],
   [
     "pc",
-    "recomp",
+    "remake",
     "nynjardin/motorstorm-apocalypse-recomp",
     "https://github.com/nynjardin/motorstorm-apocalypse-recomp",
     "No",
@@ -4393,7 +4377,7 @@
   ],
   [
     "ps2",
-    "recomp",
+    "remake",
     "dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom",
     "https://github.com/dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom",
     "No",
@@ -4425,7 +4409,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "andrewnakas/gtav-recomp",
     "https://github.com/andrewnakas/gtav-recomp",
     "No",
@@ -4433,7 +4417,7 @@
   ],
   [
     "pc",
-    "recomp",
+    "remake",
     "PocketLucho/Virtua-Tennis---Recompilation",
     "https://github.com/PocketLucho/Virtua-Tennis---Recompilation",
     "No",
@@ -4494,14 +4478,6 @@
     "https://github.com/yassinsolim/aw-recomp",
     "No",
     "Call of Duty: Advanced Warfare (Xbox 360) natively on Android via static recompilation."
-  ],
-  [
-    "ps2",
-    "decomp",
-    "sta-decomp",
-    "https://github.com/Voicedrew11/sta-decomp",
-    "No",
-    "Matching decompilation of Shadow Tower Abyss (PS2, FromSoftware)."
   ],
   [
     "xbox",
@@ -4681,7 +4657,7 @@
   ],
   [
     "n64",
-    "recomp",
+    "remake",
     "Mario Party: Recompiled",
     "https://github.com/n64hub/mario-party-recomp",
     "No",
@@ -4689,7 +4665,7 @@
   ],
   [
     "n64",
-    "recomp",
+    "remake",
     "DKR-R",
     "https://github.com/ThatGuyMcd/DKR-R",
     "No",
@@ -4713,7 +4689,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "possessed1911/AATS-XEXRecomp",
     "https://github.com/possessed1911/AATS-XEXRecomp",
     "No",
@@ -4721,7 +4697,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "dalves408/automodellista-recomp",
     "https://github.com/dalves408/automodellista-recomp",
     "No",
@@ -4778,8 +4754,8 @@
   [
     "tooling",
     "",
-    "leonardochappuis/open-recomp",
-    "https://github.com/leonardochappuis/open-recomp",
+    "openrecomp/open-recomp",
+    "https://github.com/openrecomp/open-recomp",
     "No",
     "Shared knowledge system for console recompilation projects using coding agents and GitHub as the backend, with local MCP servers."
   ],
@@ -4793,7 +4769,7 @@
   ],
   [
     "3ds",
-    "recomp",
+    "remake",
     "williamlavant7-dev/LM2-Recomp",
     "https://github.com/williamlavant7-dev/LM2-Recomp",
     "No",
@@ -4809,7 +4785,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "Midnight Club: Los Angeles Recomp",
     "https://github.com/holdmysocks/mcla-recomp",
     "No",
@@ -4819,7 +4795,7 @@
     "firmware",
     "",
     "Lumix UPD Toolkit",
-    "https://github.com/iampaulc/lumix-upd-toolkit",
+    "https://github.com/iampaulc/open-camera-firmware",
     "No",
     "Command-line tool to decrypt, unpack, repack and fully decompile Panasonic Lumix camera firmwares that use the UPD Mode 2 format."
   ],
@@ -4833,7 +4809,7 @@
   ],
   [
     "pc",
-    "recomp",
+    "remake",
     "Mashed: Fully Loaded recomp",
     "https://github.com/mashed-reverse-engineering/MFL-recomp",
     "No",
@@ -4865,7 +4841,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "Lost Odyssey recomp",
     "https://github.com/freefrank/LostOdysseyRecomp",
     "No",
@@ -4881,7 +4857,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "OpenPortroid/ArmyOfTwoRecompilation",
     "https://github.com/OpenPortroid/ArmyOfTwoRecompilation",
     "No",
@@ -4930,8 +4906,8 @@
   [
     "saturn",
     "decomp",
-    "TheShmupDev/terra-diver-recomp",
-    "https://github.com/TheShmupDev/terra-diver-recomp",
+    "TheShmupDev/terra-diver-enhanced-edition",
+    "https://github.com/TheShmupDev/terra-diver-enhanced-edition",
     "No",
     "Native recompilation of Terra Diver / Soukyugurentai (Saturn & ST-V). Needs your own disc/cartridge."
   ],
@@ -4969,7 +4945,7 @@
   ],
   [
     "pc",
-    "recomp",
+    "remake",
     "Call of Mini Squad",
     "https://github.com/Decomp-And-Recomp/Call-Of-Mini-Squad",
     "No",
@@ -4993,7 +4969,7 @@
   ],
   [
     "switch",
-    "recomp",
+    "remake",
     "peiikai/ReTri",
     "https://github.com/peiikai/ReTri",
     "No",
@@ -5001,7 +4977,7 @@
   ],
   [
     "pc",
-    "recomp",
+    "remake",
     "simonizer2409/EverybodysTennis-Recomp",
     "https://github.com/simonizer2409/EverybodysTennis-Recomp",
     "No",
@@ -5041,7 +5017,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "Ghost Recon 2 XBE Recomp",
     "https://github.com/PepperBelly01/GR2-XBERecomp",
     "No",
