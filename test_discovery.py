@@ -79,7 +79,7 @@ class DiscoveryContract(unittest.TestCase):
 
     def test_unavailable_previews_never_emit_broken_images(self):
         unavailable=json.loads(Path('unavailable-previews.json').read_text())
-        self.assertEqual(9,len(unavailable))
+        self.assertEqual(8,len(unavailable))
         for file in ['README.md','README.zh-CN.md','README.zh-TW.md','README.ja.md','README.ko.md']:
             text=Path(file).read_text()
             for record in unavailable.values():

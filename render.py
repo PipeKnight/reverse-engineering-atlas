@@ -168,19 +168,19 @@ import re,html
 DS=json.load(open('descriptions.json'))
 X={
 'en':dict(toc="Contents",img="Image",proj="Project",desc="What you get",rea="Uses rea",src="Image source",
-  K=dict(readme="Project README",site="Project site",issue="Maintainer post",wiki="Wikipedia (© owner)",shot="Our screenshot",video="Video thumbnail",card="Repo card",none="—"),
+  K=dict(readme="Project README",site="Project site",issue="Maintainer post",wiki="Wikipedia (© owner)",publisher="Publisher / eShop (© owner)",shot="Our screenshot",video="Video thumbnail",card="Repo card",none="—"),
   Y=dict(Yes="✅ Yes",No="No",Unverified="❔ Unverified")),
 'zh-CN':dict(toc="目录",img="图片",proj="项目",desc="简介",rea="使用 rea",src="图片来源",
-  K=dict(readme="项目 README",site="项目网站",issue="维护者发布",wiki="维基百科（© 版权方）",shot="本仓库截图",video="视频封面",card="仓库卡片",none="—"),
+  K=dict(readme="项目 README",site="项目网站",issue="维护者发布",wiki="维基百科（© 版权方）",publisher="发行商 / eShop（© 版权方）",shot="本仓库截图",video="视频封面",card="仓库卡片",none="—"),
   Y=dict(Yes="✅ 是",No="否",Unverified="❔ 待验证")),
 'zh-TW':dict(toc="目錄",img="圖片",proj="專案",desc="簡介",rea="使用 rea",src="圖片來源",
-  K=dict(readme="專案 README",site="專案網站",issue="維護者貼文",wiki="維基百科（© 版權方）",shot="本儲存庫截圖",video="影片封面",card="儲存庫卡片",none="—"),
+  K=dict(readme="專案 README",site="專案網站",issue="維護者貼文",wiki="維基百科（© 版權方）",publisher="發行商 / eShop（© 版權方）",shot="本儲存庫截圖",video="影片封面",card="儲存庫卡片",none="—"),
   Y=dict(Yes="✅ 是",No="否",Unverified="❔ 待驗證")),
 'ja':dict(toc="目次",img="画像",proj="プロジェクト",desc="概要",rea="rea 使用",src="画像の出典",
-  K=dict(readme="プロジェクト README",site="公式サイト",issue="メンテナー投稿",wiki="Wikipedia（© 権利者）",shot="当リポジトリの撮影",video="動画サムネイル",card="リポジトリカード",none="—"),
+  K=dict(readme="プロジェクト README",site="公式サイト",issue="メンテナー投稿",wiki="Wikipedia（© 権利者）",publisher="パブリッシャー / eShop（© 権利者）",shot="当リポジトリの撮影",video="動画サムネイル",card="リポジトリカード",none="—"),
   Y=dict(Yes="✅ はい",No="いいえ",Unverified="❔ 未確認")),
 'ko':dict(toc="목차",img="이미지",proj="프로젝트",desc="소개",rea="rea 사용",src="이미지 출처",
-  K=dict(readme="프로젝트 README",site="프로젝트 사이트",issue="메인테이너 게시물",wiki="위키백과(© 권리자)",shot="자체 스크린샷",video="동영상 썸네일",card="저장소 카드",none="—"),
+  K=dict(readme="프로젝트 README",site="프로젝트 사이트",issue="메인테이너 게시물",wiki="위키백과(© 권리자)",publisher="퍼블리셔 / eShop(© 권리자)",shot="자체 스크린샷",video="동영상 썸네일",card="저장소 카드",none="—"),
   Y=dict(Yes="✅ 예",No="아니요",Unverified="❔ 미확인")),
 }
 def slug(h,seen):
@@ -196,7 +196,7 @@ def table(d,x,es,k):
     if e[2] in UNAVAILABLE:
       pic=f'<a href="{html.escape(e[3])}">{FALLBACK[k]}</a>'
       src=f'<a href="{html.escape(e[3])}">{src}</a>'
-    if kind in('wiki','video','issue') and im and kind!='issue': src=f'<a href="{html.escape(im[1])}">{src}</a>'
+    if kind in('wiki','video','publisher','issue') and im and kind!='issue': src=f'<a href="{html.escape(im[1])}">{src}</a>'
     nm=e[2].split('/')[-1] if '/' in e[2] and ' ' not in e[2] else e[2]
     own=f'<br><sub>{e[2].split("/")[0]}</sub>' if '/' in e[2] and ' ' not in e[2] else ''
     r.append(f'<tr><td>{pic}</td><td><a href="{e[3]}"><b>{html.escape(nm)}</b></a>{own}</td><td>{html.escape(DS[e[2]][k])}</td><td>{x["Y"][e[4]]}</td><td><sub>{src}</sub></td></tr>')
