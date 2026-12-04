@@ -91,6 +91,29 @@ class DiscoveryContract(unittest.TestCase):
                 self.assertNotIn(f'<th>{header}</th>', text)
                 self.assertNotRegex(text, r'<td>✅ ')
 
+    def test_catalog_tables_omit_image_source_column(self):
+        import re
+        columns = {
+            'README.md': ('Image', 'Project', 'What you get', 'Image source'),
+            'README.zh-CN.md': ('图片', '项目', '简介', '图片来源'),
+            'README.zh-TW.md': ('圖片', '專案', '簡介', '圖片來源'),
+            'README.ja.md': ('画像', 'プロジェクト', '概要', '画像の出典'),
+            'README.ko.md': ('이미지', '프로젝트', '소개', '이미지 출처'),
+        }
+        for file, (img, proj, desc, src) in columns.items():
+            text = Path(file).read_text()
+            expected = f'<tr><th width="170">{img}</th><th>{proj}</th><th>{desc}</th></tr>'
+            with self.subTest(file=file):
+                self.assertIn(expected, text)
+                self.assertNotIn(f'<th>{src}</th>', text)
+                self.assertGreater(text.count(expected), 1)
+                for table in re.findall(r'<table>.*?</table>', text, re.S):
+                    header = re.search(r'<tr>(.*?)</tr>', table).group(1)
+                    self.assertEqual(header.count('<th'), 3, f'{file} table header is not 3 columns')
+                    self.assertNotIn(src, header)
+                    for row in re.findall(r'<tr><td>.*?</tr>', table):
+                        self.assertEqual(row.count('<td>'), 3, f'{file} table row is not 3 columns')
+
     def test_unavailable_previews_never_emit_broken_images(self):
         unavailable=json.loads(Path('unavailable-previews.json').read_text())
         self.assertGreaterEqual(len(unavailable), 8)
@@ -113,6 +136,7 @@ class DiscoveryContract(unittest.TestCase):
                 self.assertLess(notice_at, collage_at)
                 self.assertLess(collage_at, toc_at)
                 self.assertNotIn('<th>Uses rea</th>', text)
+                self.assertNotIn('<th>Image source</th>', text)
 
     def test_duplicate_games_are_grouped_by_title_and_stars(self):
         readme = Path('README.md').read_text()

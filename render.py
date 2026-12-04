@@ -188,34 +188,26 @@ plats=['switch2','switch','nes','snes','md','saturn','gb','gba','n64','gc','wii'
 import re,html
 DS=json.load(open('descriptions.json'))
 X={
-'en':dict(toc="Contents",img="Image",proj="Project",desc="What you get",src="Image source",
-  K=dict(readme="Project README",site="Project site",issue="Maintainer post",wiki="Wikipedia (© owner)",publisher="Publisher / eShop (© owner)",shot="Our screenshot",video="Video thumbnail",card="Repo card",none="—")),
-'zh-CN':dict(toc="目录",img="图片",proj="项目",desc="简介",src="图片来源",
-  K=dict(readme="项目 README",site="项目网站",issue="维护者发布",wiki="维基百科（© 版权方）",publisher="发行商 / eShop（© 版权方）",shot="本仓库截图",video="视频封面",card="仓库卡片",none="—")),
-'zh-TW':dict(toc="目錄",img="圖片",proj="專案",desc="簡介",src="圖片來源",
-  K=dict(readme="專案 README",site="專案網站",issue="維護者貼文",wiki="維基百科（© 版權方）",publisher="發行商 / eShop（© 版權方）",shot="本儲存庫截圖",video="影片封面",card="儲存庫卡片",none="—")),
-'ja':dict(toc="目次",img="画像",proj="プロジェクト",desc="概要",src="画像の出典",
-  K=dict(readme="プロジェクト README",site="公式サイト",issue="メンテナー投稿",wiki="Wikipedia（© 権利者）",publisher="パブリッシャー / eShop（© 権利者）",shot="当リポジトリの撮影",video="動画サムネイル",card="リポジトリカード",none="—")),
-'ko':dict(toc="목차",img="이미지",proj="프로젝트",desc="소개",src="이미지 출처",
-  K=dict(readme="프로젝트 README",site="프로젝트 사이트",issue="메인테이너 게시물",wiki="위키백과(© 권리자)",publisher="퍼블리셔 / eShop(© 권리자)",shot="자체 스크린샷",video="동영상 썸네일",card="저장소 카드",none="—")),
+'en':dict(toc="Contents",img="Image",proj="Project",desc="What you get"),
+'zh-CN':dict(toc="目录",img="图片",proj="项目",desc="简介"),
+'zh-TW':dict(toc="目錄",img="圖片",proj="專案",desc="簡介"),
+'ja':dict(toc="目次",img="画像",proj="プロジェクト",desc="概要"),
+'ko':dict(toc="목차",img="이미지",proj="프로젝트",desc="소개"),
 }
 def slug(h,seen):
   s=re.sub(r'[^\w\- ]','',h.strip().lower()).replace(' ','-')
   n=seen.get(s,0);seen[s]=n+1
   return s if n==0 else f'{s}-{n}'
 def table(d,x,es,k):
-  r=['<table>',f'<tr><th width="170">{x["img"]}</th><th>{x["proj"]}</th><th>{x["desc"]}</th><th>{x["src"]}</th></tr>']
+  r=['<table>',f'<tr><th width="170">{x["img"]}</th><th>{x["proj"]}</th><th>{x["desc"]}</th></tr>']
   for e in es:
-    im=image_record(e[2]);kind=im[0] if im else 'none'
+    im=image_record(e[2])
     pic=f'<a href="{e[3]}"><img src="{html.escape(im[1])}" width="160" alt="{html.escape(e[2])}"></a>' if im else '—'
-    src=x['K'].get(kind,x['K']['none'])
     if e[2] in UNAVAILABLE:
       pic=f'<a href="{html.escape(e[3])}">{FALLBACK[k]}</a>'
-      src=f'<a href="{html.escape(e[3])}">{src}</a>'
-    if kind in('wiki','video','publisher') and im: src=f'<a href="{html.escape(im[1])}">{src}</a>'
     nm=e[2].split('/')[-1] if '/' in e[2] and ' ' not in e[2] else e[2]
     own=f'<br><sub>{e[2].split("/")[0]}</sub>' if '/' in e[2] and ' ' not in e[2] else ''
-    r.append(f'<tr><td>{pic}</td><td><a href="{e[3]}"><b>{html.escape(nm)}</b></a>{own}</td><td>{html.escape(DS[e[2]][k])}</td><td><sub>{src}</sub></td></tr>')
+    r.append(f'<tr><td>{pic}</td><td><a href="{e[3]}"><b>{html.escape(nm)}</b></a>{own}</td><td>{html.escape(DS[e[2]][k])}</td></tr>')
   r.append('</table>');return r
 for d in L.values():
   d["sec"].update(switch2="Nintendo Switch 2", switch="Nintendo Switch")
