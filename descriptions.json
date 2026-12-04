@@ -972,20 +972,6 @@
     "ja": "QuickBooks for Mac を参考にしたローカル優先の会計アプリ",
     "ko": "QuickBooks for Mac을 참고한 로컬 우선 회계 앱"
   },
-  "michaelshimeles/terminal-rs": {
-    "en": "A Bloomberg-style trading terminal in Rust",
-    "zh-CN": "Rust 写的彭博风格交易终端",
-    "zh-TW": "以 Rust 寫成的彭博風格交易終端機",
-    "ja": "Rust 製の Bloomberg 風トレーディング端末",
-    "ko": "Rust로 만든 블룸버그 스타일 트레이딩 터미널"
-  },
-  "GLinnik21/plx-native": {
-    "en": "A faster native Plex client for LG TVs",
-    "zh-CN": "LG 电视上更快的原生 Plex 客户端",
-    "zh-TW": "LG 電視上更快的原生 Plex 用戶端",
-    "ja": "LG テレビ向けの高速なネイティブ Plex クライアント",
-    "ko": "LG TV용 더 빠른 네이티브 Plex 클라이언트"
-  },
   "storytold/photocraft": {
     "en": "People rebuilt Adobe Photoshop from scratch as free open-source software. It is a photo editor written in Rust that tries to work like Photoshop (layers, masks, PSD files) without using any of Adobe’s code.",
     "zh-CN": "有人从零重写了一个类似 Adobe Photoshop 的免费开源修图软件。用 Rust 写的，支持图层、蒙版、PSD 文件，但完全没用 Adobe 的代码。",
@@ -1034,13 +1020,6 @@
     "zh-TW": "REA 的 Docker 映像檔，含 Ghidra/Hopper/IDA 版本",
     "ja": "Ghidra・Hopper・IDA 版がある REA の Docker イメージ",
     "ko": "Ghidra·Hopper·IDA 변형이 있는 REA Docker 이미지"
-  },
-  "cognixws/picode-rea": {
-    "en": "REA's static-analysis tools inside PiCode",
-    "zh-CN": "在 PiCode 里使用 REA 的静态分析工具",
-    "zh-TW": "在 PiCode 裡使用 REA 的靜態分析工具",
-    "ja": "PiCode から REA の静的解析ツールを使う",
-    "ko": "PiCode에서 REA 정적 분석 도구 사용"
   },
   "czcdr/dsh-plugin-rea": {
     "en": "REA tools in DeepSeek Harness, with Ghidra auto-installed",
@@ -1125,13 +1104,6 @@
     "zh-TW": "在 Windows 桌面上控制 Sony 藍牙耳機",
     "ja": "Windows デスクトップから Sony の Bluetooth ヘッドホンを操作",
     "ko": "Windows 데스크톱에서 소니 블루투스 헤드폰 제어"
-  },
-  "Xiangyu-CAS/rea-capcut": {
-    "en": "An open-source offline video editor rebuilt from REA research on CapCut",
-    "zh-CN": "用 REA 研究剪映后重做的开源离线剪辑软件",
-    "zh-TW": "用 REA 研究剪映後重做的開源離線剪輯軟體",
-    "ja": "REA で CapCut を調べて作り直したオープンソースのオフライン動画編集",
-    "ko": "REA로 CapCut을 분석해 다시 만든 오픈소스 오프라인 영상 편집기"
   },
   "chilliesdev/fmseasonhub-re": {
     "en": "REA teardown notes of the FM Season Hub app",
@@ -1314,13 +1286,6 @@
     "zh-TW": "radare2 的基於 LLM 的逆向工具與插件",
     "ja": "radare2 用の LLM ベースのリバースツールとプラグイン",
     "ko": "radare2용 LLM 기반 리버스 도구 및 플러그인"
-  },
-  "openage/openage": {
-    "en": "Open-source engine reimplementation for Age of Empires II and other RTS titles",
-    "zh-CN": "帝国时代 2 及其他 RTS 的开源引擎重实现",
-    "zh-TW": "帝國時代 2 及其他 RTS 的開源引擎重實現",
-    "ja": "Age of Empires II など RTS のオープンソースエンジン再実装",
-    "ko": "Age of Empires II 등 RTS의 오픈소스 엔진 재구현"
   },
   "storytold/effectcraft": {
     "en": "People rebuilt Adobe After Effects style motion graphics and visual effects software from scratch in Rust. You can make animated titles and compositing without using Adobe’s code.",
@@ -2092,26 +2057,12 @@
     "ja": "セガサターン『シャイニング・フォースIII』（シナリオ1～3）の実験的ネイティブ PC 静的再コンパイルポート。ワイドスクリーンプレビュー付き",
     "ko": "세가 새턴 《Shining Force III》(시나리오 1–3)의 실험적 네이티브 PC 정적 재컴파일 포트. 와이드스크린 프리뷰"
   },
-  "1llu50ry/mcp-reverse": {
-    "en": "MCP server that bundles many reverse-engineering tools and a large skill base so AI agents can analyze binaries and games",
-    "zh-CN": "一个 MCP 服务器，把多种逆向工具和大量技能库打包起来，让 AI 代理能分析二进制和游戏",
-    "zh-TW": "一個 MCP 伺服器，把多種逆向工具和大量技能庫打包起來，讓 AI 代理能分析二進位和遊戲",
-    "ja": "多数のリバースエンジニアリングツールとスキルベースをまとめた MCP サーバー。AI エージェントがバイナリやゲームを解析できる",
-    "ko": "여러 역공학 도구와 대규모 스킬 베이스를 묶은 MCP 서버. AI 에이전트가 바이너리와 게임을 분석할 수 있음"
-  },
   "Trick230/DualizeRecomp": {
     "en": "Native static recompilation of the Wii game NiGHTS: Journey of Dreams into a PC program",
     "zh-CN": "把 Wii 游戏《NiGHTS: Journey of Dreams》静态重编译成原生 PC 程序",
     "zh-TW": "把 Wii 遊戲《NiGHTS: Journey of Dreams》靜態重編譯成原生 PC 程式",
     "ja": "Wii ゲーム『NiGHTS: Journey of Dreams』を静的再コンパイルでネイティブ PC プログラムに",
     "ko": "Wii 게임 《NiGHTS: Journey of Dreams》를 정적 재컴파일로 네이티브 PC 프로그램으로"
-  },
-  "NotRexed/Hookshot": {
-    "en": "Turns the Switch 2 version of The Legend of Zelda: Ocarina of Time into a native Windows program you can run without an emulator, using your own game dump.",
-    "zh-CN": "把任天堂 Switch 2 上的《塞尔达传说：时之笛》重制版变成可以在 Windows 上原生运行的程序，不需要模拟器，用你自己的游戏转储。",
-    "zh-TW": "把任天堂 Switch 2 上的《薩爾達傳說：時之笛》重製版變成可以在 Windows 上原生執行的程式，不需要模擬器，用你自己的遊戲轉儲。",
-    "ja": "Nintendo Switch 2 版『ゼルダの伝説 時のオカリナ』を、エミュレータなしで Windows 上でネイティブに動くプログラムに変換します。自分のゲームダンプを使います。",
-    "ko": "닌텐도 스위치 2 버전 『젤다의 전설: 시간의 오카리나』를 에뮬레이터 없이 Windows에서 네이티브로 실행되는 프로그램으로 바꿉니다. 본인 게임 덤프를 사용합니다."
   },
   "peiikai/LASRecomp": {
     "en": "Turns the 2019 Nintendo Switch version of The Legend of Zelda: Link's Awakening into a native Windows, macOS or Linux program you run with your own game dump.",
@@ -2470,13 +2421,6 @@
     "ja": "機械語から古いゲームやソフトを再構築している数千のプロジェクトをリアルタイムで追跡するサイト。進捗グラフとリリース情報付き。",
     "ko": "기계 코드에서 오래된 게임과 소프트웨어를 재구축하는 수천 개 프로젝트를 실시간으로 추적하는 사이트. 진행 차트와 릴리스 정보 포함."
   },
-  "Destinity13/TimeSplitters-2-Native-Linux-Recomp": {
-    "en": "Turns the original PlayStation 2 TimeSplitters 2 into a native Linux and Steam Deck game that runs at 60 FPS with real widescreen, using your own disc.",
-    "zh-CN": "把原版 PlayStation 2《时空分裂者2》变成能在 Linux 和 Steam Deck 上以 60 帧、真正宽屏运行的原生游戏，用你自己的光盘。",
-    "zh-TW": "把原版 PlayStation 2《時空分裂者2》變成能在 Linux 和 Steam Deck 上以 60 幀、真正寬螢幕執行的原生遊戲，用你自己的光碟。",
-    "ja": "オリジナルの PlayStation 2『TimeSplitters 2』を、自分のディスクを使って Linux と Steam Deck で 60fps・本物のワイドスクリーンで動くネイティブゲームに変える。",
-    "ko": "오리지널 PlayStation 2 TimeSplitters 2를 자신의 디스크로 Linux와 Steam Deck에서 60FPS·진짜 와이드스크린으로 실행되는 네이티브 게임으로 만듭니다."
-  },
   "phobos665/split2-recomp": {
     "en": "Recompiles the original Xbox TimeSplitters 2 into a native program for Windows, Mac and Linux that you build from your own disc.",
     "zh-CN": "把原版 Xbox《时空分裂者2》重新编译成可在 Windows、Mac 和 Linux 上运行的原生程序，用你自己的光盘构建。",
@@ -2574,13 +2518,6 @@
     "zh-TW": "對閉源的世嘉土星遊戲《剛果：失落的津吉城》做的僅命名反編譯，提供 Ghidra 函式名，不含任何遊戲資料。",
     "ja": "クローズドソースのセガサターンゲーム『コンゴ：失われたジンジの都』の名前のみの逆コンパイル。Ghidraの関数名を提供し、ゲームデータは含まない。",
     "ko": "비공개 세가 새턴 게임 『콩고: 잃어버린 진지 도시』의 이름만 있는 디컴파일. Ghidra 함수 이름을 제공하며 게임 데이터는 포함하지 않음."
-  },
-  "frootloops-1/SlopSportsResort": {
-    "en": "AI-assisted decompilation project for the closed-source Wii Sports Resort, aiming to rebuild its code.",
-    "zh-CN": "用 AI 辅助对闭源的《Wii 运动 度假胜地》进行反编译，试图还原它的代码。",
-    "zh-TW": "用 AI 輔助對閉源的《Wii 運動 度假勝地》進行反編譯，試圖還原它的程式碼。",
-    "ja": "クローズドソースの『Wii Sports Resort』をAI支援で逆コンパイルし、コードを再構築しようとするプロジェクト。",
-    "ko": "비공개 『Wii 스포츠 리조트』를 AI 도움으로 디컴파일해 코드를 복원하려는 프로젝트."
   },
   "austinkregel/corpus_mcp": {
     "en": "MCP server that lets AI agents search Ghidra decompilations, Lua code and project docs to make reverse-engineering closed binaries faster.",
@@ -2701,13 +2638,6 @@
     "ja": "クローズドソースの『スパイロ：ドーン・オブ・ザ・ドラゴン』（Xbox 360）を自分のディスクでWindowsネイティブに",
     "ko": "클로즈드 소스인 스파이로: 던 오브 더 드래곤(Xbox 360)을 본인 디스크로 윈도우 네이티브로"
   },
-  "Subarasheese/pwrstn-decomp": {
-    "en": "Open-source decompilation of the closed-source Dreamcast fighting game Power Stone. Rebuilds the game executable byte for byte from C source. No game data included.",
-    "zh-CN": "把闭源的 Dreamcast 格斗游戏《力量宝石》反编译成开源 C 代码，能逐字节还原原版可执行文件。不含游戏数据。",
-    "zh-TW": "把閉源的 Dreamcast 格鬥遊戲《力量寶石》反編譯成開源 C 程式碼，能逐位元組還原原版可執行檔。不含遊戲資料。",
-    "ja": "クローズドソースのドリームキャスト格闘ゲーム『パワーストーン』をオープンソースのCでデコンパイル。バイト単位で元の実行ファイルを再現。ゲームデータは含まれない。",
-    "ko": "클로즈드 소스인 드림캐스트 격투 게임 파워 스톤을 오픈소스 C로 디컴파일. 바이트 단위로 원본 실행 파일을 재현. 게임 데이터 미포함."
-  },
   "dudhasch/ff7-pc-decomp": {
     "en": "Open-source C/C++ reconstruction of the closed-source 1998 PC release of Final Fantasy VII. Rebuilds a byte-identical retail ff7.exe using the original 1997 toolchain.",
     "zh-CN": "把1998年闭源PC版《最终幻想7》用C/C++从零重建，能用当年的编译工具链生成与原版逐字节一致的 ff7.exe。",
@@ -2750,13 +2680,6 @@
     "ja": "クローズドソースのゲームキューブゲームをLinux AArch64ネイティブコードに変換するオープンソース静的リコンパイラとランタイム。初回起動時にプレイヤーのディスクを翻訳。ゲームコードは同梱しない。",
     "ko": "클로즈드 소스 게임큐브 게임을 Linux AArch64 네이티브 코드로 변환하는 오픈소스 정적 리컴파일러와 런타임. 첫 실행 시 플레이어의 디스크를 번역. 게임 코드는 포함하지 않음."
   },
-  "Tsukimi-Labs/Solstice": {
-    "en": "Matching decompilation of the closed-source 3DS games Pokémon Ultra Sun and Ultra Moon. C++ source that the original armcc compiler turns back into the game's bytes. No game files included.",
-    "zh-CN": "对闭源3DS游戏《宝可梦 究极之日/究极之月》进行匹配反编译。提供C++源码，用原版armcc编译器可还原成游戏字节。不含游戏文件。",
-    "zh-TW": "對閉源3DS遊戲《寶可夢 究極之日/究極之月》進行匹配反編譯。提供C++原始碼，用原版armcc編譯器可還原成遊戲位元組。不含遊戲檔案。",
-    "ja": "クローズドソースの3DSゲーム『ポケットモンスター ウルトラサン/ウルトラムーン』のマッチングデコンパイル。元のarmccコンパイラでゲームのバイトに戻るC++ソース。ゲームファイルなし。",
-    "ko": "클로즈드 소스 3DS 게임 포켓몬 울트라썬/울트라문을 매칭 디컴파일. 원본 armcc 컴파일러로 게임 바이트로 되돌리는 C++ 소스. 게임 파일 미포함."
-  },
   "rac08241988/MegaMan7-Recomp": {
     "en": "Unofficial native PC port of the closed-source SNES game Mega Man 7 via static recompilation. You supply your own ROM.",
     "zh-CN": "把闭源SNES游戏《洛克人7》通过静态重编译做成非官方原生PC版。需自备ROM。",
@@ -2791,13 +2714,6 @@
     "zh-TW": "把 Xbox 360 的《極限競速：地平線》程式碼事先翻譯成電腦能跑的原生程式，在 Windows、Linux、macOS 甚至安卓上玩。需要你自己提供光碟。",
     "ja": "Xbox 360の『Forza Horizon』のコードをあらかじめ翻訳して、Windows・Linux・macOS・Androidでネイティブに遊べる。自分のディスクが必要。",
     "ko": "Xbox 360 《포르자 호라이즌》의 코드를 미리 번역해서 Windows, Linux, macOS, 심지어 안드로이드에서도 네이티브로 플레이. 본인 디스크가 필요합니다."
-  },
-  "Goldoire/fefw-recomp": {
-    "en": "Run Fire Emblem: Fortune's Weave (Switch 2) natively on PC by statically recompiling its code. Bring your own game dump; nothing from the game is included.",
-    "zh-CN": "把 Switch 2 的《火焰纹章：命运之织》代码静态重编译成原生 PC 程序来玩。需要你自己提供游戏转储，项目里不含任何游戏文件。",
-    "zh-TW": "把 Switch 2 的《火焰紋章：命運之織》程式碼靜態重編譯成原生 PC 程式來玩。需要你自己提供遊戲轉儲，專案裡不含任何遊戲檔案。",
-    "ja": "Switch 2の『ファイアーエムブレム フォーチュンズウィーブ』のコードを静的に再コンパイルして、PCでネイティブに動かす。自分のダンプが必要。ゲームファイルは含まれない。",
-    "ko": "Switch 2 《파이어 엠블렘: 포춘즈 위브》의 코드를 정적으로 재컴파일해서 PC에서 네이티브로 실행. 본인 덤프가 필요하며 게임 파일은 포함되지 않습니다."
   },
   "adriadam10/mkw-recomp": {
     "en": "Turns the Nintendo Switch 2 version of Mario Kart World into a native Windows or Linux program that runs without an emulator. You supply your own game dump.",
@@ -3190,13 +3106,6 @@
     "zh-TW": "對SNES賽車遊戲《最高速3000》做帶註解的反組譯，並把遊戲邏輯重寫成可讀的C程式碼，逐個函式對照原版驗證正確性。",
     "ja": "SNESのレースゲーム『トップギア3000』の注釈付き逆アセンブリと、オリジナルとルーチン単位で検証された読みやすいCコード。",
     "ko": "SNES 레이싱 게임 《탑 기어 3000》의 주석이 달린 디스어셈블리와 원본과 루틴 단위로 검증된 읽기 쉬운 C 코드."
-  },
-  "awarebayes/skyrim_decomp": {
-    "en": "Matching decompilation of Skyrim Special Edition that aims to reconstruct every function in C++ matching the original game bytes.",
-    "zh-CN": "对《上古卷轴5：天际》特别版做匹配反编译，目标是用C++把每一个函数都还原成和原游戏字节完全一致的代码。",
-    "zh-TW": "對《上古卷軸5：天際》特別版做匹配反編譯，目標是用C++把每一個函式都還原成和原遊戲位元組完全一致的程式碼。",
-    "ja": "『スカイリム スペシャルエディション』のマッチングデコンパイル。すべての関数をオリジナルと同じバイトのC++に再構築することを目指す。",
-    "ko": "《스카이림 스페셜 에디션》의 매칭 디컴파일. 모든 함수를 원본 게임 바이트와 동일한 C++로 재구성하는 것이 목표."
   },
   "Noelo-Lab/kuna": {
     "en": "An agent-first decompiler written in Rust, originally ported from Ghidra, designed so AI agents can keep improving it automatically.",
@@ -3933,13 +3842,6 @@
     "ja": "クローズドソースの Xbox 360 版 Call of Duty: Advanced Warfare を静的再コンパイルして Android でネイティブに動くポートにする。",
     "ko": "폐쇄 소스 Xbox 360 버전 Call of Duty: Advanced Warfare를 정적 재컴파일로 Android에서 네이티브로 실행되게 만든다."
   },
-  "sta-decomp": {
-    "en": "Matching decompilation of the closed-source PlayStation 2 game Shadow Tower Abyss by FromSoftware.",
-    "zh-CN": "FromSoftware 闭源 PS2 游戏《暗塔深渊》的匹配反编译项目。",
-    "zh-TW": "FromSoftware 閉源 PS2 遊戲《暗塔深淵》的匹配反編譯專案。",
-    "ja": "FromSoftware のクローズドソース PS2 ゲーム Shadow Tower Abyss のマッチング・デコンパイル。",
-    "ko": "FromSoftware의 폐쇄 소스 PS2 게임 Shadow Tower Abyss의 매칭 디컴파일 프로젝트."
-  },
   "darksector-recomp": {
     "en": "Static recompilation of the closed-source Xbox 360 game Dark Sector.",
     "zh-CN": "闭源 Xbox 360 游戏 Dark Sector 的静态重编译项目。",
@@ -4178,13 +4080,6 @@
     "ja": "オリジナルの PlayStation BIOS の全バージョンをゼロからデコンパイルし、コンパイル結果が元のバイト列と完全に一致するように再構築したプロジェクト。",
     "ko": "모든 버전의 오리지널 PlayStation BIOS를 처음부터 디컴파일하고 다시 작성해서 컴파일 결과가 원본 바이트와 완전히 일치하도록 한 프로젝트."
   },
-  "leonardochappuis/open-recomp": {
-    "en": "A shared knowledge system that lets many people use their own coding agents to work on the same console recompilation projects without a central server, using GitHub as the backend.",
-    "zh-CN": "一个共享知识系统，让很多人用自己的编程 AI 代理一起做主机游戏重编译项目，不需要中央服务器，直接用 GitHub 当后端。",
-    "zh-TW": "一個共享知識系統，讓很多人用自己的程式設計 AI 代理一起做主機遊戲重編譯專案，不需要中央伺服器，直接用 GitHub 當後端。",
-    "ja": "多くの人が自分のコーディングエージェントを使って同じコンソールのリコンパイルプロジェクトに参加できるようにする共有知識システム。中央サーバーなしで GitHub をバックエンドに使う。",
-    "ko": "많은 사람들이 자신의 코딩 에이전트를 사용해 같은 콘솔 리컴파일 프로젝트에 참여할 수 있게 하는 공유 지식 시스템. 중앙 서버 없이 GitHub를 백엔드로 사용."
-  },
   "nullbrik/RageForge": {
     "en": "An independent toolkit for reverse-engineering Rockstar's RAGE engine used in GTA V, GTA VI and Red Dead Redemption 2, focusing on file formats and asset inspection.",
     "zh-CN": "一个独立的工具箱，专门用来逆向 Rockstar 的 RAGE 引擎（GTA V、GTA VI 和荒野大镖客2 用的引擎），重点看文件格式和资源检查。",
@@ -4311,13 +4206,6 @@
     "ja": "PlayStation 2 版ペルソナ3 FES のマッチングデコンパイル。ゲームの C ソースを復元し、リテールバイナリと一致させる。",
     "ko": "PlayStation 2용 Persona 3 FES의 매칭 디컴파일. 게임의 C 소스를 복원해 리테일 바이너리와 일치시킴."
   },
-  "TheShmupDev/terra-diver-recomp": {
-    "en": "Native PC recompilation of the Saturn and arcade versions of Terra Diver (Soukyugurentai), so you can play the shoot-'em-up on modern computers from your own disc.",
-    "zh-CN": "把世嘉土星和街机版《苍穹红莲队》（Terra Diver）静态重编译成原生 PC 程序，用自己的盘就能在现代电脑上玩这款射击游戏。",
-    "zh-TW": "把世嘉土星和街機版《蒼穹紅蓮隊》（Terra Diver）靜態重編譯成原生 PC 程式，用自己的碟就能在現代電腦上玩這款射擊遊戲。",
-    "ja": "セガサターンとアーケード版の Terra Diver（蒼穹紅蓮隊）をネイティブ PC に静的再コンパイル。自分のディスクから現代のパソコンで遊べる。",
-    "ko": "세가 새턴과 아케이드 버전의 Terra Diver(蒼穹紅蓮隊)를 네이티브 PC로 정적 재컴파일. 자신의 디스크로 현대 컴퓨터에서 플레이 가능."
-  },
   "KushagraSingh78/MotorStormAEPS2Recomp": {
     "en": "Static recompilation of MotorStorm: Arctic Edge for PlayStation 2 into a native Windows program with modern graphics and higher frame rates.",
     "zh-CN": "把 PS2 版《摩托风暴：极地边缘》静态重编译成原生 Windows 程序，支持现代图形和更高帧率。",
@@ -4422,6 +4310,160 @@
     "zh-TW": "面向保存的《好萊塢高中》（1996 教育遊戲，Theatrix Interactive）反編譯與靜態重編譯。可在現代系統原生運行。",
     "ja": "1996年の教育ゲーム『Hollywood High』（Theatrix Interactive）の保存向け逆コンパイルと静的再コンパイル。現代システムでネイティブ動作。",
     "ko": "1996년 교육 게임 《Hollywood High》(Theatrix Interactive)의 보존 중심 디컴파일 및 정적 재컴파일. 현대 시스템에서 네이티브 실행."
+  },
+  "godofknife/TMSRecomp": {
+    "en": "Turns Tokyo Mirage Sessions #FE Encore into a native PC game that runs without an emulator",
+    "zh-CN": "把《东京幻影会话#FE 安可》做成能在电脑上原生运行的游戏，不需要模拟器",
+    "zh-TW": "把《東京幻影會話#FE 安可》做成能在電腦上原生執行的遊戲，不需要模擬器",
+    "ja": "『東京ミラージュセッションズ#FE アンコール』をエミュレーターなしでPC上でネイティブ動作させる",
+    "ko": "『도쿄 미라주 세션즈 #FE 앵콜』을 에뮬레이터 없이 PC에서 네이티브로 실행되게 만듦"
+  },
+  "elmonomalvad0/PortWorld-PS5": {
+    "en": "Ports Mario Kart World to run natively on a jailbroken PlayStation 5",
+    "zh-CN": "把《马里奥卡丁车世界》移植到已破解的 PlayStation 5 上原生运行",
+    "zh-TW": "把《瑪利歐賽車世界》移植到已破解的 PlayStation 5 上原生執行",
+    "ja": "『マリオカート ワールド』を改造済みPlayStation 5でネイティブ動作させる",
+    "ko": "『마리오 카트 월드』를 해킹된 PlayStation 5에서 네이티브로 실행되게 만듦"
+  },
+  "Cloudiny/dkb-ps5-recomp": {
+    "en": "Ports Donkey Kong Bananza to run natively on a jailbroken PlayStation 5",
+    "zh-CN": "把《大金刚：香蕉》移植到已破解的 PlayStation 5 上原生运行",
+    "zh-TW": "把《大金剛：香蕉》移植到已破解的 PlayStation 5 上原生執行",
+    "ja": "『ドンキーコング バナンザ』を改造済みPlayStation 5でネイティブ動作させる",
+    "ko": "『동키콩 바난자』를 해킹된 PlayStation 5에서 네이티브로 실행되게 만듦"
+  },
+  "mario-ttide/Inhale": {
+    "en": "Turns Kirby and the Forgotten Land (Switch 2) into a native PC game without an emulator",
+    "zh-CN": "把《星之卡比 探索发现》（Switch 2 版）做成能在电脑上原生运行的游戏，不需要模拟器",
+    "zh-TW": "把《星之卡比 探索發現》（Switch 2 版）做成能在電腦上原生執行的遊戲，不需要模擬器",
+    "ja": "『星のカービィ ディスカバリー』（Switch 2版）をエミュレーターなしでPC上でネイティブ動作させる",
+    "ko": "『별의 커비 디스커버리』(Switch 2 버전)를 에뮬레이터 없이 PC에서 네이티브로 실행되게 만듦"
+  },
+  "Mnehmos/mnehmos.reverse-engineer.mcp": {
+    "en": "An AI-friendly tool that lets coding agents inspect binaries and decompile JVM code without changing them",
+    "zh-CN": "一个给 AI 编程助手用的只读逆向工具，能分析二进制文件、反汇编，还能把 JVM 字节码还原成可读 Java",
+    "zh-TW": "一個給 AI 程式助手用的唯讀逆向工具，能分析二進位檔案、反組譯，還能把 JVM 位元組碼還原成可讀 Java",
+    "ja": "コーディングエージェントがバイナリを読み取り専用で解析し、JVMコードを逆コンパイルできるMCPサーバー",
+    "ko": "코딩 에이전트가 바이너리를 읽기 전용으로 분석하고 JVM 코드를 디컴파일할 수 있게 하는 MCP 서버"
+  },
+  "SFTtech/openage": {
+    "en": "Open-source engine reimplementation for Age of Empires II and other RTS titles",
+    "zh-CN": "帝国时代 2 及其他 RTS 的开源引擎重实现",
+    "zh-TW": "帝國時代 2 及其他 RTS 的開源引擎重實現",
+    "ja": "Age of Empires II など RTS のオープンソースエンジン再実装",
+    "ko": "Age of Empires II 등 RTS의 오픈소스 엔진 재구현"
+  },
+  "ItsNotRexed/Hookshot": {
+    "en": "Turns the Switch 2 version of The Legend of Zelda: Ocarina of Time into a native Windows program you can run without an emulator, using your own game dump.",
+    "zh-CN": "把任天堂 Switch 2 上的《塞尔达传说：时之笛》重制版变成可以在 Windows 上原生运行的程序，不需要模拟器，用你自己的游戏转储。",
+    "zh-TW": "把任天堂 Switch 2 上的《薩爾達傳說：時之笛》重製版變成可以在 Windows 上原生執行的程式，不需要模擬器，用你自己的遊戲轉儲。",
+    "ja": "Nintendo Switch 2 版『ゼルダの伝説 時のオカリナ』を、エミュレータなしで Windows 上でネイティブに動くプログラムに変換します。自分のゲームダンプを使います。",
+    "ko": "닌텐도 스위치 2 버전 『젤다의 전설: 시간의 오카리나』를 에뮬레이터 없이 Windows에서 네이티브로 실행되는 프로그램으로 바꿉니다. 본인 게임 덤프를 사용합니다."
+  },
+  "frootloops-1/resortcompiled": {
+    "en": "Native PC port of Wii Sports Resort by static recompilation (WiiCompiled + Aurora). Bring your own PAL dump.",
+    "zh-CN": "通过静态重编译把 Wii Sports Resort 做成电脑原生版（WiiCompiled + Aurora）。需要自备 PAL 光盘镜像。",
+    "zh-TW": "透過靜態重編譯把 Wii Sports Resort 做成電腦原生版（WiiCompiled + Aurora）。需要自備 PAL 光碟映像。",
+    "ja": "Wii Sports Resort を静的リコンパイルして PC ネイティブ化するポート（WiiCompiled + Aurora）。PAL のディスクイメージが必要。",
+    "ko": "Wii Sports Resort를 정적 재컴파일해 PC 네이티브로 만든 포트(WiiCompiled + Aurora). PAL 덤프가 필요합니다."
+  },
+  "metrist38/fefw-recomp": {
+    "en": "Run Fire Emblem: Fortune's Weave (Switch 2) natively on PC by statically recompiling its code. Bring your own game dump; nothing from the game is included.",
+    "zh-CN": "把 Switch 2 的《火焰纹章：命运之织》代码静态重编译成原生 PC 程序来玩。需要你自己提供游戏转储，项目里不含任何游戏文件。",
+    "zh-TW": "把 Switch 2 的《火焰紋章：命運之織》程式碼靜態重編譯成原生 PC 程式來玩。需要你自己提供遊戲轉儲，專案裡不含任何遊戲檔案。",
+    "ja": "Switch 2の『ファイアーエムブレム フォーチュンズウィーブ』のコードを静的に再コンパイルして、PCでネイティブに動かす。自分のダンプが必要。ゲームファイルは含まれない。",
+    "ko": "Switch 2 《파이어 엠블렘: 포춘즈 위브》의 코드를 정적으로 재컴파일해서 PC에서 네이티브로 실행. 본인 덤프가 필요하며 게임 파일은 포함되지 않습니다."
+  },
+  "michaelshimeles/terminal": {
+    "en": "A Bloomberg-style trading terminal in Rust",
+    "zh-CN": "Rust 写的彭博风格交易终端",
+    "zh-TW": "以 Rust 寫成的彭博風格交易終端機",
+    "ja": "Rust 製の Bloomberg 風トレーディング端末",
+    "ko": "Rust로 만든 블룸버그 스타일 트레이딩 터미널"
+  },
+  "plxnative/plx-native": {
+    "en": "A faster native Plex client for LG TVs",
+    "zh-CN": "LG 电视上更快的原生 Plex 客户端",
+    "zh-TW": "LG 電視上更快的原生 Plex 用戶端",
+    "ja": "LG テレビ向けの高速なネイティブ Plex クライアント",
+    "ko": "LG TV용 더 빠른 네이티브 Plex 클라이언트"
+  },
+  "cognixws/cognix-rea": {
+    "en": "REA's static-analysis tools inside PiCode",
+    "zh-CN": "在 PiCode 里使用 REA 的静态分析工具",
+    "zh-TW": "在 PiCode 裡使用 REA 的靜態分析工具",
+    "ja": "PiCode から REA の静的解析ツールを使う",
+    "ko": "PiCode에서 REA 정적 분석 도구 사용"
+  },
+  "Xiangyu-CAS/ReaCut": {
+    "en": "An open-source offline video editor rebuilt from REA research on CapCut",
+    "zh-CN": "用 REA 研究剪映后重做的开源离线剪辑软件",
+    "zh-TW": "用 REA 研究剪映後重做的開源離線剪輯軟體",
+    "ja": "REA で CapCut を調べて作り直したオープンソースのオフライン動画編集",
+    "ko": "REA로 CapCut을 분석해 다시 만든 오픈소스 오프라인 영상 편집기"
+  },
+  "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck": {
+    "en": "Turns the original PlayStation 2 TimeSplitters 2 into a native Linux and Steam Deck game that runs at 60 FPS with real widescreen, using your own disc.",
+    "zh-CN": "把原版 PlayStation 2《时空分裂者2》变成能在 Linux 和 Steam Deck 上以 60 帧、真正宽屏运行的原生游戏，用你自己的光盘。",
+    "zh-TW": "把原版 PlayStation 2《時空分裂者2》變成能在 Linux 和 Steam Deck 上以 60 幀、真正寬螢幕執行的原生遊戲，用你自己的光碟。",
+    "ja": "オリジナルの PlayStation 2『TimeSplitters 2』を、自分のディスクを使って Linux と Steam Deck で 60fps・本物のワイドスクリーンで動くネイティブゲームに変える。",
+    "ko": "오리지널 PlayStation 2 TimeSplitters 2를 자신의 디스크로 Linux와 Steam Deck에서 60FPS·진짜 와이드스크린으로 실행되는 네이티브 게임으로 만듭니다."
+  },
+  "Subarasheese/powerstone-decomp": {
+    "en": "Open-source decompilation of the closed-source Dreamcast fighting game Power Stone. Rebuilds the game executable byte for byte from C source. No game data included.",
+    "zh-CN": "把闭源的 Dreamcast 格斗游戏《力量宝石》反编译成开源 C 代码，能逐字节还原原版可执行文件。不含游戏数据。",
+    "zh-TW": "把閉源的 Dreamcast 格鬥遊戲《力量寶石》反編譯成開源 C 程式碼，能逐位元組還原原版可執行檔。不含遊戲資料。",
+    "ja": "クローズドソースのドリームキャスト格闘ゲーム『パワーストーン』をオープンソースのCでデコンパイル。バイト単位で元の実行ファイルを再現。ゲームデータは含まれない。",
+    "ko": "클로즈드 소스인 드림캐스트 격투 게임 파워 스톤을 오픈소스 C로 디컴파일. 바이트 단위로 원본 실행 파일을 재현. 게임 데이터 미포함."
+  },
+  "ShiromiyaG/Solstice": {
+    "en": "Matching decompilation of the closed-source 3DS games Pokémon Ultra Sun and Ultra Moon. C++ source that the original armcc compiler turns back into the game's bytes. No game files included.",
+    "zh-CN": "对闭源3DS游戏《宝可梦 究极之日/究极之月》进行匹配反编译。提供C++源码，用原版armcc编译器可还原成游戏字节。不含游戏文件。",
+    "zh-TW": "對閉源3DS遊戲《寶可夢 究極之日/究極之月》進行匹配反編譯。提供C++原始碼，用原版armcc編譯器可還原成遊戲位元組。不含遊戲檔案。",
+    "ja": "クローズドソースの3DSゲーム『ポケットモンスター ウルトラサン/ウルトラムーン』のマッチングデコンパイル。元のarmccコンパイラでゲームのバイトに戻るC++ソース。ゲームファイルなし。",
+    "ko": "클로즈드 소스 3DS 게임 포켓몬 울트라썬/울트라문을 매칭 디컴파일. 원본 armcc 컴파일러로 게임 바이트로 되돌리는 C++ 소스. 게임 파일 미포함."
+  },
+  "openrecomp/open-recomp": {
+    "en": "A shared knowledge system that lets many people use their own coding agents to work on the same console recompilation projects without a central server, using GitHub as the backend.",
+    "zh-CN": "一个共享知识系统，让很多人用自己的编程 AI 代理一起做主机游戏重编译项目，不需要中央服务器，直接用 GitHub 当后端。",
+    "zh-TW": "一個共享知識系統，讓很多人用自己的程式設計 AI 代理一起做主機遊戲重編譯專案，不需要中央伺服器，直接用 GitHub 當後端。",
+    "ja": "多くの人が自分のコーディングエージェントを使って同じコンソールのリコンパイルプロジェクトに参加できるようにする共有知識システム。中央サーバーなしで GitHub をバックエンドに使う。",
+    "ko": "많은 사람들이 자신의 코딩 에이전트를 사용해 같은 콘솔 리컴파일 프로젝트에 참여할 수 있게 하는 공유 지식 시스템. 중앙 서버 없이 GitHub를 백엔드로 사용."
+  },
+  "TheShmupDev/terra-diver-enhanced-edition": {
+    "en": "Native PC recompilation of the Saturn and arcade versions of Terra Diver (Soukyugurentai), so you can play the shoot-'em-up on modern computers from your own disc.",
+    "zh-CN": "把世嘉土星和街机版《苍穹红莲队》（Terra Diver）静态重编译成原生 PC 程序，用自己的盘就能在现代电脑上玩这款射击游戏。",
+    "zh-TW": "把世嘉土星和街機版《蒼穹紅蓮隊》（Terra Diver）靜態重編譯成原生 PC 程式，用自己的碟就能在現代電腦上玩這款射擊遊戲。",
+    "ja": "セガサターンとアーケード版の Terra Diver（蒼穹紅蓮隊）をネイティブ PC に静的再コンパイル。自分のディスクから現代のパソコンで遊べる。",
+    "ko": "세가 새턴과 아케이드 버전의 Terra Diver(蒼穹紅蓮隊)를 네이티브 PC로 정적 재컴파일. 자신의 디스크로 현대 컴퓨터에서 플레이 가능."
+  },
+  "Spartan: Total Warrior (GameCube)": {
+    "en": "Matching decompilation that rebuilds the source of the 2005 GameCube game Spartan: Total Warrior so it compiles to the exact same machine code.",
+    "zh-CN": "把 2005 年 GameCube 游戏《斯巴达：全面战争》的源代码从零还原出来，编译后机器码和原版完全一致的匹配反编译项目。",
+    "zh-TW": "把 2005 年 GameCube 遊戲《斯巴達：全面戰爭》的原始碼從零還原出來，編譯後機器碼和原版完全一致的匹配反編譯專案。",
+    "ja": "2005年のゲームキューブ用ゲーム『スパルタン：トータル・ウォリアー』のソースコードをゼロから復元し、元の機械語と完全一致するようにするマッチング逆コンパイル。",
+    "ko": "2005년 게임큐브 게임 《스파르탄: 토탈 워리어》의 소스코드를 처음부터 복원해서 원본과 기계어가 완전히 같게 만드는 매칭 디컴파일 프로젝트."
+  },
+  "Robin Hood: The Legend of Sherwood": {
+    "en": "Clean-room open-source engine rewrite of the 2002 game Robin Hood: The Legend of Sherwood, written in Rust, that loads your own original game data.",
+    "zh-CN": "用 Rust 从零重写了一个类似《罗宾汉：舍伍德传奇》（2002）的开源游戏引擎，需要你自己提供原版游戏数据才能玩。",
+    "zh-TW": "用 Rust 從零重寫了一個類似《羅賓漢：舍伍德傳奇》（2002）的開源遊戲引擎，需要你自己提供原版遊戲資料才能玩。",
+    "ja": "2002年のゲーム『ロビンフッド：レジェンド・オブ・シャーウッド』のエンジンをRustでゼロから書き直したクリーンルーム再実装。自分のゲームデータを使って動く。",
+    "ko": "2002년 게임 《로빈 후드: 셰우드 전설》의 엔진을 Rust로 처음부터 다시 만든 클린룸 재구현. 본인 게임 데이터가 필요함."
+  },
+  "File Locksmith RS": {
+    "en": "Native Rust rewrite of Microsoft PowerToys’ File Locksmith tool that shows which processes are locking a file and lets you close them.",
+    "zh-CN": "用 Rust 从零重写了微软 PowerToys 里的「文件锁匠」工具：能查出哪个进程占着文件不放，还能把它们关掉。",
+    "zh-TW": "用 Rust 從零重寫了微軟 PowerToys 裡的「檔案鎖匠」工具：能查出哪個行程佔著檔案不放，還能把它們關掉。",
+    "ja": "Microsoft PowerToysの「File Locksmith」ツールをRustでゼロから作り直したもの。どのプロセスがファイルを掴んでいるか表示して終了できる。",
+    "ko": "마이크로소프트 PowerToys의 File Locksmith 도구를 Rust로 처음부터 다시 만든 것. 어떤 프로세스가 파일을 잡고 있는지 보여주고 끝낼 수 있음."
+  },
+  "Mr. Do!+ native port": {
+    "en": "Native Go port of the 1982 arcade game Mr. Do! that runs the original ROMs with a widescreen layout and extra side-panel statistics.",
+    "zh-CN": "把 1982 年街机游戏《嘟嘟先生》（Mr. Do!）做成原生 Go 程序，直接跑原版 ROM，还加了宽屏布局和侧边统计面板。",
+    "zh-TW": "把 1982 年街機遊戲《嘟嘟先生》（Mr. Do!）做成原生 Go 程式，直接跑原版 ROM，還加了寬螢幕佈局和側邊統計面板。",
+    "ja": "1982年のアーケードゲーム『ミスター・ドゥ！』をネイティブなGoプログラムに移植。オリジナルROMをそのまま動かし、ワイドスクリーンと統計パネルを追加。",
+    "ko": "1982년 아케이드 게임 《미스터 두!》를 네이티브 Go 프로그램으로 포팅. 원본 ROM을 그대로 실행하고 와이드스크린과 통계 패널을 추가."
   },
   "PipeKnight/drig-race-driver": {
     "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",

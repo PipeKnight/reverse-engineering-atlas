@@ -5,6 +5,8 @@ CONTENT = {
         "title": "Reverse Engineering Atlas",
         "intro": "A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.",
         "notice": "Independent and tool-agnostic. This is not an official directory for REA or any other upstream project. Inclusion is not an endorsement or a claim that a project is complete, safe or licensed for your use.",
+        "collage_alt": "Official covers of Nintendo Switch 2 titles currently in the catalog: Mario Kart World, Donkey Kong Bananza, Pokémon Pokopia, Ocarina of Time 2026 remake, Star Fox 2026 remake, Fire Emblem: Fortune's Weave, and Kirby and the Forgotten Land Nintendo Switch 2 Edition",
+        "collage_caption": "Official covers, left to right: Mario Kart World; Donkey Kong Bananza; Pokémon Pokopia; The Legend of Zelda: Ocarina of Time (2026 Switch 2 remake); Star Fox (2026 Switch 2 remake); Fire Emblem: Fortune's Weave; Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World. Sources: Wikipedia file pages and Nintendo eShop. © Nintendo / The Pokémon Company, shown for identification. Verified 2026-12-04 (Beijing).",
         "stats": "**{entries} catalog entries · {repos} GitHub repositories · {skills} skill workflows · 5 README languages**",
         "start": "Start here",
         "routes": [
@@ -27,7 +29,7 @@ CONTENT = {
         "rea_summary": "Expand {count} REA-tagged entries",
         "resources": "Data and contributions",
         "resources_lines": [
-            "[data.json](data.json) contains catalog entries; [descriptions.json](descriptions.json) contains display summaries. [skill-map.json](skill-map.json) records technique mappings and source evidence. [llms.txt](llms.txt) provides a compact index for agents.",
+            "[data.json](data.json) contains catalog entries; [descriptions.json](descriptions.json) contains display summaries. [game_groups.json](game_groups.json) groups independent projects that target the same game. [skill-map.json](skill-map.json) records technique mappings and source evidence. [llms.txt](llms.txt) provides a compact index for agents.",
             "To add or correct a project, follow [CONTRIBUTING.md](CONTRIBUTING.md), edit the source data and run `python render.py` followed by `python validate.py`. Do not edit generated READMEs directly. Some ordering uses the stored [star snapshot](stars.json), not live popularity or a quality ranking.",
         ],
     },
@@ -35,6 +37,8 @@ CONTENT = {
         "title": "Reverse Engineering Atlas · 逆向工程项目地图",
         "intro": "按目标、平台和技术整理逆向项目、工具与 Agent 工作流。开始自己动手前，先看看已有成果：游戏反编译与重编译、应用重实现、Android 与 JavaScript 分析、协议、固件及配套工具。",
         "notice": "独立整理，不绑定某一工具，也不是 REA 或其他上游项目的官方目录。收录不代表背书，不保证项目已完成、安全或适合你的许可用途。",
+        "collage_alt": "目录中任天堂 Switch 2 作品的官方封面拼贴：马里奥赛车世界、咚奇刚蕉力全开、宝可梦宝可乐园、时之笛 2026 重制、星际火狐 2026 重制、火焰纹章命运之织、星之卡比探索发现 Switch 2 版",
+        "collage_caption": "官方封面，从左到右：马里奥赛车 世界；咚奇刚 蕉力全开；宝可梦 宝可乐园；塞尔达传说：时之笛（2026 Switch 2 重制）；星际火狐（2026 Switch 2 重制）；火焰纹章：命运之织；星之卡比 探索发现 Nintendo Switch 2 Edition + 星绊之星。来源：维基百科文件页与 Nintendo eShop。© Nintendo / The Pokémon Company，仅供识别。核验日期 2026-12-04（北京）。",
         "stats": "**{entries} 条目录记录 · {repos} 个 GitHub 仓库 · {skills} 类 skill 工作流 · 5 种 README 语言**",
         "start": "从这里开始",
         "routes": [
@@ -57,7 +61,7 @@ CONTENT = {
         "rea_summary": "展开 {count} 条 REA 标记记录",
         "resources": "数据与贡献",
         "resources_lines": [
-            "[data.json](data.json) 保存目录条目，[descriptions.json](descriptions.json) 保存展示简介；[skill-map.json](skill-map.json) 保存技术映射与来源证据；[llms.txt](llms.txt) 提供面向 Agent 的简明索引。",
+            "[data.json](data.json) 保存目录条目，[descriptions.json](descriptions.json) 保存展示简介；[game_groups.json](game_groups.json) 把同一游戏的独立项目归在一起；[skill-map.json](skill-map.json) 保存技术映射与来源证据；[llms.txt](llms.txt) 提供面向 Agent 的简明索引。",
             "新增或纠错请先读 [CONTRIBUTING.md](CONTRIBUTING.md)，修改源数据后运行 `python render.py` 和 `python validate.py`，不要直接改生成的 README。部分排序采用 [stars.json](stars.json) 中的历史快照，不代表实时热度或质量排名。",
         ],
     },
@@ -65,6 +69,8 @@ CONTENT = {
         "title": "Reverse Engineering Atlas · 逆向工程專案地圖",
         "intro": "依目標、平台與技術整理逆向專案、工具及 Agent 工作流程。開始實作前先查看既有成果：遊戲反編譯與重編譯、應用程式重新實作、Android 與 JavaScript 分析、協定、韌體及配套工具。",
         "notice": "獨立整理，不綁定單一工具，也不是 REA 或其他上游專案的官方目錄。收錄不代表背書，不保證專案已完成、安全或符合你的授權用途。",
+        "collage_alt": "目錄中任天堂 Switch 2 作品的官方封面拼貼：瑪利歐賽車世界、咚奇剛蕉力全開、寶可夢寶可樂園、時之笛 2026 重製、星際火狐 2026 重製、聖火降魔錄命運之織、星之卡比探索發現 Switch 2 版",
+        "collage_caption": "官方封面，由左至右：瑪利歐賽車 世界；咚奇剛 蕉力全開；寶可夢 寶可樂園；薩爾達傳說：時之笛（2026 Switch 2 重製）；星際火狐（2026 Switch 2 重製）；聖火降魔錄 命運之織；星之卡比 探索發現 Nintendo Switch 2 Edition + 星絆之星。來源：維基百科檔案頁與 Nintendo eShop。© Nintendo / The Pokémon Company，僅供識別。查核日期 2026-12-04（北京）。",
         "stats": "**{entries} 筆目錄記錄 · {repos} 個 GitHub 儲存庫 · {skills} 類 skill 工作流程 · 5 種 README 語言**",
         "start": "從這裡開始",
         "routes": [
@@ -87,7 +93,7 @@ CONTENT = {
         "rea_summary": "展開 {count} 筆 REA 標記記錄",
         "resources": "資料與貢獻",
         "resources_lines": [
-            "[data.json](data.json) 儲存目錄記錄，[descriptions.json](descriptions.json) 儲存顯示簡介；[skill-map.json](skill-map.json) 儲存技術映射與來源證據；[llms.txt](llms.txt) 提供 Agent 簡明索引。",
+            "[data.json](data.json) 儲存目錄記錄，[descriptions.json](descriptions.json) 儲存顯示簡介；[game_groups.json](game_groups.json) 把同一遊戲的獨立專案歸在一起；[skill-map.json](skill-map.json) 儲存技術映射與來源證據；[llms.txt](llms.txt) 提供 Agent 簡明索引。",
             "新增或更正前請閱讀 [CONTRIBUTING.md](CONTRIBUTING.md)，修改來源資料後執行 `python render.py` 與 `python validate.py`，不要直接修改生成的 README。部分排序使用 [stars.json](stars.json) 歷史快照，不代表即時熱門程度或品質排名。",
         ],
     },
@@ -95,6 +101,8 @@ CONTENT = {
         "title": "Reverse Engineering Atlas · リバースエンジニアリング・プロジェクトマップ",
         "intro": "逆解析プロジェクト、ツール、エージェントのワークフローを対象・プラットフォーム・技術別に整理したカタログです。ゲームの逆コンパイルと再コンパイル、アプリの再実装、Android・JavaScript 解析、プロトコル、ファームウェアの既存成果を探せます。",
         "notice": "特定ツールに依存しない独立したカタログで、REA などの公式ディレクトリではありません。掲載は推奨や、完成度・安全性・利用許諾の保証ではありません。",
+        "collage_alt": "カタログにある Nintendo Switch 2 作品の公式カバー：マリオカート ワールド、ドンキーコング バナンザ、Pokopia、時のオカリナ 2026 リメイク、スターフォックス 2026 リメイク、ファイアーエムブレム 運命の織、星のカービィ ディスカバリー Switch 2 版",
+        "collage_caption": "公式カバー（左から）：マリオカート ワールド、ドンキーコング バナンザ、ポケットモンスター Pokopia、ゼルダの伝説 時のオカリナ（2026 Switch 2 リメイク）、スターフォックス（2026 Switch 2 リメイク）、ファイアーエムブレム 運命の織、星のカービィ ディスカバリー Nintendo Switch 2 Edition + スターリーワールド。出典：Wikipedia のファイルページと Nintendo eShop。© Nintendo / The Pokémon Company。識別目的。確認日 2026-12-04（北京）。",
         "stats": "**{entries} 件の項目 · {repos} 個の GitHub リポジトリ · {skills} 種類の skill ワークフロー · 5 言語の README**",
         "start": "使い始めるには",
         "routes": [
@@ -117,7 +125,7 @@ CONTENT = {
         "rea_summary": "REA タグ付き {count} 項目を展開",
         "resources": "データと貢献",
         "resources_lines": [
-            "[data.json](data.json) は項目、[descriptions.json](descriptions.json) は表示用説明、[skill-map.json](skill-map.json) は技術分類と根拠、[llms.txt](llms.txt) はエージェント向けの簡潔な索引です。",
+            "[data.json](data.json) は項目、[descriptions.json](descriptions.json) は表示用説明、[game_groups.json](game_groups.json) は同一ゲームの独立プロジェクトのグループ、[skill-map.json](skill-map.json) は技術分類と根拠、[llms.txt](llms.txt) はエージェント向けの簡潔な索引です。",
             "追加・修正は [CONTRIBUTING.md](CONTRIBUTING.md) を参照し、元データを編集して `python render.py` と `python validate.py` を実行してください。生成された README は直接編集しません。一部の並び順は [stars.json](stars.json) の過去の記録に基づき、最新の人気や品質の順位ではありません。",
         ],
     },
@@ -125,6 +133,8 @@ CONTENT = {
         "title": "Reverse Engineering Atlas · 역공학 프로젝트 지도",
         "intro": "역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.",
         "notice": "특정 도구에 종속되지 않는 독립 목록이며 REA 또는 다른 프로젝트의 공식 디렉터리가 아닙니다. 등재는 추천이나 완성도·안전성·이용 허가를 보증하지 않습니다.",
+        "collage_alt": "목록에 있는 Nintendo Switch 2 작품의 공식 커버: 마리오 카트 월드, 동키콩 바난자, 포켓몬 포코피아, 시간의 오카리나 2026 리메이크, 스타폭스 2026 리메이크, 파이어 엠블렘 포춘즈 위브, 커비 디스커버리 Switch 2 에디션",
+        "collage_caption": "공식 커버(왼쪽부터): 마리오 카트 월드, 동키콩 바난자, 포켓몬 포코피아, 젤다의 전설 시간의 오카리나(2026 Switch 2 리메이크), 스타폭스(2026 Switch 2 리메이크), 파이어 엠블렘 포춘즈 위브, 커비 디스커버리 Nintendo Switch 2 Edition + 스타리 월드. 출처: 위키백과 파일 페이지와 Nintendo eShop. © Nintendo / The Pokémon Company. 식별용. 확인일 2026-12-04(베이징).",
         "stats": "**목록 {entries}개 · GitHub 저장소 {repos}개 · skill 작업 흐름 {skills}종 · README 5개 언어**",
         "start": "여기서 시작하기",
         "routes": [
@@ -147,7 +157,7 @@ CONTENT = {
         "rea_summary": "REA 태그 항목 {count}개 펼치기",
         "resources": "데이터와 기여",
         "resources_lines": [
-            "[data.json](data.json)은 목록 항목, [descriptions.json](descriptions.json)은 표시 설명, [skill-map.json](skill-map.json)은 기술 연결과 근거, [llms.txt](llms.txt)은 에이전트용 요약 색인입니다.",
+            "[data.json](data.json)은 목록 항목, [descriptions.json](descriptions.json)은 표시 설명, [game_groups.json](game_groups.json)은 같은 게임의 독립 프로젝트 묶음, [skill-map.json](skill-map.json)은 기술 연결과 근거, [llms.txt](llms.txt)은 에이전트용 요약 색인입니다.",
             "추가·수정은 [CONTRIBUTING.md](CONTRIBUTING.md)를 읽고 원본 데이터를 편집한 뒤 `python render.py`와 `python validate.py`를 실행하세요. 생성된 README는 직접 수정하지 마세요. 일부 정렬은 [stars.json](stars.json)의 과거 기록을 사용하며 실시간 인기나 품질 순위가 아닙니다.",
         ],
     },

@@ -57,11 +57,26 @@ def main():
         check(https_url(evidence[name]["source"]), f"Invalid evidence URL: {name}")
         check(evidence[name]["checked_on"] == skill_map["checked_on"], f"Evidence date mismatch: {name}")
         check(bool(evidence[name]["note"]), f"Empty evidence note: {name}")
+    groups = json.loads(Path("game_groups.json").read_text(encoding="utf-8"))
+    platforms = {"switch2", "switch", "nes", "snes", "md", "saturn", "gb", "gba", "n64", "gc", "wii", "ds", "3ds", "ps1", "ps2", "xbox", "pc"}
+    grouped = []
+    for group in groups["groups"]:
+        check(group["platform"] in platforms, f"Unknown game-group platform: {group['id']}")
+        check(set(group["titles"]) == languages, f"Missing group titles: {group['id']}")
+        check(len(group["projects"]) >= 2, f"Group must keep multiple projects: {group['id']}")
+        for project in group["projects"]:
+            check(project in names, f"Grouped project absent from catalog: {project}")
+            grouped.append(project)
+    check(len(grouped) == len(set(grouped)), "A project appears in more than one game group")
+    check(Path("images/hot-switch2-collage.webp").is_file(), "Missing Switch 2 cover collage")
+
     for filename in ["README.md", "README.zh-CN.md", "README.zh-TW.md", "README.ja.md", "README.ko.md"]:
         rendered = Path(filename).read_text(encoding="utf-8")
         check("SKILL_MAP" in rendered, f"Missing skill map navigation: {filename}")
         check("REA Atlas" not in rendered and "jammyfu/rea-atlas" not in rendered, f"Old atlas branding: {filename}")
         check("Reverse Engineering Atlas" in rendered, f"Missing atlas brand: {filename}")
+        check("images/hot-switch2-collage.webp" in rendered, f"Missing Switch 2 collage: {filename}")
+        check(rendered.index("images/atlas-hero.webp") < rendered.index("images/hot-switch2-collage.webp") < rendered.index("## "), f"Collage must sit below the hero and above Contents: {filename}")
         for entry in entries:
             check(f'href="{entry[3]}"' in rendered, f"Catalog entry omitted from {filename}: {entry[2]}")
         for anchor in ["atlas-start", "atlas-skills", "atlas-policy", "atlas-games", "atlas-app", "atlas-protocol", "atlas-firmware", "atlas-security", "atlas-tooling", "atlas-rea", "atlas-data"]:

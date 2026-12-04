@@ -1,0 +1,205 @@
+{
+  "checked_on": "2026-12-04",
+  "note": "Editorial groups for independent catalog projects that target the same game on the same source platform. Every listed project is kept. Within a group, render order follows the existing stars.json snapshot (highest first; missing counts last). Switch 2 and Switch stay distinct. Tooling such as SwitchRECOMP-Dev/Switch2RECOMP is not a game row.",
+  "groups": [
+    {
+      "id": "mario-kart-world",
+      "platform": "switch2",
+      "projects": [
+        "adriadam10/mkw-recomp",
+        "elmonomalvad0/PortWorld-PS5",
+        "MIXIDtheSilly/kart-recomp"
+      ],
+      "titles": {
+        "en": "Mario Kart World",
+        "zh-CN": "马里奥赛车 世界",
+        "zh-TW": "瑪利歐賽車 世界",
+        "ja": "マリオカート ワールド",
+        "ko": "마리오 카트 월드"
+      }
+    },
+    {
+      "id": "donkey-kong-bananza",
+      "platform": "switch2",
+      "projects": [
+        "Lucas-blip-png/dkb-pc-recomp",
+        "Cloudiny/dkb-ps5-recomp"
+      ],
+      "titles": {
+        "en": "Donkey Kong Bananza",
+        "zh-CN": "咚奇刚 蕉力全开",
+        "zh-TW": "咚奇剛 蕉力全開",
+        "ja": "ドンキーコング バナンザ",
+        "ko": "동키콩 바난자"
+      }
+    },
+    {
+      "id": "pokemon-pokopia",
+      "platform": "switch2",
+      "projects": [
+        "Dittobyte/Recompia",
+        "drakolordx7/switch2-recomp"
+      ],
+      "titles": {
+        "en": "Pokémon Pokopia",
+        "zh-CN": "宝可梦 宝可乐园",
+        "zh-TW": "寶可夢 寶可樂園",
+        "ja": "ポケットモンスター Pokopia",
+        "ko": "포켓몬 포코피아"
+      }
+    },
+    {
+      "id": "oot-switch2-2026",
+      "platform": "switch2",
+      "projects": [
+        "sostenesfreitas/ocarina-recomp",
+        "Chiuauaa/oot-pc-recomp",
+        "RealZotto/oot2-native",
+        "ItsNotRexed/Hookshot",
+        "Dimi42FR/OcaDim"
+      ],
+      "titles": {
+        "en": "The Legend of Zelda: Ocarina of Time (2026 Switch 2 remake)",
+        "zh-CN": "塞尔达传说：时之笛（2026 Switch 2 重制版）",
+        "zh-TW": "薩爾達傳說：時之笛（2026 Switch 2 重製版）",
+        "ja": "ゼルダの伝説 時のオカリナ（2026 Switch 2 リメイク）",
+        "ko": "젤다의 전설 시간의 오카리나 (2026 Switch 2 리메이크)"
+      }
+    },
+    {
+      "id": "metroid-dread",
+      "platform": "switch",
+      "projects": [
+        "yozander2009-stack/Metroid-Dread-Recomp",
+        "var-flotsam/dread-decomp"
+      ],
+      "titles": {
+        "en": "Metroid Dread",
+        "zh-CN": "密特罗德 生存恐惧",
+        "zh-TW": "密特羅德 生存恐懼",
+        "ja": "メトロイド ドレッド",
+        "ko": "메트로이드 드레드"
+      }
+    },
+    {
+      "id": "metroid-prime-4",
+      "platform": "switch",
+      "projects": [
+        "linuxopt/mp4-recomp",
+        "jaigner-hub/metroid-prime-4-recomp"
+      ],
+      "titles": {
+        "en": "Metroid Prime 4: Beyond",
+        "zh-CN": "密特罗德 究极 4 穿越未知",
+        "zh-TW": "密特羅德 究極 4 穿越未知",
+        "ja": "メトロイドプライム4 ビヨンド",
+        "ko": "메트로이드 프라임 4: 비욘드"
+      }
+    },
+    {
+      "id": "bayonetta-3",
+      "platform": "switch",
+      "projects": [
+        "Zexyen/Witch-Time",
+        "aoxzh/bayo3-recomp"
+      ],
+      "titles": {
+        "en": "Bayonetta 3",
+        "zh-CN": "猎天使魔女 3",
+        "zh-TW": "魔兵驚天錄 3",
+        "ja": "ベヨネッタ3",
+        "ko": "베요네타 3"
+      }
+    },
+    {
+      "id": "oot-n64",
+      "platform": "n64",
+      "projects": [
+        "HarbourMasters/Shipwright",
+        "zeldaret/oot"
+      ],
+      "titles": {
+        "en": "The Legend of Zelda: Ocarina of Time (N64)",
+        "zh-CN": "塞尔达传说：时之笛（N64）",
+        "zh-TW": "薩爾達傳說：時之笛（N64）",
+        "ja": "ゼルダの伝説 時のオカリナ（N64）",
+        "ko": "젤다의 전설 시간의 오카리나 (N64)"
+      }
+    },
+    {
+      "id": "sm64-ds",
+      "platform": "ds",
+      "projects": [
+        "tangosdev/sm64ds-decomp",
+        "tangosdev/sm64ds-pc-port"
+      ],
+      "titles": {
+        "en": "Super Mario 64 DS",
+        "zh-CN": "超级马里奥 64 DS",
+        "zh-TW": "超級瑪利歐 64 DS",
+        "ja": "スーパーマリオ64DS",
+        "ko": "슈퍼 마리오 64 DS"
+      }
+    },
+    {
+      "id": "persona-3-fes",
+      "platform": "ps2",
+      "projects": [
+        "C-GBL/P3FES-Decompilation",
+        "Megami-Decomps/p3fes-decomp"
+      ],
+      "titles": {
+        "en": "Persona 3 FES",
+        "zh-CN": "女神异闻录 3 FES",
+        "zh-TW": "女神異聞錄 3 FES",
+        "ja": "ペルソナ3 フェス",
+        "ko": "페르소나 3 FES"
+      }
+    },
+    {
+      "id": "gta-vi",
+      "platform": "xbox",
+      "projects": [
+        "ProjectReCity",
+        "ItsNotRexed/Leonida"
+      ],
+      "titles": {
+        "en": "Grand Theft Auto VI",
+        "zh-CN": "侠盗猎车手 VI",
+        "zh-TW": "俠盜獵車手 VI",
+        "ja": "グランド・セフト・オート VI",
+        "ko": "그랜드 테프트 오토 VI"
+      }
+    },
+    {
+      "id": "midnight-club-la",
+      "platform": "xbox",
+      "projects": [
+        "RenanQueiroz/mcla-recomp",
+        "Midnight Club: Los Angeles Recomp"
+      ],
+      "titles": {
+        "en": "Midnight Club: Los Angeles",
+        "zh-CN": "午夜俱乐部：洛杉矶",
+        "zh-TW": "午夜俱樂部：洛杉磯",
+        "ja": "ミッドナイトクラブ：ロサンゼルス",
+        "ko": "미드나잇 클럽: 로스앤젤레스"
+      }
+    },
+    {
+      "id": "ghost-recon-2",
+      "platform": "xbox",
+      "projects": [
+        "ElKev118/ghostrecon2-recomp",
+        "Ghost Recon 2 XBE Recomp"
+      ],
+      "titles": {
+        "en": "Tom Clancy's Ghost Recon 2",
+        "zh-CN": "幽灵行动2",
+        "zh-TW": "火線獵殺 2",
+        "ja": "ゴーストリコン2",
+        "ko": "고스트 리콘 2"
+      }
+    }
+  ]
+}

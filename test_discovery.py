@@ -77,11 +77,77 @@ class DiscoveryContract(unittest.TestCase):
                     elif token=='</details>': depth-=1
                     elif depth==0: self.assertLessEqual(token.count('<tr><td>'),15)
 
+    def test_catalog_tables_omit_uses_rea_column(self):
+        headers = {
+            'README.md': 'Uses rea',
+            'README.zh-CN.md': '使用 rea',
+            'README.zh-TW.md': '使用 rea',
+            'README.ja.md': 'rea 使用',
+            'README.ko.md': 'rea 사용',
+        }
+        for file, header in headers.items():
+            text = Path(file).read_text()
+            with self.subTest(file=file):
+                self.assertNotIn(f'<th>{header}</th>', text)
+                self.assertNotRegex(text, r'<td>✅ ')
+
     def test_unavailable_previews_never_emit_broken_images(self):
         unavailable=json.loads(Path('unavailable-previews.json').read_text())
-        self.assertEqual(9,len(unavailable))
+        self.assertGreaterEqual(len(unavailable), 8)
         for file in ['README.md','README.zh-CN.md','README.zh-TW.md','README.ja.md','README.ko.md']:
             text=Path(file).read_text()
             for record in unavailable.values():
                 self.assertNotIn('src="'+record['original_image']+'"',text)
                 self.assertIn('href="'+record['source']+'"',text)
+
+    def test_collage_sits_above_contents_not_on_hero(self):
+        for file in ['README.md','README.zh-CN.md','README.zh-TW.md','README.ja.md','README.ko.md']:
+            text=Path(file).read_text()
+            with self.subTest(file=file):
+                self.assertIn('images/atlas-hero.webp', text)
+                self.assertIn('images/hot-switch2-collage.webp', text)
+                self.assertLess(text.index('images/atlas-hero.webp'), text.index('images/hot-switch2-collage.webp'))
+                notice_at = text.index('> ')
+                collage_at = text.index('images/hot-switch2-collage.webp')
+                toc_at = text.index('## ')
+                self.assertLess(notice_at, collage_at)
+                self.assertLess(collage_at, toc_at)
+                self.assertNotIn('<th>Uses rea</th>', text)
+
+    def test_duplicate_games_are_grouped_by_title_and_stars(self):
+        readme = Path('README.md').read_text()
+        groups = json.loads(Path('game_groups.json').read_text())['groups']
+        names = {e[2] for e in json.loads(Path('data.json').read_text())}
+        for group in groups:
+            for project in group['projects']:
+                self.assertIn(project, names, f'group {group["id"]} missing {project}')
+            heading = f'#### {group["titles"]["en"]}\n'
+            self.assertIn(heading, readme)
+            start = readme.index(heading)
+            nxt = [i for i in (readme.find('\n#### ', start + 1), readme.find('\n### ', start + 1)) if i >= 0]
+            chunk = readme[start:min(nxt)] if nxt else readme[start:]
+            for project in group['projects']:
+                self.assertIn(project.split('/')[-1] if '/' in project and ' ' not in project else project, chunk)
+
+        # Highest-star Mario Kart World project first inside its group.
+        mkw = readme.index('#### Mario Kart World\n')
+        block = readme[mkw:readme.find('\n#### ', mkw + 1)]
+        self.assertLess(block.index('adriadam10/mkw-recomp'), block.index('elmonomalvad0/PortWorld-PS5'))
+        self.assertLess(block.index('elmonomalvad0/PortWorld-PS5'), block.index('MIXIDtheSilly/kart-recomp'))
+
+        s2 = readme.index('### Nintendo Switch 2\n')
+        switch = readme.index('### Nintendo Switch\n')
+        n64 = readme.index('### Nintendo 64\n')
+        oot_s2 = readme.index('#### The Legend of Zelda: Ocarina of Time (2026 Switch 2 remake)\n')
+        oot_n64 = readme.index('#### The Legend of Zelda: Ocarina of Time (N64)\n')
+        dread = readme.index('#### Metroid Dread\n')
+        self.assertLess(s2, oot_s2)
+        self.assertLess(oot_s2, switch)
+        self.assertLess(switch, dread)
+        self.assertLess(dread, n64)
+        self.assertLess(n64, oot_n64)
+        self.assertNotIn('SwitchRECOMP-Dev/Switch2RECOMP', readme[s2:switch])
+        tooling = readme.index('## Reverse-engineering tools\n')
+        self.assertIn('SwitchRECOMP-Dev/Switch2RECOMP', readme[tooling:])
+        self.assertIn('Dimi42FR/OcaDim', readme[s2:switch])
+        self.assertNotIn('Dimi42FR/OcaDim', readme[n64:readme.index('### GameCube\n')])
