@@ -4464,5 +4464,103 @@
     "zh-TW": "把 1982 年街機遊戲《嘟嘟先生》（Mr. Do!）做成原生 Go 程式，直接跑原版 ROM，還加了寬螢幕佈局和側邊統計面板。",
     "ja": "1982年のアーケードゲーム『ミスター・ドゥ！』をネイティブなGoプログラムに移植。オリジナルROMをそのまま動かし、ワイドスクリーンと統計パネルを追加。",
     "ko": "1982년 아케이드 게임 《미스터 두!》를 네이티브 Go 프로그램으로 포팅. 원본 ROM을 그대로 실행하고 와이드스크린과 통계 패널을 추가."
+  },
+  "Far Cry Instincts / Evolution recomp": {
+    "en": "Turns the original Xbox Far Cry Instincts games into native Windows programs by recompiling their code, with better graphics and multiplayer.",
+    "zh-CN": "把原版 Xbox 的《孤岛惊魂：本能》系列游戏通过静态重编译做成原生 Windows 程序，支持更好的画质和多人联机。",
+    "zh-TW": "把原版 Xbox 的《極地戰嚎：本能》系列遊戲透過靜態重編譯做成原生 Windows 程式，支援更好的畫質和多人連線。",
+    "ja": "オリジナル Xbox の Far Cry Instincts を静的再コンパイルしてネイティブ Windows プログラムに変え、画質向上とマルチプレイに対応。",
+    "ko": "오리지널 Xbox의 Far Cry Instincts를 정적 재컴파일하여 네이티브 Windows 프로그램으로 만들고, 더 나은 그래픽과 멀티플레이를 지원합니다."
+  },
+  "Revelations: Persona decomp": {
+    "en": "Clean-room project that turns the PS1 game Revelations: Persona back into matching C source code, byte for byte.",
+    "zh-CN": "从零开始、严格洁净室的项目，把 PS1 游戏《女神异闻录》逐字节还原成能对上原版的 C 源码。",
+    "zh-TW": "從零開始、嚴格潔淨室的專案，把 PS1 遊戲《女神異聞錄》逐位元組還原成能對上原版的 C 原始碼。",
+    "ja": "PS1 の『女神異聞録ペルソナ』をバイト単位で一致する C ソースコードに戻すクリーンルームのデコンパイルプロジェクト。",
+    "ko": "PS1 게임 Revelations: Persona를 바이트 단위로 일치하는 C 소스 코드로 되돌리는 클린룸 디컴파일 프로젝트입니다."
+  },
+  "mashbox-decomp": {
+    "en": "A fast Rust tool that turns x86-64 and ARM binaries (including Linux and Windows drivers) into readable C-like code, with an MCP server so AI agents can use it.",
+    "zh-CN": "用 Rust 写的快速静态反编译器，能把 x86-64 和 ARM 二进制（包括 Linux/Windows 驱动）变成可读的类 C 代码，还带 MCP 服务器给 AI 智能体用。",
+    "zh-TW": "用 Rust 寫的快速靜態反編譯器，能把 x86-64 和 ARM 二進位（包括 Linux/Windows 驅動）變成可讀的類 C 程式碼，還帶 MCP 伺服器給 AI 代理用。",
+    "ja": "x86-64 と ARM のバイナリ（Linux/Windows ドライバ含む）を読みやすい C 風コードに変える高速 Rust 製静的デコンパイラ。AI エージェント用 MCP サーバー付き。",
+    "ko": "x86-64와 ARM 바이너리(리눅스/윈도우 드라이버 포함)를 읽기 쉬운 C 스타일 코드로 바꾸는 빠른 Rust 정적 디컴파일러입니다. AI 에이전트용 MCP 서버가 포함되어 있습니다."
+  },
+  "Spore decompilation": {
+    "en": "A community effort to reconstruct the source code of the 2008 game Spore from its binary, aiming for a matching C++ decompilation.",
+    "zh-CN": "社区项目，正在从二进制文件还原 2008 年游戏《孢子》的源代码，目标是做出能对上的 C++ 反编译。",
+    "zh-TW": "社群專案，正在從二進位檔還原 2008 年遊戲《孢子》的原始碼，目標是做出能對上的 C++ 反編譯。",
+    "ja": "2008 年のゲーム『Spore』のバイナリからソースコードを再構築するコミュニティプロジェクト。一致する C++ デコンパイルを目指す。",
+    "ko": "2008년 게임 Spore의 바이너리에서 소스 코드를 재구성하는 커뮤니티 프로젝트로, 일치하는 C++ 디컴파일을 목표로 합니다."
+  },
+  "NPPS4": {
+    "en": "An open-source private server that recreates the online features of the discontinued mobile game Love Live! School Idol Festival.",
+    "zh-CN": "开源的私人服务器，复现已停服的手游《Love Live! 学园偶像祭》的在线功能。",
+    "zh-TW": "開源的私人伺服器，重現已停服的手遊《Love Live! 學園偶像祭》的線上功能。",
+    "ja": "サービス終了したモバイルゲーム『ラブライブ！スクールアイドルフェスティバル』のオンライン機能を再現するオープンソースのプライベートサーバー。",
+    "ko": "서비스가 종료된 모바일 게임 Love Live! School Idol Festival의 온라인 기능을 재현하는 오픈소스 프라이빗 서버입니다."
+  },
+  "5th Echelon": {
+    "en": "Community-run dedicated server that keeps the multiplayer of Splinter Cell games (especially Blacklist) alive after official servers shut down.",
+    "zh-CN": "社区运营的专用服务器，让《细胞分裂》系列（尤其是《黑名单》）在官方服务器关闭后还能继续多人联机。",
+    "zh-TW": "社群營運的專用伺服器，讓《细胞分裂》系列（尤其是《黑名單》）在官方伺服器關閉後還能繼續多人連線。",
+    "ja": "公式サーバー終了後も『スプリンターセル』シリーズ（特にブラックリスト）のマルチプレイを維持するコミュニティ運営の専用サーバー。",
+    "ko": "공식 서버가 종료된 후에도 스플린터 셀 시리즈(특히 블랙리스트)의 멀티플레이를 유지하는 커뮤니티 전용 서버입니다."
+  },
+  "aitorcachero/breath4-recomp": {
+    "en": "Turns the original PlayStation 1 Breath of Fire IV into a native PC program that runs without an emulator. You still need your own game disc.",
+    "zh-CN": "把原版 PlayStation 1 的《最终幻想外传 龙之气息 IV》变成可以直接在电脑上跑的程序，不用模拟器。需要自备游戏盘。",
+    "zh-TW": "把原版 PlayStation 1 的《最終幻想外傳 龍之氣息 IV》變成可以直接在電腦上跑的程式，不用模擬器。需要自備遊戲盤。",
+    "ja": "オリジナルの PlayStation 1 版ブレス オブ ファイアIV を、エミュレータなしで動くネイティブ PC プログラムに変えます。自分のゲームディスクが必要です。",
+    "ko": "오리지널 플레이스테이션 1 버전 브레스 오브 파이어 IV를 에뮬레이터 없이 실행되는 네이티브 PC 프로그램으로 바꿉니다. 본인 게임 디스크가 필요합니다."
+  },
+  "TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp": {
+    "en": "Rebuilds the closed-source PlayStation 2 game Yu-Gi-Oh! The Duelists of the Roses as a native Windows program by statically recompiling its code.",
+    "zh-CN": "把闭源的 PlayStation 2 游戏《游戏王：决斗者传说》通过静态重编译，变成可以在 Windows 上原生运行的程序。",
+    "zh-TW": "把閉源的 PlayStation 2 遊戲《遊戲王：決鬥者傳說》透過靜態重編譯，變成可以在 Windows 上原生執行的程式。",
+    "ja": "クローズドソースの PlayStation 2 ゲーム『遊戯王 デュエルモンスターズ 封印されし記憶』を、コードを静的に再コンパイルしてネイティブな Windows プログラムに作り直します。",
+    "ko": "클로즈드 소스 PlayStation 2 게임 유희왕 듀얼리스트 오브 더 로즈를 코드를 정적으로 재컴파일하여 네이티브 Windows 프로그램으로 재구축합니다."
+  },
+  "Torisutan/racers2-pc-decomp": {
+    "en": "A from-scratch decompilation that tries to make the original closed-source PC LEGO Racers 2 compile back to the exact same bytes.",
+    "zh-CN": "从零开始反编译闭源的电脑版《乐高赛车 2》，目标是重新编译后跟原版二进制完全一致。",
+    "zh-TW": "從零開始反編譯閉源的電腦版《樂高賽車 2》，目標是重新編譯後跟原版二進位完全一致。",
+    "ja": "クローズドソースの PC 版レゴレーサーズ2 をゼロから逆コンパイルし、再コンパイルすると元のバイナリと完全に同じになることを目指します。",
+    "ko": "클로즈드 소스 PC 버전 레고 레이서 2를 처음부터 역컴파일하여 다시 컴파일하면 원본 바이너리와 완전히 같게 만드는 것을 목표로 합니다."
+  },
+  "kejoat/open-atrain4": {
+    "en": "Open-source reverse engineering and modern reimplementation of the closed-source DOS railway simulation A-Train IV from 1995.",
+    "zh-CN": "对 1995 年闭源 DOS 铁路模拟游戏《A列车 IV》进行开源逆向和现代化重写。",
+    "zh-TW": "對 1995 年閉源 DOS 鐵路模擬遊戲《A列車 IV》進行開源逆向和現代化重寫。",
+    "ja": "1995年のクローズドソース DOS 鉄道シミュレーション『A列車で行こう IV』のオープンソース逆解析と現代的な再実装。",
+    "ko": "1995년 클로즈드 소스 DOS 철도 시뮬레이션 A-Train IV의 오픈소스 역공학과 현대적 재구현."
+  },
+  "DannyGT97/BT2-DX-Recomp": {
+    "en": "Adapts the existing BT2 Recomp native port so it can run the modified Dragon Ball Z Budokai Tenkaichi 2 DX disc version.",
+    "zh-CN": "把现有的《龙珠 Z 武道会 2》原生重编译端口适配到修改版 DX V1.04 光盘。",
+    "zh-TW": "把現有的《七龍珠 Z 武道會 2》原生重編譯端口適配到修改版 DX V1.04 光碟。",
+    "ja": "既存の BT2 Recomp ネイティブポートを、改造版のドラゴンボールZ 武道会2 DX ディスクで動かせるように適応させます。",
+    "ko": "기존 BT2 Recomp 네이티브 포트를 수정된 드래곤볼 Z 부도카이 텐카이치 2 DX 디스크 버전에서 실행되도록 적응시킵니다."
+  },
+  "savagewindrecomp/savagewind-recomp": {
+    "en": "Statically recompiles the closed-source Nintendo Switch version of The Legend of Zelda: Breath of the Wild into a native Windows/Linux executable.",
+    "zh-CN": "把闭源的任天堂 Switch 版《塞尔达传说：旷野之息》静态重编译成可以在 Windows 和 Linux 上原生运行的程序。",
+    "zh-TW": "把閉源的任天堂 Switch 版《薩爾達傳說：曠野之息》靜態重編譯成可以在 Windows 和 Linux 上原生執行的程式。",
+    "ja": "クローズドソースの任天堂 Switch 版『ゼルダの伝説 ブレス オブ ザ ワイルド』を静的に再コンパイルして、ネイティブな Windows/Linux 実行ファイルにします。",
+    "ko": "클로즈드 소스 닌텐도 스위치 버전 젤다의 전설: 브레스 오브 더 와일드를 정적으로 재컴파일하여 네이티브 Windows/Linux 실행 파일로 만듭니다."
+  },
+  "zevatov/RetroTAS": {
+    "en": "A local MCP server and command-line tool that helps reverse-engineer NES games, find glitches, and create TAS speedruns automatically.",
+    "zh-CN": "一个本地 MCP 服务器和命令行工具，帮助逆向 NES 游戏、找漏洞、自动做 TAS 速通。",
+    "zh-TW": "一個本地 MCP 伺服器和命令列工具，幫助逆向 NES 遊戲、找漏洞、自動做 TAS 速通。",
+    "ja": "NES ゲームの逆解析、グリッチ探し、TAS スピードランの自動作成を助けるローカル MCP サーバーとコマンドラインツール。",
+    "ko": "NES 게임 역공학, 글리치 찾기, TAS 스피드런 자동 생성을 돕는 로컬 MCP 서버와 명령줄 도구."
+  },
+  "matrixblad77/mtg-dreamcast-recomp-alpha": {
+    "en": "Early Windows version of the closed-source Dreamcast Magic: The Gathering card game, made by static recompilation of its code.",
+    "zh-CN": "通过静态重编译，把闭源的 Dreamcast 版《万智牌》做成早期 Windows 可运行版本。",
+    "zh-TW": "透過靜態重編譯，把閉源的 Dreamcast 版《萬智牌》做成早期 Windows 可執行版本。",
+    "ja": "コードの静的再コンパイルによって、クローズドソースのドリームキャスト版マジック：ザ・ギャザリングを早期の Windows 版にします。",
+    "ko": "코드의 정적 재컴파일을 통해 클로즈드 소스 드림캐스트 버전 매직: 더 개더링을 초기 Windows 버전으로 만듭니다."
   }
 }
