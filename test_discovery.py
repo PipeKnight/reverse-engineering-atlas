@@ -77,9 +77,23 @@ class DiscoveryContract(unittest.TestCase):
                     elif token=='</details>': depth-=1
                     elif depth==0: self.assertLessEqual(token.count('<tr><td>'),15)
 
+    def test_catalog_tables_omit_uses_rea_column(self):
+        headers = {
+            'README.md': 'Uses rea',
+            'README.zh-CN.md': '使用 rea',
+            'README.zh-TW.md': '使用 rea',
+            'README.ja.md': 'rea 使用',
+            'README.ko.md': 'rea 사용',
+        }
+        for file, header in headers.items():
+            text = Path(file).read_text()
+            with self.subTest(file=file):
+                self.assertNotIn(f'<th>{header}</th>', text)
+                self.assertNotRegex(text, r'<td>✅ ')
+
     def test_unavailable_previews_never_emit_broken_images(self):
         unavailable=json.loads(Path('unavailable-previews.json').read_text())
-        self.assertEqual(9,len(unavailable))
+        self.assertEqual(8,len(unavailable))
         for file in ['README.md','README.zh-CN.md','README.zh-TW.md','README.ja.md','README.ko.md']:
             text=Path(file).read_text()
             for record in unavailable.values():

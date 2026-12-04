@@ -833,25 +833,27 @@
     "https://opengraph.githubassets.com/c3468ed1535c650ff7a109a6497529f084b0a6421f089b4a5fa835a2069a851a/LostArtefacts/tr01"
   ],
   "NotRexed/Hookshot": [
-    "card",
-    "https://opengraph.githubassets.com/1/NotRexed/Hookshot"
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/7/7a/OcarinaofTime2026.jpeg",
+    "Cover art of The Legend of Zelda: Ocarina of Time (2026 Nintendo Switch 2 remake) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:OcarinaofTime2026.jpeg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game) and Nintendo eShop https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/. This is the Switch 2 remake key art, not the 1998 N64 box."
   ],
   "peiikai/LASRecomp": [
     "card",
     "https://opengraph.githubassets.com/1/peiikai/LASRecomp"
   ],
   "drakolordx7/switch2-recomp": [
-    "card",
-    "https://opengraph.githubassets.com/1/drakolordx7/switch2-recomp"
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/6/6a/Pok%C3%A9mon_Pokopia_box_art.png",
+    "Cover art of Pokémon Pokopia (Nintendo Switch 2) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:Pok%C3%A9mon_Pokopia_box_art.png)); © Nintendo / The Pokémon Company, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pokopia and Nintendo eShop https://www.nintendo.com/us/store/products/pokemon-pokopia-switch-2/."
   ],
   "jaenster/ghidra-reconstruct": [
     "card",
     "https://opengraph.githubassets.com/1/jaenster/ghidra-reconstruct"
   ],
   "Lucas-blip-png/dkb-pc-recomp": [
-    "card",
-    "images/dkb-pc-recomp.png",
-    "GitHub opengraph card for Lucas-blip-png/dkb-pc-recomp"
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/0/01/Donkey_Kong_Bananza_updated_box_art.png",
+    "Cover art of Donkey Kong Bananza (Nintendo Switch 2) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:Donkey_Kong_Bananza_updated_box_art.png)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/Donkey_Kong_Bananza and Nintendo eShop https://www.nintendo.com/us/store/products/donkey-kong-bananza-switch-2/."
   ],
   "TheBozos/VP2S_Recomp": [
     "card",
@@ -884,9 +886,9 @@
     "GitHub opengraph card for cdlewis/snowboardkidsplus-decomp"
   ],
   "sostenesfreitas/ocarina-recomp": [
-    "card",
-    "images/ocarina-og.png",
-    "GitHub opengraph image for the project"
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/7/7a/OcarinaofTime2026.jpeg",
+    "Cover art of The Legend of Zelda: Ocarina of Time (2026 Nintendo Switch 2 remake) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:OcarinaofTime2026.jpeg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game) and Nintendo eShop https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/. This is the Switch 2 remake key art, not the 1998 N64 box."
   ],
   "qybaihe/bla": [
     "card",
@@ -952,9 +954,9 @@
     "GitHub OpenGraph image"
   ],
   "SerenityG4K/SpaceAnimalsRecomp": [
-    "card",
-    "https://opengraph.githubassets.com/1/SerenityG4K/SpaceAnimalsRecomp",
-    "GitHub OpenGraph image"
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/0/03/StarFox2026Cover.jpg",
+    "Cover art of Star Fox (2026 Nintendo Switch 2 remake) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:StarFox2026Cover.jpg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/Star_Fox_(2026_video_game) and Nintendo eShop https://www.nintendo.com/us/store/products/star-fox-switch-2/. This is the Switch 2 remake cover, not Star Fox 64 / Zero."
   ],
   "gminustwo/RondoRecomp": [
     "card",
@@ -1010,9 +1012,9 @@
     "GitHub opengraph image for the project"
   ],
   "Goldoire/fefw-recomp": [
-    "shot",
-    "images/fefw-recomp-og.png",
-    "GitHub opengraph image for the project"
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/a/af/Fire_Emblem_Fortune%27s_Weave_cover.jpg",
+    "Cover art of Fire Emblem: Fortune's Weave (Nintendo Switch 2) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:Fire_Emblem_Fortune%27s_Weave_cover.jpg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/Fire_Emblem:_Fortune%27s_Weave and Nintendo eShop https://www.nintendo.com/us/store/products/fire-emblem-fortunes-weave-switch-2/."
   ],
   "LexLuthorPrimero/rxre-cleanroom": [
     "shot",
@@ -1429,23 +1431,48 @@
     "GitHub opengraph image for the TMSRecomp repository"
   ],
   "elmonomalvad0/PortWorld-PS5": [
-    "card",
-    "images/portworld.png",
-    "GitHub opengraph image for the PortWorld-PS5 repository"
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/6/65/Mario_Kart_World_Cover_Artwork.png",
+    "Cover art of Mario Kart World (Nintendo Switch 2) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:Mario_Kart_World_Cover_Artwork.png)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/Mario_Kart_World and Nintendo eShop https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/."
   ],
   "Cloudiny/dkb-ps5-recomp": [
-    "card",
-    "images/dkb-ps5.png",
-    "GitHub opengraph image for the dkb-ps5-recomp repository"
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/0/01/Donkey_Kong_Bananza_updated_box_art.png",
+    "Cover art of Donkey Kong Bananza (Nintendo Switch 2) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:Donkey_Kong_Bananza_updated_box_art.png)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/Donkey_Kong_Bananza and Nintendo eShop https://www.nintendo.com/us/store/products/donkey-kong-bananza-switch-2/."
   ],
   "mario-ttide/Inhale": [
-    "card",
-    "images/inhale.png",
-    "GitHub opengraph image for the Inhale repository"
+    "publisher",
+    "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000096829/0a06bf277f1eb585fcbb7ddeb4f70014fd1c860d326eb33c8accf4d4827ade72",
+    "Official Nintendo eShop key art for Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World (https://www.nintendo.com/us/store/products/kirby-and-the-forgotten-land-nintendo-switch-2-edition-plus-star-crossed-world-switch-2/); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing). Wikipedia has no distinct Switch 2 Edition cover file; this is the Switch 2 Edition art, not the 2022 Switch box."
   ],
   "Mnehmos/mnehmos.reverse-engineer.mcp": [
     "card",
     "images/remcp.png",
     "GitHub opengraph image for the remcp repository"
+  ],
+  "RealZotto/oot2-native": [
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/7/7a/OcarinaofTime2026.jpeg",
+    "Cover art of The Legend of Zelda: Ocarina of Time (2026 Nintendo Switch 2 remake) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:OcarinaofTime2026.jpeg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game) and Nintendo eShop https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/. This is the Switch 2 remake key art, not the 1998 N64 box."
+  ],
+  "Dittobyte/Recompia": [
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/6/6a/Pok%C3%A9mon_Pokopia_box_art.png",
+    "Cover art of Pokémon Pokopia (Nintendo Switch 2) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:Pok%C3%A9mon_Pokopia_box_art.png)); © Nintendo / The Pokémon Company, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pokopia and Nintendo eShop https://www.nintendo.com/us/store/products/pokemon-pokopia-switch-2/."
+  ],
+  "adriadam10/mkw-recomp": [
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/6/65/Mario_Kart_World_Cover_Artwork.png",
+    "Cover art of Mario Kart World (Nintendo Switch 2) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:Mario_Kart_World_Cover_Artwork.png)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/Mario_Kart_World and Nintendo eShop https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/."
+  ],
+  "MIXIDtheSilly/kart-recomp": [
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/6/65/Mario_Kart_World_Cover_Artwork.png",
+    "Cover art of Mario Kart World (Nintendo Switch 2) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:Mario_Kart_World_Cover_Artwork.png)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/Mario_Kart_World and Nintendo eShop https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/."
+  ],
+  "Chiuauaa/oot-pc-recomp": [
+    "wiki",
+    "https://upload.wikimedia.org/wikipedia/en/7/7a/OcarinaofTime2026.jpeg",
+    "Cover art of The Legend of Zelda: Ocarina of Time (2026 Nintendo Switch 2 remake) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:OcarinaofTime2026.jpeg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game) and Nintendo eShop https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/. This is the Switch 2 remake key art, not the 1998 N64 box."
   ]
 }
