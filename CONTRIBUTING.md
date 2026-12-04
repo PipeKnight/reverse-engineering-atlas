@@ -1,6 +1,6 @@
 # Contributing to Reverse Engineering Atlas
 
-1. Add one canonical entry per project to `data.json`: `[section, subsection, name, url, uses_rea, note]`, and matching five-language keys in `descriptions.json`. Use a factual one-sentence summary; do not add duplicate entries just to place a project in another workflow.
+1. Add one canonical entry per project to `data.json`: `[section, subsection, name, url, uses_rea, note]`, and matching five-language keys in `descriptions.json`. Use a factual one-sentence summary; do not add duplicate entries just to place a project in another workflow. Independent projects for the same game stay as separate rows; list them together in `game_groups.json` (same source platform only — do not mix Switch and Switch 2). Do not delete lower-star rows. Game subsections are `decomp` / `remake` / `tools` (`recomp` is not rendered).
 2. **Uses rea: Yes** needs public evidence (README, repo docs, official rea.tools showcase). Link it in the PR. Generated catalog tables do not show a Uses rea column; the field still selects the optional REA subset.
 3. Put entries under the right platform and type (Decompilation / Recomp, Remake / Port, Asset extraction & tools) or the non-game sections.
 4. Not accepted: cracks, DRM bypass, piracy, projects that ship ROMs, game files or other copyrighted assets.

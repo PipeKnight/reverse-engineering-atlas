@@ -31,7 +31,7 @@ Source of truth: [skill-map.json](skill-map.json). Run `python render.py` to reg
 
 Evidence-oriented CLI and MCP toolkit for native, Android, JavaScript/Electron and firmware analysis; third-party engines are separate.
 
-**Additional references:** [1](https://github.com/morluto/rea/blob/main/docs/reverse-engineering-tools.md) · [2](https://github.com/morluto/rea/blob/main/THIRD_PARTY_NOTICES.md) · [3](https://github.com/morluto/rea/blob/main/docs/javascript-application-workflows.md) · [4](https://github.com/morluto/rea/blob/main/docs/browser-observation.md)
+**Additional references:** [1](https://github.com/morluto/rea/blob/main/docs/reverse-engineering-tools.md) · [2](https://github.com/morluto/rea/blob/main/THIRD_PARTY_NOTICES.md) · [3](https://github.com/morluto/rea/blob/main/docs/javascript-route-inventory.md) · [4](https://github.com/morluto/rea/blob/main/docs/desktop-application-capture.md)
 
 **Techniques:** CLI / MCP, decompilation, cross-references, evidence
 
@@ -309,7 +309,7 @@ The following records identify the basis for projects in this technology index. 
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp/blob/main/README.md) (2026-11-07): Apache-2.0. General browser execution layer, not a deobfuscator. Origin allow/block options are explicitly not a security boundary.
 - [MobSF/Mobile-Security-Framework-MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/README.md) (2026-11-07): GPL-3.0. Security-assessment workbench; dynamic environments require separate setup and are platform-dependent.
 - [morluto/rea](https://github.com/morluto/rea/blob/main/README.md) (2026-11-07): MIT. Third-party engines and licenses are separate. Decompilation does not recover arbitrary original source. Its CDP workflow is passive observation, not general browser control. Local analysis results can still enter the chosen agent/model provider data flow.
-  [Reference 1](https://github.com/morluto/rea/blob/main/docs/reverse-engineering-tools.md) · [Reference 2](https://github.com/morluto/rea/blob/main/THIRD_PARTY_NOTICES.md) · [Reference 3](https://github.com/morluto/rea/blob/main/docs/javascript-application-workflows.md) · [Reference 4](https://github.com/morluto/rea/blob/main/docs/browser-observation.md)
+  [Reference 1](https://github.com/morluto/rea/blob/main/docs/reverse-engineering-tools.md) · [Reference 2](https://github.com/morluto/rea/blob/main/THIRD_PARTY_NOTICES.md) · [Reference 3](https://github.com/morluto/rea/blob/main/docs/javascript-route-inventory.md) · [Reference 4](https://github.com/morluto/rea/blob/main/docs/desktop-application-capture.md)
 - [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp/blob/main/README.md) (2026-11-07): MIT. README now recommends official HexRaysSA/ida-mcp. IDA Free is unsupported; IDA Pro/idalib licensing is separate.
 - [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra/blob/master/README.md) (2026-11-07): Apache-2.0. Match extension and JDK versions. Decompiled code is not original source.
 - [P4nda0s/IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP/blob/main/README.md) (2026-11-07): No project-wide license established. No root LICENSE found and GitHub reports no license. Rust CLI needs licensed IDA Pro 9.x/idalib; do not assume redistribution permission.
