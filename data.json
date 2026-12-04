@@ -5102,5 +5102,117 @@
     "https://github.com/darkuni/mrdo-arcade",
     "No",
     "Native Go port of the 1982 arcade game Mr. Do! with widescreen layout and extra stats panels."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "Far Cry Instincts / Evolution recomp",
+    "https://github.com/VinceIP/fci-recomp",
+    "No",
+    "Static recompilation of Far Cry Instincts and Instincts: Evolution (original Xbox) into native Windows programs with D3D12 enhancements."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "Revelations: Persona decomp",
+    "https://github.com/lunavyqo/persona-decomp",
+    "No",
+    "Byte-matching clean-room decompilation of Revelations: Persona / Megami Ibunroku Persona (PS1)."
+  ],
+  [
+    "tooling",
+    "",
+    "mashbox-decomp",
+    "https://github.com/mashbox-labs/mashbox-decomp",
+    "No",
+    "Fast Rust static decompiler and RE engine for x86-64/AArch64 binaries, kernel drivers, with MCP server for agents."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Spore decompilation",
+    "https://github.com/b63691816-beep/Spore-Decomp",
+    "No",
+    "Collaborative decompilation project reconstructing the source of the 2008 game Spore in C++."
+  ],
+  [
+    "protocol",
+    "",
+    "NPPS4",
+    "https://github.com/DarkEnergyProcessor/NPPS4",
+    "No",
+    "Comprehensive private server implementation for Love Live! School Idol Festival (SIF1)."
+  ],
+  [
+    "protocol",
+    "",
+    "5th Echelon",
+    "https://github.com/unixoide/5th-echelon",
+    "No",
+    "Community dedicated server for Splinter Cell multiplayer modes (focused on Blacklist)."
+  ],
+  [
+    "ps1",
+    "remake",
+    "aitorcachero/breath4-recomp",
+    "https://github.com/aitorcachero/breath4-recomp",
+    "No",
+    "Native PC static recompilation of Breath of Fire IV (PS1 PAL Europe)."
+  ],
+  [
+    "ps2",
+    "remake",
+    "TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp",
+    "https://github.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp",
+    "No",
+    "Native Windows PC port of Yu-Gi-Oh! The Duelists of the Roses (PS2) via static recompilation."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Torisutan/racers2-pc-decomp",
+    "https://github.com/Torisutan/racers2-pc-decomp",
+    "No",
+    "Work-in-progress byte-matching decompilation of LEGO Racers 2 (PC)."
+  ],
+  [
+    "pc",
+    "remake",
+    "kejoat/open-atrain4",
+    "https://github.com/kejoat/open-atrain4",
+    "No",
+    "Open-source reverse engineering and reimplementation of A-Train IV (DOS, 1995)."
+  ],
+  [
+    "ps2",
+    "remake",
+    "DannyGT97/BT2-DX-Recomp",
+    "https://github.com/DannyGT97/BT2-DX-Recomp",
+    "No",
+    "Adaptation of BT2 Recomp for the Dragon Ball Z Budokai Tenkaichi 2 DX V1.04 disc."
+  ],
+  [
+    "switch",
+    "remake",
+    "savagewindrecomp/savagewind-recomp",
+    "https://github.com/savagewindrecomp/savagewind-recomp",
+    "No",
+    "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch) to native desktop."
+  ],
+  [
+    "tooling",
+    "",
+    "zevatov/RetroTAS",
+    "https://github.com/zevatov/RetroTAS",
+    "No",
+    "Local MCP server and CLI for NES reverse engineering, TAS creation and glitch hunting."
+  ],
+  [
+    "pc",
+    "remake",
+    "matrixblad77/mtg-dreamcast-recomp-alpha",
+    "https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha",
+    "No",
+    "Windows alpha of Magic: The Gathering (Dreamcast) via static recompilation."
   ]
 ]

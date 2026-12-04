@@ -1507,5 +1507,37 @@
       "images/mrdo-og.png",
       "GitHub opengraph image for darkuni/mrdo-arcade"
     ]
+  ],
+  "aitorcachero/breath4-recomp": [
+    "og",
+    "https://opengraph.githubassets.com/1/aitorcachero/breath4-recomp"
+  ],
+  "TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp": [
+    "readme",
+    "https://raw.githubusercontent.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp/main/docs/branding/dotr_banner.png"
+  ],
+  "Torisutan/racers2-pc-decomp": [
+    "og",
+    "https://opengraph.githubassets.com/1/Torisutan/racers2-pc-decomp"
+  ],
+  "kejoat/open-atrain4": [
+    "og",
+    "https://opengraph.githubassets.com/1/kejoat/open-atrain4"
+  ],
+  "DannyGT97/BT2-DX-Recomp": [
+    "readme",
+    "https://raw.githubusercontent.com/DannyGT97/BT2-DX-Recomp/master/assets/BT2%20Recomp%20Banner.png"
+  ],
+  "savagewindrecomp/savagewind-recomp": [
+    "og",
+    "https://opengraph.githubassets.com/1/savagewindrecomp/savagewind-recomp"
+  ],
+  "zevatov/RetroTAS": [
+    "og",
+    "https://opengraph.githubassets.com/1/zevatov/RetroTAS"
+  ],
+  "matrixblad77/mtg-dreamcast-recomp-alpha": [
+    "readme",
+    "https://raw.githubusercontent.com/matrixblad77/mtg-dreamcast-recomp-alpha/main/assets/screenshots/training.png"
   ]
 }

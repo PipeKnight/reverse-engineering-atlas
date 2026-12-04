@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 638개 · GitHub 저장소 632개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 652개 · GitHub 저장소 646개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -199,6 +199,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/RussoPhone/tomodachi-ltd-recomp"><b>tomodachi-ltd-recomp</b></a><br><sub>RussoPhone</sub></td><td>닌텐도 스위치 게임 토모다치 라이프: 리빙 더 드림을 정적 재컴파일하여 PC에서 네이티브로 실행할 수 있게 하는 초기 무료 오픈소스 포트 (자신의 덤프 필요).</td></tr>
 <tr><td><a href="https://github.com/godofknife/TMSRecomp"><img src="images/tmsrecomp.png" width="160" alt="godofknife/TMSRecomp"></a></td><td><a href="https://github.com/godofknife/TMSRecomp"><b>TMSRecomp</b></a><br><sub>godofknife</sub></td><td>『도쿄 미라주 세션즈 #FE 앵콜』을 에뮬레이터 없이 PC에서 네이티브로 실행되게 만듦</td></tr>
 <tr><td><a href="https://github.com/IamWilmar/xenoblade3-recomp"><img src="https://raw.githubusercontent.com/IamWilmar/xenoblade3-recomp/main/docs/icon.png" width="160" alt="IamWilmar/xenoblade3-recomp"></a></td><td><a href="https://github.com/IamWilmar/xenoblade3-recomp"><b>xenoblade3-recomp</b></a><br><sub>IamWilmar</sub></td><td>특정 핸드헬드용 폐쇄 소스 Xenoblade Chronicles 3의 무료 오픈소스 네이티브 Android 포트. 게임 자신의 ARM64 코드가 네이티브로 실행되며 SDK는 재구현. 자신의 추출 파일 필요.</td></tr>
+<tr><td><a href="https://github.com/savagewindrecomp/savagewind-recomp"><img src="https://opengraph.githubassets.com/1/savagewindrecomp/savagewind-recomp" width="160" alt="savagewindrecomp/savagewind-recomp"></a></td><td><a href="https://github.com/savagewindrecomp/savagewind-recomp"><b>savagewind-recomp</b></a><br><sub>savagewindrecomp</sub></td><td>클로즈드 소스 닌텐도 스위치 버전 젤다의 전설: 브레스 오브 더 와일드를 정적으로 재컴파일하여 네이티브 Windows/Linux 실행 파일로 만듭니다.</td></tr>
 </table>
 
 ### 패미컴 / NES
@@ -538,6 +539,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/cdlewis/snowboardkidsplus-decomp">미리보기를 표시할 수 없음 · 원본 프로젝트 보기</a></td><td><a href="https://github.com/cdlewis/snowboardkidsplus-decomp"><b>snowboardkidsplus-decomp</b></a><br><sub>cdlewis</sub></td><td>폐쇄 소스인 플레이스테이션 게임 스노보드 키즈 플러스의 매칭 디컴파일입니다.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/TheSaltsmith69/chronocross_decomp"><b>chronocross_decomp</b></a><br><sub>TheSaltsmith69</sub></td><td>폐쇄 소스 PS1 게임 Chrono Cross(미국판)의 바이트 단위 매칭 디컴파일 진행 중. 메인 EXE는 이미 동일하게 재구축. 자신의 디스크 필요.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/jamescoward/ff8-decomp"><b>ff8-decomp</b></a><br><sub>jamescoward</sub></td><td>클래식 PS1 게임 파이널 판타지 VIII의 코드를 처음부터 다시 작성하는 오픈소스 역공학/디컴파일 프로젝트.</td></tr>
+<tr><td>—</td><td><a href="https://github.com/lunavyqo/persona-decomp"><b>Revelations: Persona decomp</b></a></td><td>PS1 게임 Revelations: Persona를 바이트 단위로 일치하는 C 소스 코드로 되돌리는 클린룸 디컴파일 프로젝트입니다.</td></tr>
 </table>
 
 #### 리메이크 / 포팅
@@ -547,6 +549,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/AndrewAltimit/legend-of-legaia-re"><b>legend-of-legaia-re</b></a><br><sub>AndrewAltimit</sub></td><td>Ghidra로 역공학한 포맷과 로직을 기반으로 1999년 클로즈드 소스 PS1 게임 『레가이아 전설』을 Rust로 처음부터 재구현한 프로젝트. 자신의 디스크 이미지가 필요.</td></tr>
 <tr><td><a href="https://github.com/sal063/AC3-decomp"><img src="https://opengraph.githubassets.com/1/sal063/AC3-decomp" width="160" alt="sal063/AC3-decomp"></a></td><td><a href="https://github.com/sal063/AC3-decomp"><b>AC3-decomp</b></a><br><sub>sal063</sub></td><td>PS1 비행 전투 게임 에이스 컴뱃 3: 일렉트로스피어를 C++와 Vulkan으로 처음부터 다시 쓴 네이티브 Windows 버전. 원본 디스크를 더 높은 해상도로 플레이 가능.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/carlhako/puchicarat-recomp"><b>puchicarat-recomp</b></a><br><sub>carlhako</sub></td><td>클로즈드 소스 PSX 퍼즐 게임 푸치 카라트를 정적 리컴파일로 네이티브 리눅스 버전으로. MIPS→C 리컴파일러와 PSX 하드웨어 런타임 포함. 게임 데이터 없음.</td></tr>
+<tr><td><a href="https://github.com/aitorcachero/breath4-recomp"><img src="https://opengraph.githubassets.com/1/aitorcachero/breath4-recomp" width="160" alt="aitorcachero/breath4-recomp"></a></td><td><a href="https://github.com/aitorcachero/breath4-recomp"><b>breath4-recomp</b></a><br><sub>aitorcachero</sub></td><td>오리지널 플레이스테이션 1 버전 브레스 오브 파이어 IV를 에뮬레이터 없이 실행되는 네이티브 PC 프로그램으로 바꿉니다. 본인 게임 디스크가 필요합니다.</td></tr>
 </table>
 
 ### PlayStation 2
@@ -613,7 +616,19 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/Ptraaah/godhand-recompiled-android"><b>godhand-recompiled-android</b></a><br><sub>Ptraaah</sub></td><td>PS2 벨트스크롤 액션 게임 갓 핸드를 정적 재컴파일하여 Android 폰에서 네이티브로 실행할 수 있게 하는 무료 프로젝트 (자신의 게임 복사본 필요).</td></tr>
 <tr><td>—</td><td><a href="https://github.com/Wifly413/ape-escape-3-recomp"><b>ape-escape-3-recomp</b></a><br><sub>Wifly413</sub></td><td>클로즈드 소스 PS2 게임 에이프 이스케이프 3 (PAL)를 정적 리컴파일로 네이티브 PC 런처로. 에뮬레이터 불필요, 디스크 이미지는 직접 준비.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/Krilliac/OmegaStrain-Reimplementation"><b>OmegaStrain-Reimplementation</b></a><br><sub>Krilliac</sub></td><td>PS2 게임 《사이폰 필터: 오메가 스트레인》의 클린룸 순수 네이티브 재구현 연구. PCSX2를 행동 참조로 사용하며, 자신의 정품 게임 데이터가 필요. 원본 코드나 에셋 포함 안 함.</td></tr>
+<tr><td><a href="https://github.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp"><img src="https://raw.githubusercontent.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp/main/docs/branding/dotr_banner.png" width="160" alt="TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp"></a></td><td><a href="https://github.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp"><b>YuGiOh_The_Duelists_Of_The_Roses_Recomp</b></a><br><sub>TheBozos</sub></td><td>클로즈드 소스 PlayStation 2 게임 유희왕 듀얼리스트 오브 더 로즈를 코드를 정적으로 재컴파일하여 네이티브 Windows 프로그램으로 재구축합니다.</td></tr>
 </table>
+
+<details>
+<summary>이 분류의 모든 프로젝트 보기 (+1)</summary>
+
+<table>
+<tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
+<tr><td><a href="https://github.com/DannyGT97/BT2-DX-Recomp"><img src="https://raw.githubusercontent.com/DannyGT97/BT2-DX-Recomp/master/assets/BT2%20Recomp%20Banner.png" width="160" alt="DannyGT97/BT2-DX-Recomp"></a></td><td><a href="https://github.com/DannyGT97/BT2-DX-Recomp"><b>BT2-DX-Recomp</b></a><br><sub>DannyGT97</sub></td><td>기존 BT2 Recomp 네이티브 포트를 수정된 드래곤볼 Z 부도카이 텐카이치 2 DX 디스크 버전에서 실행되도록 적응시킵니다.</td></tr>
+</table>
+
+</details>
+
 
 ### Xbox / Xbox 360
 
@@ -658,6 +673,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/Tacitts/Peggle2Recomp"><b>Peggle2Recomp</b></a></td><td>폐쇄 소스 Xbox 360 버전 Peggle 2를 정적 재컴파일로 Windows에서 네이티브로 실행되게 만든다.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/ShawnGengar/islands-of-wakfu-recomp"><b>islands-of-wakfu-recomp</b></a></td><td>폐쇄 소스 Xbox 360 게임 Islands of Wakfu를 정적 재컴파일로 Vulkan이 있는 네이티브 PC 프로그램으로 만든다.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/zonehammer/darksector-recomp"><b>darksector-recomp</b></a></td><td>폐쇄 소스 Xbox 360 게임 Dark Sector의 정적 재컴파일.</td></tr>
+<tr><td>—</td><td><a href="https://github.com/VinceIP/fci-recomp"><b>Far Cry Instincts / Evolution recomp</b></a></td><td>오리지널 Xbox의 Far Cry Instincts를 정적 재컴파일하여 네이티브 Windows 프로그램으로 만들고, 더 나은 그래픽과 멀티플레이를 지원합니다.</td></tr>
 </table>
 
 #### 리메이크 / 포팅
@@ -733,7 +749,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+42)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+44)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -779,6 +795,8 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/Syn34/openTIT"><b>openTIT</b></a><br><sub>Syn34</sub></td><td>PS3 게임 《Sly Cooper: Thieves in Time》를 읽기 쉬운 C++로 되돌리고 PC에서 빌드해 실행할 수 있게 하는 디컴파일. 진행률 약 29%. 게임 데이터 없음.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp"><b>Carnage-Heart-EXA-Decomp</b></a><br><sub>ComfyShorts</sub></td><td>폐쇄형 PSP 게임 Carnage Heart EXA를 소스 코드로 디컴파일했다. 본인 덤프가 필요하다.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/biggestsonicfan/vf2-decomp"><b>Virtua Fighter 2 decomp</b></a></td><td>버추어 파이터 2를 처음부터 다시 작성한 클린룸 C 코드. 세가 Model 2 바이너리에서 원래 게임 로직을 복원.</td></tr>
+<tr><td><a href="https://github.com/Torisutan/racers2-pc-decomp"><img src="https://opengraph.githubassets.com/1/Torisutan/racers2-pc-decomp" width="160" alt="Torisutan/racers2-pc-decomp"></a></td><td><a href="https://github.com/Torisutan/racers2-pc-decomp"><b>racers2-pc-decomp</b></a><br><sub>Torisutan</sub></td><td>클로즈드 소스 PC 버전 레고 레이서 2를 처음부터 역컴파일하여 다시 컴파일하면 원본 바이너리와 완전히 같게 만드는 것을 목표로 합니다.</td></tr>
+<tr><td>—</td><td><a href="https://github.com/b63691816-beep/Spore-Decomp"><b>Spore decompilation</b></a></td><td>2008년 게임 Spore의 바이너리에서 소스 코드를 재구성하는 커뮤니티 프로젝트로, 일치하는 C++ 디컴파일을 목표로 합니다.</td></tr>
 </table>
 
 </details>
@@ -806,7 +824,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+52)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+54)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -855,6 +873,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/YuutaTsubasa/MarbleKnightsRecompiled"><b>MarbleKnightsRecompiled</b></a><br><sub>YuutaTsubasa</sub></td><td>클로즈드 소스 Apple Arcade 게임 Marble Knights(Unity IL2CPP, iOS ARM64)를 정적 재컴파일하여 네이티브 Windows 빌드로 만드는 비공식 프로젝트. 게임 데이터 없음, 직접 준비 필요.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/pedryvo/comanche3-decomp"><b>comanche3-decomp</b></a><br><sub>pedryvo</sub></td><td>폐쇄 소스 DOS 게임 Comanche 3의 리버스 엔지니어링과 현대적인 무료 Rust 재구현. 플레이 가능한 MVP는 원본 지형을 로드하고 훈련 미션을 비행. 자신의 게임 데이터 필요.</td></tr>
 <tr><td><a href="https://github.com/saintiron82/macross30-recomp"><img src="https://opengraph.githubassets.com/1/saintiron82/macross30-recomp" width="160" alt="saintiron82/macross30-recomp"></a></td><td><a href="https://github.com/saintiron82/macross30-recomp"><b>macross30-recomp</b></a><br><sub>saintiron82</sub></td><td>2013년 PS3 게임 《Macross 30: Voices across the Galaxy》를 정적 재컴파일로 Windows 포트로 만든 것. 자신의 ISO 필요.</td></tr>
+<tr><td><a href="https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha"><img src="https://raw.githubusercontent.com/matrixblad77/mtg-dreamcast-recomp-alpha/main/assets/screenshots/training.png" width="160" alt="matrixblad77/mtg-dreamcast-recomp-alpha"></a></td><td><a href="https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha"><b>mtg-dreamcast-recomp-alpha</b></a><br><sub>matrixblad77</sub></td><td>코드의 정적 재컴파일을 통해 클로즈드 소스 드림캐스트 버전 매직: 더 개더링을 초기 Windows 버전으로 만듭니다.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/carlhako/keen-clone"><b>keen-clone</b></a><br><sub>carlhako</sub></td><td>REA + Ghidra로 함수 단위 복원한 Commander Keen 1의 네이티브 Linux/SDL2 재구현</td></tr>
 <tr><td>—</td><td><a href="https://github.com/NathanKanaeru/samp-client-re"><b>samp-client-re</b></a><br><sub>NathanKanaeru</sub></td><td>REA/Ghidra로 아키텍처를 복원한 SA-MP 0.3.DL-R1 클린룸 클라이언트 재구현</td></tr>
 <tr><td>—</td><td><a href="https://github.com/thepoprock/mudbrick"><b>mudbrick</b></a><br><sub>thepoprock</sub></td><td>클로즈드 소스인 시드 마이어의 문명 II(1996)를 클린룸 방식으로 처음부터 TypeScript로 다시 쓴 무료 오픈소스 브라우저 재구현. MIT 라이선스.</td></tr>
@@ -862,6 +881,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/demerest/boogerman-pc"><b>boogerman-pc</b></a><br><sub>demerest</sub></td><td>폐쇄형 Mega Drive 게임 Boogerman를 정적 재컴파일로 네이티브 PC / Steam Deck 버전으로 만들었다. 본인 덤프가 필요하다.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/maximo1400/RobinHood"><b>Robin Hood: The Legend of Sherwood</b></a></td><td>2002년 게임 《로빈 후드: 셰우드 전설》의 엔진을 Rust로 처음부터 다시 만든 클린룸 재구현. 본인 게임 데이터가 필요함.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/darkuni/mrdo-arcade"><b>Mr. Do!+ native port</b></a></td><td>1982년 아케이드 게임 《미스터 두!》를 네이티브 Go 프로그램으로 포팅. 원본 ROM을 그대로 실행하고 와이드스크린과 통계 패널을 추가.</td></tr>
+<tr><td><a href="https://github.com/kejoat/open-atrain4"><img src="https://opengraph.githubassets.com/1/kejoat/open-atrain4" width="160" alt="kejoat/open-atrain4"></a></td><td><a href="https://github.com/kejoat/open-atrain4"><b>open-atrain4</b></a><br><sub>kejoat</sub></td><td>1995년 클로즈드 소스 DOS 철도 시뮬레이션 A-Train IV의 오픈소스 역공학과 현대적 재구현.</td></tr>
 </table>
 
 </details>
@@ -962,6 +982,8 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/B-Howell/soundconnect-desktop"><b>soundconnect-desktop</b></a><br><sub>B-Howell</sub></td><td>Windows 데스크톱에서 소니 블루투스 헤드폰 제어</td></tr>
 <tr><td>—</td><td><a href="https://github.com/squirelworks/Graal_analysis"><b>Graal_analysis</b></a><br><sub>squirelworks</sub></td><td>오래된 온라인 게임 《Graal》에 대한 상세한 리버스 엔지니어링 노트. 네트워크 프로토콜, 파일 형식, NPC 스크립트 언어, 클라이언트 내부를 다룸.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/ethanntann/massage-chair-mcp"><b>massage-chair-mcp</b></a><br><sub>ethanntann</sub></td><td>비공개 OSIM uDiva3 마사지 의자의 블루투스 LE 프로토콜을 리버스 엔지니어링해 AI 에이전트가 제어할 수 있는 MCP 서버로 만듦.</td></tr>
+<tr><td>—</td><td><a href="https://github.com/DarkEnergyProcessor/NPPS4"><b>NPPS4</b></a></td><td>서비스가 종료된 모바일 게임 Love Live! School Idol Festival의 온라인 기능을 재현하는 오픈소스 프라이빗 서버입니다.</td></tr>
+<tr><td>—</td><td><a href="https://github.com/unixoide/5th-echelon"><b>5th Echelon</b></a></td><td>공식 서버가 종료된 후에도 스플린터 셀 시리즈(특히 블랙리스트)의 멀티플레이를 유지하는 커뮤니티 전용 서버입니다.</td></tr>
 </table>
 
 <a id="atlas-firmware"></a>
@@ -1027,7 +1049,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+145)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+147)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -1162,6 +1184,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/RivaExits0/patchlens"><img src="images/patchlens-og.png" width="160" alt="RivaExits0/patchlens"></a></td><td><a href="https://github.com/RivaExits0/patchlens"><b>patchlens</b></a><br><sub>RivaExits0</sub></td><td>두 개의 클로즈드 소스 Windows PE 바이너리를 비교해 어떤 함수가 바뀌었는지 정확히 보여주는 오픈소스 CLI 및 AI 에이전트 도구. 패치 분석용.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/johnathanwbranson-commits/ReverseForge"><b>ReverseForge</b></a></td><td>REA와 다른 리버스 엔지니어링 도구들을 하나의 그래픽 창에 모아 놓은 무료 Windows 프로그램. 클로즈드 소스 소프트웨어를 분석하고 그 결과를 코딩 AI에게 넘길 수 있습니다.</td></tr>
 <tr><td><a href="https://github.com/Mnehmos/mnehmos.reverse-engineer.mcp"><img src="images/remcp.png" width="160" alt="Mnehmos/mnehmos.reverse-engineer.mcp"></a></td><td><a href="https://github.com/Mnehmos/mnehmos.reverse-engineer.mcp"><b>mnehmos.reverse-engineer.mcp</b></a><br><sub>Mnehmos</sub></td><td>코딩 에이전트가 바이너리를 읽기 전용으로 분석하고 JVM 코드를 디컴파일할 수 있게 하는 MCP 서버</td></tr>
+<tr><td><a href="https://github.com/zevatov/RetroTAS"><img src="https://opengraph.githubassets.com/1/zevatov/RetroTAS" width="160" alt="zevatov/RetroTAS"></a></td><td><a href="https://github.com/zevatov/RetroTAS"><b>RetroTAS</b></a><br><sub>zevatov</sub></td><td>NES 게임 역공학, 글리치 찾기, TAS 스피드런 자동 생성을 돕는 로컬 MCP 서버와 명령줄 도구.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/CurLeaf/dsh-command-rea"><b>dsh-command-rea</b></a><br><sub>CurLeaf</sub></td><td>DSH /rea 슬래시 명령. 요청을 REA 스킬과 MCP 도구로 라우팅.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/MistblastClear/UEBulkExport-rpocket"><b>UEBulkExport-rpocket</b></a><br><sub>MistblastClear</sub></td><td>언리얼 엔진 게임 컨테이너(.pak / .utoc / .ucas) 전체를 텍스처, 메시, 애니메이션, 오디오, 레벨이 든 폴더로 한 번에 추출하는 명령줄 도구.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/zarvox32/vb-native-decompiler"><b>vb-native-decompiler</b></a><br><sub>zarvox32</sub></td><td>클로즈드 소스 Visual Basic 5/6 네이티브 코드 프로그램을 읽기 쉬운 VB 소스로 디컴파일한 뒤, 모든 프로시저를 원본 기계어와 대조해 검증하는 도구.</td></tr>
@@ -1176,6 +1199,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td>—</td><td><a href="https://github.com/sirebacon/psxrecomp-decomp-bridge"><b>psxrecomp-decomp-bridge</b></a></td><td>PlayStation 게임 디컴파일의 함수 이름과 경계를 psxrecomp 정적 리컴파일에 넣어 생성된 코드가 func_80191B94 대신 실제 이름을 갖도록 하는 도구.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/RetroReversing/decomp-assets"><b>decomp-assets</b></a><br><sub>RetroReversing</sub></td><td>게임별 오프셋 목록 없이 파일 구조로 게임 에셋을 인식하고 미리 볼 수 있는 도구.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/clang-retro/softgfx"><b>softgfx</b></a><br><sub>clang-retro</sub></td><td>오래된 WinG, DirectDraw 등 그래픽 API를 클린룸으로 재구현해 클래식 PC 게임을 현대 Unix·Mac·DOS에서 실행할 수 있게 함.</td></tr>
+<tr><td>—</td><td><a href="https://github.com/mashbox-labs/mashbox-decomp"><b>mashbox-decomp</b></a></td><td>x86-64와 ARM 바이너리(리눅스/윈도우 드라이버 포함)를 읽기 쉬운 C 스타일 코드로 바꾸는 빠른 Rust 정적 디컴파일러입니다. AI 에이전트용 MCP 서버가 포함되어 있습니다.</td></tr>
 </table>
 
 </details>

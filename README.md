@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**638 catalog entries · 632 GitHub repositories · 10 skill workflows · 5 README languages**
+**652 catalog entries · 646 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -199,6 +199,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/RussoPhone/tomodachi-ltd-recomp"><b>tomodachi-ltd-recomp</b></a><br><sub>RussoPhone</sub></td><td>Early free open-source port that recompiles the Nintendo Switch game Tomodachi Life: Living the Dream into a native PC program (you need your own dump).</td></tr>
 <tr><td><a href="https://github.com/godofknife/TMSRecomp"><img src="images/tmsrecomp.png" width="160" alt="godofknife/TMSRecomp"></a></td><td><a href="https://github.com/godofknife/TMSRecomp"><b>TMSRecomp</b></a><br><sub>godofknife</sub></td><td>Turns Tokyo Mirage Sessions #FE Encore into a native PC game that runs without an emulator</td></tr>
 <tr><td><a href="https://github.com/IamWilmar/xenoblade3-recomp"><img src="https://raw.githubusercontent.com/IamWilmar/xenoblade3-recomp/main/docs/icon.png" width="160" alt="IamWilmar/xenoblade3-recomp"></a></td><td><a href="https://github.com/IamWilmar/xenoblade3-recomp"><b>xenoblade3-recomp</b></a><br><sub>IamWilmar</sub></td><td>A free open-source native Android port of the closed-source Xenoblade Chronicles 3 for specific handhelds. The game&#x27;s own ARM64 code runs natively with a reimplemented SDK. Bring your own extracted files.</td></tr>
+<tr><td><a href="https://github.com/savagewindrecomp/savagewind-recomp"><img src="https://opengraph.githubassets.com/1/savagewindrecomp/savagewind-recomp" width="160" alt="savagewindrecomp/savagewind-recomp"></a></td><td><a href="https://github.com/savagewindrecomp/savagewind-recomp"><b>savagewind-recomp</b></a><br><sub>savagewindrecomp</sub></td><td>Statically recompiles the closed-source Nintendo Switch version of The Legend of Zelda: Breath of the Wild into a native Windows/Linux executable.</td></tr>
 </table>
 
 ### NES / Famicom
@@ -538,6 +539,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/cdlewis/snowboardkidsplus-decomp">Preview unavailable · view original project</a></td><td><a href="https://github.com/cdlewis/snowboardkidsplus-decomp"><b>snowboardkidsplus-decomp</b></a><br><sub>cdlewis</sub></td><td>Matching decompilation of the closed-source PlayStation game Snowboard Kids Plus.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/TheSaltsmith69/chronocross_decomp"><b>chronocross_decomp</b></a><br><sub>TheSaltsmith69</sub></td><td>Work-in-progress byte-matching decompilation of the closed-source PS1 game Chrono Cross (USA). The main EXE rebuilds identically so far. Bring your own disc.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/jamescoward/ff8-decomp"><b>ff8-decomp</b></a><br><sub>jamescoward</sub></td><td>Free open-source project that is reverse-engineering and rewriting the code of the classic PS1 game Final Fantasy VIII from scratch so it can be rebuilt and understood.</td></tr>
+<tr><td>—</td><td><a href="https://github.com/lunavyqo/persona-decomp"><b>Revelations: Persona decomp</b></a></td><td>Clean-room project that turns the PS1 game Revelations: Persona back into matching C source code, byte for byte.</td></tr>
 </table>
 
 #### Remake / Port
@@ -547,6 +549,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/AndrewAltimit/legend-of-legaia-re"><b>legend-of-legaia-re</b></a><br><sub>AndrewAltimit</sub></td><td>From-scratch Rust reimplementation of the closed-source 1999 PlayStation game Legend of Legaia, based on Ghidra reverse-engineering of formats and logic. You supply your own disc image.</td></tr>
 <tr><td><a href="https://github.com/sal063/AC3-decomp"><img src="https://opengraph.githubassets.com/1/sal063/AC3-decomp" width="160" alt="sal063/AC3-decomp"></a></td><td><a href="https://github.com/sal063/AC3-decomp"><b>AC3-decomp</b></a><br><sub>sal063</sub></td><td>A native Windows rewrite of the PS1 flight combat game Ace Combat 3: Electrosphere, using C++ and Vulkan so you can play the original discs at higher resolution.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/carlhako/puchicarat-recomp"><b>puchicarat-recomp</b></a><br><sub>carlhako</sub></td><td>Native Linux port of the closed-source PSX puzzle game Puchi Carat via static recompilation. Includes MIPS-to-C recompiler and PSX hardware runtime. No game data included.</td></tr>
+<tr><td><a href="https://github.com/aitorcachero/breath4-recomp"><img src="https://opengraph.githubassets.com/1/aitorcachero/breath4-recomp" width="160" alt="aitorcachero/breath4-recomp"></a></td><td><a href="https://github.com/aitorcachero/breath4-recomp"><b>breath4-recomp</b></a><br><sub>aitorcachero</sub></td><td>Turns the original PlayStation 1 Breath of Fire IV into a native PC program that runs without an emulator. You still need your own game disc.</td></tr>
 </table>
 
 ### PlayStation 2
@@ -613,7 +616,19 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/Ptraaah/godhand-recompiled-android"><b>godhand-recompiled-android</b></a><br><sub>Ptraaah</sub></td><td>Free project that recompiles the PlayStation 2 beat-&#x27;em-up God Hand so it runs natively on Android phones (you need your own copy of the game).</td></tr>
 <tr><td>—</td><td><a href="https://github.com/Wifly413/ape-escape-3-recomp"><b>ape-escape-3-recomp</b></a><br><sub>Wifly413</sub></td><td>Native PC launcher for the closed-source PS2 game Ape Escape 3 (PAL) via static recompilation. Runs without an emulator; bring your own disc image.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/Krilliac/OmegaStrain-Reimplementation"><b>OmegaStrain-Reimplementation</b></a><br><sub>Krilliac</sub></td><td>Clean-room pure-native reimplementation research for the PS2 game Syphon Filter: The Omega Strain. Uses PCSX2 as a behavioral oracle; requires your own retail game data. No original code or assets included.</td></tr>
+<tr><td><a href="https://github.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp"><img src="https://raw.githubusercontent.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp/main/docs/branding/dotr_banner.png" width="160" alt="TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp"></a></td><td><a href="https://github.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp"><b>YuGiOh_The_Duelists_Of_The_Roses_Recomp</b></a><br><sub>TheBozos</sub></td><td>Rebuilds the closed-source PlayStation 2 game Yu-Gi-Oh! The Duelists of the Roses as a native Windows program by statically recompiling its code.</td></tr>
 </table>
+
+<details>
+<summary>Browse the complete category (+1)</summary>
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/DannyGT97/BT2-DX-Recomp"><img src="https://raw.githubusercontent.com/DannyGT97/BT2-DX-Recomp/master/assets/BT2%20Recomp%20Banner.png" width="160" alt="DannyGT97/BT2-DX-Recomp"></a></td><td><a href="https://github.com/DannyGT97/BT2-DX-Recomp"><b>BT2-DX-Recomp</b></a><br><sub>DannyGT97</sub></td><td>Adapts the existing BT2 Recomp native port so it can run the modified Dragon Ball Z Budokai Tenkaichi 2 DX disc version.</td></tr>
+</table>
+
+</details>
+
 
 ### Xbox / Xbox 360
 
@@ -658,6 +673,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/Tacitts/Peggle2Recomp"><b>Peggle2Recomp</b></a></td><td>Turns the closed-source Xbox 360 version of Peggle 2 into a native Windows program by statically recompiling its code.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/ShawnGengar/islands-of-wakfu-recomp"><b>islands-of-wakfu-recomp</b></a></td><td>Static recompilation of the closed-source Xbox 360 game Islands of Wakfu into a native PC program with Vulkan.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/zonehammer/darksector-recomp"><b>darksector-recomp</b></a></td><td>Static recompilation of the closed-source Xbox 360 game Dark Sector.</td></tr>
+<tr><td>—</td><td><a href="https://github.com/VinceIP/fci-recomp"><b>Far Cry Instincts / Evolution recomp</b></a></td><td>Turns the original Xbox Far Cry Instincts games into native Windows programs by recompiling their code, with better graphics and multiplayer.</td></tr>
 </table>
 
 #### Remake / Port
@@ -733,7 +749,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+42)</summary>
+<summary>Browse the complete category (+44)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -779,6 +795,8 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/Syn34/openTIT"><b>openTIT</b></a><br><sub>Syn34</sub></td><td>Decompilation of the PS3 game Sly Cooper: Thieves in Time into readable C++ that can build as a PC app. Progress around 29%. No game data.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp"><b>Carnage-Heart-EXA-Decomp</b></a><br><sub>ComfyShorts</sub></td><td>Decompilation of the closed-source PSP game Carnage Heart EXA. Bring your own dump.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/biggestsonicfan/vf2-decomp"><b>Virtua Fighter 2 decomp</b></a></td><td>Clean-room C rewrite of Virtua Fighter 2 that recovers the original game logic from the Sega Model 2 binary.</td></tr>
+<tr><td><a href="https://github.com/Torisutan/racers2-pc-decomp"><img src="https://opengraph.githubassets.com/1/Torisutan/racers2-pc-decomp" width="160" alt="Torisutan/racers2-pc-decomp"></a></td><td><a href="https://github.com/Torisutan/racers2-pc-decomp"><b>racers2-pc-decomp</b></a><br><sub>Torisutan</sub></td><td>A from-scratch decompilation that tries to make the original closed-source PC LEGO Racers 2 compile back to the exact same bytes.</td></tr>
+<tr><td>—</td><td><a href="https://github.com/b63691816-beep/Spore-Decomp"><b>Spore decompilation</b></a></td><td>A community effort to reconstruct the source code of the 2008 game Spore from its binary, aiming for a matching C++ decompilation.</td></tr>
 </table>
 
 </details>
@@ -806,7 +824,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+52)</summary>
+<summary>Browse the complete category (+54)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -855,6 +873,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/YuutaTsubasa/MarbleKnightsRecompiled"><b>MarbleKnightsRecompiled</b></a><br><sub>YuutaTsubasa</sub></td><td>Unofficial static recompilation that turns the closed-source Apple Arcade game Marble Knights (Unity IL2CPP, iOS ARM64) into a native Windows build. Bring your own copy; no game data included.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/pedryvo/comanche3-decomp"><b>comanche3-decomp</b></a><br><sub>pedryvo</sub></td><td>Reverse engineering and a modern free Rust reimplementation of the closed-source DOS game Comanche 3. Playable MVP loads original terrain and lets you fly a training mission. Bring your own game data.</td></tr>
 <tr><td><a href="https://github.com/saintiron82/macross30-recomp"><img src="https://opengraph.githubassets.com/1/saintiron82/macross30-recomp" width="160" alt="saintiron82/macross30-recomp"></a></td><td><a href="https://github.com/saintiron82/macross30-recomp"><b>macross30-recomp</b></a><br><sub>saintiron82</sub></td><td>Windows port of the 2013 PS3 game Macross 30: Voices across the Galaxy via static recompilation. Bring your own ISO.</td></tr>
+<tr><td><a href="https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha"><img src="https://raw.githubusercontent.com/matrixblad77/mtg-dreamcast-recomp-alpha/main/assets/screenshots/training.png" width="160" alt="matrixblad77/mtg-dreamcast-recomp-alpha"></a></td><td><a href="https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha"><b>mtg-dreamcast-recomp-alpha</b></a><br><sub>matrixblad77</sub></td><td>Early Windows version of the closed-source Dreamcast Magic: The Gathering card game, made by static recompilation of its code.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/carlhako/keen-clone"><b>keen-clone</b></a><br><sub>carlhako</sub></td><td>Native Linux/SDL2 reimplementation of Commander Keen 1, recovered function-by-function with REA + Ghidra</td></tr>
 <tr><td>—</td><td><a href="https://github.com/NathanKanaeru/samp-client-re"><b>samp-client-re</b></a><br><sub>NathanKanaeru</sub></td><td>Clean-room SA-MP 0.3.DL-R1 client reimplementation; architecture recovered with REA/Ghidra</td></tr>
 <tr><td>—</td><td><a href="https://github.com/thepoprock/mudbrick"><b>mudbrick</b></a><br><sub>thepoprock</sub></td><td>A clean-room, from-scratch open-source browser re-creation of the closed-source Sid Meier&#x27;s Civilization II (1996), written in TypeScript. MIT licensed.</td></tr>
@@ -862,6 +881,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/demerest/boogerman-pc"><b>boogerman-pc</b></a><br><sub>demerest</sub></td><td>Native PC and Steam Deck port of the closed-source Mega Drive game Boogerman via static recompilation. Bring your own dump.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/maximo1400/RobinHood"><b>Robin Hood: The Legend of Sherwood</b></a></td><td>Clean-room open-source engine rewrite of the 2002 game Robin Hood: The Legend of Sherwood, written in Rust, that loads your own original game data.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/darkuni/mrdo-arcade"><b>Mr. Do!+ native port</b></a></td><td>Native Go port of the 1982 arcade game Mr. Do! that runs the original ROMs with a widescreen layout and extra side-panel statistics.</td></tr>
+<tr><td><a href="https://github.com/kejoat/open-atrain4"><img src="https://opengraph.githubassets.com/1/kejoat/open-atrain4" width="160" alt="kejoat/open-atrain4"></a></td><td><a href="https://github.com/kejoat/open-atrain4"><b>open-atrain4</b></a><br><sub>kejoat</sub></td><td>Open-source reverse engineering and modern reimplementation of the closed-source DOS railway simulation A-Train IV from 1995.</td></tr>
 </table>
 
 </details>
@@ -962,6 +982,8 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/B-Howell/soundconnect-desktop"><b>soundconnect-desktop</b></a><br><sub>B-Howell</sub></td><td>Control Sony Bluetooth headphones from a Windows desktop app</td></tr>
 <tr><td>—</td><td><a href="https://github.com/squirelworks/Graal_analysis"><b>Graal_analysis</b></a><br><sub>squirelworks</sub></td><td>Detailed reverse-engineering notes on the old online game Graal: network protocol, file formats, NPC scripting language and client internals.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/ethanntann/massage-chair-mcp"><b>massage-chair-mcp</b></a><br><sub>ethanntann</sub></td><td>MCP server that reverse-engineered the closed Bluetooth LE protocol of the OSIM uDiva3 massage chair so an AI agent can control it.</td></tr>
+<tr><td>—</td><td><a href="https://github.com/DarkEnergyProcessor/NPPS4"><b>NPPS4</b></a></td><td>An open-source private server that recreates the online features of the discontinued mobile game Love Live! School Idol Festival.</td></tr>
+<tr><td>—</td><td><a href="https://github.com/unixoide/5th-echelon"><b>5th Echelon</b></a></td><td>Community-run dedicated server that keeps the multiplayer of Splinter Cell games (especially Blacklist) alive after official servers shut down.</td></tr>
 </table>
 
 <a id="atlas-firmware"></a>
@@ -1027,7 +1049,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+145)</summary>
+<summary>Browse the complete category (+147)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -1162,6 +1184,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/RivaExits0/patchlens"><img src="images/patchlens-og.png" width="160" alt="RivaExits0/patchlens"></a></td><td><a href="https://github.com/RivaExits0/patchlens"><b>patchlens</b></a><br><sub>RivaExits0</sub></td><td>Open-source CLI and AI-agent tool that compares two closed-source Windows PE binaries and shows exactly which functions changed, useful for patch analysis.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/johnathanwbranson-commits/ReverseForge"><b>ReverseForge</b></a></td><td>A free Windows program that puts REA and other reverse-engineering tools into one easy graphical window, so you can examine closed-source software and hand the findings to a coding AI.</td></tr>
 <tr><td><a href="https://github.com/Mnehmos/mnehmos.reverse-engineer.mcp"><img src="images/remcp.png" width="160" alt="Mnehmos/mnehmos.reverse-engineer.mcp"></a></td><td><a href="https://github.com/Mnehmos/mnehmos.reverse-engineer.mcp"><b>mnehmos.reverse-engineer.mcp</b></a><br><sub>Mnehmos</sub></td><td>An AI-friendly tool that lets coding agents inspect binaries and decompile JVM code without changing them</td></tr>
+<tr><td><a href="https://github.com/zevatov/RetroTAS"><img src="https://opengraph.githubassets.com/1/zevatov/RetroTAS" width="160" alt="zevatov/RetroTAS"></a></td><td><a href="https://github.com/zevatov/RetroTAS"><b>RetroTAS</b></a><br><sub>zevatov</sub></td><td>A local MCP server and command-line tool that helps reverse-engineer NES games, find glitches, and create TAS speedruns automatically.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/CurLeaf/dsh-command-rea"><b>dsh-command-rea</b></a><br><sub>CurLeaf</sub></td><td>DSH /rea slash command that routes requests to the REA skill and MCP tools.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/MistblastClear/UEBulkExport-rpocket"><b>UEBulkExport-rpocket</b></a><br><sub>MistblastClear</sub></td><td>A command-line tool that dumps an entire Unreal Engine game container (.pak / .utoc / .ucas) into one folder of textures, meshes, animations, audio and levels.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/zarvox32/vb-native-decompiler"><b>vb-native-decompiler</b></a><br><sub>zarvox32</sub></td><td>A tool that decompiles closed-source Visual Basic 5 and 6 native-code programs back into readable VB source, then checks every procedure against the original machine code.</td></tr>
@@ -1176,6 +1199,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td>—</td><td><a href="https://github.com/sirebacon/psxrecomp-decomp-bridge"><b>psxrecomp-decomp-bridge</b></a></td><td>A tool that takes function names from a PlayStation game decompilation and puts them into a psxrecomp recompilation so the generated code has real names instead of func_80191B94.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/RetroReversing/decomp-assets"><b>decomp-assets</b></a><br><sub>RetroReversing</sub></td><td>A tool that recognises and previews game assets by their structure, without needing per-game offset lists.</td></tr>
 <tr><td>—</td><td><a href="https://github.com/clang-retro/softgfx"><b>softgfx</b></a><br><sub>clang-retro</sub></td><td>Clean-room reimplementation of the old WinG, DirectDraw and related graphics APIs so classic PC games can run on modern Unix, Mac and DOS systems.</td></tr>
+<tr><td>—</td><td><a href="https://github.com/mashbox-labs/mashbox-decomp"><b>mashbox-decomp</b></a></td><td>A fast Rust tool that turns x86-64 and ARM binaries (including Linux and Windows drivers) into readable C-like code, with an MCP server so AI agents can use it.</td></tr>
 </table>
 
 </details>
