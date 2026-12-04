@@ -5070,5 +5070,37 @@
     "https://github.com/Mnehmos/mnehmos.reverse-engineer.mcp",
     "No",
     "Read-only MCP server for binary analysis: PE/ELF/Mach-O, disassembly, JVM decompilation, crypto identification."
+  ],
+  [
+    "gc",
+    "decomp",
+    "Spartan: Total Warrior (GameCube)",
+    "https://github.com/alydarus/stw-decomp",
+    "No",
+    "Matching decompilation of the 2005 GameCube game Spartan: Total Warrior; 96.6% of functions matched."
+  ],
+  [
+    "pc",
+    "remake",
+    "Robin Hood: The Legend of Sherwood",
+    "https://github.com/maximo1400/RobinHood",
+    "No",
+    "Clean-room Rust engine reimplementation of the 2002 game Robin Hood: The Legend of Sherwood."
+  ],
+  [
+    "app",
+    "remake",
+    "File Locksmith RS",
+    "https://github.com/mewisme/file-locksmith",
+    "No",
+    "Native Rust reimplementation of Microsoft PowerToys File Locksmith tool."
+  ],
+  [
+    "pc",
+    "remake",
+    "Mr. Do!+ native port",
+    "https://github.com/darkuni/mrdo-arcade",
+    "No",
+    "Native Go port of the 1982 arcade game Mr. Do! with widescreen layout and extra stats panels."
   ]
 ]

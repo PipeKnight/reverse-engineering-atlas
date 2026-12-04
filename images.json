@@ -1479,5 +1479,33 @@
     "wiki",
     "https://upload.wikimedia.org/wikipedia/en/7/7a/OcarinaofTime2026.jpeg",
     "Cover art of The Legend of Zelda: Ocarina of Time (2026 Nintendo Switch 2 remake) via Wikipedia ([file page](https://en.wikipedia.org/wiki/File:OcarinaofTime2026.jpeg)); © Nintendo, shown for identification — not project UI. Verified 2026-12-04 (Beijing) against https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game) and Nintendo eShop https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/. This is the Switch 2 remake key art, not the 1998 N64 box."
+  ],
+  "Spartan: Total Warrior (GameCube)": [
+    [
+      "og",
+      "images/stw-decomp-og.png",
+      "GitHub opengraph image for alydarus/stw-decomp"
+    ]
+  ],
+  "Robin Hood: The Legend of Sherwood": [
+    [
+      "og",
+      "images/robinhood-og.png",
+      "GitHub opengraph image for maximo1400/RobinHood"
+    ]
+  ],
+  "File Locksmith RS": [
+    [
+      "og",
+      "images/file-locksmith-og.png",
+      "GitHub opengraph image for mewisme/file-locksmith"
+    ]
+  ],
+  "Mr. Do!+ native port": [
+    [
+      "og",
+      "images/mrdo-og.png",
+      "GitHub opengraph image for darkuni/mrdo-arcade"
+    ]
   ]
 }

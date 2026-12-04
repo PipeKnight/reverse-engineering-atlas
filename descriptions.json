@@ -4436,5 +4436,33 @@
     "zh-TW": "把世嘉土星和街機版《蒼穹紅蓮隊》（Terra Diver）靜態重編譯成原生 PC 程式，用自己的碟就能在現代電腦上玩這款射擊遊戲。",
     "ja": "セガサターンとアーケード版の Terra Diver（蒼穹紅蓮隊）をネイティブ PC に静的再コンパイル。自分のディスクから現代のパソコンで遊べる。",
     "ko": "세가 새턴과 아케이드 버전의 Terra Diver(蒼穹紅蓮隊)를 네이티브 PC로 정적 재컴파일. 자신의 디스크로 현대 컴퓨터에서 플레이 가능."
+  },
+  "Spartan: Total Warrior (GameCube)": {
+    "en": "Matching decompilation that rebuilds the source of the 2005 GameCube game Spartan: Total Warrior so it compiles to the exact same machine code.",
+    "zh-CN": "把 2005 年 GameCube 游戏《斯巴达：全面战争》的源代码从零还原出来，编译后机器码和原版完全一致的匹配反编译项目。",
+    "zh-TW": "把 2005 年 GameCube 遊戲《斯巴達：全面戰爭》的原始碼從零還原出來，編譯後機器碼和原版完全一致的匹配反編譯專案。",
+    "ja": "2005年のゲームキューブ用ゲーム『スパルタン：トータル・ウォリアー』のソースコードをゼロから復元し、元の機械語と完全一致するようにするマッチング逆コンパイル。",
+    "ko": "2005년 게임큐브 게임 《스파르탄: 토탈 워리어》의 소스코드를 처음부터 복원해서 원본과 기계어가 완전히 같게 만드는 매칭 디컴파일 프로젝트."
+  },
+  "Robin Hood: The Legend of Sherwood": {
+    "en": "Clean-room open-source engine rewrite of the 2002 game Robin Hood: The Legend of Sherwood, written in Rust, that loads your own original game data.",
+    "zh-CN": "用 Rust 从零重写了一个类似《罗宾汉：舍伍德传奇》（2002）的开源游戏引擎，需要你自己提供原版游戏数据才能玩。",
+    "zh-TW": "用 Rust 從零重寫了一個類似《羅賓漢：舍伍德傳奇》（2002）的開源遊戲引擎，需要你自己提供原版遊戲資料才能玩。",
+    "ja": "2002年のゲーム『ロビンフッド：レジェンド・オブ・シャーウッド』のエンジンをRustでゼロから書き直したクリーンルーム再実装。自分のゲームデータを使って動く。",
+    "ko": "2002년 게임 《로빈 후드: 셰우드 전설》의 엔진을 Rust로 처음부터 다시 만든 클린룸 재구현. 본인 게임 데이터가 필요함."
+  },
+  "File Locksmith RS": {
+    "en": "Native Rust rewrite of Microsoft PowerToys’ File Locksmith tool that shows which processes are locking a file and lets you close them.",
+    "zh-CN": "用 Rust 从零重写了微软 PowerToys 里的「文件锁匠」工具：能查出哪个进程占着文件不放，还能把它们关掉。",
+    "zh-TW": "用 Rust 從零重寫了微軟 PowerToys 裡的「檔案鎖匠」工具：能查出哪個行程佔著檔案不放，還能把它們關掉。",
+    "ja": "Microsoft PowerToysの「File Locksmith」ツールをRustでゼロから作り直したもの。どのプロセスがファイルを掴んでいるか表示して終了できる。",
+    "ko": "마이크로소프트 PowerToys의 File Locksmith 도구를 Rust로 처음부터 다시 만든 것. 어떤 프로세스가 파일을 잡고 있는지 보여주고 끝낼 수 있음."
+  },
+  "Mr. Do!+ native port": {
+    "en": "Native Go port of the 1982 arcade game Mr. Do! that runs the original ROMs with a widescreen layout and extra side-panel statistics.",
+    "zh-CN": "把 1982 年街机游戏《嘟嘟先生》（Mr. Do!）做成原生 Go 程序，直接跑原版 ROM，还加了宽屏布局和侧边统计面板。",
+    "zh-TW": "把 1982 年街機遊戲《嘟嘟先生》（Mr. Do!）做成原生 Go 程式，直接跑原版 ROM，還加了寬螢幕佈局和側邊統計面板。",
+    "ja": "1982年のアーケードゲーム『ミスター・ドゥ！』をネイティブなGoプログラムに移植。オリジナルROMをそのまま動かし、ワイドスクリーンと統計パネルを追加。",
+    "ko": "1982년 아케이드 게임 《미스터 두!》를 네이티브 Go 프로그램으로 포팅. 원본 ROM을 그대로 실행하고 와이드스크린과 통계 패널을 추가."
   }
 }
