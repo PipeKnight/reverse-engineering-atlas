@@ -5214,5 +5214,85 @@
     "https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha",
     "No",
     "Windows alpha of Magic: The Gathering (Dreamcast) via static recompilation."
+  ],
+  [
+    "pc",
+    "remake",
+    "Plastic-time/System35-rs",
+    "https://github.com/Plastic-time/System35-rs",
+    "No",
+    "Rust reimplementation of the AliceSoft System 3.5 visual novel engine; runs original scenarios with your own game files."
+  ],
+  [
+    "pc",
+    "decomp",
+    "UniqueName54321/gd1recomp",
+    "https://github.com/UniqueName54321/gd1recomp",
+    "No",
+    "Matching C++ reconstruction of the Android Geometry Dash 1.0 binary (source + verification only)."
+  ],
+  [
+    "tooling",
+    "",
+    "760hdz-creator/Xbox360-Recomp-Tools",
+    "https://github.com/760hdz-creator/Xbox360-Recomp-Tools",
+    "No",
+    "Shared toolkit for Xbox 360 static recompilation ports: runtime, disc tools, GPU/XMA helpers, etc."
+  ],
+  [
+    "pc",
+    "decomp",
+    "RobinDigitalPro/yr-1001-decomp",
+    "https://github.com/RobinDigitalPro/yr-1001-decomp",
+    "No",
+    "Readable C++ that rebuilds the Steam Yuri's Revenge gamemd.exe 1.001 byte-for-byte."
+  ],
+  [
+    "pc",
+    "remake",
+    "ErikBergamim/ben10-vilgax-attacks-recomp",
+    "https://github.com/ErikBergamim/ben10-vilgax-attacks-recomp",
+    "No",
+    "Experimental static recompilation of Ben 10: Alien Force – Vilgax Attacks to native Linux (own copy required)."
+  ],
+  [
+    "nes",
+    "remake",
+    "GrubGrubgit/cv2-recomp",
+    "https://github.com/GrubGrubgit/cv2-recomp",
+    "No",
+    "Static recompilation of Castlevania II: Simon's Quest (NES) plus an English retranslation variant."
+  ],
+  [
+    "tooling",
+    "",
+    "JungHoonGhae/binstudio",
+    "https://github.com/JungHoonGhae/binstudio",
+    "No",
+    "Desktop tool that turns compiled binaries into readable C and control-flow graphs, with live AI agent renaming/explanation."
+  ],
+  [
+    "tooling",
+    "",
+    "Componentopierce/redec",
+    "https://github.com/Componentopierce/redec",
+    "No",
+    "Fast multithreaded Rust x86/x64 decompiler with CLI and MCP server for AI agents."
+  ],
+  [
+    "tooling",
+    "",
+    "Veyra-rust/Veyra",
+    "https://github.com/Veyra-rust/Veyra",
+    "No",
+    "Terminal-native Rust tool for binary inspection and decompilation of native executables."
+  ],
+  [
+    "pc",
+    "remake",
+    "Linkatplug/DoubleTroubleRecomp",
+    "https://github.com/Linkatplug/DoubleTroubleRecomp",
+    "No",
+    "Static recompilation of Bud Tucker in Double Trouble (DOS 1996) to native C with HD/4K and mod support."
   ]
 ]

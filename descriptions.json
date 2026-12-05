@@ -4562,5 +4562,75 @@
     "zh-TW": "透過靜態重編譯，把閉源的 Dreamcast 版《萬智牌》做成早期 Windows 可執行版本。",
     "ja": "コードの静的再コンパイルによって、クローズドソースのドリームキャスト版マジック：ザ・ギャザリングを早期の Windows 版にします。",
     "ko": "코드의 정적 재컴파일을 통해 클로즈드 소스 드림캐스트 버전 매직: 더 개더링을 초기 Windows 버전으로 만듭니다."
+  },
+  "Plastic-time/System35-rs": {
+    "en": "Free open-source Rust rewrite of the old AliceSoft System 3.5 engine that runs the original visual novels (bring your own game files).",
+    "zh-CN": "用 Rust 从零重写的 AliceSoft System 3.5 视觉小说引擎，可以运行原版游戏（需要自己提供游戏文件）。",
+    "zh-TW": "用 Rust 從零重寫的 AliceSoft System 3.5 視覺小說引擎，可以執行原版遊戲（需要自己提供遊戲檔案）。",
+    "ja": "AliceSoft System 3.5 のビジュアルノベルエンジンを Rust でゼロから作り直したもの。元のゲームを動かせる（ゲームファイルは自分で用意）。",
+    "ko": "AliceSoft System 3.5 비주얼 노벨 엔진을 Rust로 처음부터 다시 만든 것. 원본 게임을 실행할 수 있음 (게임 파일은 직접 준비)."
+  },
+  "UniqueName54321/gd1recomp": {
+    "en": "Matching C++ reconstruction of the old Android Geometry Dash 1.0 so the binary can be verified byte-for-byte (not a playable port).",
+    "zh-CN": "把安卓版几何冲刺（Geometry Dash）1.0 的二进制还原成可验证的 C++ 源码，做到逐字节一致（不是可玩的移植版）。",
+    "zh-TW": "把 Android 版幾何衝刺（Geometry Dash）1.0 的二進位檔還原成可驗證的 C++ 原始碼，做到逐位元組一致（不是可玩的移植版）。",
+    "ja": "Android 版 Geometry Dash 1.0 のバイナリを、バイト単位で一致する検証可能な C++ ソースに復元したもの（プレイ可能な移植ではない）。",
+    "ko": "안드로이드 Geometry Dash 1.0 바이너리를 바이트 단위로 일치하는 검증 가능한 C++ 소스로 복원한 것 (플레이 가능한 포트는 아님)."
+  },
+  "760hdz-creator/Xbox360-Recomp-Tools": {
+    "en": "Open toolkit that collects the common pieces needed to statically recompile Xbox 360 games to PC (runtime, disc tools, audio/GPU helpers, etc.).",
+    "zh-CN": "把静态重编译 Xbox 360 游戏到 PC 时常用的工具都收集到一起的开源套件（运行时、光盘工具、音频/GPU 辅助等）。",
+    "zh-TW": "把靜態重編譯 Xbox 360 遊戲到 PC 時常用的工具都收集到一起的開源套件（執行時、光碟工具、音訊/GPU 輔助等）。",
+    "ja": "Xbox 360 ゲームを PC に静的再コンパイルするときに必要な共通ツール（ランタイム、ディスクツール、音声/GPU ヘルパーなど）をまとめたオープンキット。",
+    "ko": "Xbox 360 게임을 PC로 정적 재컴파일할 때 필요한 공통 도구들(런타임, 디스크 도구, 오디오/GPU 헬퍼 등)을 모아 둔 오픈 툴킷."
+  },
+  "RobinDigitalPro/yr-1001-decomp": {
+    "en": "Readable C++ source that rebuilds the Steam version of Command & Conquer: Yuri's Revenge 1.001 so the resulting executable matches the original byte-for-byte.",
+    "zh-CN": "把 Steam 版《命令与征服：尤里的复仇》1.001 的 exe 还原成可读的 C++ 源码，编译出来和原版逐字节一致。",
+    "zh-TW": "把 Steam 版《命令與征服：尤里的復仇》1.001 的 exe 還原成可讀的 C++ 原始碼，編譯出來和原版逐位元組一致。",
+    "ja": "Steam 版 Command & Conquer: Yuri's Revenge 1.001 の exe を、コンパイルすると元のバイナリとバイト単位で一致する読みやすい C++ ソースに復元したもの。",
+    "ko": "Steam 버전 Command & Conquer: Yuri's Revenge 1.001 exe를 컴파일하면 원본과 바이트 단위로 일치하는 읽기 쉬운 C++ 소스로 복원한 것."
+  },
+  "ErikBergamim/ben10-vilgax-attacks-recomp": {
+    "en": "Experimental project that statically recompiles Ben 10: Alien Force – Vilgax Attacks into a native Linux program (you need your own game files).",
+    "zh-CN": "实验性地把《Ben 10：异形力量 – Vilgax 攻击》静态重编译成原生 Linux 程序（需要自己提供游戏文件）。",
+    "zh-TW": "實驗性地把《Ben 10：異形力量 – Vilgax 攻擊》靜態重編譯成原生 Linux 程式（需要自己提供遊戲檔案）。",
+    "ja": "Ben 10: Alien Force – Vilgax Attacks をネイティブ Linux プログラムに静的再コンパイルする実験的プロジェクト（ゲームファイルは自分で用意）。",
+    "ko": "Ben 10: Alien Force – Vilgax Attacks를 네이티브 Linux 프로그램으로 정적 재컴파일하는 실험적 프로젝트 (게임 파일은 직접 준비)."
+  },
+  "GrubGrubgit/cv2-recomp": {
+    "en": "Static recompilation of the NES classic Castlevania II: Simon's Quest into native code, plus a version with an English retranslation.",
+    "zh-CN": "把 NES 经典《恶魔城 II：西蒙的探索》静态重编译成原生代码，还附带一个英语重译版。",
+    "zh-TW": "把 NES 經典《惡魔城 II：西蒙的探索》靜態重編譯成原生程式碼，還附帶一個英語重譯版。",
+    "ja": "NES の名作 Castlevania II: Simon's Quest をネイティブコードに静的再コンパイルしたもの。英語再翻訳版も付属。",
+    "ko": "NES 클래식 Castlevania II: Simon's Quest를 네이티브 코드로 정적 재컴파일한 것. 영어 재번역 버전도 포함."
+  },
+  "JungHoonGhae/binstudio": {
+    "en": "Desktop app that quickly turns compiled Windows/macOS/Linux programs into readable C and flow charts so an AI agent can rename and explain the code on the spot.",
+    "zh-CN": "桌面工具，能快速把编译好的 Windows/macOS/Linux 程序转成可读的 C 代码和流程图，让 AI 助手当场给函数起名并解释。",
+    "zh-TW": "桌面工具，能快速把編譯好的 Windows/macOS/Linux 程式轉成可讀的 C 程式碼和流程圖，讓 AI 助手當場給函式起名並解釋。",
+    "ja": "コンパイル済みの Windows/macOS/Linux プログラムを素早く読みやすい C とフローチャートに変換し、AI エージェントがその場で関数名を付けたり説明したりできるデスクトップアプリ。",
+    "ko": "컴파일된 Windows/macOS/Linux 프로그램을 빠르게 읽기 쉬운 C와 흐름도로 바꿔서, AI 에이전트가 그 자리에서 함수 이름을 붙이고 설명할 수 있는 데스크톱 앱."
+  },
+  "Componentopierce/redec": {
+    "en": "Fast open-source Rust decompiler for x86/x64 binaries that also works as an MCP server so AI agents like Claude can use it.",
+    "zh-CN": "用 Rust 写的快速 x86/x64 反编译器，还能当 MCP 服务器给 Claude 这类 AI 助手用。",
+    "zh-TW": "用 Rust 寫的快速 x86/x64 反編譯器，還能當 MCP 伺服器給 Claude 這類 AI 助手用。",
+    "ja": "Rust で書かれた高速な x86/x64 逆コンパイラ。MCP サーバーとしても動き、Claude などの AI エージェントから使える。",
+    "ko": "Rust로 만든 빠른 x86/x64 디컴파일러. MCP 서버로도 작동해서 Claude 같은 AI 에이전트가 사용할 수 있음."
+  },
+  "Veyra-rust/Veyra": {
+    "en": "Command-line tool written in Rust for looking inside native binaries and decompiling them right in the terminal.",
+    "zh-CN": "用 Rust 写的命令行工具，能在终端里直接查看原生二进制文件并进行反编译。",
+    "zh-TW": "用 Rust 寫的命令列工具，能在終端機裡直接查看原生二進位檔並進行反編譯。",
+    "ja": "ネイティブバイナリの中身を見て、その場で逆コンパイルできる Rust 製のコマンドラインツール。",
+    "ko": "네이티브 바이너리 내부를 살펴보고 그 자리에서 디컴파일할 수 있는 Rust로 만든 명령줄 도구."
+  },
+  "Linkatplug/DoubleTroubleRecomp": {
+    "en": "Static recompilation of the 1996 DOS adventure Bud Tucker in Double Trouble into native C, with HD/4K support and mods (own copy needed).",
+    "zh-CN": "把 1996 年的 DOS 冒险游戏《Bud Tucker in Double Trouble》静态重编译成原生 C 代码，支持 HD/4K 和模组（需要自己的游戏副本）。",
+    "zh-TW": "把 1996 年的 DOS 冒險遊戲《Bud Tucker in Double Trouble》靜態重編譯成原生 C 程式碼，支援 HD/4K 和模組（需要自己的遊戲副本）。",
+    "ja": "1996 年の DOS アドベンチャー Bud Tucker in Double Trouble をネイティブ C に静的再コンパイルしたもの。HD/4K と Mod 対応（ゲームは自分で用意）。",
+    "ko": "1996년 DOS 어드벤처 Bud Tucker in Double Trouble를 네이티브 C로 정적 재컴파일한 것. HD/4K와 모드 지원 (게임은 직접 준비)."
   }
 }
