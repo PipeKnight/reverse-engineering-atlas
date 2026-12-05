@@ -6,7 +6,7 @@
 4. Not accepted: cracks, DRM bypass, piracy, projects that ship ROMs, game files or other copyrighted assets.
 5. Links must return HTTP 200 (or a valid redirect).
 6. Update the source data and regenerate all five READMEs (en, zh-CN, zh-TW, ja, ko) in the same PR. Every description needs all five language keys; an English summary in each key is an acceptable fallback until reviewed translations are available. Shared navigation and guidance live in `readme_content.py` and are localized in all five languages.
-7. Images: only redistributable images, with source and license credited in `images.json`. Generated catalog tables show the cover thumbnail, not an Image source column.
+7. Images: only redistributable images, with source and license credited in `images.json`. Generated catalog tables show the cover thumbnail, not an Image source column. Platform distinction uses original CC0 badges in `images/platforms/` (see that folder's credits). `render.py` places the matching badge in the Image cell at generation time; do not overwrite cover files. Source-platform overrides (for example a PSP title filed under PC) live in `platform_badges.json`. Do not copy official Nintendo, Sony, Microsoft or Sega logos.
 
 ## Skill technology map
 

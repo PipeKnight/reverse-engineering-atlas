@@ -29,7 +29,7 @@ CONTENT = {
         "rea_summary": "Expand {count} REA-tagged entries",
         "resources": "Data and contributions",
         "resources_lines": [
-            "[data.json](data.json) contains catalog entries; [descriptions.json](descriptions.json) contains display summaries. [game_groups.json](game_groups.json) groups independent projects that target the same game. [skill-map.json](skill-map.json) records technique mappings and source evidence. [llms.txt](llms.txt) provides a compact index for agents.",
+            "[data.json](data.json) contains catalog entries; [descriptions.json](descriptions.json) contains display summaries. [game_groups.json](game_groups.json) groups independent projects that target the same game. [platform_badges.json](platform_badges.json) maps source platforms to the original Image-cell badges. [skill-map.json](skill-map.json) records technique mappings and source evidence. [llms.txt](llms.txt) provides a compact index for agents.",
             "To add or correct a project, follow [CONTRIBUTING.md](CONTRIBUTING.md), edit the source data and run `python render.py` followed by `python validate.py`. Do not edit generated READMEs directly. Some ordering uses the stored [star snapshot](stars.json), not live popularity or a quality ranking.",
         ],
     },
@@ -61,7 +61,7 @@ CONTENT = {
         "rea_summary": "展开 {count} 条 REA 标记记录",
         "resources": "数据与贡献",
         "resources_lines": [
-            "[data.json](data.json) 保存目录条目，[descriptions.json](descriptions.json) 保存展示简介；[game_groups.json](game_groups.json) 把同一游戏的独立项目归在一起；[skill-map.json](skill-map.json) 保存技术映射与来源证据；[llms.txt](llms.txt) 提供面向 Agent 的简明索引。",
+            "[data.json](data.json) 保存目录条目，[descriptions.json](descriptions.json) 保存展示简介；[game_groups.json](game_groups.json) 把同一游戏的独立项目归在一起；[platform_badges.json](platform_badges.json) 把来源平台对应到 Image 单元格的原创徽章；[skill-map.json](skill-map.json) 保存技术映射与来源证据；[llms.txt](llms.txt) 提供面向 Agent 的简明索引。",
             "新增或纠错请先读 [CONTRIBUTING.md](CONTRIBUTING.md)，修改源数据后运行 `python render.py` 和 `python validate.py`，不要直接改生成的 README。部分排序采用 [stars.json](stars.json) 中的历史快照，不代表实时热度或质量排名。",
         ],
     },
@@ -93,7 +93,7 @@ CONTENT = {
         "rea_summary": "展開 {count} 筆 REA 標記記錄",
         "resources": "資料與貢獻",
         "resources_lines": [
-            "[data.json](data.json) 儲存目錄記錄，[descriptions.json](descriptions.json) 儲存顯示簡介；[game_groups.json](game_groups.json) 把同一遊戲的獨立專案歸在一起；[skill-map.json](skill-map.json) 儲存技術映射與來源證據；[llms.txt](llms.txt) 提供 Agent 簡明索引。",
+            "[data.json](data.json) 儲存目錄記錄，[descriptions.json](descriptions.json) 儲存顯示簡介；[game_groups.json](game_groups.json) 把同一遊戲的獨立專案歸在一起；[platform_badges.json](platform_badges.json) 把來源平台對應到 Image 儲存格的原創徽章；[skill-map.json](skill-map.json) 儲存技術映射與來源證據；[llms.txt](llms.txt) 提供 Agent 簡明索引。",
             "新增或更正前請閱讀 [CONTRIBUTING.md](CONTRIBUTING.md)，修改來源資料後執行 `python render.py` 與 `python validate.py`，不要直接修改生成的 README。部分排序使用 [stars.json](stars.json) 歷史快照，不代表即時熱門程度或品質排名。",
         ],
     },
@@ -125,7 +125,7 @@ CONTENT = {
         "rea_summary": "REA タグ付き {count} 項目を展開",
         "resources": "データと貢献",
         "resources_lines": [
-            "[data.json](data.json) は項目、[descriptions.json](descriptions.json) は表示用説明、[game_groups.json](game_groups.json) は同一ゲームの独立プロジェクトのグループ、[skill-map.json](skill-map.json) は技術分類と根拠、[llms.txt](llms.txt) はエージェント向けの簡潔な索引です。",
+            "[data.json](data.json) は項目、[descriptions.json](descriptions.json) は表示用説明、[game_groups.json](game_groups.json) は同一ゲームの独立プロジェクトのグループ、[platform_badges.json](platform_badges.json) はソース機種と Image 欄のオリジナルバッジの対応、[skill-map.json](skill-map.json) は技術分類と根拠、[llms.txt](llms.txt) はエージェント向けの簡潔な索引です。",
             "追加・修正は [CONTRIBUTING.md](CONTRIBUTING.md) を参照し、元データを編集して `python render.py` と `python validate.py` を実行してください。生成された README は直接編集しません。一部の並び順は [stars.json](stars.json) の過去の記録に基づき、最新の人気や品質の順位ではありません。",
         ],
     },
@@ -157,7 +157,7 @@ CONTENT = {
         "rea_summary": "REA 태그 항목 {count}개 펼치기",
         "resources": "데이터와 기여",
         "resources_lines": [
-            "[data.json](data.json)은 목록 항목, [descriptions.json](descriptions.json)은 표시 설명, [game_groups.json](game_groups.json)은 같은 게임의 독립 프로젝트 묶음, [skill-map.json](skill-map.json)은 기술 연결과 근거, [llms.txt](llms.txt)은 에이전트용 요약 색인입니다.",
+            "[data.json](data.json)은 목록 항목, [descriptions.json](descriptions.json)은 표시 설명, [game_groups.json](game_groups.json)은 같은 게임의 독립 프로젝트 묶음, [platform_badges.json](platform_badges.json)은 원본 플랫폼과 Image 칸 배지 대응, [skill-map.json](skill-map.json)은 기술 연결과 근거, [llms.txt](llms.txt)은 에이전트용 요약 색인입니다.",
             "추가·수정은 [CONTRIBUTING.md](CONTRIBUTING.md)를 읽고 원본 데이터를 편집한 뒤 `python render.py`와 `python validate.py`를 실행하세요. 생성된 README는 직접 수정하지 마세요. 일부 정렬은 [stars.json](stars.json)의 과거 기록을 사용하며 실시간 인기나 품질 순위가 아닙니다.",
         ],
     },

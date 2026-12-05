@@ -175,3 +175,72 @@ class DiscoveryContract(unittest.TestCase):
         self.assertIn('SwitchRECOMP-Dev/Switch2RECOMP', readme[tooling:])
         self.assertIn('Dimi42FR/OcaDim', readme[s2:switch])
         self.assertNotIn('Dimi42FR/OcaDim', readme[n64:readme.index('### GameCube\n')])
+
+    def test_image_cells_use_render_time_platform_badges(self):
+        badges = json.loads(Path('platform_badges.json').read_text())
+        entries = json.loads(Path('data.json').read_text())
+        images = json.loads(Path('images.json').read_text())
+        unavailable = json.loads(Path('unavailable-previews.json').read_text())
+        readme = Path('README.md').read_text()
+        for icon in badges['icons'].values():
+            svg = Path('images/platforms') / icon['file']
+            self.assertTrue(svg.is_file(), f'missing {svg}')
+            self.assertIn('not an official logo', svg.read_text())
+        switch2 = [e for e in entries if e[0] == 'switch2']
+        switch = [e for e in entries if e[0] == 'switch']
+        self.assertTrue(switch2 and switch)
+        for e in switch2:
+            cell = self._image_cell(readme, e)
+            self.assertIn('images/platforms/switch2.svg', cell)
+            self.assertNotIn('images/platforms/switch.svg', cell)
+        for e in switch:
+            cell = self._image_cell(readme, e)
+            self.assertIn('images/platforms/switch.svg', cell)
+            self.assertNotIn('images/platforms/switch2.svg', cell)
+        for name, key in [
+            ('LBP-PSP-Decomp', 'psp'),
+            ('ComfyShorts/Carnage-Heart-EXA-Decomp', 'psp'),
+            ('simonizer2409/EverybodysTennis-Recomp', 'psp'),
+            ('YuutaTsubasa/ChaotixRecompiled', '32x'),
+            ('AksharDP/xc2-recomp', 'switch'),
+        ]:
+            entry = next(item for item in entries if item[2] == name)
+            cell = self._image_cell(readme, entry)
+            self.assertIn(f'images/platforms/{key}.svg', cell)
+            self.assertNotIn('images/platforms/ps1.svg', cell)
+        tooling = next(item for item in entries if item[2] == 'SwitchRECOMP-Dev/Switch2RECOMP')
+        cell = self._image_cell(readme, tooling)
+        self.assertIn('images/platforms/tooling.svg', cell)
+        self.assertNotIn('images/platforms/switch2.svg', cell)
+        missing_cover = 0
+        with_cover = 0
+        for e in entries:
+            cell = self._image_cell(readme, e)
+            icon_key = badges['overrides'].get(e[2], e[0])
+            self.assertIn(f'images/platforms/{icon_key}.svg', cell)
+            record = images.get(e[2])
+            src = record[1] if isinstance(record, list) and len(record) >= 2 else ''
+            has_cover = e[2] not in unavailable and bool(src) and (
+                str(src).startswith('http') or (Path(src).is_file() and Path(src).stat().st_size >= 64)
+            )
+            if has_cover:
+                with_cover += 1
+                self.assertIn('width="160"', cell)
+            else:
+                missing_cover += 1
+                self.assertNotIn('width="160"', cell)
+        self.assertGreater(with_cover, 0)
+        self.assertGreater(missing_cover, 0)
+
+    def _image_cell(self, readme, entry):
+        marker = f'href="{entry[3]}"'
+        idx = 0
+        while True:
+            row_at = readme.index('<tr><td>', idx)
+            end = readme.index('</tr>', row_at)
+            row = readme[row_at:end]
+            if marker in row:
+                return row[len('<tr><td>'):row.index('</td>')]
+            idx = end + 1
+
+

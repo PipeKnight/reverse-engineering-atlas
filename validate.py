@@ -70,6 +70,23 @@ def main():
     check(len(grouped) == len(set(grouped)), "A project appears in more than one game group")
     check(Path("images/hot-switch2-collage.webp").is_file(), "Missing Switch 2 cover collage")
 
+    badges = json.loads(Path("platform_badges.json").read_text(encoding="utf-8"))
+    sections = {entry[0] for entry in entries}
+    for section in sections:
+        check(section in badges["icons"], f"Missing platform badge for section: {section}")
+    for key, icon in badges["icons"].items():
+        path = Path("images/platforms") / icon["file"]
+        check(path.is_file() and path.stat().st_size > 64, f"Missing badge SVG: {key}")
+        check(set(icon["alt"]) == languages, f"Missing badge alt language: {key}")
+        check(path.read_text(encoding="utf-8").lstrip().startswith("<svg"), f"Badge is not SVG: {key}")
+        check("official logo" in path.read_text(encoding="utf-8"), f"Badge must disclaim official logos: {key}")
+    names_set = set(names)
+    for project, icon_key in badges["overrides"].items():
+        check(project in names_set, f"Badge override absent from catalog: {project}")
+        check(icon_key in badges["icons"], f"Unknown badge override: {project} -> {icon_key}")
+        entry = next(item for item in entries if item[2] == project)
+        check(icon_key != entry[0], f"Redundant badge override: {project}")
+
     for filename in ["README.md", "README.zh-CN.md", "README.zh-TW.md", "README.ja.md", "README.ko.md"]:
         rendered = Path(filename).read_text(encoding="utf-8")
         check("SKILL_MAP" in rendered, f"Missing skill map navigation: {filename}")
@@ -79,6 +96,8 @@ def main():
         check(rendered.index("images/atlas-hero.webp") < rendered.index("images/hot-switch2-collage.webp") < rendered.index("## "), f"Collage must sit below the hero and above Contents: {filename}")
         for entry in entries:
             check(f'href="{entry[3]}"' in rendered, f"Catalog entry omitted from {filename}: {entry[2]}")
+            icon_key = badges["overrides"].get(entry[2], entry[0])
+            check(f'src="images/platforms/{icon_key}.svg"' in rendered, f"Missing platform badge in {filename}: {entry[2]}")
         for anchor in ["atlas-start", "atlas-skills", "atlas-policy", "atlas-games", "atlas-app", "atlas-protocol", "atlas-firmware", "atlas-security", "atlas-tooling", "atlas-rea", "atlas-data"]:
             check(f'<a id="{anchor}"></a>' in rendered, f"Missing navigation target in {filename}: {anchor}")
         check(rendered.index('id="atlas-games"') < rendered.index('id="atlas-rea"'), f"REA subset dominates the catalog: {filename}")

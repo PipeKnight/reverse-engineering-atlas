@@ -1,0 +1,475 @@
+{
+  "note": "Original catalog badges, CC0-1.0. Geometric labels for source platform or topic, not official manufacturer logos. render.py composites them into Image cells at generation time; cover files are never overwritten. overrides map a catalog name to a badge when the row's section is not the source hardware (for example PSP games currently filed under PC).",
+  "license": "CC0-1.0",
+  "credit": "Drawn for jammyfu/reverse-engineering-atlas. Not affiliated with Nintendo, Sony, Microsoft, Sega, Apple, Google or any platform owner. Inclusion of a badge is identification, not endorsement.",
+  "icons": {
+    "switch2": {
+      "file": "switch2.svg",
+      "bg": "#b91c1c",
+      "fg": "#ffffff",
+      "mark": "wide-slate",
+      "text": "S2",
+      "alt": {
+        "en": "Nintendo Switch 2",
+        "zh-CN": "Nintendo Switch 2",
+        "zh-TW": "Nintendo Switch 2",
+        "ja": "Nintendo Switch 2",
+        "ko": "Nintendo Switch 2"
+      }
+    },
+    "switch": {
+      "file": "switch.svg",
+      "bg": "#fb7185",
+      "fg": "#111827",
+      "mark": "slate",
+      "text": "NS",
+      "alt": {
+        "en": "Nintendo Switch",
+        "zh-CN": "Nintendo Switch",
+        "zh-TW": "Nintendo Switch",
+        "ja": "Nintendo Switch",
+        "ko": "Nintendo Switch"
+      }
+    },
+    "nes": {
+      "file": "nes.svg",
+      "bg": "#78716c",
+      "fg": "#ffffff",
+      "mark": "cart",
+      "text": "NES",
+      "alt": {
+        "en": "NES / Famicom",
+        "zh-CN": "NES / FC",
+        "zh-TW": "NES / FC",
+        "ja": "ファミコン / NES",
+        "ko": "패미컴 / NES"
+      }
+    },
+    "snes": {
+      "file": "snes.svg",
+      "bg": "#7c3aed",
+      "fg": "#ffffff",
+      "mark": "snes-body",
+      "text": "SFC",
+      "alt": {
+        "en": "Super Famicom / SNES",
+        "zh-CN": "SFC / SNES",
+        "zh-TW": "SFC / SNES",
+        "ja": "スーパーファミコン / SNES",
+        "ko": "슈퍼 패미컴 / SNES"
+      }
+    },
+    "md": {
+      "file": "md.svg",
+      "bg": "#1e3a5f",
+      "fg": "#fde68a",
+      "mark": "diamond",
+      "text": "MD",
+      "alt": {
+        "en": "Mega Drive / Genesis",
+        "zh-CN": "MD / Genesis",
+        "zh-TW": "MD / Genesis",
+        "ja": "メガドライブ / Genesis",
+        "ko": "메가 드라이브 / Genesis"
+      }
+    },
+    "saturn": {
+      "file": "saturn.svg",
+      "bg": "#c2410c",
+      "fg": "#ffffff",
+      "mark": "ring",
+      "text": "SAT",
+      "alt": {
+        "en": "Sega Saturn",
+        "zh-CN": "世嘉土星",
+        "zh-TW": "SEGA Saturn",
+        "ja": "セガサターン",
+        "ko": "세가 새턴"
+      }
+    },
+    "gb": {
+      "file": "gb.svg",
+      "bg": "#3f6212",
+      "fg": "#ecfccb",
+      "mark": "portrait",
+      "text": "GB",
+      "alt": {
+        "en": "Game Boy",
+        "zh-CN": "Game Boy",
+        "zh-TW": "Game Boy",
+        "ja": "ゲームボーイ",
+        "ko": "게임보이"
+      }
+    },
+    "gba": {
+      "file": "gba.svg",
+      "bg": "#4338ca",
+      "fg": "#e0e7ff",
+      "mark": "wide-portrait",
+      "text": "GBA",
+      "alt": {
+        "en": "Game Boy Advance",
+        "zh-CN": "GBA",
+        "zh-TW": "GBA",
+        "ja": "ゲームボーイアドバンス",
+        "ko": "게임보이 어드밴스"
+      }
+    },
+    "n64": {
+      "file": "n64.svg",
+      "bg": "#0f766e",
+      "fg": "#ccfbf1",
+      "mark": "plus",
+      "text": "N64",
+      "alt": {
+        "en": "Nintendo 64",
+        "zh-CN": "任天堂 64",
+        "zh-TW": "Nintendo 64",
+        "ja": "NINTENDO64",
+        "ko": "닌텐도 64"
+      }
+    },
+    "gc": {
+      "file": "gc.svg",
+      "bg": "#3730a3",
+      "fg": "#e0e7ff",
+      "mark": "cube",
+      "text": "GC",
+      "alt": {
+        "en": "GameCube",
+        "zh-CN": "GameCube",
+        "zh-TW": "GameCube",
+        "ja": "ゲームキューブ",
+        "ko": "게임큐브"
+      }
+    },
+    "wii": {
+      "file": "wii.svg",
+      "bg": "#e2e8f0",
+      "fg": "#0f172a",
+      "mark": "twin-bars",
+      "text": "Wii",
+      "alt": {
+        "en": "Wii",
+        "zh-CN": "Wii",
+        "zh-TW": "Wii",
+        "ja": "Wii",
+        "ko": "Wii"
+      }
+    },
+    "ds": {
+      "file": "ds.svg",
+      "bg": "#0284c7",
+      "fg": "#ffffff",
+      "mark": "dual-screen",
+      "text": "DS",
+      "alt": {
+        "en": "Nintendo DS",
+        "zh-CN": "NDS",
+        "zh-TW": "NDS",
+        "ja": "ニンテンドーDS",
+        "ko": "닌텐도 DS"
+      }
+    },
+    "3ds": {
+      "file": "3ds.svg",
+      "bg": "#db2777",
+      "fg": "#ffffff",
+      "mark": "dual-screen-3",
+      "text": "3DS",
+      "alt": {
+        "en": "Nintendo 3DS",
+        "zh-CN": "3DS",
+        "zh-TW": "3DS",
+        "ja": "ニンテンドー3DS",
+        "ko": "닌텐도 3DS"
+      }
+    },
+    "ps1": {
+      "file": "ps1.svg",
+      "bg": "#292524",
+      "fg": "#e7e5e4",
+      "mark": "disc",
+      "text": "PS1",
+      "alt": {
+        "en": "PlayStation",
+        "zh-CN": "PS1",
+        "zh-TW": "PS1",
+        "ja": "PlayStation",
+        "ko": "PlayStation"
+      }
+    },
+    "ps2": {
+      "file": "ps2.svg",
+      "bg": "#1d4ed8",
+      "fg": "#dbeafe",
+      "mark": "two-discs",
+      "text": "PS2",
+      "alt": {
+        "en": "PlayStation 2",
+        "zh-CN": "PS2",
+        "zh-TW": "PS2",
+        "ja": "PlayStation 2",
+        "ko": "PlayStation 2"
+      }
+    },
+    "psp": {
+      "file": "psp.svg",
+      "bg": "#57534e",
+      "fg": "#f5f5f4",
+      "mark": "slim-slate",
+      "text": "PSP",
+      "alt": {
+        "en": "PlayStation Portable",
+        "zh-CN": "PSP",
+        "zh-TW": "PSP",
+        "ja": "PSP",
+        "ko": "PSP"
+      }
+    },
+    "ps3": {
+      "file": "ps3.svg",
+      "bg": "#0f172a",
+      "fg": "#f8fafc",
+      "mark": "three-bars",
+      "text": "PS3",
+      "alt": {
+        "en": "PlayStation 3",
+        "zh-CN": "PS3",
+        "zh-TW": "PS3",
+        "ja": "PlayStation 3",
+        "ko": "PlayStation 3"
+      }
+    },
+    "xbox": {
+      "file": "xbox.svg",
+      "bg": "#15803d",
+      "fg": "#dcfce7",
+      "mark": "round-square",
+      "text": "XB",
+      "alt": {
+        "en": "Xbox / Xbox 360",
+        "zh-CN": "Xbox / Xbox 360",
+        "zh-TW": "Xbox / Xbox 360",
+        "ja": "Xbox / Xbox 360",
+        "ko": "Xbox / Xbox 360"
+      }
+    },
+    "pc": {
+      "file": "pc.svg",
+      "bg": "#475569",
+      "fg": "#f8fafc",
+      "mark": "monitor",
+      "text": "PC",
+      "alt": {
+        "en": "PC / DOS / PC-98",
+        "zh-CN": "PC / DOS / PC-98",
+        "zh-TW": "PC / DOS / PC-98",
+        "ja": "PC / DOS / PC-98",
+        "ko": "PC / DOS / PC-98"
+      }
+    },
+    "dc": {
+      "file": "dc.svg",
+      "bg": "#f59e0b",
+      "fg": "#1c1917",
+      "mark": "crescent",
+      "text": "DC",
+      "alt": {
+        "en": "Dreamcast",
+        "zh-CN": "Dreamcast",
+        "zh-TW": "Dreamcast",
+        "ja": "ドリームキャスト",
+        "ko": "드림캐스트"
+      }
+    },
+    "arcade": {
+      "file": "arcade.svg",
+      "bg": "#dc2626",
+      "fg": "#ffffff",
+      "mark": "stick",
+      "text": "ARC",
+      "alt": {
+        "en": "Arcade",
+        "zh-CN": "街机",
+        "zh-TW": "街機",
+        "ja": "アーケード",
+        "ko": "아케이드"
+      }
+    },
+    "pce": {
+      "file": "pce.svg",
+      "bg": "#ea580c",
+      "fg": "#fff7ed",
+      "mark": "hucard",
+      "text": "PCE",
+      "alt": {
+        "en": "PC Engine",
+        "zh-CN": "PC Engine",
+        "zh-TW": "PC Engine",
+        "ja": "PCエンジン",
+        "ko": "PC 엔진"
+      }
+    },
+    "32x": {
+      "file": "32x.svg",
+      "bg": "#111827",
+      "fg": "#facc15",
+      "mark": "addon",
+      "text": "32X",
+      "alt": {
+        "en": "Sega 32X",
+        "zh-CN": "32X",
+        "zh-TW": "32X",
+        "ja": "スーパー32X",
+        "ko": "32X"
+      }
+    },
+    "android": {
+      "file": "android.svg",
+      "bg": "#4d7c0f",
+      "fg": "#ecfccb",
+      "mark": "hex",
+      "text": "AND",
+      "alt": {
+        "en": "Android",
+        "zh-CN": "Android",
+        "zh-TW": "Android",
+        "ja": "Android",
+        "ko": "Android"
+      }
+    },
+    "applearcade": {
+      "file": "applearcade.svg",
+      "bg": "#2563eb",
+      "fg": "#eff6ff",
+      "mark": "play",
+      "text": "AA",
+      "alt": {
+        "en": "Apple Arcade",
+        "zh-CN": "Apple Arcade",
+        "zh-TW": "Apple Arcade",
+        "ja": "Apple Arcade",
+        "ko": "Apple Arcade"
+      }
+    },
+    "app": {
+      "file": "app.svg",
+      "bg": "#0d9488",
+      "fg": "#ccfbf1",
+      "mark": "window",
+      "text": "APP",
+      "alt": {
+        "en": "Apps / desktop",
+        "zh-CN": "应用 / 桌面",
+        "zh-TW": "應用 / 桌面",
+        "ja": "アプリ / デスクトップ",
+        "ko": "앱 / 데스크톱"
+      }
+    },
+    "protocol": {
+      "file": "protocol.svg",
+      "bg": "#d97706",
+      "fg": "#fffbeb",
+      "mark": "nodes",
+      "text": "I/O",
+      "alt": {
+        "en": "Protocols / hardware",
+        "zh-CN": "协议 / 硬件",
+        "zh-TW": "協定 / 硬體",
+        "ja": "プロトコル / ハードウェア",
+        "ko": "프로토콜 / 하드웨어"
+      }
+    },
+    "firmware": {
+      "file": "firmware.svg",
+      "bg": "#92400e",
+      "fg": "#ffedd5",
+      "mark": "chip",
+      "text": "FW",
+      "alt": {
+        "en": "Firmware / drivers",
+        "zh-CN": "固件 / 驱动",
+        "zh-TW": "韌體 / 驅動",
+        "ja": "ファームウェア / ドライバ",
+        "ko": "펌웨어 / 드라이버"
+      }
+    },
+    "security": {
+      "file": "security.svg",
+      "bg": "#9f1239",
+      "fg": "#ffe4e6",
+      "mark": "shield",
+      "text": "SEC",
+      "alt": {
+        "en": "Security / evaluations",
+        "zh-CN": "安全 / 评测",
+        "zh-TW": "資安 / 評測",
+        "ja": "セキュリティ / 評価",
+        "ko": "보안 / 평가"
+      }
+    },
+    "tooling": {
+      "file": "tooling.svg",
+      "bg": "#334155",
+      "fg": "#e2e8f0",
+      "mark": "nut",
+      "text": "RE",
+      "alt": {
+        "en": "Reverse-engineering tools",
+        "zh-CN": "逆向工具",
+        "zh-TW": "逆向工具",
+        "ja": "リバースエンジニアリングツール",
+        "ko": "리버싱 도구"
+      }
+    },
+    "official": {
+      "file": "official.svg",
+      "bg": "#0891b2",
+      "fg": "#ecfeff",
+      "mark": "star",
+      "text": "REA",
+      "alt": {
+        "en": "Official REA showcase",
+        "zh-CN": "REA 官方 Showcase",
+        "zh-TW": "REA 官方 Showcase",
+        "ja": "REA 公式ショーケース",
+        "ko": "REA 공식 쇼케이스"
+      }
+    }
+  },
+  "overrides": {
+    "ccbury/MGSPOStaticRecomp": "psp",
+    "MarquitoK/TTTRecomp": "psp",
+    "Jstar269/Nakagawa-Recomp": "psp",
+    "LBP-PSP-Decomp": "psp",
+    "ComfyShorts/Carnage-Heart-EXA-Decomp": "psp",
+    "simonizer2409/EverybodysTennis-Recomp": "psp",
+    "timboat/demons-souls-recomp": "ps3",
+    "Mava-b/folklore-decomp": "ps3",
+    "bhuiyah/infamous2-recomp": "ps3",
+    "XDD0043/dotd-decomp": "ps3",
+    "nynjardin/motorstorm-apocalypse-recomp": "ps3",
+    "Syn34/openTIT": "ps3",
+    "JonathanDC64/Soulbrandt": "ps3",
+    "saintiron82/macross30-recomp": "ps3",
+    "LemonHaze420/shenmue": "dc",
+    "Subarasheese/powerstone-decomp": "dc",
+    "matrixblad77/mtg-dreamcast-recomp-alpha": "dc",
+    "tmcleroy/cps2recomp": "arcade",
+    "cheviman/outrunners-port": "arcade",
+    "kazuyette/senjin-recomped": "arcade",
+    "mr-finster/vf3-recomp": "arcade",
+    "cheviman/simpsons-decomp": "arcade",
+    "sunkpoet-lang/SUNSET-RIDERS-RECOMP": "arcade",
+    "macielrecomp/triunit-recomp": "arcade",
+    "SegaSonic The Hedgehog decomp": "arcade",
+    "Mr. Do!+ native port": "arcade",
+    "gminustwo/RondoRecomp": "pce",
+    "YuutaTsubasa/ChaotixRecompiled": "32x",
+    "AksharDP/xc2-recomp": "switch",
+    "UniqueName54321/gd1recomp": "android",
+    "YuutaTsubasa/MarbleKnightsRecompiled": "applearcade",
+    "BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp": "applearcade"
+  }
+}
