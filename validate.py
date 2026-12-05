@@ -99,10 +99,13 @@ def main():
         check("images/hot-switch2-collage.webp" in rendered, f"Missing Switch 2 collage: {filename}")
         check(rendered.index("images/atlas-hero.webp") < rendered.index("images/hot-switch2-collage.webp") < rendered.index("## "), f"Collage must sit below the hero and above Contents: {filename}")
         check("images/platforms/" not in rendered, f"Homemade platform badges still rendered in {filename}")
+        check('src="images/systems/' not in rendered, f"Raw system SVGs should not appear as images in {filename}")
+        check("<br><img" not in rendered, f"Logos must overlay the cover, not sit under it: {filename}")
         for entry in entries:
             check(f'href="{entry[3]}"' in rendered, f"Catalog entry omitted from {filename}: {entry[2]}")
-            for key in targets["entries"][entry[2]].get("systems", []):
-                check(f'src="images/systems/{key}.svg"' in rendered, f"Missing target logo {key} in {filename}: {entry[2]}")
+            systems = targets["entries"][entry[2]].get("systems", [])
+            if systems:
+                check("images/badged/" in rendered, f"Missing overlay directory in {filename}")
         for anchor in ["atlas-start", "atlas-skills", "atlas-policy", "atlas-games", "atlas-app", "atlas-protocol", "atlas-firmware", "atlas-security", "atlas-tooling", "atlas-rea", "atlas-data"]:
             check(f'<a id="{anchor}"></a>' in rendered, f"Missing navigation target in {filename}: {anchor}")
         check(rendered.index('id="atlas-games"') < rendered.index('id="atlas-rea"'), f"REA subset dominates the catalog: {filename}")

@@ -189,45 +189,59 @@ class DiscoveryContract(unittest.TestCase):
             svg = Path('images/systems') / icon['file']
             self.assertTrue(svg.is_file(), f'missing {svg}')
             self.assertNotIn('not an official logo', svg.read_text())
+        ios = (Path('images/systems') / targets['logos']['ios']['file']).read_text()
+        self.assertIn('viewBox="0 0 70 125"', ios)
+        self.assertNotIn('iOS', ios)
+        web = (Path('images/systems') / targets['logos']['web']['file']).read_text()
+        self.assertIn('HTML5 Logo Badge', web)
+        self.assertNotIn('M108.382', web)
         self.assertNotIn('images/platforms/', readme)
+        self.assertNotIn('src="images/systems/', readme)
+        self.assertNotIn('<br><img', readme)
 
         mkw = next(item for item in entries if item[2] == 'adriadam10/mkw-recomp')
         cell = self._image_cell(readme, mkw)
-        self.assertIn('images/systems/windows.svg', cell)
-        self.assertIn('images/systems/linux.svg', cell)
-        self.assertNotIn('images/systems/ps5.svg', cell)
-        self.assertNotRegex(cell, r'images/platforms/')
+        self.assertIn('images/badged/', cell)
+        self.assertIn('width="160"', cell)
+        self.assertEqual(cell.count('<img'), 1)
+        self.assertIn('Windows', cell)
+        self.assertIn('Linux', cell)
+        self.assertNotIn('PlayStation 5', cell)
 
         kart = next(item for item in entries if item[2] == 'MIXIDtheSilly/kart-recomp')
         cell = self._image_cell(readme, kart)
-        self.assertIn('images/systems/windows.svg', cell)
-        self.assertNotIn('images/systems/linux.svg', cell)
+        self.assertIn('images/badged/', cell)
+        self.assertIn('Windows', cell)
+        self.assertNotIn('Linux', cell)
 
         ps5 = next(item for item in entries if item[2] == 'elmonomalvad0/PortWorld-PS5')
         cell = self._image_cell(readme, ps5)
-        self.assertIn('images/systems/ps5.svg', cell)
-        self.assertNotIn('images/systems/windows.svg', cell)
+        self.assertIn('images/badged/', cell)
+        self.assertIn('PlayStation 5', cell)
+        self.assertNotIn('Windows', cell)
 
         tooling = next(item for item in entries if item[2] == 'SwitchRECOMP-Dev/Switch2RECOMP')
         cell = self._image_cell(readme, tooling)
-        self.assertNotIn('images/systems/', cell)
+        self.assertNotIn('images/badged/', cell)
 
         jadx = next(item for item in entries if item[2] == 'skylot/jadx')
         cell = self._image_cell(readme, jadx)
-        self.assertNotIn('images/systems/android.svg', cell)
+        self.assertNotIn('images/badged/', cell)
 
         missing_cover = 0
         with_cover = 0
         for e in entries:
             cell = self._image_cell(readme, e)
             record = targets['entries'][e[2]]
-            for key in record.get('systems', []):
-                self.assertIn(f'images/systems/{key}.svg', cell, e[2])
             img = images.get(e[2])
             src = img[1] if isinstance(img, list) and len(img) >= 2 else ''
             has_cover = e[2] not in unavailable and bool(src) and (
                 str(src).startswith('http') or (Path(src).is_file() and Path(src).stat().st_size >= 64)
             )
+            if record.get('systems'):
+                self.assertIn('images/badged/', cell, e[2])
+                self.assertEqual(cell.count('<img'), 1, e[2])
+                self.assertNotIn('<br>', cell, e[2])
             if has_cover:
                 with_cover += 1
                 self.assertIn('width="160"', cell)

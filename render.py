@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+from compose_badges import compose_all
 from readme_content import CONTENT
 from render_skill_map import load_map, overview, render_details
 SKILLS=load_map()
@@ -203,27 +204,29 @@ def target_keys(e):
   record=TARGETS['entries'].get(e[2]) or {}
   return [key for key in record.get('systems', []) if key in TARGETS['logos']]
 
-def system_badges(e,k):
-  parts=[]
-  for key in target_keys(e):
-    icon=TARGETS['logos'][key]
-    alt=html.escape(icon['alt'][k])
-    src=html.escape('images/systems/'+icon['file'])
-    width=int(icon.get('width', 32))
-    height=int(icon.get('height', 32))
-    parts.append(f'<img src="{src}" width="{width}" height="{height}" alt="{alt}">')
-  return ' '.join(parts)
+def overlay_alt(e,k):
+  keys=target_keys(e)
+  names=[html.escape(TARGETS['logos'][key]['alt'][k]) for key in keys]
+  base=html.escape(e[2])
+  if not names:
+    return base
+  return f'{base} ({", ".join(names)})'
 
 def image_cell(e,k):
-  logos=system_badges(e,k)
+  keys=target_keys(e)
+  overlay=OVERLAYS.get(e[2])
   im=image_record(e[2])
+  alt=overlay_alt(e,k)
+  if overlay:
+    attrs=f' src="{html.escape(overlay)}" alt="{alt}"'
+    if '/icons/' not in overlay:
+      attrs+=f' width="160"'
+    return f'<a href="{html.escape(e[3])}"><img{attrs}></a>'
   if e[2] in UNAVAILABLE:
-    body=f'<a href="{html.escape(e[3])}">{FALLBACK[k]}</a>'
-    return f'{body}<br>{logos}' if logos else body
+    return f'<a href="{html.escape(e[3])}">{FALLBACK[k]}</a>'
   if im:
-    pic=f'<a href="{e[3]}"><img src="{html.escape(im[1])}" width="160" alt="{html.escape(e[2])}"></a>'
-    return f'{pic}<br>{logos}' if logos else pic
-  return logos
+    return f'<a href="{e[3]}"><img src="{html.escape(im[1])}" width="160" alt="{alt}"></a>'
+  return ''
 
 def table(d,x,es,k):
   r=['<table>',f'<tr><th width="170">{x["img"]}</th><th>{x["proj"]}</th><th>{x["desc"]}</th></tr>']
@@ -248,6 +251,8 @@ def preview_table(d,x,es,k):
   first=table(d,x,es[:15],k)
   if len(es)<=15: return first
   return first+["", "<details>", f"<summary>{DISCOVERY[k][0]} (+{len(es)-15})</summary>", ""]+table(d,x,es[15:],k)+["", "</details>", ""]
+
+OVERLAYS=compose_all(E, image_record, target_keys)
 
 for k,d in L.items():
   x=X[k]; text=CONTENT[k]; seen={}; body=[]; toc=[]
