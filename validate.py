@@ -70,22 +70,26 @@ def main():
     check(len(grouped) == len(set(grouped)), "A project appears in more than one game group")
     check(Path("images/hot-switch2-collage.webp").is_file(), "Missing Switch 2 cover collage")
 
-    badges = json.loads(Path("platform_badges.json").read_text(encoding="utf-8"))
-    sections = {entry[0] for entry in entries}
-    for section in sections:
-        check(section in badges["icons"], f"Missing platform badge for section: {section}")
-    for key, icon in badges["icons"].items():
-        path = Path("images/platforms") / icon["file"]
-        check(path.is_file() and path.stat().st_size > 64, f"Missing badge SVG: {key}")
-        check(set(icon["alt"]) == languages, f"Missing badge alt language: {key}")
-        check(path.read_text(encoding="utf-8").lstrip().startswith("<svg"), f"Badge is not SVG: {key}")
-        check("official logo" in path.read_text(encoding="utf-8"), f"Badge must disclaim official logos: {key}")
+    targets = json.loads(Path("target_systems.json").read_text(encoding="utf-8"))
+    check("CC0" in Path("images/systems/CREDITS.md").read_text(encoding="utf-8"), "Missing systems logo credits")
+    credits = Path("images/systems/CREDITS.md").read_text(encoding="utf-8").lower()
+    check("does not cover" in credits, "Credits must say CC0 does not cover logos")
     names_set = set(names)
-    for project, icon_key in badges["overrides"].items():
-        check(project in names_set, f"Badge override absent from catalog: {project}")
-        check(icon_key in badges["icons"], f"Unknown badge override: {project} -> {icon_key}")
-        entry = next(item for item in entries if item[2] == project)
-        check(icon_key != entry[0], f"Redundant badge override: {project}")
+    for key, icon in targets["logos"].items():
+        path = Path("images/systems") / icon["file"]
+        check(path.is_file() and path.stat().st_size > 64, f"Missing system logo: {key}")
+        check(set(icon["alt"]) == languages, f"Missing logo alt language: {key}")
+        check(path.read_text(encoding="utf-8").lstrip().startswith("<svg") or path.read_text(encoding="utf-8").lstrip().startswith("<?xml"), f"Logo is not SVG: {key}")
+        check("not an official logo" not in path.read_text(encoding="utf-8"), f"Homemade disclaimer left on official logo: {key}")
+    check(set(targets["entries"]) == names_set, "target_systems.json must list every catalog entry")
+    homemade = Path("images/platforms")
+    if homemade.exists():
+        leftovers = [p.name for p in homemade.glob("*.svg")]
+        check(not leftovers, f"Homemade platform badges still present: {leftovers}")
+    for project, record in targets["entries"].items():
+        check(project in names_set, f"Target-system row absent from catalog: {project}")
+        for key in record.get("systems", []):
+            check(key in targets["logos"], f"Unknown target system {key} on {project}")
 
     for filename in ["README.md", "README.zh-CN.md", "README.zh-TW.md", "README.ja.md", "README.ko.md"]:
         rendered = Path(filename).read_text(encoding="utf-8")
@@ -94,10 +98,11 @@ def main():
         check("Reverse Engineering Atlas" in rendered, f"Missing atlas brand: {filename}")
         check("images/hot-switch2-collage.webp" in rendered, f"Missing Switch 2 collage: {filename}")
         check(rendered.index("images/atlas-hero.webp") < rendered.index("images/hot-switch2-collage.webp") < rendered.index("## "), f"Collage must sit below the hero and above Contents: {filename}")
+        check("images/platforms/" not in rendered, f"Homemade platform badges still rendered in {filename}")
         for entry in entries:
             check(f'href="{entry[3]}"' in rendered, f"Catalog entry omitted from {filename}: {entry[2]}")
-            icon_key = badges["overrides"].get(entry[2], entry[0])
-            check(f'src="images/platforms/{icon_key}.svg"' in rendered, f"Missing platform badge in {filename}: {entry[2]}")
+            for key in targets["entries"][entry[2]].get("systems", []):
+                check(f'src="images/systems/{key}.svg"' in rendered, f"Missing target logo {key} in {filename}: {entry[2]}")
         for anchor in ["atlas-start", "atlas-skills", "atlas-policy", "atlas-games", "atlas-app", "atlas-protocol", "atlas-firmware", "atlas-security", "atlas-tooling", "atlas-rea", "atlas-data"]:
             check(f'<a id="{anchor}"></a>' in rendered, f"Missing navigation target in {filename}: {anchor}")
         check(rendered.index('id="atlas-games"') < rendered.index('id="atlas-rea"'), f"REA subset dominates the catalog: {filename}")

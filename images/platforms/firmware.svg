@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>Firmware / drivers — original catalog badge, not an official logo</title>
-  <rect width="64" height="64" rx="14" fill="#92400e"/>
-  <rect x="22" y="10" width="20" height="14" rx="1" fill="none" stroke="#ffedd5" stroke-width="2"/><path d="M22 13h-4M22 17h-4M22 21h-4M42 13h4M42 17h4M42 21h4" stroke="#ffedd5" stroke-width="2"/>
-  <text x="32" y="54" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#ffedd5">FW</text>
-</svg>

@@ -2,6 +2,8 @@ import json
 from pathlib import Path
 import unittest
 
+from target_systems import infer_entry
+
 # Must stay aligned with render.py: game platforms, topic sections, and renderable game subsections.
 PLATS = ['switch2', 'switch', 'nes', 'snes', 'md', 'saturn', 'gb', 'gba', 'n64', 'gc', 'wii', 'ds', '3ds', 'ps1', 'ps2', 'xbox', 'pc']
 TOPICS = ['app', 'protocol', 'firmware', 'security', 'tooling', 'official']
@@ -176,57 +178,53 @@ class DiscoveryContract(unittest.TestCase):
         self.assertIn('Dimi42FR/OcaDim', readme[s2:switch])
         self.assertNotIn('Dimi42FR/OcaDim', readme[n64:readme.index('### GameCube\n')])
 
-    def test_image_cells_use_render_time_platform_badges(self):
-        badges = json.loads(Path('platform_badges.json').read_text())
+    def test_image_cells_use_official_target_system_logos(self):
+        targets = json.loads(Path('target_systems.json').read_text())
         entries = json.loads(Path('data.json').read_text())
         images = json.loads(Path('images.json').read_text())
         unavailable = json.loads(Path('unavailable-previews.json').read_text())
         readme = Path('README.md').read_text()
-        for icon in badges['icons'].values():
-            svg = Path('images/platforms') / icon['file']
+        self.assertFalse(list(Path('images/platforms').glob('*.svg')) if Path('images/platforms').exists() else [])
+        for key, icon in targets['logos'].items():
+            svg = Path('images/systems') / icon['file']
             self.assertTrue(svg.is_file(), f'missing {svg}')
-            self.assertIn('not an official logo', svg.read_text())
-        switch2 = [e for e in entries if e[0] == 'switch2']
-        switch = [e for e in entries if e[0] == 'switch']
-        self.assertTrue(switch2 and switch)
-        for e in switch2:
-            cell = self._image_cell(readme, e)
-            self.assertIn('images/platforms/switch2.svg', cell)
-            self.assertNotIn('images/platforms/switch.svg', cell)
-        for e in switch:
-            cell = self._image_cell(readme, e)
-            self.assertIn('images/platforms/switch.svg', cell)
-            self.assertNotIn('images/platforms/switch2.svg', cell)
-        for name, key in [
-            ('LBP-PSP-Decomp', 'psp'),
-            ('ComfyShorts/Carnage-Heart-EXA-Decomp', 'psp'),
-            ('simonizer2409/EverybodysTennis-Recomp', 'psp'),
-            ('YuutaTsubasa/ChaotixRecompiled', '32x'),
-            ('AksharDP/xc2-recomp', 'switch'),
-            ('demerest/boogerman-pc', 'md'),
-            ('Alien Trilogy: Remastered', 'ps1'),
-            ('PocketLucho/Virtua-Tennis---Recompilation', 'arcade'),
-            ('Virtua Fighter 2 decomp', 'arcade'),
-            ('perfect-dark-pc-port/perfect_dark', 'n64'),
-        ]:
-            entry = next(item for item in entries if item[2] == name)
-            cell = self._image_cell(readme, entry)
-            self.assertIn(f'images/platforms/{key}.svg', cell)
-            self.assertNotIn('images/platforms/pc.svg', cell)
-            if key != 'ps1':
-                self.assertNotIn('images/platforms/ps1.svg', cell)
+            self.assertNotIn('not an official logo', svg.read_text())
+        self.assertNotIn('images/platforms/', readme)
+
+        mkw = next(item for item in entries if item[2] == 'adriadam10/mkw-recomp')
+        cell = self._image_cell(readme, mkw)
+        self.assertIn('images/systems/windows.svg', cell)
+        self.assertIn('images/systems/linux.svg', cell)
+        self.assertNotIn('images/systems/ps5.svg', cell)
+        self.assertNotRegex(cell, r'images/platforms/')
+
+        kart = next(item for item in entries if item[2] == 'MIXIDtheSilly/kart-recomp')
+        cell = self._image_cell(readme, kart)
+        self.assertIn('images/systems/windows.svg', cell)
+        self.assertNotIn('images/systems/linux.svg', cell)
+
+        ps5 = next(item for item in entries if item[2] == 'elmonomalvad0/PortWorld-PS5')
+        cell = self._image_cell(readme, ps5)
+        self.assertIn('images/systems/ps5.svg', cell)
+        self.assertNotIn('images/systems/windows.svg', cell)
+
         tooling = next(item for item in entries if item[2] == 'SwitchRECOMP-Dev/Switch2RECOMP')
         cell = self._image_cell(readme, tooling)
-        self.assertIn('images/platforms/tooling.svg', cell)
-        self.assertNotIn('images/platforms/switch2.svg', cell)
+        self.assertNotIn('images/systems/', cell)
+
+        jadx = next(item for item in entries if item[2] == 'skylot/jadx')
+        cell = self._image_cell(readme, jadx)
+        self.assertNotIn('images/systems/android.svg', cell)
+
         missing_cover = 0
         with_cover = 0
         for e in entries:
             cell = self._image_cell(readme, e)
-            icon_key = badges['overrides'].get(e[2], e[0])
-            self.assertIn(f'images/platforms/{icon_key}.svg', cell)
-            record = images.get(e[2])
-            src = record[1] if isinstance(record, list) and len(record) >= 2 else ''
+            record = targets['entries'][e[2]]
+            for key in record.get('systems', []):
+                self.assertIn(f'images/systems/{key}.svg', cell, e[2])
+            img = images.get(e[2])
+            src = img[1] if isinstance(img, list) and len(img) >= 2 else ''
             has_cover = e[2] not in unavailable and bool(src) and (
                 str(src).startswith('http') or (Path(src).is_file() and Path(src).stat().st_size >= 64)
             )
@@ -249,5 +247,29 @@ class DiscoveryContract(unittest.TestCase):
             if marker in row:
                 return row[len('<tr><td>'):row.index('</td>')]
             idx = end + 1
+
+
+class TargetSystemEvidence(unittest.TestCase):
+    def setUp(self):
+        self.entries = json.loads(Path('data.json').read_text())
+        self.descriptions = json.loads(Path('descriptions.json').read_text())
+
+    def _infer(self, name):
+        entry = next(item for item in self.entries if item[2] == name)
+        return infer_entry(entry, self.descriptions)
+
+    def test_mario_kart_world_uses_windows_linux_not_switch(self):
+        self.assertEqual(self._infer('adriadam10/mkw-recomp')['systems'], ['windows', 'linux'])
+        self.assertEqual(self._infer('MIXIDtheSilly/kart-recomp')['systems'], ['windows'])
+        self.assertEqual(self._infer('elmonomalvad0/PortWorld-PS5')['systems'], ['ps5'])
+
+    def test_tools_do_not_inherit_host_console_or_analysis_subject(self):
+        self.assertEqual(self._infer('SwitchRECOMP-Dev/Switch2RECOMP')['systems'], [])
+        self.assertEqual(self._infer('skylot/jadx')['systems'], [])
+        self.assertEqual(self._infer('iBotPeaches/Apktool')['systems'], [])
+
+    def test_android_runtime_not_android_source(self):
+        self.assertIn('android', self._infer('Ptraaah/godhand-recompiled-android')['systems'])
+        self.assertNotIn('android', self._infer('UniqueName54321/gd1recomp')['systems'])
 
 
