@@ -33,6 +33,12 @@ GAP = 2
 # Applied at final thumbnail size so LANCZOS downscale cannot wash the ring out.
 INNER_PX = 2
 OUTER_PX = 4
+# Light page default for no-cover strips (GitHub README).
+STRIP_BG = (236, 236, 236)
+# Locked hue for marks that are a single characteristic color.
+FAMILY_HUE = {
+    "windows": 206.2 / 360.0,
+}
 UA = (
     "ReverseEngineeringAtlas/1.0 "
     "(https://github.com/jammyfu/reverse-engineering-atlas; catalog overlay)"
@@ -88,6 +94,95 @@ def _halo_widths(display_h: int) -> tuple[int, int]:
     return inner, outer
 
 
+def _hue_dist(a: float, b: float) -> float:
+    d = abs(a - b) % 1.0
+    return min(d, 1.0 - d)
+
+
+def _rgb_to_hsv(rgb: tuple[int, int, int]) -> tuple[float, float, float]:
+    r, g, b = [c / 255.0 for c in rgb]
+    return colorsys.rgb_to_hsv(r, g, b)
+
+
+def _hsv_to_rgb(h: float, s: float, v: float) -> tuple[int, int, int]:
+    r, g, b = colorsys.hsv_to_rgb(h, s, v)
+    return int(round(r * 255)), int(round(g * 255)), int(round(b * 255))
+
+
+def _push_v(v: float, cover_luma: float, extra: float = 0.0) -> float:
+    """Modestly push value away from the local cover luminance."""
+    gap = 0.38 + extra
+    if cover_luma >= 0.5:
+        cap = max(0.16, cover_luma - gap)
+        if v > cap:
+            return cap + (v - cap) * 0.22
+        return max(0.12, v * 0.96)
+    floor = min(1.0, cover_luma + gap)
+    if v < floor:
+        return floor - (floor - v) * 0.22
+    return min(1.0, v * 1.06)
+
+
+def recolor_mark(icon: Image.Image, key: str, bg_rgb: tuple[int, int, int]) -> Image.Image:
+    """Modest fill tweak at compose time. Official SVG files are not rewritten.
+
+    Shape and characteristic hue stay; value/saturation shift so the mark
+    separates from the local cover color under the icon corner.
+    """
+    im = icon.copy().convert("RGBA")
+    cover_luma = _luma(bg_rgb) / 255.0
+    ch, cs, _cv = _rgb_to_hsv(bg_rgb)
+    px = im.load()
+    w, h = im.size
+    family_h = FAMILY_HUE.get(key)
+    mono = key in {"macos", "ps5"}
+    for y in range(h):
+        for x in range(w):
+            r, g, b, a = px[x, y]
+            if a < 16:
+                continue
+            if mono:
+                target = (22, 22, 22) if cover_luma >= 0.48 else (242, 242, 242)
+                px[x, y] = (*target, a)
+                continue
+            hh, ss, vv = _rgb_to_hsv((r, g, b))
+            extra = 0.0
+            if ss < 0.18 and vv >= 0.9:
+                # Highlights (HTML5 "5", Tux whites) stay light.
+                if cover_luma < 0.5:
+                    vv = min(1.0, max(vv, 0.96))
+                px[x, y] = (*_hsv_to_rgb(hh, ss, vv), a)
+                continue
+            if vv <= 0.12:
+                # Ink blacks stay dark so Tux/Apple-like interiors keep form.
+                px[x, y] = (r, g, b, a)
+                continue
+            if family_h is not None:
+                hh = family_h
+                ss = 1.0
+            elif ss > 0.18:
+                ss = min(1.0, ss * 1.12 + 0.04)
+                if cs > 0.22 and _hue_dist(hh, ch) < 0.07:
+                    extra = 0.14
+                    step = 0.04 if ((hh - ch) % 1.0) >= 0.5 else -0.04
+                    hh = (hh + step) % 1.0
+            elif key == "ios":
+                # Gray device: darken on light art, silver on dark art.
+                extra = 0.08
+            vv = _push_v(vv, cover_luma, extra)
+            if family_h is not None:
+                vv = min(vv, 0.62) if cover_luma >= 0.5 else max(vv, 0.78)
+            px[x, y] = (*_hsv_to_rgb(hh, ss, vv), a)
+    return im
+
+
+def _corner_rgb(cover: Image.Image, width: int, height: int) -> tuple[int, int, int]:
+    x = max(0, cover.width - width - MARGIN)
+    y = max(0, cover.height - height - MARGIN)
+    crop = cover.crop((x, y, min(cover.width, x + width), min(cover.height, y + height)))
+    return _average_opaque(crop.convert("RGBA"))
+
+
 def _average_opaque(im: Image.Image) -> tuple[int, int, int]:
     px = list(im.getdata())
     rs = gs = bs = n = 0
@@ -117,9 +212,14 @@ def raster_logo(key: str, height: int) -> Image.Image:
     return _fit_height(im, height)
 
 
-def outlined_icon(key: str, display_h: int = ICON_H) -> Image.Image:
-    """Official mark plus a hard dual stroke: complement inner, B/W outer hook."""
-    icon = _fit_height(raster_logo(key, display_h * 3), display_h)
+def outlined_icon(
+    key: str,
+    display_h: int = ICON_H,
+    bg_rgb: tuple[int, int, int] = STRIP_BG,
+) -> Image.Image:
+    """Official mark, modest fill tweak, then a hard dual stroke."""
+    raw = _fit_height(raster_logo(key, display_h * 3), display_h)
+    icon = recolor_mark(raw, key, bg_rgb)
     invert, outer_rgb = stroke_colors(icon)
     inner, outer = _halo_widths(display_h)
     pad = outer + 1
@@ -135,8 +235,12 @@ def outlined_icon(key: str, display_h: int = ICON_H) -> Image.Image:
     return canvas
 
 
-def icon_strip(keys: list[str], display_h: int = ICON_H) -> Image.Image:
-    icons = [outlined_icon(k, display_h) for k in keys]
+def icon_strip(
+    keys: list[str],
+    display_h: int = ICON_H,
+    bg_rgb: tuple[int, int, int] = STRIP_BG,
+) -> Image.Image:
+    icons = [outlined_icon(k, display_h, bg_rgb=bg_rgb) for k in keys]
     gap = GAP
     width = sum(im.width for im in icons) + gap * max(0, len(icons) - 1)
     height = max(im.height for im in icons)
@@ -157,7 +261,9 @@ def cover_fit_width(im: Image.Image, width: int) -> Image.Image:
 def overlay_icons(cover: Image.Image, keys: list[str]) -> Image.Image:
     # Composite at the README thumbnail size so the hook stays a hard pixel ring.
     work = cover_fit_width(cover.convert("RGBA"), COVER_W)
-    strip = icon_strip(keys)
+    probe = icon_strip(keys, bg_rgb=STRIP_BG)
+    sample = _corner_rgb(work, probe.width, probe.height)
+    strip = icon_strip(keys, bg_rgb=sample)
     x = work.width - strip.width - MARGIN
     y = work.height - strip.height - MARGIN
     work.paste(strip, (max(0, x), max(0, y)), strip)
@@ -178,7 +284,7 @@ def fetch_cover(src: str) -> Image.Image:
     if path and path.is_file():
         return _image_from_bytes(path.read_bytes(), src)
     last = None
-    for attempt in range(4):
+    for attempt in range(6):
         try:
             req = Request(src, headers={"User-Agent": UA, "Accept": "image/*,*/*"})
             with urlopen(req, timeout=25) as resp:
@@ -186,7 +292,10 @@ def fetch_cover(src: str) -> Image.Image:
             return _image_from_bytes(data, src)
         except (HTTPError, URLError, OSError, ValueError) as exc:
             last = exc
-            time.sleep(0.4 * (attempt + 1))
+            delay = 0.6 * (attempt + 1)
+            if isinstance(exc, HTTPError) and exc.code == 429:
+                delay = 3 * (attempt + 1)
+            time.sleep(delay)
     raise RuntimeError(f"cover fetch failed {src}: {last}")
 
 
@@ -231,7 +340,7 @@ def compose_all(entries, image_record, target_keys) -> dict:
         return name, overlay_icons(cover, keys)
 
     failures = []
-    with ThreadPoolExecutor(max_workers=8) as pool:
+    with ThreadPoolExecutor(max_workers=4) as pool:
         future_map = {pool.submit(one, item): item[0] for item in fetches}
         for future in as_completed(future_map):
             name = future_map[future]

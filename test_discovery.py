@@ -291,14 +291,16 @@ class OverlayStrokeContrast(unittest.TestCase):
     def test_dual_hard_opaque_hook(self):
         from compose_badges import (
             ICON_H,
+            STRIP_BG,
             _fit_height,
             outlined_icon,
             raster_logo,
+            recolor_mark,
             stroke_colors,
         )
 
         for key in ['windows', 'linux', 'macos', 'android', 'ios', 'web', 'ps5']:
-            body = _fit_height(raster_logo(key, ICON_H * 3), ICON_H)
+            body = recolor_mark(_fit_height(raster_logo(key, ICON_H * 3), ICON_H), key, STRIP_BG)
             invert, outer = stroke_colors(body)
             self.assertIn(outer, ((0, 0, 0), (255, 255, 255)), key)
             self.assertEqual(len(set(outer)), 1, key)
@@ -309,9 +311,49 @@ class OverlayStrokeContrast(unittest.TestCase):
             self.assertGreaterEqual(opaque_outer, 20, key)
             self.assertGreaterEqual(opaque_inner, 8, key)
 
-        win_inv, win_outer = stroke_colors(_fit_height(raster_logo('windows', ICON_H * 3), ICON_H))
+        win_body = recolor_mark(_fit_height(raster_logo('windows', ICON_H * 3), ICON_H), 'windows', STRIP_BG)
+        win_inv, win_outer = stroke_colors(win_body)
         self.assertEqual(win_outer, (0, 0, 0))
         self.assertGreater(win_inv[0], 180)
         self.assertLess(win_inv[2], 80)
+
+    def test_recolor_keeps_shape_and_family(self):
+        import colorsys
+        from compose_badges import (
+            ICON_H,
+            _average_opaque,
+            _fit_height,
+            _hard_mask,
+            _luma,
+            raster_logo,
+            recolor_mark,
+        )
+
+        for key in ['windows', 'linux', 'macos', 'android', 'ios', 'web', 'ps5']:
+            orig = _fit_height(raster_logo(key, ICON_H * 3), ICON_H)
+            light = recolor_mark(orig, key, (248, 248, 248))
+            dark = recolor_mark(orig, key, (18, 18, 18))
+            self.assertEqual(_hard_mask(orig).tobytes(), _hard_mask(light).tobytes(), key)
+            self.assertEqual(_hard_mask(orig).tobytes(), _hard_mask(dark).tobytes(), key)
+
+        win = _fit_height(raster_logo('windows', ICON_H * 3), ICON_H)
+        win_orig = _average_opaque(win)
+        win_light = _average_opaque(recolor_mark(win, 'windows', (248, 248, 248)))
+        win_dark = _average_opaque(recolor_mark(win, 'windows', (18, 18, 18)))
+        self.assertLess(_luma(win_light), _luma(win_orig))
+        self.assertGreater(_luma(win_dark), _luma(win_light))
+        h, s, _v = colorsys.rgb_to_hsv(*[c / 255 for c in win_light])
+        self.assertGreater(s, 0.85)
+        self.assertGreater(h * 360, 190)
+        self.assertLess(h * 360, 225)
+
+        apple_light = _average_opaque(
+            recolor_mark(_fit_height(raster_logo('macos', ICON_H * 3), ICON_H), 'macos', (248, 248, 248))
+        )
+        apple_dark = _average_opaque(
+            recolor_mark(_fit_height(raster_logo('macos', ICON_H * 3), ICON_H), 'macos', (18, 18, 18))
+        )
+        self.assertLess(_luma(apple_light), 50)
+        self.assertGreater(_luma(apple_dark), 200)
 
 
