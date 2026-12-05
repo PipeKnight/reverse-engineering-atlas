@@ -6,7 +6,7 @@
 4. Not accepted: cracks, DRM bypass, piracy, projects that ship ROMs, game files or other copyrighted assets.
 5. Links must return HTTP 200 (or a valid redirect).
 6. Update the source data and regenerate all five READMEs (en, zh-CN, zh-TW, ja, ko) in the same PR. Every description needs all five language keys; an English summary in each key is an acceptable fallback until reviewed translations are available. Shared navigation and guidance live in `readme_content.py` and are localized in all five languages.
-7. Images: only redistributable images, with source and license credited.
+7. Images: only redistributable images, with source and license credited in `images.json`. Generated catalog tables show the cover thumbnail, not an Image source column.
 
 ## Skill technology map
 
