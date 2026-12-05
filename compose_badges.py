@@ -5,6 +5,7 @@ Original cover files are never overwritten. Output lives in images/badged/.
 
 from __future__ import annotations
 
+import colorsys
 import hashlib
 import json
 import re
@@ -26,9 +27,12 @@ OUT = ROOT / "images" / "badged"
 ICONS_OUT = OUT / "icons"
 COVER_W = 160
 ICON_H = 18
-SCALE = 2
 MARGIN = 5
 GAP = 2
+# Display-pixel dual stroke: saturated complement inner ring + B/W outer hook.
+# Applied at final thumbnail size so LANCZOS downscale cannot wash the ring out.
+INNER_PX = 2
+OUTER_PX = 4
 UA = (
     "ReverseEngineeringAtlas/1.0 "
     "(https://github.com/jammyfu/reverse-engineering-atlas; catalog overlay)"
@@ -45,6 +49,43 @@ def _dilate(mask: Image.Image, px: int) -> Image.Image:
         return mask
     k = px * 2 + 1
     return mask.filter(ImageFilter.MaxFilter(k))
+
+
+def _hard_mask(mask: Image.Image, threshold: int = 80) -> Image.Image:
+    """Binary alpha: fully on or fully off, no washed-out fringe."""
+    if mask.mode != "L":
+        mask = mask.split()[-1]
+    return mask.point(lambda a: 255 if a >= threshold else 0)
+
+
+def _luma(rgb: tuple[int, int, int]) -> float:
+    r, g, b = rgb
+    return 0.299 * r + 0.587 * g + 0.114 * b
+
+
+def stroke_colors(icon: Image.Image) -> tuple[tuple[int, int, int], tuple[int, int, int]]:
+    """Saturated complementary inner stroke and a pure black or white outer hook."""
+    avg = _average_opaque(icon)
+    r, g, b = [c / 255.0 for c in avg]
+    mx, mn = max(r, g, b), min(r, g, b)
+    sat = 0.0 if mx < 1e-6 else (mx - mn) / mx
+    lum = _luma(avg) / 255.0
+    if sat < 0.22:
+        invert = (255, 255, 255) if lum <= 0.62 else (0, 0, 0)
+    else:
+        h, _s, _v = colorsys.rgb_to_hsv(r, g, b)
+        ir, ig, ib = colorsys.hsv_to_rgb((h + 0.5) % 1.0, 1.0, 0.95)
+        invert = (int(round(ir * 255)), int(round(ig * 255)), int(round(ib * 255)))
+    outer = (0, 0, 0) if _luma(invert) >= 128 else (255, 255, 255)
+    return invert, outer
+
+
+def _halo_widths(display_h: int) -> tuple[int, int]:
+    inner = max(INNER_PX, round(INNER_PX * display_h / ICON_H))
+    outer = max(OUTER_PX, round(OUTER_PX * display_h / ICON_H))
+    if outer < inner + 2:
+        outer = inner + 2
+    return inner, outer
 
 
 def _average_opaque(im: Image.Image) -> tuple[int, int, int]:
@@ -77,31 +118,26 @@ def raster_logo(key: str, height: int) -> Image.Image:
 
 
 def outlined_icon(key: str, display_h: int = ICON_H) -> Image.Image:
-    """Official mark plus a thin inverted halo and a dual luminance hook."""
-    h = display_h * SCALE
-    icon = raster_logo(key, h)
-    avg = _average_opaque(icon)
-    invert = tuple(255 - c for c in avg)
-    inv_lum = 0.299 * invert[0] + 0.587 * invert[1] + 0.114 * invert[2]
-    # Outer hook is the opposite luminance of the inverted stroke, so the
-    # ring stays readable on both light and dark covers.
-    outer_rgb = (0, 0, 0) if inv_lum > 140 else (255, 255, 255)
-    pad = 3
+    """Official mark plus a hard dual stroke: complement inner, B/W outer hook."""
+    icon = _fit_height(raster_logo(key, display_h * 3), display_h)
+    invert, outer_rgb = stroke_colors(icon)
+    inner, outer = _halo_widths(display_h)
+    pad = outer + 1
     W, H = icon.width + pad * 2, icon.height + pad * 2
     alpha = Image.new("L", (W, H), 0)
-    alpha.paste(icon.split()[-1], (pad, pad))
-    outer = _dilate(alpha, 2)
-    ring = _dilate(alpha, 1)
+    alpha.paste(_hard_mask(icon.split()[-1]), (pad, pad))
+    outer_mask = _hard_mask(_dilate(alpha, outer))
+    ring_mask = _hard_mask(_dilate(alpha, inner))
     canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    canvas.paste(Image.new("RGBA", (W, H), outer_rgb + (255,)), (0, 0), outer)
-    canvas.paste(Image.new("RGBA", (W, H), invert + (255,)), (0, 0), ring)
+    canvas.paste(Image.new("RGBA", (W, H), outer_rgb + (255,)), (0, 0), outer_mask)
+    canvas.paste(Image.new("RGBA", (W, H), invert + (255,)), (0, 0), ring_mask)
     canvas.paste(icon, (pad, pad), icon)
     return canvas
 
 
 def icon_strip(keys: list[str], display_h: int = ICON_H) -> Image.Image:
     icons = [outlined_icon(k, display_h) for k in keys]
-    gap = GAP * SCALE
+    gap = GAP
     width = sum(im.width for im in icons) + gap * max(0, len(icons) - 1)
     height = max(im.height for im in icons)
     strip = Image.new("RGBA", (max(1, width), height), (0, 0, 0, 0))
@@ -119,12 +155,13 @@ def cover_fit_width(im: Image.Image, width: int) -> Image.Image:
 
 
 def overlay_icons(cover: Image.Image, keys: list[str]) -> Image.Image:
-    work = cover_fit_width(cover.convert("RGBA"), COVER_W * SCALE)
+    # Composite at the README thumbnail size so the hook stays a hard pixel ring.
+    work = cover_fit_width(cover.convert("RGBA"), COVER_W)
     strip = icon_strip(keys)
-    x = work.width - strip.width - MARGIN * SCALE
-    y = work.height - strip.height - MARGIN * SCALE
+    x = work.width - strip.width - MARGIN
+    y = work.height - strip.height - MARGIN
     work.paste(strip, (max(0, x), max(0, y)), strip)
-    return cover_fit_width(work, COVER_W)
+    return work
 
 
 def _image_from_bytes(data: bytes, src: str) -> Image.Image:

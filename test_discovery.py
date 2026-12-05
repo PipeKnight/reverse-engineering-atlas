@@ -287,3 +287,31 @@ class TargetSystemEvidence(unittest.TestCase):
         self.assertNotIn('android', self._infer('UniqueName54321/gd1recomp')['systems'])
 
 
+class OverlayStrokeContrast(unittest.TestCase):
+    def test_dual_hard_opaque_hook(self):
+        from compose_badges import (
+            ICON_H,
+            _fit_height,
+            outlined_icon,
+            raster_logo,
+            stroke_colors,
+        )
+
+        for key in ['windows', 'linux', 'macos', 'android', 'ios', 'web', 'ps5']:
+            body = _fit_height(raster_logo(key, ICON_H * 3), ICON_H)
+            invert, outer = stroke_colors(body)
+            self.assertIn(outer, ((0, 0, 0), (255, 255, 255)), key)
+            self.assertEqual(len(set(outer)), 1, key)
+            im = outlined_icon(key)
+            pixels = list(im.getdata())
+            opaque_outer = sum(1 for p in pixels if p[:3] == outer and p[3] == 255)
+            opaque_inner = sum(1 for p in pixels if p[:3] == invert and p[3] == 255)
+            self.assertGreaterEqual(opaque_outer, 20, key)
+            self.assertGreaterEqual(opaque_inner, 8, key)
+
+        win_inv, win_outer = stroke_colors(_fit_height(raster_logo('windows', ICON_H * 3), ICON_H))
+        self.assertEqual(win_outer, (0, 0, 0))
+        self.assertGreater(win_inv[0], 180)
+        self.assertLess(win_inv[2], 80)
+
+

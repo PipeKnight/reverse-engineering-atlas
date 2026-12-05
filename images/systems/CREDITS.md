@@ -4,7 +4,7 @@ These files identify **where a catalog project currently claims it can run** aft
 
 CC0 here applies to catalog text and original code only. The graphics in this folder remain trademarks (and, where noted, copyrighted works) of their owners. This atlas is not affiliated with Microsoft, Apple, Google, Sony Interactive Entertainment, the Linux kernel, Larry Ewing, or W3C. Showing a mark is identification of a stated runtime, not endorsement or a trademark license.
 
-Do not relicense these files as CC0. Do not modify the marks beyond adding an SVG `viewBox` so they can be scaled. Render-time overlays add a thin inverted halo around a raster of the official mark; that halo is not part of the trademark.
+Do not relicense these files as CC0. Do not modify the marks beyond adding an SVG `viewBox` so they can be scaled. Render-time overlays add a hard dual stroke around a raster of the official mark (saturated complement inner ring plus a black or white outer hook); that halo is not part of the trademark.
 
 | File | Mark | Owner | Source | Redistribution notes |
 | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Do not relicense these files as CC0. Do not modify the marks beyond adding an SV
 
 1. Evidence lives in `data.json` notes, `descriptions.json` English summaries, and (optionally) a fetched project README via `python3 build_target_systems.py --fetch-readmes`.
 2. `python3 build_target_systems.py` writes `target_systems.json`.
-3. `python3 render.py` composites the icons onto a **copy** of the cover (bottom-right, thin inverted halo) and writes `images/badged/`. Cover originals are never overwritten. Rows with no cover get a small icon strip only.
+3. `python3 render.py` composites the icons onto a **copy** of the cover (bottom-right, dual hard reverse-color hook) and writes `images/badged/`. Cover originals are never overwritten. Rows with no cover get a small icon strip only.
 4. `python3 validate.py` and `python3 -m unittest test_discovery`.
 
 Do not invent a logo when the project does not name a runtime. Do not mark the original host (Switch 2, N64, PS1, arcade, …) unless that host is also the **current** runnable target.
