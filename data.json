@@ -5294,5 +5294,69 @@
     "https://github.com/Linkatplug/DoubleTroubleRecomp",
     "No",
     "Static recompilation of Bud Tucker in Double Trouble (DOS 1996) to native C with HD/4K and mod support."
+  ],
+  [
+    "3ds",
+    "decomp",
+    "Majora's Mask 3D decomp",
+    "https://github.com/nojcc/mm3d-decomp",
+    "No",
+    "Decompilation of The Legend of Zelda: Majora's Mask 3D (3DS)."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "Fatal Frame II decomp",
+    "https://github.com/ApisitKhorchitklang/fatal-frame-2-decomp",
+    "No",
+    "Matching decompilation of Fatal Frame II: Crimson Butterfly (PS2)."
+  ],
+  [
+    "pc",
+    "remake",
+    "Sacred Gold reimplementation",
+    "https://github.com/maluramichael/re-sacredgold",
+    "No",
+    "From-scratch C++ engine for Sacred Gold that reads original game data."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "Harry Potter PS1 recomp",
+    "https://github.com/reynelfe/H-P-1-PIEDRA-FILOSOFAL-RECOMP",
+    "No",
+    "Recompilation of Harry Potter and the Philosopher's Stone (PS1) to PC."
+  ],
+  [
+    "tooling",
+    "",
+    "PatchHound",
+    "https://github.com/AdilKhan19/patchhound",
+    "No",
+    "Local-first AI binary patch diff and vulnerability analyzer with MCP server."
+  ],
+  [
+    "protocol",
+    "",
+    "gree-local",
+    "https://github.com/koprjaa/gree-local",
+    "No",
+    "Local control and reverse engineering of Gree air conditioner WiFi protocol."
+  ],
+  [
+    "firmware",
+    "",
+    "PROJECTNORTH",
+    "https://github.com/AZGDO/PROJECTNORTH",
+    "No",
+    "Clean-room Rust reimplementation of the Windows NT kernel."
+  ],
+  [
+    "protocol",
+    "",
+    "pg-decomp",
+    "https://github.com/notBlubbll/pg-decomp",
+    "No",
+    "Protocol and server documentation from reverse engineering Pangenesis (2014)."
   ]
 ]

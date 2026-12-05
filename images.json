@@ -2623,5 +2623,45 @@
   "JungHoonGhae/binstudio": [
     "readme",
     "https://raw.githubusercontent.com/JungHoonGhae/binstudio/main/assets/banner-light.svg"
+  ],
+  "Majora's Mask 3D decomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/nojcc/mm3d-decomp",
+    "GitHub opengraph for the Majora's Mask 3D decomp project"
+  ],
+  "Fatal Frame II decomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/ApisitKhorchitklang/fatal-frame-2-decomp",
+    "GitHub opengraph for Fatal Frame II decomp"
+  ],
+  "Sacred Gold reimplementation": [
+    "readme",
+    "https://opengraph.githubassets.com/1/maluramichael/re-sacredgold",
+    "GitHub opengraph for Sacred Gold reimplementation"
+  ],
+  "Harry Potter PS1 recomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/reynelfe/H-P-1-PIEDRA-FILOSOFAL-RECOMP",
+    "GitHub opengraph for Harry Potter PS1 recomp"
+  ],
+  "PatchHound": [
+    "readme",
+    "https://opengraph.githubassets.com/1/AdilKhan19/patchhound",
+    "GitHub opengraph for PatchHound"
+  ],
+  "gree-local": [
+    "readme",
+    "https://opengraph.githubassets.com/1/koprjaa/gree-local",
+    "GitHub opengraph for gree-local"
+  ],
+  "PROJECTNORTH": [
+    "readme",
+    "https://opengraph.githubassets.com/1/AZGDO/PROJECTNORTH",
+    "GitHub opengraph for PROJECTNORTH"
+  ],
+  "pg-decomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/notBlubbll/pg-decomp",
+    "GitHub opengraph for pg-decomp"
   ]
 }
