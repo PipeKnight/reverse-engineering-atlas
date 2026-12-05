@@ -203,11 +203,18 @@ class DiscoveryContract(unittest.TestCase):
             ('simonizer2409/EverybodysTennis-Recomp', 'psp'),
             ('YuutaTsubasa/ChaotixRecompiled', '32x'),
             ('AksharDP/xc2-recomp', 'switch'),
+            ('demerest/boogerman-pc', 'md'),
+            ('Alien Trilogy: Remastered', 'ps1'),
+            ('PocketLucho/Virtua-Tennis---Recompilation', 'arcade'),
+            ('Virtua Fighter 2 decomp', 'arcade'),
+            ('perfect-dark-pc-port/perfect_dark', 'n64'),
         ]:
             entry = next(item for item in entries if item[2] == name)
             cell = self._image_cell(readme, entry)
             self.assertIn(f'images/platforms/{key}.svg', cell)
-            self.assertNotIn('images/platforms/ps1.svg', cell)
+            self.assertNotIn('images/platforms/pc.svg', cell)
+            if key != 'ps1':
+                self.assertNotIn('images/platforms/ps1.svg', cell)
         tooling = next(item for item in entries if item[2] == 'SwitchRECOMP-Dev/Switch2RECOMP')
         cell = self._image_cell(readme, tooling)
         self.assertIn('images/platforms/tooling.svg', cell)

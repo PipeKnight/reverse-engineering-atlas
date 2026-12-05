@@ -470,6 +470,11 @@
     "AksharDP/xc2-recomp": "switch",
     "UniqueName54321/gd1recomp": "android",
     "YuutaTsubasa/MarbleKnightsRecompiled": "applearcade",
-    "BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp": "applearcade"
+    "BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp": "applearcade",
+    "demerest/boogerman-pc": "md",
+    "Alien Trilogy: Remastered": "ps1",
+    "PocketLucho/Virtua-Tennis---Recompilation": "arcade",
+    "Virtua Fighter 2 decomp": "arcade",
+    "perfect-dark-pc-port/perfect_dark": "n64"
   }
 }
