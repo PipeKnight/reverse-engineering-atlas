@@ -5446,5 +5446,45 @@
     "https://github.com/revng/revng",
     "No",
     "Open-source binary analysis framework and decompiler based on LLVM and QEMU; powers rev.ng Studio for agents."
+  ],
+  [
+    "ps1",
+    "remake",
+    "aoxzh/digimon-rumble-arena-recomp",
+    "https://github.com/aoxzh/digimon-rumble-arena-recomp",
+    "No",
+    "Native Windows/Linux/Android static recompilation of Digimon Rumble Arena (PS1). Bring your own disc."
+  ],
+  [
+    "pc",
+    "remake",
+    "soyjxck/dod3-recomp",
+    "https://github.com/soyjxck/dod3-recomp",
+    "No",
+    "Native Windows/macOS/Linux static recompilation of Drakengard 3 (PS3). Bring your own US copy + update."
+  ],
+  [
+    "switch",
+    "remake",
+    "MithrandirTheBrave/re6-recomp",
+    "https://github.com/MithrandirTheBrave/re6-recomp",
+    "No",
+    "Native Android port of Resident Evil 6 (Switch version) via static recompilation. Bring your own dump."
+  ],
+  [
+    "tooling",
+    "",
+    "bgyss/SwitchRecomp",
+    "https://github.com/bgyss/SwitchRecomp",
+    "No",
+    "Preservation-focused static recompilation research specs for Nintendo Switch."
+  ],
+  [
+    "tooling",
+    "",
+    "sp00nznet/recompclass",
+    "https://github.com/sp00nznet/recompclass",
+    "No",
+    "Open course on static binary recompilation: theory to practice with labs."
   ]
 ]

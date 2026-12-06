@@ -4765,5 +4765,40 @@
     "zh-TW": "開源反編譯器和二進位分析工具，把機器碼變成可讀的 C 程式碼，新出的 rev.ng Studio 讓 AI 代理能直接用它",
     "ja": "機械語を読みやすい C に変えるオープンソース逆コンパイル・解析ツール。新しい rev.ng Studio で AI エージェントが使える",
     "ko": "기계어를 읽기 쉬운 C로 바꾸는 오픈소스 디컴파일러·바이너리 분석 도구. 새 rev.ng Studio로 AI 에이전트가 사용"
+  },
+  "aoxzh/digimon-rumble-arena-recomp": {
+    "en": "Turns the original PlayStation Digimon Rumble Arena (and its Japanese version Digimon Tamers: Battle Evolution) into a native Windows, Linux and Android game by statically recompiling its code. No emulator needed; you supply your own disc.",
+    "zh-CN": "把原版 PlayStation 的《数码宝贝格斗竞技场》（以及日版《数码宝贝驯兽师：战斗进化》）的代码静态重编译成可在 Windows、Linux 和 Android 上原生运行的游戏。不需要模拟器，自己提供光盘镜像即可。",
+    "zh-TW": "把原版 PlayStation 的《數碼寶貝格鬥競技場》（以及日版《數碼寶貝馴獸師：戰鬥進化》）的程式碼靜態重編譯成可在 Windows、Linux 和 Android 上原生執行的遊戲。不需要模擬器，自己提供光碟映像即可。",
+    "ja": "オリジナルの PlayStation 版『デジモンテイマーズ バトルエボリューション』（北米版 Digimon Rumble Arena）のコードを静的に再コンパイルして、Windows・Linux・Android でエミュレータなしにネイティブ実行できるようにしたポート。自分のディスクを用意してください。",
+    "ko": "오리지널 플레이스테이션 게임 『디지몬 럼블 아레나』(일본판 디지몬 테이머즈: 배틀 에볼루션)의 코드를 정적으로 재컴파일하여 에뮬레이터 없이 Windows, Linux, Android에서 네이티브로 실행되게 한 포트. 본인 디스크를 준비하세요."
+  },
+  "soyjxck/dod3-recomp": {
+    "en": "A native Windows, macOS and Linux port of the PlayStation 3 game Drakengard 3, made by statically recompiling its PowerPC/SPU code with ps3recomp. You need your own US copy of the game plus the update.",
+    "zh-CN": "把 PlayStation 3 游戏《龙背上的骑士 3》的代码静态重编译成可在 Windows、macOS 和 Linux 上原生运行的端口。需要自己提供美版游戏光盘或数字版以及补丁。",
+    "zh-TW": "把 PlayStation 3 遊戲《龍背上的騎士 3》的程式碼靜態重編譯成可在 Windows、macOS 和 Linux 上原生執行的移植版。需要自己提供美版遊戲光碟或數位版以及更新檔。",
+    "ja": "PlayStation 3 の『ドラッグ オン ドラグーン 3』（Drakengard 3）を静的再コンパイルで Windows・macOS・Linux 向けネイティブポートにしたプロジェクト。自分の北米版ゲームとアップデートが必要です。",
+    "ko": "PlayStation 3 게임 『드라켄가드 3』의 코드를 정적으로 재컴파일하여 Windows, macOS, Linux에서 네이티브로 실행하는 포트. 본인의 미국판 게임과 업데이트가 필요합니다."
+  },
+  "MithrandirTheBrave/re6-recomp": {
+    "en": "Runs the Nintendo Switch version of Resident Evil 6 natively on Android by translating its ARM64 code and graphics. No full emulator; dump your own Switch copy.",
+    "zh-CN": "把任天堂 Switch 版《生化危机 6》的代码静态重编译，让它能在 Android 手机上原生运行。不是完整模拟器，需要自己从 Switch 导出游戏文件。",
+    "zh-TW": "把任天堂 Switch 版《惡靈古堡 6》的程式碼靜態重編譯，讓它能在 Android 手機上原生執行。不是完整模擬器，需要自己從 Switch 匯出遊戲檔案。",
+    "ja": "Nintendo Switch 版『バイオハザード 6』の ARM64 コードを静的に再コンパイルして、Android でネイティブに動かすポート。完全なエミュレータではなく、自分の Switch からダンプが必要です。",
+    "ko": "닌텐도 스위치 버전의 『바이오하자드 6』 코드를 정적으로 재컴파일하여 안드로이드에서 네이티브로 실행하는 포트. 완전 에뮬레이터가 아니며 본인 스위치에서 덤프가 필요합니다."
+  },
+  "bgyss/SwitchRecomp": {
+    "en": "Research documents and draft specifications for a preservation-focused static recompiler targeting Nintendo Switch games. No game assets included.",
+    "zh-CN": "面向任天堂 Switch 游戏的、以保存为目的的静态重编译研究文档和规范草案。不包含任何游戏资源。",
+    "zh-TW": "面向任天堂 Switch 遊戲的、以保存為目的的靜態重編譯研究文件和規範草案。不包含任何遊戲資源。",
+    "ja": "Nintendo Switch 向けの保存目的の静的再コンパイルに関する研究ドキュメントと仕様草案。ゲームアセットは含まれません。",
+    "ko": "닌텐도 스위치 게임을 대상으로 한 보존 목적 정적 재컴파일 연구 문서와 사양 초안. 게임 자산은 포함되지 않습니다."
+  },
+  "sp00nznet/recompclass": {
+    "en": "An open course teaching static binary recompilation — how to lift compiled programs to C and recompile them for modern hardware, with labs and reference solutions.",
+    "zh-CN": "一门公开课程，教你静态二进制重编译：如何把已编译的程序提升成 C 代码再编译到现代硬件上运行，附带实验和参考解答。",
+    "zh-TW": "一門公開課程，教你靜態二進位重編譯：如何把已編譯的程式提升成 C 程式碼再編譯到現代硬體上執行，附帶實驗和參考解答。",
+    "ja": "静的バイナリ再コンパイルの公開講座。コンパイル済みプログラムを C にリフトして現代のハードウェア向けに再コンパイルする方法を、ラボと参考解答付きで学べます。",
+    "ko": "정적 바이너리 재컴파일을 가르치는 공개 강좌. 컴파일된 프로그램을 C로 리프트하여 현대 하드웨어용으로 재컴파일하는 방법을 실험과 참고 해답과 함께 배웁니다."
   }
 }

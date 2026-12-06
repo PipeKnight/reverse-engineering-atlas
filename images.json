@@ -2678,5 +2678,25 @@
     "og",
     "https://opengraph.githubassets.com/3e9713faacef0d62d83adff0c43dd9e684b98b730f521a395dc727ab22e1faa5/replicraft/remade",
     "GitHub OpenGraph image"
+  ],
+  "aoxzh/digimon-rumble-arena-recomp": [
+    "readme",
+    "images/digimon-rumble-arena-recomp.png",
+    "GitHub opengraph card for the Digimon Rumble Arena recomp project"
+  ],
+  "soyjxck/dod3-recomp": [
+    "readme",
+    "images/dod3-recomp.png",
+    "GitHub opengraph card for Drakengard 3 Recompiled"
+  ],
+  "MithrandirTheBrave/re6-recomp": [
+    "readme",
+    "images/re6-recomp.png",
+    "GitHub opengraph card for RE6 Android recomp"
+  ],
+  "bgyss/SwitchRecomp": [
+    "readme",
+    "images/SwitchRecomp.png",
+    "GitHub opengraph card for SwitchRecomp research"
   ]
 }
