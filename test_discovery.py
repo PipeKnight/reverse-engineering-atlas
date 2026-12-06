@@ -2,6 +2,8 @@ import json
 from pathlib import Path
 import unittest
 
+from target_systems import infer_entry
+
 # Must stay aligned with render.py: game platforms, topic sections, and renderable game subsections.
 PLATS = ['switch2', 'switch', 'nes', 'snes', 'md', 'saturn', 'gb', 'gba', 'n64', 'gc', 'wii', 'ds', '3ds', 'ps1', 'ps2', 'xbox', 'pc']
 TOPICS = ['app', 'protocol', 'firmware', 'security', 'tooling', 'official']
@@ -175,3 +177,183 @@ class DiscoveryContract(unittest.TestCase):
         self.assertIn('SwitchRECOMP-Dev/Switch2RECOMP', readme[tooling:])
         self.assertIn('Dimi42FR/OcaDim', readme[s2:switch])
         self.assertNotIn('Dimi42FR/OcaDim', readme[n64:readme.index('### GameCube\n')])
+
+    def test_image_cells_use_official_target_system_logos(self):
+        targets = json.loads(Path('target_systems.json').read_text())
+        entries = json.loads(Path('data.json').read_text())
+        images = json.loads(Path('images.json').read_text())
+        unavailable = json.loads(Path('unavailable-previews.json').read_text())
+        readme = Path('README.md').read_text()
+        self.assertFalse(list(Path('images/platforms').glob('*.svg')) if Path('images/platforms').exists() else [])
+        for key, icon in targets['logos'].items():
+            svg = Path('images/systems') / icon['file']
+            self.assertTrue(svg.is_file(), f'missing {svg}')
+            self.assertNotIn('not an official logo', svg.read_text())
+        ios = (Path('images/systems') / targets['logos']['ios']['file']).read_text()
+        self.assertIn('viewBox="0 0 70 125"', ios)
+        self.assertNotIn('iOS', ios)
+        web = (Path('images/systems') / targets['logos']['web']['file']).read_text()
+        self.assertIn('HTML5 Logo Badge', web)
+        self.assertNotIn('M108.382', web)
+        self.assertNotIn('images/platforms/', readme)
+        self.assertNotIn('src="images/systems/', readme)
+        self.assertNotIn('<br><img', readme)
+
+        mkw = next(item for item in entries if item[2] == 'adriadam10/mkw-recomp')
+        cell = self._image_cell(readme, mkw)
+        self.assertIn('images/badged/', cell)
+        self.assertIn('width="160"', cell)
+        self.assertEqual(cell.count('<img'), 1)
+        self.assertIn('Windows', cell)
+        self.assertIn('Linux', cell)
+        self.assertNotIn('PlayStation 5', cell)
+
+        kart = next(item for item in entries if item[2] == 'MIXIDtheSilly/kart-recomp')
+        cell = self._image_cell(readme, kart)
+        self.assertIn('images/badged/', cell)
+        self.assertIn('Windows', cell)
+        self.assertNotIn('Linux', cell)
+
+        ps5 = next(item for item in entries if item[2] == 'elmonomalvad0/PortWorld-PS5')
+        cell = self._image_cell(readme, ps5)
+        self.assertIn('images/badged/', cell)
+        self.assertIn('PlayStation 5', cell)
+        self.assertNotIn('Windows', cell)
+
+        tooling = next(item for item in entries if item[2] == 'SwitchRECOMP-Dev/Switch2RECOMP')
+        cell = self._image_cell(readme, tooling)
+        self.assertNotIn('images/badged/', cell)
+
+        jadx = next(item for item in entries if item[2] == 'skylot/jadx')
+        cell = self._image_cell(readme, jadx)
+        self.assertNotIn('images/badged/', cell)
+
+        missing_cover = 0
+        with_cover = 0
+        for e in entries:
+            cell = self._image_cell(readme, e)
+            record = targets['entries'][e[2]]
+            img = images.get(e[2])
+            src = img[1] if isinstance(img, list) and len(img) >= 2 else ''
+            has_cover = e[2] not in unavailable and bool(src) and (
+                str(src).startswith('http') or (Path(src).is_file() and Path(src).stat().st_size >= 64)
+            )
+            if record.get('systems'):
+                self.assertIn('images/badged/', cell, e[2])
+                self.assertEqual(cell.count('<img'), 1, e[2])
+                self.assertNotIn('<br>', cell, e[2])
+            if has_cover:
+                with_cover += 1
+                self.assertIn('width="160"', cell)
+            else:
+                missing_cover += 1
+                self.assertNotIn('width="160"', cell)
+        self.assertGreater(with_cover, 0)
+        self.assertGreater(missing_cover, 0)
+
+    def _image_cell(self, readme, entry):
+        marker = f'href="{entry[3]}"'
+        idx = 0
+        while True:
+            row_at = readme.index('<tr><td>', idx)
+            end = readme.index('</tr>', row_at)
+            row = readme[row_at:end]
+            if marker in row:
+                return row[len('<tr><td>'):row.index('</td>')]
+            idx = end + 1
+
+
+class TargetSystemEvidence(unittest.TestCase):
+    def setUp(self):
+        self.entries = json.loads(Path('data.json').read_text())
+        self.descriptions = json.loads(Path('descriptions.json').read_text())
+
+    def _infer(self, name):
+        entry = next(item for item in self.entries if item[2] == name)
+        return infer_entry(entry, self.descriptions)
+
+    def test_mario_kart_world_uses_windows_linux_not_switch(self):
+        self.assertEqual(self._infer('adriadam10/mkw-recomp')['systems'], ['windows', 'linux'])
+        self.assertEqual(self._infer('MIXIDtheSilly/kart-recomp')['systems'], ['windows'])
+        self.assertEqual(self._infer('elmonomalvad0/PortWorld-PS5')['systems'], ['ps5'])
+
+    def test_tools_do_not_inherit_host_console_or_analysis_subject(self):
+        self.assertEqual(self._infer('SwitchRECOMP-Dev/Switch2RECOMP')['systems'], [])
+        self.assertEqual(self._infer('skylot/jadx')['systems'], [])
+        self.assertEqual(self._infer('iBotPeaches/Apktool')['systems'], [])
+
+    def test_android_runtime_not_android_source(self):
+        self.assertIn('android', self._infer('Ptraaah/godhand-recompiled-android')['systems'])
+        self.assertNotIn('android', self._infer('UniqueName54321/gd1recomp')['systems'])
+
+
+class OverlayStrokeContrast(unittest.TestCase):
+    def test_dual_hard_opaque_hook(self):
+        from compose_badges import (
+            ICON_H,
+            STRIP_BG,
+            _fit_height,
+            outlined_icon,
+            raster_logo,
+            recolor_mark,
+            stroke_colors,
+        )
+
+        for key in ['windows', 'linux', 'macos', 'android', 'ios', 'web', 'ps5']:
+            body = recolor_mark(_fit_height(raster_logo(key, ICON_H * 3), ICON_H), key, STRIP_BG)
+            invert, outer = stroke_colors(body)
+            self.assertIn(outer, ((0, 0, 0), (255, 255, 255)), key)
+            self.assertEqual(len(set(outer)), 1, key)
+            im = outlined_icon(key)
+            pixels = list(im.getdata())
+            opaque_outer = sum(1 for p in pixels if p[:3] == outer and p[3] == 255)
+            opaque_inner = sum(1 for p in pixels if p[:3] == invert and p[3] == 255)
+            self.assertGreaterEqual(opaque_outer, 20, key)
+            self.assertGreaterEqual(opaque_inner, 8, key)
+
+        win_body = recolor_mark(_fit_height(raster_logo('windows', ICON_H * 3), ICON_H), 'windows', STRIP_BG)
+        win_inv, win_outer = stroke_colors(win_body)
+        self.assertEqual(win_outer, (0, 0, 0))
+        self.assertGreater(win_inv[0], 180)
+        self.assertLess(win_inv[2], 80)
+
+    def test_recolor_keeps_shape_and_family(self):
+        import colorsys
+        from compose_badges import (
+            ICON_H,
+            _average_opaque,
+            _fit_height,
+            _hard_mask,
+            _luma,
+            raster_logo,
+            recolor_mark,
+        )
+
+        for key in ['windows', 'linux', 'macos', 'android', 'ios', 'web', 'ps5']:
+            orig = _fit_height(raster_logo(key, ICON_H * 3), ICON_H)
+            light = recolor_mark(orig, key, (248, 248, 248))
+            dark = recolor_mark(orig, key, (18, 18, 18))
+            self.assertEqual(_hard_mask(orig).tobytes(), _hard_mask(light).tobytes(), key)
+            self.assertEqual(_hard_mask(orig).tobytes(), _hard_mask(dark).tobytes(), key)
+
+        win = _fit_height(raster_logo('windows', ICON_H * 3), ICON_H)
+        win_orig = _average_opaque(win)
+        win_light = _average_opaque(recolor_mark(win, 'windows', (248, 248, 248)))
+        win_dark = _average_opaque(recolor_mark(win, 'windows', (18, 18, 18)))
+        self.assertLess(_luma(win_light), _luma(win_orig))
+        self.assertGreater(_luma(win_dark), _luma(win_light))
+        h, s, _v = colorsys.rgb_to_hsv(*[c / 255 for c in win_light])
+        self.assertGreater(s, 0.85)
+        self.assertGreater(h * 360, 190)
+        self.assertLess(h * 360, 225)
+
+        apple_light = _average_opaque(
+            recolor_mark(_fit_height(raster_logo('macos', ICON_H * 3), ICON_H), 'macos', (248, 248, 248))
+        )
+        apple_dark = _average_opaque(
+            recolor_mark(_fit_height(raster_logo('macos', ICON_H * 3), ICON_H), 'macos', (18, 18, 18))
+        )
+        self.assertLess(_luma(apple_light), 50)
+        self.assertGreater(_luma(apple_dark), 200)
+
+

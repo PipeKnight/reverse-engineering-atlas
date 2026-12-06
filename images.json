@@ -2623,5 +2623,60 @@
   "JungHoonGhae/binstudio": [
     "readme",
     "https://raw.githubusercontent.com/JungHoonGhae/binstudio/main/assets/banner-light.svg"
+  ],
+  "Majora's Mask 3D decomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/nojcc/mm3d-decomp",
+    "GitHub opengraph for the Majora's Mask 3D decomp project"
+  ],
+  "Fatal Frame II decomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/ApisitKhorchitklang/fatal-frame-2-decomp",
+    "GitHub opengraph for Fatal Frame II decomp"
+  ],
+  "Sacred Gold reimplementation": [
+    "readme",
+    "https://opengraph.githubassets.com/1/maluramichael/re-sacredgold",
+    "GitHub opengraph for Sacred Gold reimplementation"
+  ],
+  "Harry Potter PS1 recomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/reynelfe/H-P-1-PIEDRA-FILOSOFAL-RECOMP",
+    "GitHub opengraph for Harry Potter PS1 recomp"
+  ],
+  "PatchHound": [
+    "readme",
+    "https://opengraph.githubassets.com/1/AdilKhan19/patchhound",
+    "GitHub opengraph for PatchHound"
+  ],
+  "gree-local": [
+    "readme",
+    "https://opengraph.githubassets.com/1/koprjaa/gree-local",
+    "GitHub opengraph for gree-local"
+  ],
+  "PROJECTNORTH": [
+    "readme",
+    "https://opengraph.githubassets.com/1/AZGDO/PROJECTNORTH",
+    "GitHub opengraph for PROJECTNORTH"
+  ],
+  "pg-decomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/notBlubbll/pg-decomp",
+    "GitHub opengraph for pg-decomp"
+  ],
+  "Miyoo64": [
+    "readme",
+    "https://miyoo-n64.pages.dev/img/montage.jpg",
+    "Montage of N64 games running on Miyoo Mini from the project site"
+  ],
+  "awesome-rea": [
+    "og",
+    "https://opengraph.githubassets.com/fe10811d3ebbb1d1bb2ac634e90a1342b2a663a8c826d0f7c607a2f38d62be9a/yibie/awesome-rea",
+    "GitHub OpenGraph image"
+  ],
+  "Remade": [
+    "og",
+    "https://opengraph.githubassets.com/3e9713faacef0d62d83adff0c43dd9e684b98b730f521a395dc727ab22e1faa5/replicraft/remade",
+    "GitHub OpenGraph image"
   ]
 }

@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+from compose_badges import compose_all
 from readme_content import CONTENT
 from render_skill_map import load_map, overview, render_details
 SKILLS=load_map()
@@ -7,6 +8,7 @@ E=json.load(open('data.json'))
 IM=json.load(open('images.json'))
 UNAVAILABLE=json.load(open('unavailable-previews.json'))
 GROUPS=json.load(open('game_groups.json'))['groups']
+TARGETS=json.load(open('target_systems.json'))
 FALLBACK={
 'en':'Preview unavailable · view original project',
 'zh-CN':'预览暂不可用 · 查看原项目',
@@ -198,13 +200,38 @@ def slug(h,seen):
   s=re.sub(r'[^\w\- ]','',h.strip().lower()).replace(' ','-')
   n=seen.get(s,0);seen[s]=n+1
   return s if n==0 else f'{s}-{n}'
+def target_keys(e):
+  record=TARGETS['entries'].get(e[2]) or {}
+  return [key for key in record.get('systems', []) if key in TARGETS['logos']]
+
+def overlay_alt(e,k):
+  keys=target_keys(e)
+  names=[html.escape(TARGETS['logos'][key]['alt'][k]) for key in keys]
+  base=html.escape(e[2])
+  if not names:
+    return base
+  return f'{base} ({", ".join(names)})'
+
+def image_cell(e,k):
+  keys=target_keys(e)
+  overlay=OVERLAYS.get(e[2])
+  im=image_record(e[2])
+  alt=overlay_alt(e,k)
+  if overlay:
+    attrs=f' src="{html.escape(overlay)}" alt="{alt}"'
+    if '/icons/' not in overlay:
+      attrs+=f' width="160"'
+    return f'<a href="{html.escape(e[3])}"><img{attrs}></a>'
+  if e[2] in UNAVAILABLE:
+    return f'<a href="{html.escape(e[3])}">{FALLBACK[k]}</a>'
+  if im:
+    return f'<a href="{e[3]}"><img src="{html.escape(im[1])}" width="160" alt="{alt}"></a>'
+  return ''
+
 def table(d,x,es,k):
   r=['<table>',f'<tr><th width="170">{x["img"]}</th><th>{x["proj"]}</th><th>{x["desc"]}</th></tr>']
   for e in es:
-    im=image_record(e[2])
-    pic=f'<a href="{e[3]}"><img src="{html.escape(im[1])}" width="160" alt="{html.escape(e[2])}"></a>' if im else '—'
-    if e[2] in UNAVAILABLE:
-      pic=f'<a href="{html.escape(e[3])}">{FALLBACK[k]}</a>'
+    pic=image_cell(e,k)
     nm=e[2].split('/')[-1] if '/' in e[2] and ' ' not in e[2] else e[2]
     own=f'<br><sub>{e[2].split("/")[0]}</sub>' if '/' in e[2] and ' ' not in e[2] else ''
     r.append(f'<tr><td>{pic}</td><td><a href="{e[3]}"><b>{html.escape(nm)}</b></a>{own}</td><td>{html.escape(DS[e[2]][k])}</td></tr>')
@@ -224,6 +251,8 @@ def preview_table(d,x,es,k):
   first=table(d,x,es[:15],k)
   if len(es)<=15: return first
   return first+["", "<details>", f"<summary>{DISCOVERY[k][0]} (+{len(es)-15})</summary>", ""]+table(d,x,es[15:],k)+["", "</details>", ""]
+
+OVERLAYS=compose_all(E, image_record, target_keys)
 
 for k,d in L.items():
   x=X[k]; text=CONTENT[k]; seen={}; body=[]; toc=[]

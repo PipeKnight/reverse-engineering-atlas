@@ -4633,6 +4633,139 @@
     "ja": "1996 年の DOS アドベンチャー Bud Tucker in Double Trouble をネイティブ C に静的再コンパイルしたもの。HD/4K と Mod 対応（ゲームは自分で用意）。",
     "ko": "1996년 DOS 어드벤처 Bud Tucker in Double Trouble를 네이티브 C로 정적 재컴파일한 것. HD/4K와 모드 지원 (게임은 직접 준비)."
   },
+  "Majora's Mask 3D decomp": {
+    "en": "Reverse engineering and decompilation of The Legend of Zelda: Majora's Mask 3D for the Nintendo 3DS, recovering the original game's code structures from the retail binary.",
+    "zh-CN": "对任天堂 3DS 上《塞尔达传说：穆修拉的假面 3D》进行逆向工程和反编译，从零售版二进制中恢复原游戏的代码结构。",
+    "zh-TW": "對任天堂 3DS 上《薩爾達傳說：穆修拉的假面 3D》進行逆向工程和反編譯，從零售版二進位中恢復原遊戲的程式碼結構。",
+    "ja": "ニンテンドー3DS向け『ゼルダの伝説 ムジュラの仮面 3D』のリバースエンジニアリングとデコンパイル。小売バイナリから元のゲームのコード構造を復元。",
+    "ko": "닌텐도 3DS용 《젤다의 전설: 무쥬라의 가면 3D》의 리버스 엔지니어링 및 디컴파일. 소매 바이너리에서 원본 게임의 코드 구조를 복원합니다."
+  },
+  "Fatal Frame II decomp": {
+    "en": "Matching decompilation of Fatal Frame II: Crimson Butterfly (PS2), turning the original closed-source game executable into readable C that rebuilds byte-for-byte.",
+    "zh-CN": "《零～红蝶～》（PS2）的匹配反编译，将原闭源游戏可执行文件还原成能逐字节重建的可读 C 代码。",
+    "zh-TW": "《零～紅蝶～》（PS2）的匹配反編譯，將原閉源遊戲可執行檔還原成能逐位元組重建的可讀 C 程式碼。",
+    "ja": "『零 ～紅い蝶～』（PS2）のマッチングデコンパイル。元のクローズドソースゲームの実行ファイルを、バイト単位で一致する読みやすい C に復元。",
+    "ko": "《제로 ~붉은 나비~》(PS2)의 매칭 디컴파일. 원본 폐쇄 소스 게임 실행 파일을 바이트 단위로 재구축되는 읽기 쉬운 C로 복원합니다."
+  },
+  "Sacred Gold reimplementation": {
+    "en": "From-scratch open-source C++ engine that reimplements the closed-source action RPG Sacred Gold, reading and running the original game data files.",
+    "zh-CN": "从零重写的开源 C++ 引擎，重新实现闭源动作 RPG《圣域：黄金版》，读取并运行原游戏数据文件。",
+    "zh-TW": "從零重寫的開源 C++ 引擎，重新實作閉源動作 RPG《聖域：黃金版》，讀取並運行原遊戲資料檔。",
+    "ja": "クローズドソースのアクションRPG『Sacred Gold』をゼロから書き直したオープンソース C++ エンジン。元のゲームデータファイルを読み込んで動作。",
+    "ko": "폐쇄 소스 액션 RPG 《Sacred Gold》를 처음부터 다시 작성한 오픈 소스 C++ 엔진. 원본 게임 데이터 파일을 읽어 실행합니다."
+  },
+  "Harry Potter PS1 recomp": {
+    "en": "Static recompilation of the closed-source PlayStation 1 game Harry Potter and the Philosopher's Stone into a native PC runtime, for preservation and play with your own copy.",
+    "zh-CN": "将闭源 PS1 游戏《哈利·波特与魔法石》静态重编译成原生 PC 运行时，用于保存并用自己的正版副本游玩。",
+    "zh-TW": "將閉源 PS1 遊戲《哈利波特與魔法石》靜態重編譯成原生 PC 執行環境，用於保存並用自己的正版副本遊玩。",
+    "ja": "クローズドソースの PS1 ゲーム『ハリー・ポッターと賢者の石』を静的再コンパイルしてネイティブ PC ランタイムに。自分の正規コピーで保存・プレイ用。",
+    "ko": "폐쇄 소스 PS1 게임 《해리 포터와 마법사의 돌》을 정적 재컴파일하여 네이티브 PC 런타임으로 만듭니다. 자신의 정품 복사본으로 보존 및 플레이용."
+  },
+  "PatchHound": {
+    "en": "Local-first tool that diffs two versions of a closed-source binary (like a game patch or firmware), finds changed functions, and uses local AI to explain security fixes, with an MCP server for agents.",
+    "zh-CN": "本地优先工具，对比两个闭源二进制版本（如游戏补丁或固件），找出变化的函数，并用本地 AI 解释安全修复，还带有给智能体用的 MCP 服务器。",
+    "zh-TW": "本地優先工具，對比兩個閉源二進位版本（如遊戲修補或韌體），找出變化的函式，並用本地 AI 解釋安全修復，還帶有給智慧體用的 MCP 伺服器。",
+    "ja": "クローズドソースのバイナリ（ゲームパッチやファームウェアなど）の2バージョンを比較し、変更された関数を見つけ、ローカル AI でセキュリティ修正を説明するツール。エージェント向け MCP サーバー付き。",
+    "ko": "폐쇄 소스 바이너리(게임 패치나 펌웨어 등)의 두 버전을 비교하고, 변경된 함수를 찾아 로컬 AI로 보안 수정을 설명하는 도구. 에이전트용 MCP 서버 포함."
+  },
+  "gree-local": {
+    "en": "Open-source local controller for a Gree air conditioner, built by reverse engineering the closed-source WiFi module's protocol so it works without the vendor cloud or app.",
+    "zh-CN": "通过逆向格力空调闭源 WiFi 模块协议，实现的开源本地控制器，无需厂商云端或官方 App 即可控制。",
+    "zh-TW": "透過逆向格力空調閉源 WiFi 模組協議，實作的開源本地控制器，無需廠商雲端或官方 App 即可控制。",
+    "ja": "Gree エアコンのクローズドソース WiFi モジュールのプロトコルをリバースエンジニアリングして作ったオープンソースのローカルコントローラー。ベンダーのクラウドやアプリなしで動作。",
+    "ko": "Gree 에어컨의 폐쇄 소스 WiFi 모듈 프로토콜을 리버스 엔지니어링하여 만든 오픈 소스 로컬 컨트롤러. 벤더 클라우드나 앱 없이 작동합니다."
+  },
+  "PROJECTNORTH": {
+    "en": "Clean-room open-source Rust reimplementation of the closed-source Windows NT kernel, aiming for compatibility with real Windows drivers and behavior.",
+    "zh-CN": "从零干净室重写的开源 Rust 实现，重新实现闭源的 Windows NT 内核，目标是兼容真实 Windows 驱动和行为。",
+    "zh-TW": "從零乾淨室重寫的開源 Rust 實作，重新實作閉源的 Windows NT 核心，目標是相容真實 Windows 驅動與行為。",
+    "ja": "クローズドソースの Windows NT カーネルをクリーンルーム方式でゼロから Rust で再実装したオープンソースプロジェクト。実際の Windows ドライバーと動作との互換を目指す。",
+    "ko": "폐쇄 소스 Windows NT 커널을 클린룸 방식으로 처음부터 Rust로 재구현한 오픈 소스 프로젝트. 실제 Windows 드라이버와 동작과의 호환을 목표로 합니다."
+  },
+  "pg-decomp": {
+    "en": "Documentation of the closed-source 2014 game Pangenesis's network protocol and server behavior, recovered purely by reverse engineering the shipped binaries.",
+    "zh-CN": "通过纯粹逆向已发布的二进制文件，还原 2014 年闭源游戏 Pangenesis 的网络协议和服务器行为的文档。",
+    "zh-TW": "透過純粹逆向已發布的二進位檔案，還原 2014 年閉源遊戲 Pangenesis 的網路協議和伺服器行為的文件。",
+    "ja": "2014年のクローズドソースゲーム Pangenesis のネットワークプロトコルとサーバー動作を、出荷バイナリの純粋なリバースエンジニアリングで復元したドキュメント。",
+    "ko": "2014년 폐쇄 소스 게임 Pangenesis의 네트워크 프로토콜과 서버 동작을 출시 바이너리의 순수 리버스 엔지니어링으로 복원한 문서."
+  },
+  "Miyoo64": {
+    "en": "Play sixteen classic N64 games natively on a tiny Miyoo Mini handheld, rebuilt from community decompilations instead of emulation.",
+    "zh-CN": "在超迷你的 Miyoo Mini 掌机上原生运行十六款经典 N64 游戏，代码来自社区反编译项目，而不是模拟器。",
+    "zh-TW": "在超迷你的 Miyoo Mini 掌機上原生執行十六款經典 N64 遊戲，程式碼來自社群反編譯專案，而不是模擬器。",
+    "ja": "超小型のMiyoo Miniハンドヘルドで、コミュニティの逆コンパイルから再構築した十六本のクラシックN64ゲームをネイティブで遊ぶ。",
+    "ko": "초소형 Miyoo Mini 핸드헬드에서 커뮤니티 디컴파일로 재구성한 16개의 클래식 N64 게임을 에뮬레이션 없이 네이티브로 플레이."
+  },
+  "Scarface: The World Is Yours decompilation": {
+    "en": "Recover the original C/C++ source of the 2006 PC game Scarface: The World Is Yours so it can be rebuilt byte-for-byte for mods and preservation.",
+    "zh-CN": "把 2006 年 PC 游戏《疤面煞星：你的世界》的原始 C/C++ 源码反编译出来，做到逐字节一致重建，方便改模和保存。",
+    "zh-TW": "把 2006 年 PC 遊戲《疤面煞星：你的世界》的原始 C/C++ 原始碼反編譯出來，做到逐位元組一致重建，方便改模和保存。",
+    "ja": "2006年のPCゲーム『スカーフェイス：ザ・ワールド・イズ・ユアーズ』の元のC/C++ソースを逆コンパイルし、バイト単位で一致する再ビルドを可能にする。",
+    "ko": "2006년 PC 게임 『스카페이스: 더 월드 이즈 유어스』의 원본 C/C++ 소스를 디컴파일해 바이트 단위로 동일한 재빌드를 가능하게 함."
+  },
+  "awesome-rea": {
+    "en": "A curated catalogue of AI-assisted reverse-engineering projects that must show exactly how they prove their rebuild matches the original closed-source software.",
+    "zh-CN": "一份精选目录，收录那些明确说明如何证明自己重建结果与原闭源软件一致的 AI 辅助逆向工程项目。",
+    "zh-TW": "一份精選目錄，收錄那些明確說明如何證明自己重建結果與原閉源軟體一致的 AI 輔助逆向工程專案。",
+    "ja": "AI支援の逆工学プロジェクトのうち、オリジナルのクローズドソースソフトと一致することをどう証明するかが明示されているものを集めたキュレーションリスト。",
+    "ko": "AI 지원 리버스 엔지니어링 프로젝트 중 원본 클로즈드 소스와 어떻게 일치하는지 명확히 밝히는 것들을 모은 큐레이션 목록."
+  },
+  "Remade": {
+    "en": "A community directory where anyone can browse, request, or contribute open-source reimplementations of closed-source software, written from scratch.",
+    "zh-CN": "一个社区目录，大家可以浏览、请求或贡献从零重写的闭源软件开源替代品。",
+    "zh-TW": "一個社群目錄，大家可以瀏覽、請求或貢獻從零重寫的閉源軟體開源替代品。",
+    "ja": "クローズドソースソフトウェアをゼロから書き直したオープンソース再実装を、誰でも閲覧・リクエスト・貢献できるコミュニティディレクトリ。",
+    "ko": "클로즈드 소스 소프트웨어를 처음부터 다시 작성한 오픈소스 재구현을 누구나 찾아보고, 요청하고, 기여할 수 있는 커뮤니티 디렉토리."
+  },
+  "eendor/battle-realms-recomp": {
+    "en": "Turns the closed-source PC game Battle Realms into a native Android app by translating its code",
+    "zh-CN": "把闭源的 PC 游戏《战神》（Battle Realms）通过代码翻译变成能在安卓上跑的原生程序",
+    "zh-TW": "把閉源的 PC 遊戲《戰神》（Battle Realms）透過程式碼翻譯變成能在安卓上跑的原生程式",
+    "ja": "クローズドソースの PC ゲーム『Battle Realms』をコード翻訳で Android ネイティブアプリに",
+    "ko": "폐쇄 소스 PC 게임 Battle Realms를 코드 번역으로 안드로이드 네이티브 앱으로 만듦"
+  },
+  "unbalanced69/ThrillKillRecomp": {
+    "en": "Rebuilds the cancelled PS1 game Thrill Kill as a native Windows program from its machine code",
+    "zh-CN": "从机器码把被取消的 PS1 游戏《Thrill Kill》重做成能在 Windows 上原生运行的程序",
+    "zh-TW": "從機器碼把被取消的 PS1 遊戲《Thrill Kill》重做成能在 Windows 上原生執行的程式",
+    "ja": "キャンセルされた PS1 ゲーム『Thrill Kill』をマシンコードから Windows ネイティブに再構築",
+    "ko": "취소된 PS1 게임 Thrill Kill을 기계어에서 Windows 네이티브 프로그램으로 재구축"
+  },
+  "Keyaku/OpenGroove": {
+    "en": "Open engine that lets you play the PS1 dance game Bust a Groove from your own disc on modern devices",
+    "zh-CN": "开源引擎，让你用自己的光盘在现代设备上玩 PS1 舞蹈游戏《Bust a Groove》",
+    "zh-TW": "開源引擎，讓你用自己的光碟在現代裝置上玩 PS1 舞蹈遊戲《Bust a Groove》",
+    "ja": "自分のディスクから PS1 ダンスゲーム『Bust a Groove』を現代デバイスで遊べるオープンエンジン",
+    "ko": "자신의 디스크로 PS1 댄스 게임 Bust a Groove를 현대 기기에서 플레이할 수 있는 오픈 엔진"
+  },
+  "BlashtedPC/Uno-2006-Xbox-360-Recompilation": {
+    "en": "Recompiles the 2006 Xbox 360 version of UNO into a native PC game with multiplayer",
+    "zh-CN": "把 2006 年 Xbox 360 版的《UNO》重编译成带多人联机的原生 PC 游戏",
+    "zh-TW": "把 2006 年 Xbox 360 版的《UNO》重新編譯成帶多人連線的原生 PC 遊戲",
+    "ja": "2006 年の Xbox 360 版 UNO をマルチプレイ付きネイティブ PC ゲームに再コンパイル",
+    "ko": "2006년 Xbox 360 버전 UNO를 멀티플레이어 포함 네이티브 PC 게임으로 리컴파일"
+  },
+  "Vorlain/PhantasyStarPortable-Recomp": {
+    "en": "Static recompilation of the PSP games Phantasy Star Portable 1 and 2 into native PC programs",
+    "zh-CN": "把 PSP 游戏《梦幻之星 Portable》1 和 2 通过静态重编译做成原生 PC 程序",
+    "zh-TW": "把 PSP 遊戲《夢幻之星 Portable》1 和 2 透過靜態重新編譯做成原生 PC 程式",
+    "ja": "PSP ゲーム『ファンタシースターポータブル』1 と 2 を静的再コンパイルでネイティブ PC に",
+    "ko": "PSP 게임 Phantasy Star Portable 1과 2를 정적 리컴파일로 네이티브 PC 프로그램으로"
+  },
+  "RetroWave64/re3-recomp": {
+    "en": "Static recompilation of the PC version of Resident Evil 3 so it can run natively on Android",
+    "zh-CN": "把 PC 版《生化危机 3》通过静态重编译做成能在安卓上原生运行的程序",
+    "zh-TW": "把 PC 版《惡靈古堡 3》透過靜態重新編譯做成能在安卓上原生執行的程式",
+    "ja": "PC 版『バイオハザード 3』を静的再コンパイルで Android ネイティブ実行可能に",
+    "ko": "PC 버전 레지던트 이블 3를 정적 리컴파일로 안드로이드 네이티브 실행 가능하게"
+  },
+  "revng/revng": {
+    "en": "Open-source decompiler and binary analysis tool that turns machine code into readable C, used by the new rev.ng Studio for AI agents",
+    "zh-CN": "开源反编译器和二进制分析工具，把机器码变成可读的 C 代码，新出的 rev.ng Studio 让 AI 代理能直接用它",
+    "zh-TW": "開源反編譯器和二進位分析工具，把機器碼變成可讀的 C 程式碼，新出的 rev.ng Studio 讓 AI 代理能直接用它",
+    "ja": "機械語を読みやすい C に変えるオープンソース逆コンパイル・解析ツール。新しい rev.ng Studio で AI エージェントが使える",
+    "ko": "기계어를 읽기 쉬운 C로 바꾸는 오픈소스 디컴파일러·바이너리 분석 도구. 새 rev.ng Studio로 AI 에이전트가 사용"
+  },
   "PipeKnight/drig-race-driver": {
     "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
     "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
