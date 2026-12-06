@@ -4688,5 +4688,33 @@
     "zh-TW": "透過純粹逆向已發布的二進位檔案，還原 2014 年閉源遊戲 Pangenesis 的網路協議和伺服器行為的文件。",
     "ja": "2014年のクローズドソースゲーム Pangenesis のネットワークプロトコルとサーバー動作を、出荷バイナリの純粋なリバースエンジニアリングで復元したドキュメント。",
     "ko": "2014년 폐쇄 소스 게임 Pangenesis의 네트워크 프로토콜과 서버 동작을 출시 바이너리의 순수 리버스 엔지니어링으로 복원한 문서."
+  },
+  "Miyoo64": {
+    "en": "Play sixteen classic N64 games natively on a tiny Miyoo Mini handheld, rebuilt from community decompilations instead of emulation.",
+    "zh-CN": "在超迷你的 Miyoo Mini 掌机上原生运行十六款经典 N64 游戏，代码来自社区反编译项目，而不是模拟器。",
+    "zh-TW": "在超迷你的 Miyoo Mini 掌機上原生執行十六款經典 N64 遊戲，程式碼來自社群反編譯專案，而不是模擬器。",
+    "ja": "超小型のMiyoo Miniハンドヘルドで、コミュニティの逆コンパイルから再構築した十六本のクラシックN64ゲームをネイティブで遊ぶ。",
+    "ko": "초소형 Miyoo Mini 핸드헬드에서 커뮤니티 디컴파일로 재구성한 16개의 클래식 N64 게임을 에뮬레이션 없이 네이티브로 플레이."
+  },
+  "Scarface: The World Is Yours decompilation": {
+    "en": "Recover the original C/C++ source of the 2006 PC game Scarface: The World Is Yours so it can be rebuilt byte-for-byte for mods and preservation.",
+    "zh-CN": "把 2006 年 PC 游戏《疤面煞星：你的世界》的原始 C/C++ 源码反编译出来，做到逐字节一致重建，方便改模和保存。",
+    "zh-TW": "把 2006 年 PC 遊戲《疤面煞星：你的世界》的原始 C/C++ 原始碼反編譯出來，做到逐位元組一致重建，方便改模和保存。",
+    "ja": "2006年のPCゲーム『スカーフェイス：ザ・ワールド・イズ・ユアーズ』の元のC/C++ソースを逆コンパイルし、バイト単位で一致する再ビルドを可能にする。",
+    "ko": "2006년 PC 게임 『스카페이스: 더 월드 이즈 유어스』의 원본 C/C++ 소스를 디컴파일해 바이트 단위로 동일한 재빌드를 가능하게 함."
+  },
+  "awesome-rea": {
+    "en": "A curated catalogue of AI-assisted reverse-engineering projects that must show exactly how they prove their rebuild matches the original closed-source software.",
+    "zh-CN": "一份精选目录，收录那些明确说明如何证明自己重建结果与原闭源软件一致的 AI 辅助逆向工程项目。",
+    "zh-TW": "一份精選目錄，收錄那些明確說明如何證明自己重建結果與原閉源軟體一致的 AI 輔助逆向工程專案。",
+    "ja": "AI支援の逆工学プロジェクトのうち、オリジナルのクローズドソースソフトと一致することをどう証明するかが明示されているものを集めたキュレーションリスト。",
+    "ko": "AI 지원 리버스 엔지니어링 프로젝트 중 원본 클로즈드 소스와 어떻게 일치하는지 명확히 밝히는 것들을 모은 큐레이션 목록."
+  },
+  "Remade": {
+    "en": "A community directory where anyone can browse, request, or contribute open-source reimplementations of closed-source software, written from scratch.",
+    "zh-CN": "一个社区目录，大家可以浏览、请求或贡献从零重写的闭源软件开源替代品。",
+    "zh-TW": "一個社群目錄，大家可以瀏覽、請求或貢獻從零重寫的閉源軟體開源替代品。",
+    "ja": "クローズドソースソフトウェアをゼロから書き直したオープンソース再実装を、誰でも閲覧・リクエスト・貢献できるコミュニティディレクトリ。",
+    "ko": "클로즈드 소스 소프트웨어를 처음부터 다시 작성한 오픈소스 재구현을 누구나 찾아보고, 요청하고, 기여할 수 있는 커뮤니티 디렉토리."
   }
 }

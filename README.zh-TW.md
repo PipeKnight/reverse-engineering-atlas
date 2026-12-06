@@ -6,7 +6,7 @@
 
 依目標、平台與技術整理逆向專案、工具及 Agent 工作流程。開始實作前先查看既有成果：遊戲反編譯與重編譯、應用程式重新實作、Android 與 JavaScript 分析、協定、韌體及配套工具。
 
-**670 筆目錄記錄 · 664 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
+**674 筆目錄記錄 · 668 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
 
 Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內沿用累計 Star 快照排序，並非即時趨勢；原快照未記錄擷取時間，缺少數據者排在最後。所有項目皆保留。
 
@@ -192,7 +192,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/captainj-sparrow/astral-chain-pc-recomp"><img src="images/badged/captainj-sparrow-astral-chain-pc-recomp.webp" alt="captainj-sparrow/astral-chain-pc-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/captainj-sparrow/astral-chain-pc-recomp"><b>astral-chain-pc-recomp</b></a><br><sub>captainj-sparrow</sub></td><td>把閉源的《異界鎖鏈》（Switch）變成你能在 Windows 上跑的原生程式（需自備遊戲檔）</td></tr>
 <tr><td><a href="https://github.com/Simon3Sarkis/super-odyssey-pc-recomp"><img src="images/badged/Simon3Sarkis-super-odyssey-pc-recomp.webp" alt="Simon3Sarkis/super-odyssey-pc-recomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/Simon3Sarkis/super-odyssey-pc-recomp"><b>super-odyssey-pc-recomp</b></a><br><sub>Simon3Sarkis</sub></td><td>把任天堂 Switch 上的《超級瑪利歐 奧德賽》靜態重編譯成原生 Windows 或 Linux 程式，不用模擬器就能玩。需要自己提供遊戲檔案。</td></tr>
 <tr><td><a href="https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate"><img src="images/badged/OpenSmash-Ultimate-OpenSmash-Ultimate.webp" alt="OpenSmash-Ultimate/OpenSmash-Ultimate (Windows)" width="160"></a></td><td><a href="https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate"><b>OpenSmash-Ultimate</b></a><br><sub>OpenSmash-Ultimate</sub></td><td>把任天堂 Switch 上的《Super Smash Bros. Ultimate》透過靜態重編譯合併做成原生 PC 版。需要自備轉儲和金鑰。</td></tr>
-<tr><td><a href="https://github.com/smm2recomp/smm2recomp"><img src="images/badged/smm2recomp-smm2recomp.webp" alt="smm2recomp/smm2recomp (Windows, Linux, macOS)" width="160"></a></td><td><a href="https://github.com/smm2recomp/smm2recomp"><b>smm2recomp</b></a><br><sub>smm2recomp</sub></td><td>用靜態重編譯把閉源的 Switch《超級瑪利歐製造2》做成能在電腦、Mac、Linux 等平台原生執行的程式；需要你自己提供遊戲轉儲。</td></tr>
+<tr><td><a href="https://github.com/smm2recomp/smm2recomp"><img src="images/badged/icons/windows-linux-macos.webp" alt="smm2recomp/smm2recomp (Windows, Linux, macOS)"></a></td><td><a href="https://github.com/smm2recomp/smm2recomp"><b>smm2recomp</b></a><br><sub>smm2recomp</sub></td><td>用靜態重編譯把閉源的 Switch《超級瑪利歐製造2》做成能在電腦、Mac、Linux 等平台原生執行的程式；需要你自己提供遊戲轉儲。</td></tr>
 <tr><td><a href="https://github.com/peiikai/ReTri"><img src="images/badged/peiikai-ReTri.webp" alt="peiikai/ReTri (Windows, Linux, macOS, Android, iOS)" width="160"></a></td><td><a href="https://github.com/peiikai/ReTri"><b>ReTri</b></a><br><sub>peiikai</sub></td><td>把任天堂 Switch 遊戲《薩爾達傳說：智慧的回響》變成能在 Windows、Mac、Linux、手機和平板上直接執行的程式。需要自己擁有遊戲正版檔案。</td></tr>
 <tr><td><a href="https://github.com/tukidev-lgtm/Tera-recomp"><img src="images/badged/tukidev-lgtm-Tera-recomp.webp" alt="tukidev-lgtm/Tera-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/tukidev-lgtm/Tera-recomp"><b>Tera-recomp</b></a><br><sub>tukidev-lgtm</sub></td><td>把任天堂 Switch 上的《寶可夢 朱》靜態重編譯成帶 Vulkan 渲染的原生 Windows 程式，不用模擬器就能玩。需要自己提供遊戲轉儲和金鑰。</td></tr>
 <tr><td><a href="https://github.com/raulzrrs/swsh-recomp"><img src="images/badged/icons/windows.webp" alt="raulzrrs/swsh-recomp (Windows)"></a></td><td><a href="https://github.com/raulzrrs/swsh-recomp"><b>swsh-recomp</b></a><br><sub>raulzrrs</sub></td><td>把 Switch 上的《寶可夢 劍／盾》遊戲程式碼提前翻譯成電腦能直接跑的程式，不用模擬器就能在 Windows 上玩。你得自己準備正版遊戲檔案。</td></tr>
@@ -257,7 +257,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/sonicretro/s1disasm"><img src="https://upload.wikimedia.org/wikipedia/en/b/ba/Sonic_the_Hedgehog_1_Genesis_box_art.jpg" width="160" alt="sonicretro/s1disasm"></a></td><td><a href="https://github.com/sonicretro/s1disasm"><b>s1disasm</b></a><br><sub>sonicretro</sub></td><td>音速小子（MD）完整反組譯</td></tr>
 <tr><td><a href="https://github.com/sonicretro/s2disasm"><img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Sonic_2_US_Cover.jpg" width="160" alt="sonicretro/s2disasm"></a></td><td><a href="https://github.com/sonicretro/s2disasm"><b>s2disasm</b></a><br><sub>sonicretro</sub></td><td>音速小子 2（MD）完整反組譯</td></tr>
 <tr><td><a href="https://github.com/sonicretro/skdisasm"><img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Sonic_%26_Knuckles_cover.jpg" width="160" alt="sonicretro/skdisasm"></a></td><td><a href="https://github.com/sonicretro/skdisasm"><b>skdisasm</b></a><br><sub>sonicretro</sub></td><td>Sonic 3 &amp; Knuckles 完整反組譯</td></tr>
-<tr><td><a href="https://github.com/crabsmack/xmen2-pc"><img src="images/badged/crabsmack-xmen2-pc.webp" alt="crabsmack/xmen2-pc (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/crabsmack/xmen2-pc"><b>xmen2-pc</b></a><br><sub>crabsmack</sub></td><td>把 1995 年 Genesis 遊戲《X-Men 2: Clone Wars》從完整反編譯重建成原生 PC 遊戲，支援寬屏、高幀率和最多 4 人本地或線上合作。需要自己的 ROM。</td></tr>
+<tr><td><a href="https://github.com/crabsmack/xmen2-pc"><img src="images/badged/icons/windows-linux.webp" alt="crabsmack/xmen2-pc (Windows, Linux)"></a></td><td><a href="https://github.com/crabsmack/xmen2-pc"><b>xmen2-pc</b></a><br><sub>crabsmack</sub></td><td>把 1995 年 Genesis 遊戲《X-Men 2: Clone Wars》從完整反編譯重建成原生 PC 遊戲，支援寬屏、高幀率和最多 4 人本地或線上合作。需要自己的 ROM。</td></tr>
 </table>
 
 #### 重製 / 移植
@@ -266,7 +266,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
 <tr><td><a href="https://github.com/RSDKModding/RSDKv4-Decompilation"><img src="images/badged/RSDKModding-RSDKv4-Decompilation.webp" alt="RSDKModding/RSDKv4-Decompilation (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/RSDKModding/RSDKv4-Decompilation"><b>RSDKv4-Decompilation</b></a><br><sub>RSDKModding</sub></td><td>音速小子 1、2（2013）引擎的反編譯</td></tr>
 <tr><td><a href="https://github.com/RSDKModding/RSDKv5-Decompilation"><img src="images/badged/RSDKModding-RSDKv5-Decompilation.webp" alt="RSDKModding/RSDKv5-Decompilation (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/RSDKModding/RSDKv5-Decompilation"><b>RSDKv5-Decompilation</b></a><br><sub>RSDKModding</sub></td><td>Sonic Mania 的引擎反編譯（讀取你自己的資料檔）</td></tr>
-<tr><td><a href="https://github.com/YuutaTsubasa/ChaotixRecompiled"><img src="images/badged/YuutaTsubasa-ChaotixRecompiled.webp" alt="YuutaTsubasa/ChaotixRecompiled (Windows, Linux, macOS, Android)" width="160"></a></td><td><a href="https://github.com/YuutaTsubasa/ChaotixRecompiled"><b>ChaotixRecompiled</b></a><br><sub>YuutaTsubasa</sub></td><td>把 1995 年 Sega 32X 遊戲《Knuckles&#x27; Chaotix》靜態重編譯成原生多平台程式（Windows/Linux/macOS/Android），支援真正寬屏。需要自己的 ROM。</td></tr>
+<tr><td><a href="https://github.com/YuutaTsubasa/ChaotixRecompiled"><img src="images/badged/icons/windows-linux-macos-android.webp" alt="YuutaTsubasa/ChaotixRecompiled (Windows, Linux, macOS, Android)"></a></td><td><a href="https://github.com/YuutaTsubasa/ChaotixRecompiled"><b>ChaotixRecompiled</b></a><br><sub>YuutaTsubasa</sub></td><td>把 1995 年 Sega 32X 遊戲《Knuckles&#x27; Chaotix》靜態重編譯成原生多平台程式（Windows/Linux/macOS/Android），支援真正寬屏。需要自己的 ROM。</td></tr>
 <tr><td><a href="https://github.com/RuiNelson/StreetsOfRageProject"><img src="https://upload.wikimedia.org/wikipedia/en/0/06/Streets_of_Rage_%28cover%29.jpg" width="160" alt="RuiNelson/StreetsOfRageProject"></a></td><td><a href="https://github.com/RuiNelson/StreetsOfRageProject"><b>StreetsOfRageProject</b></a><br><sub>RuiNelson</sub></td><td>從零重寫並重編譯了世嘉Mega Drive經典遊戲《怒之鐵拳》（Streets of Rage），讓你可以在現代電腦上用自己合法擁有的ROM玩和研究它。</td></tr>
 </table>
 
@@ -401,6 +401,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
 <tr><td><a href="https://github.com/ethteck/splat">預覽暫時無法顯示 · 查看原始專案</a></td><td><a href="https://github.com/ethteck/splat"><b>splat</b></a><br><sub>ethteck</sub></td><td>把 N64、PS1 二進位檔切分成可反編譯的專案</td></tr>
+<tr><td><a href="https://github.com/mr-finster/miyoo64"><img src="https://miyoo-n64.pages.dev/img/montage.jpg" width="160" alt="Miyoo64"></a></td><td><a href="https://github.com/mr-finster/miyoo64"><b>Miyoo64</b></a></td><td>在超迷你的 Miyoo Mini 掌機上原生執行十六款經典 N64 遊戲，程式碼來自社群反編譯專案，而不是模擬器。</td></tr>
 <tr><td><a href="https://github.com/NEstelami/ZAPD"><img src="https://raw.githubusercontent.com/NEstelami/ZAPD/master/docs/zapd_warning_example.png?raw=true" width="160" alt="NEstelami/ZAPD"></a></td><td><a href="https://github.com/NEstelami/ZAPD"><b>ZAPD</b></a><br><sub>NEstelami</sub></td><td>把 Zelda 64 的資源轉成可編輯的原始檔</td></tr>
 </table>
 
@@ -684,7 +685,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
-<tr><td><a href="https://github.com/hedge-dev/UnleashedRecomp"><img src="images/badged/hedge-dev-UnleashedRecomp.webp" alt="hedge-dev/UnleashedRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/hedge-dev/UnleashedRecomp"><b>UnleashedRecomp</b></a><br><sub>hedge-dev</sub></td><td>在 PC 上原生執行 Sonic Unleashed（遊戲需自備）</td></tr>
+<tr><td><a href="https://github.com/hedge-dev/UnleashedRecomp"><img src="images/badged/icons/windows.webp" alt="hedge-dev/UnleashedRecomp (Windows)"></a></td><td><a href="https://github.com/hedge-dev/UnleashedRecomp"><b>UnleashedRecomp</b></a><br><sub>hedge-dev</sub></td><td>在 PC 上原生執行 Sonic Unleashed（遊戲需自備）</td></tr>
 <tr><td><a href="https://github.com/arcanite24/pinyon-shift"><img src="images/badged/arcanite24-pinyon-shift.webp" alt="arcanite24/pinyon-shift (Windows, Linux, macOS, Android)" width="160"></a></td><td><a href="https://github.com/arcanite24/pinyon-shift"><b>pinyon-shift</b></a><br><sub>arcanite24</sub></td><td>把 Xbox 360 的《極限競速：地平線》程式碼事先翻譯成電腦能跑的原生程式，在 Windows、Linux、macOS 甚至安卓上玩。需要你自己提供光碟。</td></tr>
 <tr><td><a href="https://github.com/freefrank/LostOdysseyRecomp"><img src="images/badged/icons/windows.webp" alt="Lost Odyssey recomp (Windows)"></a></td><td><a href="https://github.com/freefrank/LostOdysseyRecomp"><b>Lost Odyssey recomp</b></a></td><td>用靜態重編譯把 Xbox 360 JRPG《Lost Odyssey》做成實驗性原生 PC 版（需要自備遊戲檔）。</td></tr>
 <tr><td><a href="https://github.com/Shagg88/COGBox"><img src="images/badged/icons/windows.webp" alt="Shagg88/COGBox (Windows)"></a></td><td><a href="https://github.com/Shagg88/COGBox"><b>COGBox</b></a><br><sub>Shagg88</sub></td><td>把 Xbox 360 上的《戰爭機器 2》《戰爭機器 3》和《戰爭機器：審判》靜態重編譯成可在 Windows PC 上原生執行的免費開源專案（需要自備合法拷貝）。</td></tr>
@@ -753,7 +754,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+46)</summary>
+<summary>查看此分類的所有專案 (+47)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -765,6 +766,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/otonomy/vampire-decomp"><img src="https://opengraph.githubassets.com/1/otonomy/vampire-decomp" width="160" alt="otonomy/vampire-decomp"></a></td><td><a href="https://github.com/otonomy/vampire-decomp"><b>vampire-decomp</b></a><br><sub>otonomy</sub></td><td>社群對閉源 PC 遊戲《吸血鬼：避世血族》進行的匹配反編譯，從零售二進位還原原始原始碼。</td></tr>
 <tr><td><a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp"><img src="images/badged/Crusader-No-Regret-DECOMP.webp" alt="Crusader: No Regret DECOMP (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp"><b>Crusader: No Regret DECOMP</b></a></td><td>從零重寫的開源引擎，對應 1996 年 Origin 出品的閉源等距射擊遊戲《Crusader: No Regret》，讓你用自己的原版遊戲資料在現代 Windows 和 Linux 上原生執行。</td></tr>
 <tr><td><a href="https://github.com/gibbo101/ra2-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/d/d2/Cncyr-cover.jpg" width="160" alt="gibbo101/ra2-decomp"></a></td><td><a href="https://github.com/gibbo101/ra2-decomp"><b>ra2-decomp</b></a><br><sub>gibbo101</sub></td><td>把閉源的《命令與征服：紅色警戒2 尤里的復仇》逆向還原成可讀的 C++ 原始碼，編譯後和原版逐位元組一致。</td></tr>
+<tr><td></td><td><a href="https://github.com/scarface-decomp/scarface_decomp"><b>Scarface: The World Is Yours decompilation</b></a></td><td>把 2006 年 PC 遊戲《疤面煞星：你的世界》的原始 C/C++ 原始碼反編譯出來，做到逐位元組一致重建，方便改模和保存。</td></tr>
 <tr><td><a href="https://github.com/cheviman/simpsons-decomp"><img src="https://upload.wikimedia.org/wikipedia/commons/0/00/The_Simpsons_Arcade_Game.jpg" width="160" alt="cheviman/simpsons-decomp"></a></td><td><a href="https://github.com/cheviman/simpsons-decomp"><b>simpsons-decomp</b></a><br><sub>cheviman</sub></td><td>把科樂美1991年街機遊戲《辛普森一家》反編譯成可讀的C程式碼，逐幀與原版一致。需要自備ROM。</td></tr>
 <tr><td><a href="https://github.com/0xd34db8/LF2-decomp"><img src="https://raw.githubusercontent.com/0xd34db8/LF2-decomp/main/assets/hero.png" width="160" alt="0xd34db8/LF2-decomp"></a></td><td><a href="https://github.com/0xd34db8/LF2-decomp"><b>LF2-decomp</b></a><br><sub>0xd34db8</sub></td><td>把閉源的《小小大亂鬥2》完整反編譯成了現代 C++20 原始碼，能和原版 x86 機器碼逐位元組對應。</td></tr>
 <tr><td><a href="https://github.com/cheviman/segasonic-decomp"><img src="https://raw.githubusercontent.com/cheviman/segasonic-decomp/main/docs/screenshots/title.png" width="160" alt="SegaSonic The Hedgehog decomp"></a></td><td><a href="https://github.com/cheviman/segasonic-decomp"><b>SegaSonic The Hedgehog decomp</b></a></td><td>把 1993 年世嘉 System 32 街機遊戲《世嘉索尼克》從零反編譯成可讀 C 程式碼，並做了不需要模擬器的原生移植（需自備 ROM）。</td></tr>
@@ -863,7 +865,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/sunkpoet-lang/SUNSET-RIDERS-RECOMP"><img src="images/badged/sunkpoet-lang-SUNSET-RIDERS-RECOMP.webp" alt="sunkpoet-lang/SUNSET-RIDERS-RECOMP (Windows)" width="160"></a></td><td><a href="https://github.com/sunkpoet-lang/SUNSET-RIDERS-RECOMP"><b>SUNSET-RIDERS-RECOMP</b></a><br><sub>sunkpoet-lang</sub></td><td>科樂美1991年街機《日落騎士》的實驗性PC移植，支援四人本地遊戲。完整靜態重編譯仍在進行中。自備ROM。</td></tr>
 <tr><td><a href="https://github.com/ectrc/dishonoredrecompiled"><img src="images/badged/ectrc-dishonoredrecompiled.webp" alt="ectrc/dishonoredrecompiled (Windows)" width="160"></a></td><td><a href="https://github.com/ectrc/dishonoredrecompiled"><b>dishonoredrecompiled</b></a><br><sub>ectrc</sub></td><td>用Claude AI代理從原版Win32可執行檔重建了2012年PC遊戲《恥辱》（Dishonored），能進主選單並玩開頭任務；需要你自己擁有的遊戲檔案。</td></tr>
 <tr><td><a href="https://github.com/nynjardin/motorstorm-apocalypse-recomp"><img src="images/badged/nynjardin-motorstorm-apocalypse-recomp.webp" alt="nynjardin/motorstorm-apocalypse-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/nynjardin/motorstorm-apocalypse-recomp"><b>motorstorm-apocalypse-recomp</b></a><br><sub>nynjardin</sub></td><td>用靜態重編譯把閉源的 PS3 版《摩托風暴：天啟》變成可以在 Windows 上原生執行的程式（需自備光碟和韌體）。</td></tr>
-<tr><td><a href="https://github.com/N0zoM1z0/th08-web"><img src="images/badged/N0zoM1z0-th08-web.webp" alt="N0zoM1z0/th08-web (Web / HTML5)" width="160"></a></td><td><a href="https://github.com/N0zoM1z0/th08-web"><b>th08-web</b></a><br><sub>N0zoM1z0</sub></td><td>在瀏覽器裡玩永夜抄，以 th08 重建版為基礎</td></tr>
+<tr><td><a href="https://github.com/N0zoM1z0/th08-web"><img src="images/badged/icons/web.webp" alt="N0zoM1z0/th08-web (Web / HTML5)"></a></td><td><a href="https://github.com/N0zoM1z0/th08-web"><b>th08-web</b></a><br><sub>N0zoM1z0</sub></td><td>在瀏覽器裡玩永夜抄，以 th08 重建版為基礎</td></tr>
 <tr><td><a href="https://github.com/tallowmere/free-heroes4"><img src="https://upload.wikimedia.org/wikipedia/en/c/cc/Heroes_of_Might_and_Magic_IV_box.jpg" width="160" alt="tallowmere/free-heroes4"></a></td><td><a href="https://github.com/tallowmere/free-heroes4"><b>free-heroes4</b></a><br><sub>tallowmere</sub></td><td>魔法門之英雄無敵 IV 的 C++23 新引擎（讀取你的 GOG 檔案）</td></tr>
 <tr><td><a href="https://github.com/mashed-reverse-engineering/MFL-recomp"><img src="images/badged/icons/windows.webp" alt="Mashed: Fully Loaded recomp (Windows)"></a></td><td><a href="https://github.com/mashed-reverse-engineering/MFL-recomp"><b>Mashed: Fully Loaded recomp</b></a></td><td>把 2004 年 PC 賽車遊戲《Mashed: Fully Loaded》用可讀的 C 重新編譯出來，在現代 Windows 上能乾淨運行。</td></tr>
 <tr><td><a href="https://github.com/Decomp-And-Recomp/Call-Of-Mini-Squad"><img src="images/badged/icons/windows.webp" alt="Call of Mini Squad (Windows)"></a></td><td><a href="https://github.com/Decomp-And-Recomp/Call-Of-Mini-Squad"><b>Call of Mini Squad</b></a></td><td>把 Call of Mini Squad 重新編譯成 Unity 專案，讓它能在 PC 上執行和修改。</td></tr>
@@ -1062,7 +1064,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+152)</summary>
+<summary>查看此分類的所有專案 (+154)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -1126,8 +1128,10 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/songshikang0111/awesome-REA-cases"><img src="https://raw.githubusercontent.com/songshikang0111/awesome-REA-cases/main/assets/rea-banner.png" width="160" alt="songshikang0111/awesome-REA-cases"></a></td><td><a href="https://github.com/songshikang0111/awesome-REA-cases"><b>awesome-REA-cases</b></a><br><sub>songshikang0111</sub></td><td>經常更新的案例集，記錄 AI 代理和 REA 如何逆向或重寫閉源軟體和遊戲。</td></tr>
 <tr><td></td><td><a href="https://github.com/maluramichael/awesome-reverse-engineer-anything"><b>awesome-reverse-engineer-anything</b></a><br><sub>maluramichael</sub></td><td>每天更新的列表，收錄那些把閉源應用、遊戲、主機和裝置逆向成開源專案的作品，以及他們用到的工具。</td></tr>
 <tr><td><a href="https://github.com/radareorg/radare2-mcp"><img src="https://raw.githubusercontent.com/radareorg/radare2-mcp/main/r2mcp.png" width="160" alt="radareorg/radare2-mcp"></a></td><td><a href="https://github.com/radareorg/radare2-mcp"><b>radare2-mcp</b></a><br><sub>radareorg</sub></td><td>radare2 官方 MCP stdio 伺服器</td></tr>
+<tr><td><a href="https://github.com/yibie/awesome-rea"><img src="https://opengraph.githubassets.com/fe10811d3ebbb1d1bb2ac634e90a1342b2a663a8c826d0f7c607a2f38d62be9a/yibie/awesome-rea" width="160" alt="awesome-rea"></a></td><td><a href="https://github.com/yibie/awesome-rea"><b>awesome-rea</b></a></td><td>一份精選目錄，收錄那些明確說明如何證明自己重建結果與原閉源軟體一致的 AI 輔助逆向工程專案。</td></tr>
 <tr><td><a href="https://github.com/TGP482/XboxXBERecomp"><img src="https://opengraph.githubassets.com/2b79758b5e714943b2cb78b128723b30c24d721fff1df78e36a7bf0a76ce48da/TGP482/XboxXBERecomp" width="160" alt="TGP482/XboxXBERecomp"></a></td><td><a href="https://github.com/TGP482/XboxXBERecomp"><b>XboxXBERecomp</b></a><br><sub>TGP482</sub></td><td>把原版 Xbox 遊戲檔案轉成能直接在 Windows 上跑的原生程式的免費工具，不用模擬器。</td></tr>
 <tr><td><a href="https://github.com/n-delic/decompdecomp"><img src="https://decomp.ndelic.com/og.png" width="160" alt="n-delic/decompdecomp"></a></td><td><a href="https://github.com/n-delic/decompdecomp"><b>decompdecomp</b></a><br><sub>n-delic</sub></td><td>讓 AI 代理把你擁有的遊戲反編譯成能逐位元組重建原版的 C/C++ 的桌面工具。</td></tr>
+<tr><td><a href="https://github.com/replicraft/remade"><img src="https://opengraph.githubassets.com/3e9713faacef0d62d83adff0c43dd9e684b98b730f521a395dc727ab22e1faa5/replicraft/remade" width="160" alt="Remade"></a></td><td><a href="https://github.com/replicraft/remade"><b>Remade</b></a></td><td>一個社群目錄，大家可以瀏覽、請求或貢獻從零重寫的閉源軟體開源替代品。</td></tr>
 <tr><td></td><td><a href="https://github.com/exoteric33/ps2-native-recomp"><b>ps2-native-recomp</b></a><br><sub>exoteric33</sub></td><td>把你自己的 PS2 遊戲光碟靜態重編譯成原生 Windows/Linux 程式</td></tr>
 <tr><td><a href="https://github.com/Laupetin/OpenAssetTools"><img src="https://opengraph.githubassets.com/19c0498d73fabb1337ca6bb478c40dc162c6274623afecd9390029cb06b0cbd3/Laupetin/OpenAssetTools" width="160" alt="Laupetin/OpenAssetTools"></a></td><td><a href="https://github.com/Laupetin/OpenAssetTools"><b>OpenAssetTools</b></a><br><sub>Laupetin</sub></td><td>開源工具集，用來提取和修改老版《決勝時刻》遊戲的資源檔案。</td></tr>
 <tr><td></td><td><a href="https://github.com/sp00nznet/pcrecomp"><b>pcrecomp</b></a><br><sub>sp00nznet</sub></td><td>一套統一工具箱，用來拆解老舊PC軟體（DOS、Windows 16/32/64位等），然後重新編譯成現代原生程式碼，在Windows、Linux等系統上直接執行，不需要模擬器。</td></tr>

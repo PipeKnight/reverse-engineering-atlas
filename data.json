@@ -5358,5 +5358,37 @@
     "https://github.com/notBlubbll/pg-decomp",
     "No",
     "Protocol and server documentation from reverse engineering Pangenesis (2014)."
+  ],
+  [
+    "n64",
+    "tools",
+    "Miyoo64",
+    "https://github.com/mr-finster/miyoo64",
+    "No",
+    "Native ports of sixteen N64 games to Miyoo Mini handhelds, built from community decompilation projects. Bring your own ROM."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Scarface: The World Is Yours decompilation",
+    "https://github.com/scarface-decomp/scarface_decomp",
+    "No",
+    "Matching decompilation of the 2006 PC game Scarface: The World Is Yours, recovering C/C++ source that rebuilds the original binary for mods and preservation."
+  ],
+  [
+    "tooling",
+    "",
+    "awesome-rea",
+    "https://github.com/yibie/awesome-rea",
+    "No",
+    "Curated list of AI-assisted reverse engineering projects (decomp, recomp, native ports) that explicitly state their correctness verification method."
+  ],
+  [
+    "tooling",
+    "",
+    "Remade",
+    "https://github.com/replicraft/remade",
+    "No",
+    "Community-maintained directory of independently developed open-source reimplementations and clean-room rebuilds of closed-source software."
   ]
 ]

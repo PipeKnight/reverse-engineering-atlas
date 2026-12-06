@@ -2663,5 +2663,20 @@
     "readme",
     "https://opengraph.githubassets.com/1/notBlubbll/pg-decomp",
     "GitHub opengraph for pg-decomp"
+  ],
+  "Miyoo64": [
+    "readme",
+    "https://miyoo-n64.pages.dev/img/montage.jpg",
+    "Montage of N64 games running on Miyoo Mini from the project site"
+  ],
+  "awesome-rea": [
+    "og",
+    "https://opengraph.githubassets.com/fe10811d3ebbb1d1bb2ac634e90a1342b2a663a8c826d0f7c607a2f38d62be9a/yibie/awesome-rea",
+    "GitHub OpenGraph image"
+  ],
+  "Remade": [
+    "og",
+    "https://opengraph.githubassets.com/3e9713faacef0d62d83adff0c43dd9e684b98b730f521a395dc727ab22e1faa5/replicraft/remade",
+    "GitHub OpenGraph image"
   ]
 }
