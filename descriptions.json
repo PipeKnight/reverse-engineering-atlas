@@ -4800,5 +4800,110 @@
     "zh-TW": "一門公開課程，教你靜態二進位重編譯：如何把已編譯的程式提升成 C 程式碼再編譯到現代硬體上執行，附帶實驗和參考解答。",
     "ja": "静的バイナリ再コンパイルの公開講座。コンパイル済みプログラムを C にリフトして現代のハードウェア向けに再コンパイルする方法を、ラボと参考解答付きで学べます。",
     "ko": "정적 바이너리 재컴파일을 가르치는 공개 강좌. 컴파일된 프로그램을 C로 리프트하여 현대 하드웨어용으로 재컴파일하는 방법을 실험과 참고 해답과 함께 배웁니다."
+  },
+  "txchen/cpp2cs": {
+    "en": "Recover verified C# source from Unity IL2CPP game binaries without running them",
+    "zh-CN": "从 Unity IL2CPP 游戏二进制文件中恢复经过验证的 C# 源代码，无需运行游戏",
+    "zh-TW": "從 Unity IL2CPP 遊戲二進位檔案中還原經過驗證的 C# 原始碼，無需執行遊戲",
+    "ja": "Unity IL2CPP のゲームバイナリから検証済みの C# ソースを実行せずに復元する",
+    "ko": "Unity IL2CPP 게임 바이너리에서 검증된 C# 소스를 실행 없이 복원"
+  },
+  "LoptrGit/rayman2-dc-port": {
+    "en": "Static recompilation of Rayman 2: The Great Escape (Dreamcast) to native Windows PC",
+    "zh-CN": "把 Dreamcast 版《雷曼2：大逃亡》静态重编译成原生 Windows 程序",
+    "zh-TW": "把 Dreamcast 版《雷曼2：大逃亡》靜態重編譯成原生 Windows 程式",
+    "ja": "Dreamcast 版『レイマン2 ザ・グレート・エスケープ』をネイティブ Windows に静的再コンパイル",
+    "ko": "드림캐스트판 『레이맨 2: 더 그레이트 이스케이프』를 네이티브 Windows로 정적 재컴파일"
+  },
+  "Lofitron/Sacktap": {
+    "en": "Static recompilation of Tony Hawk's Pro Skater 4 (GBA) to native C with SDL2",
+    "zh-CN": "把 GBA 版《托尼·霍克职业滑板4》静态重编译成带 SDL2 的原生 C 代码",
+    "zh-TW": "把 GBA 版《東尼·霍克職業滑板4》靜態重編譯成帶 SDL2 的原生 C 程式碼",
+    "ja": "GBA 版『トニー・ホーク プロスケーター4』を SDL2 付きネイティブ C に静的再コンパイル",
+    "ko": "GBA판 『토니 호크 프로 스케이터 4』를 SDL2가 포함된 네이티브 C로 정적 재컴파일"
+  },
+  "charles-cty/Win32Wasmify": {
+    "en": "Translate Windows Win32 binaries (x86/x64) into WebAssembly using a formal Sail model",
+    "zh-CN": "用形式化 Sail 模型把 Windows Win32 二进制（x86/x64）翻译成 WebAssembly",
+    "zh-TW": "用形式化 Sail 模型把 Windows Win32 二進位（x86/x64）翻譯成 WebAssembly",
+    "ja": "形式的 Sail モデルを使って Windows Win32 バイナリ（x86/x64）を WebAssembly に変換",
+    "ko": "형식적 Sail 모델을 사용해 Windows Win32 바이너리(x86/x64)를 WebAssembly로 변환"
+  },
+  "nabvbl/kestrel": {
+    "en": "High-performance 64-bit Windows process memory scanner, structure dissector, and reverse-engineering workstation",
+    "zh-CN": "高性能 64 位 Windows 进程内存扫描器、结构剖析器和逆向工程工作站",
+    "zh-TW": "高效能 64 位元 Windows 行程記憶體掃描器、結構剖析器與逆向工程工作站",
+    "ja": "高性能 64-bit Windows プロセスメモリスキャナー、構造解析ツール、リバースエンジニアリングワークステーション",
+    "ko": "고성능 64비트 Windows 프로세스 메모리 스캐너, 구조 분석기, 리버스 엔지니어링 워크스테이션"
+  },
+  "PanosK92/sega_gt_online_recompilation": {
+    "en": "PC recompilation of Sega GT Online (Original Xbox racing game)",
+    "zh-CN": "把初代 Xbox 赛车游戏《世嘉GT在线》重编译成 PC 版",
+    "zh-TW": "把初代 Xbox 賽車遊戲《世嘉GT線上》重編譯成 PC 版",
+    "ja": "初代 Xbox レーシングゲーム『セガGTオンライン』を PC に再コンパイル",
+    "ko": "초판 Xbox 레이싱 게임 『세가 GT 온라인』을 PC로 재컴파일"
+  },
+  "leoncon99/Spyro-Recomp-Trilogy": {
+    "en": "Static recompilation of the original Spyro the Dragon trilogy (PlayStation 1) for modern PC",
+    "zh-CN": "把初代 PlayStation《小龙斯派罗》三部曲静态重编译成现代 PC 版",
+    "zh-TW": "把初代 PlayStation《小龍斯派羅》三部曲靜態重編譯成現代 PC 版",
+    "ja": "初代 PlayStation『スパイロ・ザ・ドラゴン』三部作を現代の PC に静的再コンパイル",
+    "ko": "초판 플레이스테이션 『스파이로 더 드래곤』 삼부작을 현대 PC로 정적 재컴파일"
+  },
+  "RenaeTheRaven/BrawlRecompiled-Android": {
+    "en": "Unofficial Android port of the Super Smash Bros. Brawl static recompilation (bring your own disc)",
+    "zh-CN": "非官方 Android 版《任天堂明星大乱斗X》静态重编译移植（需自备光盘）",
+    "zh-TW": "非官方 Android 版《任天堂明星大亂鬥X》靜態重編譯移植（需自備光碟）",
+    "ja": "非公式 Android 版『大乱闘スマッシュブラザーズX』静的再コンパイル移植（ディスク持参）",
+    "ko": "비공식 안드로이드판 『슈퍼 스매시 브라더스 X』 정적 재컴파일 이식 (디스크 직접 준비)"
+  },
+  "khasinski/final-fantasy-x-decomp": {
+    "en": "Byte-matching decompilation of Final Fantasy X (PlayStation 2, PAL version)",
+    "zh-CN": "《最终幻想10》（PS2，PAL 版）的逐字节匹配反编译项目",
+    "zh-TW": "《最終幻想10》（PS2，PAL 版）的逐位元組匹配反編譯專案",
+    "ja": "『ファイナルファンタジーX』（PS2、PAL版）のバイト単位一致デコンパイル",
+    "ko": "『파이널 판타지 X』(PS2, PAL 버전)의 바이트 단위 일치 디컴파일"
+  },
+  "Almamu/gtasa-pc-matching": {
+    "en": "Compact byte-matching decompilation of the GTA: San Andreas PC executable",
+    "zh-CN": "《侠盗猎车手：圣安地列斯》PC 版可执行文件的紧凑逐字节匹配反编译",
+    "zh-TW": "《俠盜獵車手：聖安地列斯》PC 版可執行檔的精簡逐位元組匹配反編譯",
+    "ja": "『グランド・セフト・オート：サンアンドレアス』PC版実行ファイルのコンパクトなバイト単位一致デコンパイル",
+    "ko": "『그랜드 세프트 오토: 산 안드레아스』PC 버전 실행 파일의 컴팩트 바이트 단위 일치 디컴파일"
+  },
+  "Pallypots/Project-Soul-Robber": {
+    "en": "Source reconstruction and decompilation of The Nightmare Before Christmas: Oogie's Revenge (Xbox 2005)",
+    "zh-CN": "《圣诞夜惊魂：奥吉的复仇》（Xbox 2005）的源代码重构与反编译项目",
+    "zh-TW": "《聖誕夜驚魂：奧吉的復仇》（Xbox 2005）的原始碼重構與反編譯專案",
+    "ja": "『ナイトメアー・ビフォア・クリスマス：ウギーの逆襲』（Xbox 2005）のソース再構築とデコンパイル",
+    "ko": "『크리스마스의 악몽: 우기의 복수』(Xbox 2005)의 소스 재구성 및 디컴파일"
+  },
+  "760hdz-creator/Project-Blacklist-360": {
+    "en": "Static recompilation of Tom Clancy's Splinter Cell: Blacklist (Xbox 360) to native PC",
+    "zh-CN": "把 Xbox 360 版《细胞分裂：黑名单》静态重编译成原生 PC 程序",
+    "zh-TW": "把 Xbox 360 版《細胞分裂：黑名單》靜態重編譯成原生 PC 程式",
+    "ja": "Xbox 360 版『スプリンターセル：ブラックリスト』をネイティブ PC に静的再コンパイル",
+    "ko": "Xbox 360판 『톰 클랜시의 스플린터 셀: 블랙리스트』를 네이티브 PC로 정적 재컴파일"
+  },
+  "fthomys/ReSettlered2": {
+    "en": "Static recompilation of The Settlers II Gold Edition to native C with SDL3",
+    "zh-CN": "把《工人物语2：黄金版》静态重编译成带 SDL3 的原生 C 代码",
+    "zh-TW": "把《工人物語2：黃金版》靜態重編譯成帶 SDL3 的原生 C 程式碼",
+    "ja": "『The Settlers II Gold Edition』を SDL3 付きネイティブ C に静的再コンパイル",
+    "ko": "『더 세틀러스 II 골드 에디션』을 SDL3가 포함된 네이티브 C로 정적 재컴파일"
+  },
+  "Thaolia/FZeroGX-nx": {
+    "en": "Native Nintendo Switch port of F-Zero GX built from decompilation sources (bring your own disc)",
+    "zh-CN": "基于反编译源码的《F-Zero GX》原生 Nintendo Switch 移植（需自备光盘）",
+    "zh-TW": "基於反編譯原始碼的《F-Zero GX》原生 Nintendo Switch 移植（需自備光碟）",
+    "ja": "デコンパイルソースからビルドした『F-ZERO GX』のネイティブ Nintendo Switch 移植（ディスク持参）",
+    "ko": "디컴파일 소스에서 빌드한 『F-제로 GX』의 네이티브 닌텐도 스위치 이식 (디스크 직접 준비)"
+  },
+  "4lwayz/portwatch-vi": {
+    "en": "Live tracker of community efforts to recompile or emulate GTA VI for PC",
+    "zh-CN": "实时追踪社区把《GTA6》重编译或模拟到 PC 的进展",
+    "zh-TW": "即時追蹤社群把《GTA6》重編譯或模擬到 PC 的進展",
+    "ja": "GTA VI を PC に再コンパイルまたはエミュレートするコミュニティの取り組みをリアルタイム追跡",
+    "ko": "GTA VI를 PC로 재컴파일하거나 에뮬레이트하는 커뮤니티 노력을 실시간으로 추적"
   }
 }

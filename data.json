@@ -5486,5 +5486,125 @@
     "https://github.com/sp00nznet/recompclass",
     "No",
     "Open course on static binary recompilation: theory to practice with labs."
+  ],
+  [
+    "tooling",
+    "",
+    "txchen/cpp2cs",
+    "https://github.com/txchen/cpp2cs",
+    "No",
+    "Recover verified C# source from Unity IL2CPP binaries without executing them."
+  ],
+  [
+    "pc",
+    "remake",
+    "LoptrGit/rayman2-dc-port",
+    "https://github.com/LoptrGit/rayman2-dc-port",
+    "No",
+    "Static recompilation of Rayman 2 (Dreamcast) to native Windows; bring your own disc."
+  ],
+  [
+    "gba",
+    "remake",
+    "Lofitron/Sacktap",
+    "https://github.com/Lofitron/Sacktap",
+    "No",
+    "Static recompilation of Tony Hawk's Pro Skater 4 (GBA) to native C with SDL2."
+  ],
+  [
+    "tooling",
+    "",
+    "charles-cty/Win32Wasmify",
+    "https://github.com/charles-cty/Win32Wasmify",
+    "No",
+    "Translate Win32 binaries (x86/x64) to WASM via Sail formal model."
+  ],
+  [
+    "tooling",
+    "",
+    "nabvbl/kestrel",
+    "https://github.com/nabvbl/kestrel",
+    "No",
+    "High-performance 64-bit Windows process memory scanner and RE workstation."
+  ],
+  [
+    "xbox",
+    "remake",
+    "PanosK92/sega_gt_online_recompilation",
+    "https://github.com/PanosK92/sega_gt_online_recompilation",
+    "No",
+    "PC recompilation of Sega GT Online (Original Xbox)."
+  ],
+  [
+    "ps1",
+    "remake",
+    "leoncon99/Spyro-Recomp-Trilogy",
+    "https://github.com/leoncon99/Spyro-Recomp-Trilogy",
+    "No",
+    "Static recompilation of the original Spyro the Dragon trilogy (PS1) for PC."
+  ],
+  [
+    "wii",
+    "remake",
+    "RenaeTheRaven/BrawlRecompiled-Android",
+    "https://github.com/RenaeTheRaven/BrawlRecompiled-Android",
+    "No",
+    "Unofficial Android build of Super Smash Bros. Brawl static recompilation."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "khasinski/final-fantasy-x-decomp",
+    "https://github.com/khasinski/final-fantasy-x-decomp",
+    "No",
+    "Byte-matching decompilation of Final Fantasy X (PS2, PAL)."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Almamu/gtasa-pc-matching",
+    "https://github.com/Almamu/gtasa-pc-matching",
+    "No",
+    "Compact exe byte-matching decompilation of GTA: San Andreas PC."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "Pallypots/Project-Soul-Robber",
+    "https://github.com/Pallypots/Project-Soul-Robber",
+    "No",
+    "Source reconstruction and decompilation of The Nightmare Before Christmas: Oogie's Revenge (Xbox)."
+  ],
+  [
+    "xbox",
+    "remake",
+    "760hdz-creator/Project-Blacklist-360",
+    "https://github.com/760hdz-creator/Project-Blacklist-360",
+    "No",
+    "Static recompilation of Splinter Cell: Blacklist (Xbox 360) to native PC."
+  ],
+  [
+    "pc",
+    "remake",
+    "fthomys/ReSettlered2",
+    "https://github.com/fthomys/ReSettlered2",
+    "No",
+    "Static recompilation of The Settlers II Gold Edition to native C with SDL3."
+  ],
+  [
+    "switch",
+    "remake",
+    "Thaolia/FZeroGX-nx",
+    "https://github.com/Thaolia/FZeroGX-nx",
+    "No",
+    "Native Nintendo Switch port of F-Zero GX from decomp sources; bring your own disc."
+  ],
+  [
+    "tooling",
+    "",
+    "4lwayz/portwatch-vi",
+    "https://github.com/4lwayz/portwatch-vi",
+    "No",
+    "Live tracker of GTA VI PC recompilation and emulation community efforts."
   ]
 ]
