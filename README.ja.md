@@ -6,7 +6,7 @@
 
 逆解析プロジェクト、ツール、エージェントのワークフローを対象・プラットフォーム・技術別に整理したカタログです。ゲームの逆コンパイルと再コンパイル、アプリの再実装、Android・JavaScript 解析、プロトコル、ファームウェアの既存成果を探せます。
 
-**674 件の項目 · 668 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
+**681 件の項目 · 675 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
 
 Switch 2 は編集上の優先項目であり、人気の実測順位ではありません。各分類は既存の累計 Star スナップショット順で、リアルタイムのトレンドではありません。取得日時は未記録、件数不明の項目は末尾です。全項目を保持しています。
 
@@ -192,7 +192,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/captainj-sparrow/astral-chain-pc-recomp"><img src="images/badged/captainj-sparrow-astral-chain-pc-recomp.webp" alt="captainj-sparrow/astral-chain-pc-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/captainj-sparrow/astral-chain-pc-recomp"><b>astral-chain-pc-recomp</b></a><br><sub>captainj-sparrow</sub></td><td>クローズドソースの『アストラルチェイン』（Switch）を自分のダンプでWindowsネイティブに</td></tr>
 <tr><td><a href="https://github.com/Simon3Sarkis/super-odyssey-pc-recomp"><img src="images/badged/Simon3Sarkis-super-odyssey-pc-recomp.webp" alt="Simon3Sarkis/super-odyssey-pc-recomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/Simon3Sarkis/super-odyssey-pc-recomp"><b>super-odyssey-pc-recomp</b></a><br><sub>Simon3Sarkis</sub></td><td>Nintendo Switch 版『スーパーマリオ オデッセイ』を、エミュレータなしで動くネイティブ Windows/Linux プログラムに静的再コンパイルします。ゲームファイルは自分で用意。</td></tr>
 <tr><td><a href="https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate"><img src="images/badged/OpenSmash-Ultimate-OpenSmash-Ultimate.webp" alt="OpenSmash-Ultimate/OpenSmash-Ultimate (Windows)" width="160"></a></td><td><a href="https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate"><b>OpenSmash-Ultimate</b></a><br><sub>OpenSmash-Ultimate</sub></td><td>Nintendo Switchの『大乱闘スマッシュブラザーズ SPECIAL』を静的再コンパイルでネイティブPC版に統合。自分のダンプとキーが必要。</td></tr>
-<tr><td><a href="https://github.com/smm2recomp/smm2recomp"><img src="images/badged/icons/windows-linux-macos.webp" alt="smm2recomp/smm2recomp (Windows, Linux, macOS)"></a></td><td><a href="https://github.com/smm2recomp/smm2recomp"><b>smm2recomp</b></a><br><sub>smm2recomp</sub></td><td>クローズドソースの Switch『スーパーマリオメーカー2』を静的再コンパイルして PC・Mac・Linux などでネイティブに動くアプリにしたもの。自分のダンプが必要。</td></tr>
+<tr><td><a href="https://github.com/smm2recomp/smm2recomp"><img src="images/badged/smm2recomp-smm2recomp.webp" alt="smm2recomp/smm2recomp (Windows, Linux, macOS)" width="160"></a></td><td><a href="https://github.com/smm2recomp/smm2recomp"><b>smm2recomp</b></a><br><sub>smm2recomp</sub></td><td>クローズドソースの Switch『スーパーマリオメーカー2』を静的再コンパイルして PC・Mac・Linux などでネイティブに動くアプリにしたもの。自分のダンプが必要。</td></tr>
 <tr><td><a href="https://github.com/peiikai/ReTri"><img src="images/badged/peiikai-ReTri.webp" alt="peiikai/ReTri (Windows, Linux, macOS, Android, iOS)" width="160"></a></td><td><a href="https://github.com/peiikai/ReTri"><b>ReTri</b></a><br><sub>peiikai</sub></td><td>任天堂Switchのゲーム『ゼルダの伝説 知恵のかりもの』を、Windows・Mac・Linux・スマホ・タブレットで直接動くプログラムに変える。自分のゲームファイルが必要。</td></tr>
 <tr><td><a href="https://github.com/tukidev-lgtm/Tera-recomp"><img src="images/badged/tukidev-lgtm-Tera-recomp.webp" alt="tukidev-lgtm/Tera-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/tukidev-lgtm/Tera-recomp"><b>Tera-recomp</b></a><br><sub>tukidev-lgtm</sub></td><td>Nintendo Switch 版『ポケットモンスター スカーレット』を、Vulkan レンダラ付きのネイティブ Windows プログラムに静的再コンパイルします。ダンプとキーは自分で用意。</td></tr>
 <tr><td><a href="https://github.com/raulzrrs/swsh-recomp"><img src="images/badged/icons/windows.webp" alt="raulzrrs/swsh-recomp (Windows)"></a></td><td><a href="https://github.com/raulzrrs/swsh-recomp"><b>swsh-recomp</b></a><br><sub>raulzrrs</sub></td><td>Switch版『ポケモン ソード・シールド』のコードをあらかじめ翻訳して、エミュレーターなしでWindowsで動くネイティブ版にしたプロジェクト。自分で用意した正規のゲームデータが必要です。</td></tr>
@@ -257,7 +257,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/sonicretro/s1disasm"><img src="https://upload.wikimedia.org/wikipedia/en/b/ba/Sonic_the_Hedgehog_1_Genesis_box_art.jpg" width="160" alt="sonicretro/s1disasm"></a></td><td><a href="https://github.com/sonicretro/s1disasm"><b>s1disasm</b></a><br><sub>sonicretro</sub></td><td>ソニック・ザ・ヘッジホッグ（メガドライブ）を完全逆アセンブル</td></tr>
 <tr><td><a href="https://github.com/sonicretro/s2disasm"><img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Sonic_2_US_Cover.jpg" width="160" alt="sonicretro/s2disasm"></a></td><td><a href="https://github.com/sonicretro/s2disasm"><b>s2disasm</b></a><br><sub>sonicretro</sub></td><td>ソニック 2（メガドライブ）を完全逆アセンブル</td></tr>
 <tr><td><a href="https://github.com/sonicretro/skdisasm"><img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Sonic_%26_Knuckles_cover.jpg" width="160" alt="sonicretro/skdisasm"></a></td><td><a href="https://github.com/sonicretro/skdisasm"><b>skdisasm</b></a><br><sub>sonicretro</sub></td><td>ソニック 3 &amp; ナックルズを完全逆アセンブル</td></tr>
-<tr><td><a href="https://github.com/crabsmack/xmen2-pc"><img src="images/badged/icons/windows-linux.webp" alt="crabsmack/xmen2-pc (Windows, Linux)"></a></td><td><a href="https://github.com/crabsmack/xmen2-pc"><b>xmen2-pc</b></a><br><sub>crabsmack</sub></td><td>1995年のジェネシスゲーム『X-Men 2: Clone Wars』を完全なデコンパイルからネイティブPCゲームに再構築。ワイドスクリーン、高フレームレート、最大4人ローカル/オンライン対応。自分のROMが必要。</td></tr>
+<tr><td><a href="https://github.com/crabsmack/xmen2-pc"><img src="images/badged/crabsmack-xmen2-pc.webp" alt="crabsmack/xmen2-pc (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/crabsmack/xmen2-pc"><b>xmen2-pc</b></a><br><sub>crabsmack</sub></td><td>1995年のジェネシスゲーム『X-Men 2: Clone Wars』を完全なデコンパイルからネイティブPCゲームに再構築。ワイドスクリーン、高フレームレート、最大4人ローカル/オンライン対応。自分のROMが必要。</td></tr>
 </table>
 
 #### リメイク / 移植
@@ -266,7 +266,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
 <tr><td><a href="https://github.com/RSDKModding/RSDKv4-Decompilation"><img src="images/badged/RSDKModding-RSDKv4-Decompilation.webp" alt="RSDKModding/RSDKv4-Decompilation (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/RSDKModding/RSDKv4-Decompilation"><b>RSDKv4-Decompilation</b></a><br><sub>RSDKModding</sub></td><td>ソニック 1・2（2013）のエンジンを逆コンパイル</td></tr>
 <tr><td><a href="https://github.com/RSDKModding/RSDKv5-Decompilation"><img src="images/badged/RSDKModding-RSDKv5-Decompilation.webp" alt="RSDKModding/RSDKv5-Decompilation (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/RSDKModding/RSDKv5-Decompilation"><b>RSDKv5-Decompilation</b></a><br><sub>RSDKModding</sub></td><td>ソニックマニアのエンジンを逆コンパイル（手持ちのデータを使用）</td></tr>
-<tr><td><a href="https://github.com/YuutaTsubasa/ChaotixRecompiled"><img src="images/badged/icons/windows-linux-macos-android.webp" alt="YuutaTsubasa/ChaotixRecompiled (Windows, Linux, macOS, Android)"></a></td><td><a href="https://github.com/YuutaTsubasa/ChaotixRecompiled"><b>ChaotixRecompiled</b></a><br><sub>YuutaTsubasa</sub></td><td>1995年のセガ32Xゲーム『ナックルズ・カオティクス』のコードを事前翻訳して、真のワイドスクリーン対応のネイティブ多プラットフォーム版にした。自分のROMが必要。</td></tr>
+<tr><td><a href="https://github.com/YuutaTsubasa/ChaotixRecompiled"><img src="images/badged/YuutaTsubasa-ChaotixRecompiled.webp" alt="YuutaTsubasa/ChaotixRecompiled (Windows, Linux, macOS, Android)" width="160"></a></td><td><a href="https://github.com/YuutaTsubasa/ChaotixRecompiled"><b>ChaotixRecompiled</b></a><br><sub>YuutaTsubasa</sub></td><td>1995年のセガ32Xゲーム『ナックルズ・カオティクス』のコードを事前翻訳して、真のワイドスクリーン対応のネイティブ多プラットフォーム版にした。自分のROMが必要。</td></tr>
 <tr><td><a href="https://github.com/RuiNelson/StreetsOfRageProject"><img src="https://upload.wikimedia.org/wikipedia/en/0/06/Streets_of_Rage_%28cover%29.jpg" width="160" alt="RuiNelson/StreetsOfRageProject"></a></td><td><a href="https://github.com/RuiNelson/StreetsOfRageProject"><b>StreetsOfRageProject</b></a><br><sub>RuiNelson</sub></td><td>セガのメガドライブ名作『ベア・ナックル』（Streets of Rage）をゼロから再コンパイルしたプロジェクト。自分の合法的なROMを使って現代のPCでプレイ・研究できます。</td></tr>
 </table>
 
@@ -552,8 +552,10 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
 <tr><td><a href="https://github.com/AndrewAltimit/legend-of-legaia-re"><img src="images/badged/AndrewAltimit-legend-of-legaia-re.webp" alt="AndrewAltimit/legend-of-legaia-re (Windows, Linux, macOS, Web / HTML5)" width="160"></a></td><td><a href="https://github.com/AndrewAltimit/legend-of-legaia-re"><b>legend-of-legaia-re</b></a><br><sub>AndrewAltimit</sub></td><td>Ghidra で逆解析したフォーマットとロジックに基づき、1999年のクローズドソース PS1 ゲーム『レジェンド・オブ・レガイア』を Rust でゼロから再実装したプロジェクト。自分のディスクイメージが必要。</td></tr>
 <tr><td><a href="https://github.com/sal063/AC3-decomp"><img src="images/badged/sal063-AC3-decomp.webp" alt="sal063/AC3-decomp (Windows)" width="160"></a></td><td><a href="https://github.com/sal063/AC3-decomp"><b>AC3-decomp</b></a><br><sub>sal063</sub></td><td>PS1 のフライトコンバットゲーム『エースコンバット 3 エレクトロスフィア』を C++ と Vulkan でネイティブ Windows 向けに書き直したもの。元のディスクをより高解像度で遊べる。</td></tr>
+<tr><td></td><td><a href="https://github.com/unbalanced69/ThrillKillRecomp"><b>ThrillKillRecomp</b></a><br><sub>unbalanced69</sub></td><td>キャンセルされた PS1 ゲーム『Thrill Kill』をマシンコードから Windows ネイティブに再構築</td></tr>
 <tr><td><a href="https://github.com/carlhako/puchicarat-recomp"><img src="images/badged/carlhako-puchicarat-recomp.webp" alt="carlhako/puchicarat-recomp (Linux)" width="160"></a></td><td><a href="https://github.com/carlhako/puchicarat-recomp"><b>puchicarat-recomp</b></a><br><sub>carlhako</sub></td><td>クローズドソースのPSXパズルゲーム『プチカラット』を静的リコンパイルでネイティブLinux版に。MIPS→CリコンパイラとPSXハードウェアランタイム付き。ゲームデータなし。</td></tr>
 <tr><td><a href="https://github.com/aitorcachero/breath4-recomp"><img src="images/badged/aitorcachero-breath4-recomp.webp" alt="aitorcachero/breath4-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/aitorcachero/breath4-recomp"><b>breath4-recomp</b></a><br><sub>aitorcachero</sub></td><td>オリジナルの PlayStation 1 版ブレス オブ ファイアIV を、エミュレータなしで動くネイティブ PC プログラムに変えます。自分のゲームディスクが必要です。</td></tr>
+<tr><td></td><td><a href="https://github.com/Keyaku/OpenGroove"><b>OpenGroove</b></a><br><sub>Keyaku</sub></td><td>自分のディスクから PS1 ダンスゲーム『Bust a Groove』を現代デバイスで遊べるオープンエンジン</td></tr>
 </table>
 
 ### PlayStation 2
@@ -685,7 +687,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
-<tr><td><a href="https://github.com/hedge-dev/UnleashedRecomp"><img src="images/badged/icons/windows.webp" alt="hedge-dev/UnleashedRecomp (Windows)"></a></td><td><a href="https://github.com/hedge-dev/UnleashedRecomp"><b>UnleashedRecomp</b></a><br><sub>hedge-dev</sub></td><td>ソニック ワールドアドベンチャーを PC でネイティブに（製品は各自）</td></tr>
+<tr><td><a href="https://github.com/hedge-dev/UnleashedRecomp"><img src="images/badged/hedge-dev-UnleashedRecomp.webp" alt="hedge-dev/UnleashedRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/hedge-dev/UnleashedRecomp"><b>UnleashedRecomp</b></a><br><sub>hedge-dev</sub></td><td>ソニック ワールドアドベンチャーを PC でネイティブに（製品は各自）</td></tr>
 <tr><td><a href="https://github.com/arcanite24/pinyon-shift"><img src="images/badged/arcanite24-pinyon-shift.webp" alt="arcanite24/pinyon-shift (Windows, Linux, macOS, Android)" width="160"></a></td><td><a href="https://github.com/arcanite24/pinyon-shift"><b>pinyon-shift</b></a><br><sub>arcanite24</sub></td><td>Xbox 360の『Forza Horizon』のコードをあらかじめ翻訳して、Windows・Linux・macOS・Androidでネイティブに遊べる。自分のディスクが必要。</td></tr>
 <tr><td><a href="https://github.com/freefrank/LostOdysseyRecomp"><img src="images/badged/icons/windows.webp" alt="Lost Odyssey recomp (Windows)"></a></td><td><a href="https://github.com/freefrank/LostOdysseyRecomp"><b>Lost Odyssey recomp</b></a></td><td>静的再コンパイルでXbox 360のJRPG『Lost Odyssey』を実験的なネイティブPC版にした（自分のダンプが必要）。</td></tr>
 <tr><td><a href="https://github.com/Shagg88/COGBox"><img src="images/badged/icons/windows.webp" alt="Shagg88/COGBox (Windows)"></a></td><td><a href="https://github.com/Shagg88/COGBox"><b>COGBox</b></a><br><sub>Shagg88</sub></td><td>Xbox 360 版『Gears of War 2』『3』『Judgment』を静的再コンパイルして Windows PC でネイティブに動かせる無料オープンソースプロジェクト（自分の正規版が必要）。</td></tr>
@@ -703,7 +705,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+10)</summary>
+<summary>このカテゴリをすべて表示 (+11)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -716,6 +718,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/Aghostinbloom/otogi2-recomp"><img src="images/badged/Aghostinbloom-otogi2-recomp.webp" alt="Aghostinbloom/otogi2-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/Aghostinbloom/otogi2-recomp"><b>otogi2-recomp</b></a><br><sub>Aghostinbloom</sub></td><td>初代Xboxゲーム『御伽 2：不朽の戦士』のバイナリを静的再コンパイルしてネイティブWindows版にした無料オープンソースプロジェクト（ゲームデータは含まず）。</td></tr>
 <tr><td><a href="https://github.com/Gl1ch5555/f1-2012-android"><img src="images/badged/Gl1ch5555-f1-2012-android.webp" alt="Gl1ch5555/f1-2012-android (Android)" width="160"></a></td><td><a href="https://github.com/Gl1ch5555/f1-2012-android"><b>f1-2012-android</b></a><br><sub>Gl1ch5555</sub></td><td>非公開ソースのXbox 360レーシングゲーム『F1 2012』を静的再コンパイルでAndroidネイティブアプリにした移植版。自分のダンプを用意。</td></tr>
 <tr><td><a href="https://github.com/possessed1911/AATS-XEXRecomp"><img src="images/badged/possessed1911-AATS-XEXRecomp.webp" alt="possessed1911/AATS-XEXRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/possessed1911/AATS-XEXRecomp"><b>AATS-XEXRecomp</b></a><br><sub>possessed1911</sub></td><td>Xbox 360 版『アメリカの陸軍：トゥルー・ソルジャーズ』のコードを静的再コンパイルして、Windows でネイティブに動くプログラムにしたもの。自分の正規コピーが必要。</td></tr>
+<tr><td></td><td><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation"><b>Uno-2006-Xbox-360-Recompilation</b></a><br><sub>BlashtedPC</sub></td><td>2006 年の Xbox 360 版 UNO をマルチプレイ付きネイティブ PC ゲームに再コンパイル</td></tr>
 <tr><td><a href="https://github.com/Dipshet/GracemeriaRecomp"><img src="images/badged/icons/windows.webp" alt="Dipshet/GracemeriaRecomp (Windows)"></a></td><td><a href="https://github.com/Dipshet/GracemeriaRecomp"><b>GracemeriaRecomp</b></a><br><sub>Dipshet</sub></td><td>Xbox 360のフライトゲーム『エースコンバット6』のコードを自動翻訳して、現代のPCで直接動くようにしたプロジェクト。</td></tr>
 </table>
 
@@ -832,7 +835,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+58)</summary>
+<summary>このカテゴリをすべて表示 (+61)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -865,7 +868,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/sunkpoet-lang/SUNSET-RIDERS-RECOMP"><img src="images/badged/sunkpoet-lang-SUNSET-RIDERS-RECOMP.webp" alt="sunkpoet-lang/SUNSET-RIDERS-RECOMP (Windows)" width="160"></a></td><td><a href="https://github.com/sunkpoet-lang/SUNSET-RIDERS-RECOMP"><b>SUNSET-RIDERS-RECOMP</b></a><br><sub>sunkpoet-lang</sub></td><td>コナミ1991年アーケード『サンセットライダーズ』の実験的PC移植。4人ローカルプレイ対応。完全な静的リコンパイルは進行中。ROMは自分で。</td></tr>
 <tr><td><a href="https://github.com/ectrc/dishonoredrecompiled"><img src="images/badged/ectrc-dishonoredrecompiled.webp" alt="ectrc/dishonoredrecompiled (Windows)" width="160"></a></td><td><a href="https://github.com/ectrc/dishonoredrecompiled"><b>dishonoredrecompiled</b></a><br><sub>ectrc</sub></td><td>Claude AIエージェントを使って2012年PCゲーム『Dishonored』のWin32実行ファイルから機能的に再構築。メニュー起動と序盤ミッションプレイ可能。自分のゲームファイルが必要。</td></tr>
 <tr><td><a href="https://github.com/nynjardin/motorstorm-apocalypse-recomp"><img src="images/badged/nynjardin-motorstorm-apocalypse-recomp.webp" alt="nynjardin/motorstorm-apocalypse-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/nynjardin/motorstorm-apocalypse-recomp"><b>motorstorm-apocalypse-recomp</b></a><br><sub>nynjardin</sub></td><td>クローズドソースの PS3 版『MotorStorm: Apocalypse』を静的再コンパイルして、自分のディスクとファームウェアで動くネイティブ Windows プログラムに。</td></tr>
-<tr><td><a href="https://github.com/N0zoM1z0/th08-web"><img src="images/badged/icons/web.webp" alt="N0zoM1z0/th08-web (Web / HTML5)"></a></td><td><a href="https://github.com/N0zoM1z0/th08-web"><b>th08-web</b></a><br><sub>N0zoM1z0</sub></td><td>th08 の再構築をもとにブラウザで遊べる永夜抄</td></tr>
+<tr><td><a href="https://github.com/N0zoM1z0/th08-web"><img src="images/badged/N0zoM1z0-th08-web.webp" alt="N0zoM1z0/th08-web (Web / HTML5)" width="160"></a></td><td><a href="https://github.com/N0zoM1z0/th08-web"><b>th08-web</b></a><br><sub>N0zoM1z0</sub></td><td>th08 の再構築をもとにブラウザで遊べる永夜抄</td></tr>
 <tr><td><a href="https://github.com/tallowmere/free-heroes4"><img src="https://upload.wikimedia.org/wikipedia/en/c/cc/Heroes_of_Might_and_Magic_IV_box.jpg" width="160" alt="tallowmere/free-heroes4"></a></td><td><a href="https://github.com/tallowmere/free-heroes4"><b>free-heroes4</b></a><br><sub>tallowmere</sub></td><td>マイト・アンド・マジック ヒーローズ IV を C++23 の新エンジンで（GOG 版を使用）</td></tr>
 <tr><td><a href="https://github.com/mashed-reverse-engineering/MFL-recomp"><img src="images/badged/icons/windows.webp" alt="Mashed: Fully Loaded recomp (Windows)"></a></td><td><a href="https://github.com/mashed-reverse-engineering/MFL-recomp"><b>Mashed: Fully Loaded recomp</b></a></td><td>2004年のPCレーシングゲーム『Mashed: Fully Loaded』を読みやすいCで再コンパイルし、現代のWindowsで動くようにした。</td></tr>
 <tr><td><a href="https://github.com/Decomp-And-Recomp/Call-Of-Mini-Squad"><img src="images/badged/icons/windows.webp" alt="Call of Mini Squad (Windows)"></a></td><td><a href="https://github.com/Decomp-And-Recomp/Call-Of-Mini-Squad"><b>Call of Mini Squad</b></a></td><td>Call of Mini Squad を Unity プロジェクトとして再コンパイルし、PC で動かして改造できるようにした。</td></tr>
@@ -877,6 +880,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/simonizer2409/EverybodysTennis-Recomp"><img src="images/badged/simonizer2409-EverybodysTennis-Recomp.webp" alt="simonizer2409/EverybodysTennis-Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/simonizer2409/EverybodysTennis-Recomp"><b>EverybodysTennis-Recomp</b></a><br><sub>simonizer2409</sub></td><td>PSPのゲーム『みんなのテニス』（北米では Hot Shots Tennis）を、より高解像度でローカル2人対戦もできるWindowsネイティブプログラムに変える。自分のディスクイメージが必要。</td></tr>
 <tr><td><a href="https://github.com/open-conche/OpenConche"><img src="https://upload.wikimedia.org/wikipedia/en/7/7d/Chocolatier_logo_big_splash.jpg" width="160" alt="open-conche/OpenConche"></a></td><td><a href="https://github.com/open-conche/OpenConche"><b>OpenConche</b></a><br><sub>open-conche</sub></td><td>古いクローズドソースのチョコレート経営ゲーム「Chocolatier」シリーズを現代のパソコンで遊べるようにした無料オープンソースエンジン。元のゲームのコピーは自分で用意する必要があります。</td></tr>
 <tr><td><a href="https://github.com/Buyukcaglar/worms-united"><img src="images/badged/icons/windows.webp" alt="Buyukcaglar/worms-united (Windows)"></a></td><td><a href="https://github.com/Buyukcaglar/worms-united"><b>worms-united</b></a><br><sub>Buyukcaglar</sub></td><td>1996 年のクローズドソース DOS ゲーム Worms United を静的再コンパイルでネイティブ 64 ビット Windows プログラムにした。自分のコピーが必要。</td></tr>
+<tr><td></td><td><a href="https://github.com/eendor/battle-realms-recomp"><b>battle-realms-recomp</b></a><br><sub>eendor</sub></td><td>クローズドソースの PC ゲーム『Battle Realms』をコード翻訳で Android ネイティブアプリに</td></tr>
 <tr><td><a href="https://github.com/NostalgiaRealm/A2-Racer-4"><img src="images/badged/icons/web.webp" alt="NostalgiaRealm/A2-Racer-4 (Web / HTML5)"></a></td><td><a href="https://github.com/NostalgiaRealm/A2-Racer-4"><b>A2-Racer-4</b></a><br><sub>NostalgiaRealm</sub></td><td>クローズドソースの『A2 Racer 4』（Davilex、2000年）のブラウザ／デスクトップ移植版。ゲームの x86 コードを WebAssembly に再コンパイルし、メニューは手書きで書き直したもの。</td></tr>
 <tr><td><a href="https://github.com/YuutaTsubasa/MarbleKnightsRecompiled"><img src="images/badged/icons/windows.webp" alt="YuutaTsubasa/MarbleKnightsRecompiled (Windows)"></a></td><td><a href="https://github.com/YuutaTsubasa/MarbleKnightsRecompiled"><b>MarbleKnightsRecompiled</b></a><br><sub>YuutaTsubasa</sub></td><td>クローズドソースの Apple Arcade ゲーム『Marble Knights』（Unity IL2CPP、iOS ARM64）を静的再コンパイルしてネイティブ Windows ビルドにする非公式プロジェクト。ゲームデータは含まれず、自分で用意する必要あり。</td></tr>
 <tr><td><a href="https://github.com/pedryvo/comanche3-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/7/73/Comanche_3.jpg" width="160" alt="pedryvo/comanche3-decomp"></a></td><td><a href="https://github.com/pedryvo/comanche3-decomp"><b>comanche3-decomp</b></a><br><sub>pedryvo</sub></td><td>クローズドソースのDOSゲーム「Comanche 3」のリバースエンジニアリングと、現代の無料Rustによる再実装。プレイ可能なMVPはオリジナル地形を読み込んで訓練ミッションを飛行可能。自分のゲームデータが必要。</td></tr>
@@ -893,6 +897,8 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha"><img src="images/badged/matrixblad77-mtg-dreamcast-recomp-alpha.webp" alt="matrixblad77/mtg-dreamcast-recomp-alpha (Windows)" width="160"></a></td><td><a href="https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha"><b>mtg-dreamcast-recomp-alpha</b></a><br><sub>matrixblad77</sub></td><td>コードの静的再コンパイルによって、クローズドソースのドリームキャスト版マジック：ザ・ギャザリングを早期の Windows 版にします。</td></tr>
 <tr><td><a href="https://github.com/ErikBergamim/ben10-vilgax-attacks-recomp"><img src="images/badged/icons/linux.webp" alt="ErikBergamim/ben10-vilgax-attacks-recomp (Linux)"></a></td><td><a href="https://github.com/ErikBergamim/ben10-vilgax-attacks-recomp"><b>ben10-vilgax-attacks-recomp</b></a><br><sub>ErikBergamim</sub></td><td>Ben 10: Alien Force – Vilgax Attacks をネイティブ Linux プログラムに静的再コンパイルする実験的プロジェクト（ゲームファイルは自分で用意）。</td></tr>
 <tr><td><a href="https://github.com/maluramichael/re-sacredgold"><img src="https://opengraph.githubassets.com/1/maluramichael/re-sacredgold" width="160" alt="Sacred Gold reimplementation"></a></td><td><a href="https://github.com/maluramichael/re-sacredgold"><b>Sacred Gold reimplementation</b></a></td><td>クローズドソースのアクションRPG『Sacred Gold』をゼロから書き直したオープンソース C++ エンジン。元のゲームデータファイルを読み込んで動作。</td></tr>
+<tr><td></td><td><a href="https://github.com/Vorlain/PhantasyStarPortable-Recomp"><b>PhantasyStarPortable-Recomp</b></a><br><sub>Vorlain</sub></td><td>PSP ゲーム『ファンタシースターポータブル』1 と 2 を静的再コンパイルでネイティブ PC に</td></tr>
+<tr><td></td><td><a href="https://github.com/RetroWave64/re3-recomp"><b>re3-recomp</b></a><br><sub>RetroWave64</sub></td><td>PC 版『バイオハザード 3』を静的再コンパイルで Android ネイティブ実行可能に</td></tr>
 <tr><td><a href="https://github.com/horizon-rust/horizon"><img src="images/horizon-cover.jpg" width="160" alt="horizon-rust/horizon"></a></td><td><a href="https://github.com/horizon-rust/horizon"><b>horizon</b></a><br><sub>horizon-rust</sub></td><td>Rustでゼロから書き直したMinecraft Java版26.3の無料オープンソース版。既存のワールドを開けて同じルールで動き、数百のテストで原版と照合。REAツールでJavaバイトコードを検査。</td></tr>
 </table>
 
@@ -1064,7 +1070,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+154)</summary>
+<summary>このカテゴリをすべて表示 (+155)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -1102,6 +1108,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/P4nda0s/reverse-skills"><b>reverse-skills</b></a><br><sub>P4nda0s</sub></td><td>Skills for interpreting IDA exports, recovering symbols and structures, and Frida/Unicorn-assisted analysis; MIT is claimed only in the README.</td></tr>
 <tr><td><a href="https://github.com/cranebeaker/coop-anything"><img src="https://coopanything.app/assets/share/home.jpg?v=36a840d06a" width="160" alt="cranebeaker/coop-anything"></a></td><td><a href="https://github.com/cranebeaker/coop-anything"><b>coop-anything</b></a><br><sub>cranebeaker</sub></td><td>REA でエントリポイントを調査し、シングルプレイゲームに協力モードを追加する MCP サーバー</td></tr>
 <tr><td></td><td><a href="https://github.com/P4nda0s/IDA-NO-MCP"><b>IDA-NO-MCP</b></a><br><sub>P4nda0s</sub></td><td>Exports IDA decompilation and call relationships into agent-readable files; no explicit root license file was found.</td></tr>
+<tr><td></td><td><a href="https://github.com/revng/revng"><b>revng</b></a><br><sub>revng</sub></td><td>機械語を読みやすい C に変えるオープンソース逆コンパイル・解析ツール。新しい rev.ng Studio で AI エージェントが使える</td></tr>
 <tr><td><a href="https://github.com/alexgaoth/awesome-reverse-engineered"><img src="https://raw.githubusercontent.com/alexgaoth/awesome-reverse-engineered/main/assets/site.png" width="160" alt="alexgaoth/awesome-reverse-engineered"></a></td><td><a href="https://github.com/alexgaoth/awesome-reverse-engineered"><b>awesome-reverse-engineered</b></a><br><sub>alexgaoth</sub></td><td>誰かがクローズドなアプリ・ゲーム・API・デバイスをリバースエンジニアリングした結果生まれたオープンソースプロジェクトを 1.7 万以上集めた検索可能なカタログ。検索サイトと MCP サーバー付き。</td></tr>
 <tr><td><a href="https://github.com/HexRaysSA/ida-mcp"><img src="https://opengraph.githubassets.com/1/HexRaysSA/ida-mcp" width="160" alt="HexRaysSA/ida-mcp"></a></td><td><a href="https://github.com/HexRaysSA/ida-mcp"><b>ida-mcp</b></a><br><sub>HexRaysSA</sub></td><td>Hex-Rays 公式の IDA 用 MCP サーバー</td></tr>
 <tr><td></td><td><a href="https://github.com/WhiteNightShadow/hello_js_reverse_skill"><b>hello_js_reverse_skill</b></a><br><sub>WhiteNightShadow</sub></td><td>A JavaScript-analysis skill that routes signature, obfuscation, cookie and WASM investigations through controlled experiments and browser evidence.</td></tr>

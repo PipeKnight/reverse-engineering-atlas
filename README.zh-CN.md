@@ -6,7 +6,7 @@
 
 按目标、平台和技术整理逆向项目、工具与 Agent 工作流。开始自己动手前，先看看已有成果：游戏反编译与重编译、应用重实现、Android 与 JavaScript 分析、协议、固件及配套工具。
 
-**674 条目录记录 · 668 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
+**681 条目录记录 · 675 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
 
 Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累计 Star 快照排序，不是实时趋势；原快照未记录采集时间，缺失计数排在最后。所有条目均保留。
 
@@ -192,7 +192,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td><a href="https://github.com/captainj-sparrow/astral-chain-pc-recomp"><img src="images/badged/captainj-sparrow-astral-chain-pc-recomp.webp" alt="captainj-sparrow/astral-chain-pc-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/captainj-sparrow/astral-chain-pc-recomp"><b>astral-chain-pc-recomp</b></a><br><sub>captainj-sparrow</sub></td><td>把闭源的《异界锁链》（Switch）变成你能在 Windows 上跑的原生程序（需自备游戏文件）</td></tr>
 <tr><td><a href="https://github.com/Simon3Sarkis/super-odyssey-pc-recomp"><img src="images/badged/Simon3Sarkis-super-odyssey-pc-recomp.webp" alt="Simon3Sarkis/super-odyssey-pc-recomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/Simon3Sarkis/super-odyssey-pc-recomp"><b>super-odyssey-pc-recomp</b></a><br><sub>Simon3Sarkis</sub></td><td>把任天堂 Switch 上的《超级马里奥 奥德赛》静态重编译成原生 Windows 或 Linux 程序，不用模拟器就能玩。需要自己提供游戏文件。</td></tr>
 <tr><td><a href="https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate"><img src="images/badged/OpenSmash-Ultimate-OpenSmash-Ultimate.webp" alt="OpenSmash-Ultimate/OpenSmash-Ultimate (Windows)" width="160"></a></td><td><a href="https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate"><b>OpenSmash-Ultimate</b></a><br><sub>OpenSmash-Ultimate</sub></td><td>把任天堂 Switch 上的《Super Smash Bros. Ultimate》通过静态重编译合并做成原生 PC 版。需要自备转储和密钥。</td></tr>
-<tr><td><a href="https://github.com/smm2recomp/smm2recomp"><img src="images/badged/icons/windows-linux-macos.webp" alt="smm2recomp/smm2recomp (Windows, Linux, macOS)"></a></td><td><a href="https://github.com/smm2recomp/smm2recomp"><b>smm2recomp</b></a><br><sub>smm2recomp</sub></td><td>用静态重编译把闭源的 Switch《超级马里奥制造2》做成能在电脑、Mac、Linux 等平台原生运行的程序；需要你自己提供游戏转储。</td></tr>
+<tr><td><a href="https://github.com/smm2recomp/smm2recomp"><img src="images/badged/smm2recomp-smm2recomp.webp" alt="smm2recomp/smm2recomp (Windows, Linux, macOS)" width="160"></a></td><td><a href="https://github.com/smm2recomp/smm2recomp"><b>smm2recomp</b></a><br><sub>smm2recomp</sub></td><td>用静态重编译把闭源的 Switch《超级马里奥制造2》做成能在电脑、Mac、Linux 等平台原生运行的程序；需要你自己提供游戏转储。</td></tr>
 <tr><td><a href="https://github.com/peiikai/ReTri"><img src="images/badged/peiikai-ReTri.webp" alt="peiikai/ReTri (Windows, Linux, macOS, Android, iOS)" width="160"></a></td><td><a href="https://github.com/peiikai/ReTri"><b>ReTri</b></a><br><sub>peiikai</sub></td><td>把任天堂 Switch 游戏《塞尔达传说：智慧的回响》变成能在 Windows、Mac、Linux、手机和平板上直接运行的程序。需要自己拥有游戏正版文件。</td></tr>
 <tr><td><a href="https://github.com/tukidev-lgtm/Tera-recomp"><img src="images/badged/tukidev-lgtm-Tera-recomp.webp" alt="tukidev-lgtm/Tera-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/tukidev-lgtm/Tera-recomp"><b>Tera-recomp</b></a><br><sub>tukidev-lgtm</sub></td><td>把任天堂 Switch 上的《宝可梦 朱》静态重编译成带 Vulkan 渲染的原生 Windows 程序，不用模拟器就能玩。需要自己提供游戏转储和密钥。</td></tr>
 <tr><td><a href="https://github.com/raulzrrs/swsh-recomp"><img src="images/badged/icons/windows.webp" alt="raulzrrs/swsh-recomp (Windows)"></a></td><td><a href="https://github.com/raulzrrs/swsh-recomp"><b>swsh-recomp</b></a><br><sub>raulzrrs</sub></td><td>把 Switch 上的《宝可梦 剑/盾》游戏代码提前翻译成电脑能直接跑的程序，不用模拟器就能在 Windows 上玩。你得自己准备正版游戏文件。</td></tr>
@@ -257,7 +257,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td><a href="https://github.com/sonicretro/s1disasm"><img src="https://upload.wikimedia.org/wikipedia/en/b/ba/Sonic_the_Hedgehog_1_Genesis_box_art.jpg" width="160" alt="sonicretro/s1disasm"></a></td><td><a href="https://github.com/sonicretro/s1disasm"><b>s1disasm</b></a><br><sub>sonicretro</sub></td><td>刺猬索尼克（MD）完整反汇编</td></tr>
 <tr><td><a href="https://github.com/sonicretro/s2disasm"><img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Sonic_2_US_Cover.jpg" width="160" alt="sonicretro/s2disasm"></a></td><td><a href="https://github.com/sonicretro/s2disasm"><b>s2disasm</b></a><br><sub>sonicretro</sub></td><td>索尼克 2（MD）完整反汇编</td></tr>
 <tr><td><a href="https://github.com/sonicretro/skdisasm"><img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Sonic_%26_Knuckles_cover.jpg" width="160" alt="sonicretro/skdisasm"></a></td><td><a href="https://github.com/sonicretro/skdisasm"><b>skdisasm</b></a><br><sub>sonicretro</sub></td><td>索尼克 3 &amp; 纳克鲁斯完整反汇编</td></tr>
-<tr><td><a href="https://github.com/crabsmack/xmen2-pc"><img src="images/badged/icons/windows-linux.webp" alt="crabsmack/xmen2-pc (Windows, Linux)"></a></td><td><a href="https://github.com/crabsmack/xmen2-pc"><b>xmen2-pc</b></a><br><sub>crabsmack</sub></td><td>把 1995 年 Genesis 游戏《X-Men 2: Clone Wars》从完整反编译重建成原生 PC 游戏，支持宽屏、高帧率和最多 4 人本地或在线合作。需要自己的 ROM。</td></tr>
+<tr><td><a href="https://github.com/crabsmack/xmen2-pc"><img src="images/badged/crabsmack-xmen2-pc.webp" alt="crabsmack/xmen2-pc (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/crabsmack/xmen2-pc"><b>xmen2-pc</b></a><br><sub>crabsmack</sub></td><td>把 1995 年 Genesis 游戏《X-Men 2: Clone Wars》从完整反编译重建成原生 PC 游戏，支持宽屏、高帧率和最多 4 人本地或在线合作。需要自己的 ROM。</td></tr>
 </table>
 
 #### 重制 / 移植
@@ -266,7 +266,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
 <tr><td><a href="https://github.com/RSDKModding/RSDKv4-Decompilation"><img src="images/badged/RSDKModding-RSDKv4-Decompilation.webp" alt="RSDKModding/RSDKv4-Decompilation (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/RSDKModding/RSDKv4-Decompilation"><b>RSDKv4-Decompilation</b></a><br><sub>RSDKModding</sub></td><td>索尼克 1、2（2013）引擎的反编译</td></tr>
 <tr><td><a href="https://github.com/RSDKModding/RSDKv5-Decompilation"><img src="images/badged/RSDKModding-RSDKv5-Decompilation.webp" alt="RSDKModding/RSDKv5-Decompilation (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/RSDKModding/RSDKv5-Decompilation"><b>RSDKv5-Decompilation</b></a><br><sub>RSDKModding</sub></td><td>索尼克狂热的引擎反编译（读取你自己的数据文件）</td></tr>
-<tr><td><a href="https://github.com/YuutaTsubasa/ChaotixRecompiled"><img src="images/badged/icons/windows-linux-macos-android.webp" alt="YuutaTsubasa/ChaotixRecompiled (Windows, Linux, macOS, Android)"></a></td><td><a href="https://github.com/YuutaTsubasa/ChaotixRecompiled"><b>ChaotixRecompiled</b></a><br><sub>YuutaTsubasa</sub></td><td>把 1995 年 Sega 32X 游戏《Knuckles&#x27; Chaotix》静态重编译成原生多平台程序（Windows/Linux/macOS/Android），支持真正宽屏。需要自己的 ROM。</td></tr>
+<tr><td><a href="https://github.com/YuutaTsubasa/ChaotixRecompiled"><img src="images/badged/YuutaTsubasa-ChaotixRecompiled.webp" alt="YuutaTsubasa/ChaotixRecompiled (Windows, Linux, macOS, Android)" width="160"></a></td><td><a href="https://github.com/YuutaTsubasa/ChaotixRecompiled"><b>ChaotixRecompiled</b></a><br><sub>YuutaTsubasa</sub></td><td>把 1995 年 Sega 32X 游戏《Knuckles&#x27; Chaotix》静态重编译成原生多平台程序（Windows/Linux/macOS/Android），支持真正宽屏。需要自己的 ROM。</td></tr>
 <tr><td><a href="https://github.com/RuiNelson/StreetsOfRageProject"><img src="https://upload.wikimedia.org/wikipedia/en/0/06/Streets_of_Rage_%28cover%29.jpg" width="160" alt="RuiNelson/StreetsOfRageProject"></a></td><td><a href="https://github.com/RuiNelson/StreetsOfRageProject"><b>StreetsOfRageProject</b></a><br><sub>RuiNelson</sub></td><td>从零重写并重编译了世嘉Mega Drive经典游戏《怒之铁拳》（Streets of Rage），让你可以在现代电脑上用自己合法拥有的ROM玩和研究它。</td></tr>
 </table>
 
@@ -552,8 +552,10 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
 <tr><td><a href="https://github.com/AndrewAltimit/legend-of-legaia-re"><img src="images/badged/AndrewAltimit-legend-of-legaia-re.webp" alt="AndrewAltimit/legend-of-legaia-re (Windows, Linux, macOS, Web / HTML5)" width="160"></a></td><td><a href="https://github.com/AndrewAltimit/legend-of-legaia-re"><b>legend-of-legaia-re</b></a><br><sub>AndrewAltimit</sub></td><td>用 Rust 从零重写 1999 年闭源 PS1 游戏《雷盖亚传说》（Legend of Legaia），基于 Ghidra 逆向出的格式和逻辑文档。需要自备光盘镜像。</td></tr>
 <tr><td><a href="https://github.com/sal063/AC3-decomp"><img src="images/badged/sal063-AC3-decomp.webp" alt="sal063/AC3-decomp (Windows)" width="160"></a></td><td><a href="https://github.com/sal063/AC3-decomp"><b>AC3-decomp</b></a><br><sub>sal063</sub></td><td>用 C++ 和 Vulkan 从零重写的《皇牌空战 3：电圈》原生 Windows 版，可以更高分辨率玩原版光盘。</td></tr>
+<tr><td></td><td><a href="https://github.com/unbalanced69/ThrillKillRecomp"><b>ThrillKillRecomp</b></a><br><sub>unbalanced69</sub></td><td>从机器码把被取消的 PS1 游戏《Thrill Kill》重做成能在 Windows 上原生运行的程序</td></tr>
 <tr><td><a href="https://github.com/carlhako/puchicarat-recomp"><img src="images/badged/carlhako-puchicarat-recomp.webp" alt="carlhako/puchicarat-recomp (Linux)" width="160"></a></td><td><a href="https://github.com/carlhako/puchicarat-recomp"><b>puchicarat-recomp</b></a><br><sub>carlhako</sub></td><td>把闭源PSX益智游戏《Puchi Carat》通过静态重编译做成原生Linux版。包含MIPS转C重编译器和PSX硬件运行时。不含游戏数据。</td></tr>
 <tr><td><a href="https://github.com/aitorcachero/breath4-recomp"><img src="images/badged/aitorcachero-breath4-recomp.webp" alt="aitorcachero/breath4-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/aitorcachero/breath4-recomp"><b>breath4-recomp</b></a><br><sub>aitorcachero</sub></td><td>把原版 PlayStation 1 的《最终幻想外传 龙之气息 IV》变成可以直接在电脑上跑的程序，不用模拟器。需要自备游戏盘。</td></tr>
+<tr><td></td><td><a href="https://github.com/Keyaku/OpenGroove"><b>OpenGroove</b></a><br><sub>Keyaku</sub></td><td>开源引擎，让你用自己的光盘在现代设备上玩 PS1 舞蹈游戏《Bust a Groove》</td></tr>
 </table>
 
 ### PS2
@@ -685,7 +687,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 
 <table>
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
-<tr><td><a href="https://github.com/hedge-dev/UnleashedRecomp"><img src="images/badged/icons/windows.webp" alt="hedge-dev/UnleashedRecomp (Windows)"></a></td><td><a href="https://github.com/hedge-dev/UnleashedRecomp"><b>UnleashedRecomp</b></a><br><sub>hedge-dev</sub></td><td>在 PC 上原生运行索尼克：释放（游戏自备）</td></tr>
+<tr><td><a href="https://github.com/hedge-dev/UnleashedRecomp"><img src="images/badged/hedge-dev-UnleashedRecomp.webp" alt="hedge-dev/UnleashedRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/hedge-dev/UnleashedRecomp"><b>UnleashedRecomp</b></a><br><sub>hedge-dev</sub></td><td>在 PC 上原生运行索尼克：释放（游戏自备）</td></tr>
 <tr><td><a href="https://github.com/arcanite24/pinyon-shift"><img src="images/badged/arcanite24-pinyon-shift.webp" alt="arcanite24/pinyon-shift (Windows, Linux, macOS, Android)" width="160"></a></td><td><a href="https://github.com/arcanite24/pinyon-shift"><b>pinyon-shift</b></a><br><sub>arcanite24</sub></td><td>把 Xbox 360 的《极限竞速：地平线》代码提前翻译成电脑能跑的原生程序，在 Windows、Linux、macOS 甚至安卓上玩。需要你自己提供光盘。</td></tr>
 <tr><td><a href="https://github.com/freefrank/LostOdysseyRecomp"><img src="images/badged/icons/windows.webp" alt="Lost Odyssey recomp (Windows)"></a></td><td><a href="https://github.com/freefrank/LostOdysseyRecomp"><b>Lost Odyssey recomp</b></a></td><td>用静态重编译把 Xbox 360 JRPG《Lost Odyssey》做成实验性原生 PC 版（需要自备游戏文件）。</td></tr>
 <tr><td><a href="https://github.com/Shagg88/COGBox"><img src="images/badged/icons/windows.webp" alt="Shagg88/COGBox (Windows)"></a></td><td><a href="https://github.com/Shagg88/COGBox"><b>COGBox</b></a><br><sub>Shagg88</sub></td><td>把 Xbox 360 上的《战争机器 2》《战争机器 3》和《战争机器：审判》静态重编译成可在 Windows PC 上原生运行的免费开源项目（需要自备合法拷贝）。</td></tr>
@@ -703,7 +705,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 </table>
 
 <details>
-<summary>查看该分类全部项目 (+10)</summary>
+<summary>查看该分类全部项目 (+11)</summary>
 
 <table>
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
@@ -716,6 +718,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td><a href="https://github.com/Aghostinbloom/otogi2-recomp"><img src="images/badged/Aghostinbloom-otogi2-recomp.webp" alt="Aghostinbloom/otogi2-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/Aghostinbloom/otogi2-recomp"><b>otogi2-recomp</b></a><br><sub>Aghostinbloom</sub></td><td>把初代 Xbox 游戏《御伽 2：不朽的战士》的二进制静态重编译成原生 Windows 版的免费开源项目（不含游戏数据）。</td></tr>
 <tr><td><a href="https://github.com/Gl1ch5555/f1-2012-android"><img src="images/badged/Gl1ch5555-f1-2012-android.webp" alt="Gl1ch5555/f1-2012-android (Android)" width="160"></a></td><td><a href="https://github.com/Gl1ch5555/f1-2012-android"><b>f1-2012-android</b></a><br><sub>Gl1ch5555</sub></td><td>把闭源的 Xbox 360 赛车游戏《F1 2012》通过静态重编译做成能在安卓上原生运行的程序。自己准备游戏文件。</td></tr>
 <tr><td><a href="https://github.com/possessed1911/AATS-XEXRecomp"><img src="images/badged/possessed1911-AATS-XEXRecomp.webp" alt="possessed1911/AATS-XEXRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/possessed1911/AATS-XEXRecomp"><b>AATS-XEXRecomp</b></a><br><sub>possessed1911</sub></td><td>把 Xbox 360 上的《美国陆军：真正的士兵》用静态重编译做成能在 Windows 上原生运行的程序。需要自己提供合法游戏文件。</td></tr>
+<tr><td></td><td><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation"><b>Uno-2006-Xbox-360-Recompilation</b></a><br><sub>BlashtedPC</sub></td><td>把 2006 年 Xbox 360 版的《UNO》重编译成带多人联机的原生 PC 游戏</td></tr>
 <tr><td><a href="https://github.com/Dipshet/GracemeriaRecomp"><img src="images/badged/icons/windows.webp" alt="Dipshet/GracemeriaRecomp (Windows)"></a></td><td><a href="https://github.com/Dipshet/GracemeriaRecomp"><b>GracemeriaRecomp</b></a><br><sub>Dipshet</sub></td><td>把 Xbox 360 上的飞行游戏《皇牌空战6》代码自动翻译成现代电脑能直接运行的版本，不用原主机也能玩。</td></tr>
 </table>
 
@@ -832,7 +835,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 </table>
 
 <details>
-<summary>查看该分类全部项目 (+58)</summary>
+<summary>查看该分类全部项目 (+61)</summary>
 
 <table>
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
@@ -865,7 +868,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td><a href="https://github.com/sunkpoet-lang/SUNSET-RIDERS-RECOMP"><img src="images/badged/sunkpoet-lang-SUNSET-RIDERS-RECOMP.webp" alt="sunkpoet-lang/SUNSET-RIDERS-RECOMP (Windows)" width="160"></a></td><td><a href="https://github.com/sunkpoet-lang/SUNSET-RIDERS-RECOMP"><b>SUNSET-RIDERS-RECOMP</b></a><br><sub>sunkpoet-lang</sub></td><td>科乐美1991年街机《日落骑士》的实验性PC移植，支持四人本地游戏。完整静态重编译仍在进行中。自备ROM。</td></tr>
 <tr><td><a href="https://github.com/ectrc/dishonoredrecompiled"><img src="images/badged/ectrc-dishonoredrecompiled.webp" alt="ectrc/dishonoredrecompiled (Windows)" width="160"></a></td><td><a href="https://github.com/ectrc/dishonoredrecompiled"><b>dishonoredrecompiled</b></a><br><sub>ectrc</sub></td><td>用Claude AI代理从原版Win32可执行文件重建了2012年PC游戏《耻辱》（Dishonored），能进主菜单并玩开头任务；需要你自己拥有的游戏文件。</td></tr>
 <tr><td><a href="https://github.com/nynjardin/motorstorm-apocalypse-recomp"><img src="images/badged/nynjardin-motorstorm-apocalypse-recomp.webp" alt="nynjardin/motorstorm-apocalypse-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/nynjardin/motorstorm-apocalypse-recomp"><b>motorstorm-apocalypse-recomp</b></a><br><sub>nynjardin</sub></td><td>用静态重编译把闭源的 PS3 版《摩托风暴：天启》变成可以在 Windows 上原生运行的程序（需自备光盘和固件）。</td></tr>
-<tr><td><a href="https://github.com/N0zoM1z0/th08-web"><img src="images/badged/icons/web.webp" alt="N0zoM1z0/th08-web (Web / HTML5)"></a></td><td><a href="https://github.com/N0zoM1z0/th08-web"><b>th08-web</b></a><br><sub>N0zoM1z0</sub></td><td>在浏览器里玩永夜抄，基于 th08 重建</td></tr>
+<tr><td><a href="https://github.com/N0zoM1z0/th08-web"><img src="images/badged/N0zoM1z0-th08-web.webp" alt="N0zoM1z0/th08-web (Web / HTML5)" width="160"></a></td><td><a href="https://github.com/N0zoM1z0/th08-web"><b>th08-web</b></a><br><sub>N0zoM1z0</sub></td><td>在浏览器里玩永夜抄，基于 th08 重建</td></tr>
 <tr><td><a href="https://github.com/tallowmere/free-heroes4"><img src="https://upload.wikimedia.org/wikipedia/en/c/cc/Heroes_of_Might_and_Magic_IV_box.jpg" width="160" alt="tallowmere/free-heroes4"></a></td><td><a href="https://github.com/tallowmere/free-heroes4"><b>free-heroes4</b></a><br><sub>tallowmere</sub></td><td>英雄无敌 IV 的 C++23 新引擎（读取你的 GOG 文件）</td></tr>
 <tr><td><a href="https://github.com/mashed-reverse-engineering/MFL-recomp"><img src="images/badged/icons/windows.webp" alt="Mashed: Fully Loaded recomp (Windows)"></a></td><td><a href="https://github.com/mashed-reverse-engineering/MFL-recomp"><b>Mashed: Fully Loaded recomp</b></a></td><td>把 2004 年 PC 赛车游戏《Mashed: Fully Loaded》用可读的 C 重新编译出来，在现代 Windows 上能干净运行。</td></tr>
 <tr><td><a href="https://github.com/Decomp-And-Recomp/Call-Of-Mini-Squad"><img src="images/badged/icons/windows.webp" alt="Call of Mini Squad (Windows)"></a></td><td><a href="https://github.com/Decomp-And-Recomp/Call-Of-Mini-Squad"><b>Call of Mini Squad</b></a></td><td>把 Call of Mini Squad 重新编译成 Unity 项目，让它能在 PC 上运行和修改。</td></tr>
@@ -877,6 +880,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td><a href="https://github.com/simonizer2409/EverybodysTennis-Recomp"><img src="images/badged/simonizer2409-EverybodysTennis-Recomp.webp" alt="simonizer2409/EverybodysTennis-Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/simonizer2409/EverybodysTennis-Recomp"><b>EverybodysTennis-Recomp</b></a><br><sub>simonizer2409</sub></td><td>把 PSP 游戏《大家一起打网球》（北美叫 Hot Shots Tennis）变成能在 Windows 上直接运行的程序，支持更高分辨率和本地双人对战。需要自己的光盘镜像。</td></tr>
 <tr><td><a href="https://github.com/open-conche/OpenConche"><img src="https://upload.wikimedia.org/wikipedia/en/7/7d/Chocolatier_logo_big_splash.jpg" width="160" alt="open-conche/OpenConche"></a></td><td><a href="https://github.com/open-conche/OpenConche"><b>OpenConche</b></a><br><sub>open-conche</sub></td><td>从零重写的免费开源引擎，能在现代电脑上运行那些闭源的巧克力商人经营游戏《Chocolatier》系列。你需要自己准备原版游戏资源。</td></tr>
 <tr><td><a href="https://github.com/Buyukcaglar/worms-united"><img src="images/badged/icons/windows.webp" alt="Buyukcaglar/worms-united (Windows)"></a></td><td><a href="https://github.com/Buyukcaglar/worms-united"><b>worms-united</b></a><br><sub>Buyukcaglar</sub></td><td>把 1996 年闭源 DOS 游戏《Worms United》通过静态重编译做成原生 64 位 Windows 程序。需要自备游戏。</td></tr>
+<tr><td></td><td><a href="https://github.com/eendor/battle-realms-recomp"><b>battle-realms-recomp</b></a><br><sub>eendor</sub></td><td>把闭源的 PC 游戏《战神》（Battle Realms）通过代码翻译变成能在安卓上跑的原生程序</td></tr>
 <tr><td><a href="https://github.com/NostalgiaRealm/A2-Racer-4"><img src="images/badged/icons/web.webp" alt="NostalgiaRealm/A2-Racer-4 (Web / HTML5)"></a></td><td><a href="https://github.com/NostalgiaRealm/A2-Racer-4"><b>A2-Racer-4</b></a><br><sub>NostalgiaRealm</sub></td><td>闭源游戏《A2 赛车 4》（Davilex，2000）的浏览器和桌面移植版。游戏的 x86 代码被重编译成了 WebAssembly，菜单是手写重做的。</td></tr>
 <tr><td><a href="https://github.com/YuutaTsubasa/MarbleKnightsRecompiled"><img src="images/badged/icons/windows.webp" alt="YuutaTsubasa/MarbleKnightsRecompiled (Windows)"></a></td><td><a href="https://github.com/YuutaTsubasa/MarbleKnightsRecompiled"><b>MarbleKnightsRecompiled</b></a><br><sub>YuutaTsubasa</sub></td><td>把闭源的 Apple Arcade 游戏《Marble Knights》（Unity IL2CPP，iOS ARM64）静态重编译成原生 Windows 版本。需要自备游戏文件，不含任何游戏数据。</td></tr>
 <tr><td><a href="https://github.com/pedryvo/comanche3-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/7/73/Comanche_3.jpg" width="160" alt="pedryvo/comanche3-decomp"></a></td><td><a href="https://github.com/pedryvo/comanche3-decomp"><b>comanche3-decomp</b></a><br><sub>pedryvo</sub></td><td>对闭源DOS游戏《科曼奇3》做逆向工程，并用现代免费Rust从零重写了一个可玩的引擎。MVP已经能加载原版地形并飞行训练任务。需要自备游戏数据。</td></tr>
@@ -893,6 +897,8 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td><a href="https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha"><img src="images/badged/matrixblad77-mtg-dreamcast-recomp-alpha.webp" alt="matrixblad77/mtg-dreamcast-recomp-alpha (Windows)" width="160"></a></td><td><a href="https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha"><b>mtg-dreamcast-recomp-alpha</b></a><br><sub>matrixblad77</sub></td><td>通过静态重编译，把闭源的 Dreamcast 版《万智牌》做成早期 Windows 可运行版本。</td></tr>
 <tr><td><a href="https://github.com/ErikBergamim/ben10-vilgax-attacks-recomp"><img src="images/badged/icons/linux.webp" alt="ErikBergamim/ben10-vilgax-attacks-recomp (Linux)"></a></td><td><a href="https://github.com/ErikBergamim/ben10-vilgax-attacks-recomp"><b>ben10-vilgax-attacks-recomp</b></a><br><sub>ErikBergamim</sub></td><td>实验性地把《Ben 10：异形力量 – Vilgax 攻击》静态重编译成原生 Linux 程序（需要自己提供游戏文件）。</td></tr>
 <tr><td><a href="https://github.com/maluramichael/re-sacredgold"><img src="https://opengraph.githubassets.com/1/maluramichael/re-sacredgold" width="160" alt="Sacred Gold reimplementation"></a></td><td><a href="https://github.com/maluramichael/re-sacredgold"><b>Sacred Gold reimplementation</b></a></td><td>从零重写的开源 C++ 引擎，重新实现闭源动作 RPG《圣域：黄金版》，读取并运行原游戏数据文件。</td></tr>
+<tr><td></td><td><a href="https://github.com/Vorlain/PhantasyStarPortable-Recomp"><b>PhantasyStarPortable-Recomp</b></a><br><sub>Vorlain</sub></td><td>把 PSP 游戏《梦幻之星 Portable》1 和 2 通过静态重编译做成原生 PC 程序</td></tr>
+<tr><td></td><td><a href="https://github.com/RetroWave64/re3-recomp"><b>re3-recomp</b></a><br><sub>RetroWave64</sub></td><td>把 PC 版《生化危机 3》通过静态重编译做成能在安卓上原生运行的程序</td></tr>
 <tr><td><a href="https://github.com/horizon-rust/horizon"><img src="images/horizon-cover.jpg" width="160" alt="horizon-rust/horizon"></a></td><td><a href="https://github.com/horizon-rust/horizon"><b>horizon</b></a><br><sub>horizon-rust</sub></td><td>用 Rust 从零重写的 Minecraft Java 版 26.3 免费开源版。能打开你已有的世界并遵循相同规则，用数百个测试与原版对比验证。使用 REA 工具检查 Java 字节码。</td></tr>
 </table>
 
@@ -1064,7 +1070,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 </table>
 
 <details>
-<summary>查看该分类全部项目 (+154)</summary>
+<summary>查看该分类全部项目 (+155)</summary>
 
 <table>
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
@@ -1102,6 +1108,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td></td><td><a href="https://github.com/P4nda0s/reverse-skills"><b>reverse-skills</b></a><br><sub>P4nda0s</sub></td><td>Skills for interpreting IDA exports, recovering symbols and structures, and Frida/Unicorn-assisted analysis; MIT is claimed only in the README.</td></tr>
 <tr><td><a href="https://github.com/cranebeaker/coop-anything"><img src="https://coopanything.app/assets/share/home.jpg?v=36a840d06a" width="160" alt="cranebeaker/coop-anything"></a></td><td><a href="https://github.com/cranebeaker/coop-anything"><b>coop-anything</b></a><br><sub>cranebeaker</sub></td><td>用 REA 调查入口，为单机游戏添加合作模式的 MCP 服务器与技能</td></tr>
 <tr><td></td><td><a href="https://github.com/P4nda0s/IDA-NO-MCP"><b>IDA-NO-MCP</b></a><br><sub>P4nda0s</sub></td><td>Exports IDA decompilation and call relationships into agent-readable files; no explicit root license file was found.</td></tr>
+<tr><td></td><td><a href="https://github.com/revng/revng"><b>revng</b></a><br><sub>revng</sub></td><td>开源反编译器和二进制分析工具，把机器码变成可读的 C 代码，新出的 rev.ng Studio 让 AI 代理能直接用它</td></tr>
 <tr><td><a href="https://github.com/alexgaoth/awesome-reverse-engineered"><img src="https://raw.githubusercontent.com/alexgaoth/awesome-reverse-engineered/main/assets/site.png" width="160" alt="alexgaoth/awesome-reverse-engineered"></a></td><td><a href="https://github.com/alexgaoth/awesome-reverse-engineered"><b>awesome-reverse-engineered</b></a><br><sub>alexgaoth</sub></td><td>一个很大的可搜索目录，收录了超过 1.7 万个开源项目。这些项目存在是因为有人把闭源的应用、游戏、API 或设备逆向了。它还有自己的搜索网站和 MCP，方便 AI 查询。</td></tr>
 <tr><td><a href="https://github.com/HexRaysSA/ida-mcp"><img src="https://opengraph.githubassets.com/1/HexRaysSA/ida-mcp" width="160" alt="HexRaysSA/ida-mcp"></a></td><td><a href="https://github.com/HexRaysSA/ida-mcp"><b>ida-mcp</b></a><br><sub>HexRaysSA</sub></td><td>Hex-Rays 官方的 IDA MCP 服务</td></tr>
 <tr><td></td><td><a href="https://github.com/WhiteNightShadow/hello_js_reverse_skill"><b>hello_js_reverse_skill</b></a><br><sub>WhiteNightShadow</sub></td><td>A JavaScript-analysis skill that routes signature, obfuscation, cookie and WASM investigations through controlled experiments and browser evidence.</td></tr>

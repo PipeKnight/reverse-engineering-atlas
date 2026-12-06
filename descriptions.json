@@ -4716,5 +4716,54 @@
     "zh-TW": "一個社群目錄，大家可以瀏覽、請求或貢獻從零重寫的閉源軟體開源替代品。",
     "ja": "クローズドソースソフトウェアをゼロから書き直したオープンソース再実装を、誰でも閲覧・リクエスト・貢献できるコミュニティディレクトリ。",
     "ko": "클로즈드 소스 소프트웨어를 처음부터 다시 작성한 오픈소스 재구현을 누구나 찾아보고, 요청하고, 기여할 수 있는 커뮤니티 디렉토리."
+  },
+  "eendor/battle-realms-recomp": {
+    "en": "Turns the closed-source PC game Battle Realms into a native Android app by translating its code",
+    "zh-CN": "把闭源的 PC 游戏《战神》（Battle Realms）通过代码翻译变成能在安卓上跑的原生程序",
+    "zh-TW": "把閉源的 PC 遊戲《戰神》（Battle Realms）透過程式碼翻譯變成能在安卓上跑的原生程式",
+    "ja": "クローズドソースの PC ゲーム『Battle Realms』をコード翻訳で Android ネイティブアプリに",
+    "ko": "폐쇄 소스 PC 게임 Battle Realms를 코드 번역으로 안드로이드 네이티브 앱으로 만듦"
+  },
+  "unbalanced69/ThrillKillRecomp": {
+    "en": "Rebuilds the cancelled PS1 game Thrill Kill as a native Windows program from its machine code",
+    "zh-CN": "从机器码把被取消的 PS1 游戏《Thrill Kill》重做成能在 Windows 上原生运行的程序",
+    "zh-TW": "從機器碼把被取消的 PS1 遊戲《Thrill Kill》重做成能在 Windows 上原生執行的程式",
+    "ja": "キャンセルされた PS1 ゲーム『Thrill Kill』をマシンコードから Windows ネイティブに再構築",
+    "ko": "취소된 PS1 게임 Thrill Kill을 기계어에서 Windows 네이티브 프로그램으로 재구축"
+  },
+  "Keyaku/OpenGroove": {
+    "en": "Open engine that lets you play the PS1 dance game Bust a Groove from your own disc on modern devices",
+    "zh-CN": "开源引擎，让你用自己的光盘在现代设备上玩 PS1 舞蹈游戏《Bust a Groove》",
+    "zh-TW": "開源引擎，讓你用自己的光碟在現代裝置上玩 PS1 舞蹈遊戲《Bust a Groove》",
+    "ja": "自分のディスクから PS1 ダンスゲーム『Bust a Groove』を現代デバイスで遊べるオープンエンジン",
+    "ko": "자신의 디스크로 PS1 댄스 게임 Bust a Groove를 현대 기기에서 플레이할 수 있는 오픈 엔진"
+  },
+  "BlashtedPC/Uno-2006-Xbox-360-Recompilation": {
+    "en": "Recompiles the 2006 Xbox 360 version of UNO into a native PC game with multiplayer",
+    "zh-CN": "把 2006 年 Xbox 360 版的《UNO》重编译成带多人联机的原生 PC 游戏",
+    "zh-TW": "把 2006 年 Xbox 360 版的《UNO》重新編譯成帶多人連線的原生 PC 遊戲",
+    "ja": "2006 年の Xbox 360 版 UNO をマルチプレイ付きネイティブ PC ゲームに再コンパイル",
+    "ko": "2006년 Xbox 360 버전 UNO를 멀티플레이어 포함 네이티브 PC 게임으로 리컴파일"
+  },
+  "Vorlain/PhantasyStarPortable-Recomp": {
+    "en": "Static recompilation of the PSP games Phantasy Star Portable 1 and 2 into native PC programs",
+    "zh-CN": "把 PSP 游戏《梦幻之星 Portable》1 和 2 通过静态重编译做成原生 PC 程序",
+    "zh-TW": "把 PSP 遊戲《夢幻之星 Portable》1 和 2 透過靜態重新編譯做成原生 PC 程式",
+    "ja": "PSP ゲーム『ファンタシースターポータブル』1 と 2 を静的再コンパイルでネイティブ PC に",
+    "ko": "PSP 게임 Phantasy Star Portable 1과 2를 정적 리컴파일로 네이티브 PC 프로그램으로"
+  },
+  "RetroWave64/re3-recomp": {
+    "en": "Static recompilation of the PC version of Resident Evil 3 so it can run natively on Android",
+    "zh-CN": "把 PC 版《生化危机 3》通过静态重编译做成能在安卓上原生运行的程序",
+    "zh-TW": "把 PC 版《惡靈古堡 3》透過靜態重新編譯做成能在安卓上原生執行的程式",
+    "ja": "PC 版『バイオハザード 3』を静的再コンパイルで Android ネイティブ実行可能に",
+    "ko": "PC 버전 레지던트 이블 3를 정적 리컴파일로 안드로이드 네이티브 실행 가능하게"
+  },
+  "revng/revng": {
+    "en": "Open-source decompiler and binary analysis tool that turns machine code into readable C, used by the new rev.ng Studio for AI agents",
+    "zh-CN": "开源反编译器和二进制分析工具，把机器码变成可读的 C 代码，新出的 rev.ng Studio 让 AI 代理能直接用它",
+    "zh-TW": "開源反編譯器和二進位分析工具，把機器碼變成可讀的 C 程式碼，新出的 rev.ng Studio 讓 AI 代理能直接用它",
+    "ja": "機械語を読みやすい C に変えるオープンソース逆コンパイル・解析ツール。新しい rev.ng Studio で AI エージェントが使える",
+    "ko": "기계어를 읽기 쉬운 C로 바꾸는 오픈소스 디컴파일러·바이너리 분석 도구. 새 rev.ng Studio로 AI 에이전트가 사용"
   }
 }

@@ -5390,5 +5390,61 @@
     "https://github.com/replicraft/remade",
     "No",
     "Community-maintained directory of independently developed open-source reimplementations and clean-room rebuilds of closed-source software."
+  ],
+  [
+    "pc",
+    "remake",
+    "eendor/battle-realms-recomp",
+    "https://github.com/eendor/battle-realms-recomp",
+    "No",
+    "Static x86-to-C recompilation of Battle Realms: Zen Edition for ARM64 Android (Win32/D3D9 to GLES3)."
+  ],
+  [
+    "ps1",
+    "remake",
+    "unbalanced69/ThrillKillRecomp",
+    "https://github.com/unbalanced69/ThrillKillRecomp",
+    "No",
+    "Native PC build of Thrill Kill (PS1) via static recompilation with psxrecomp; no game data included."
+  ],
+  [
+    "ps1",
+    "remake",
+    "Keyaku/OpenGroove",
+    "https://github.com/Keyaku/OpenGroove",
+    "No",
+    "Open-source engine for Bust a Groove (PS1) that plays the game from your own disc."
+  ],
+  [
+    "xbox",
+    "remake",
+    "BlashtedPC/Uno-2006-Xbox-360-Recompilation",
+    "https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation",
+    "No",
+    "Xbox 360 recompilation of UNO (2006) for native PC with multiplayer and HD."
+  ],
+  [
+    "pc",
+    "remake",
+    "Vorlain/PhantasyStarPortable-Recomp",
+    "https://github.com/Vorlain/PhantasyStarPortable-Recomp",
+    "No",
+    "Static recompilation of Phantasy Star Portable 1 & 2 (PSP) to native PC with launcher and multiplayer."
+  ],
+  [
+    "pc",
+    "remake",
+    "RetroWave64/re3-recomp",
+    "https://github.com/RetroWave64/re3-recomp",
+    "No",
+    "Static recompilation of PC Resident Evil 3 (GOG) for Android, with dual-screen tracker."
+  ],
+  [
+    "tooling",
+    "",
+    "revng/revng",
+    "https://github.com/revng/revng",
+    "No",
+    "Open-source binary analysis framework and decompiler based on LLVM and QEMU; powers rev.ng Studio for agents."
   ]
 ]
