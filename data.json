@@ -5662,5 +5662,21 @@
     "https://github.com/Mabec-games/ISSDRecomp",
     "No",
     "Native PC port of International Superstar Soccer Deluxe (PS1) via static recompilation: 16:9 widescreen, rollback online. Bring your own disc."
+  ],
+  [
+    "ps2",
+    "remake",
+    "God of War II Recompiled",
+    "https://github.com/almost-drowned-rat/God-of-War-2-Recompiled",
+    "No",
+    "Static recompilation of God of War II (PS2 Europe/PAL) into native PC code with a Vulkan renderer; translates your own disc on first start. AI-assisted (Claude Code)."
+  ],
+  [
+    "pc",
+    "decomp",
+    "S4Rebuild",
+    "https://github.com/aBothe/open-s4",
+    "No",
+    "Partial matching C++ rewrite of key functions from The Settlers IV (S4_Main.exe) that hooks the original binary without modifying it."
   ]
 ]

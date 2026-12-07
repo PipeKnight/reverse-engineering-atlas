@@ -4954,5 +4954,19 @@
     "zh-TW": "把閉源的 PS1 遊戲《國際超級明星足球豪華版》透過靜態重編譯做成能在 PC 上原生執行的程式，支援寬螢幕和線上對戰。需要自己的光碟。",
     "ja": "クローズドソースの PS1 ゲーム『International Superstar Soccer Deluxe』を静的再コンパイルでワイドスクリーンとオンライン対応のネイティブ PC プログラムに変換。自分のディスクが必要。",
     "ko": "클로즈드 소스 PS1 게임 International Superstar Soccer Deluxe를 정적 재컴파일로 와이드스크린과 온라인 지원 네이티브 PC 프로그램으로 바꿈. 자신의 디스크가 필요함."
+  },
+  "God of War II Recompiled": {
+    "en": "Turns the original God of War II PS2 disc into a native PC game that runs without an emulator",
+    "zh-CN": "把原版战神2的PS2光盘变成一个不用模拟器就能在电脑上玩的原生游戏",
+    "zh-TW": "把原版戰神2的PS2光碟變成一個不用模擬器就能在電腦上玩的原生遊戲",
+    "ja": "オリジナルのゴッド・オブ・ウォーIIのPS2ディスクを、エミュレータなしでPCで動くネイティブゲームに変換",
+    "ko": "오리지널 갓 오브 워 2 PS2 디스크를 에뮬레이터 없이 PC에서 돌아가는 네이티브 게임으로 바꿈"
+  },
+  "S4Rebuild": {
+    "en": "Rewrites important parts of the original Settlers IV executable in C++ so the game can run with modern fixes while keeping the old binary",
+    "zh-CN": "用C++重写了《工人物语4》原版主程序里的重要函数，让老游戏能在现代系统上跑得更稳，同时不改动原文件",
+    "zh-TW": "用C++重寫了《工人物語4》原版主程式裡的重要函式，讓老遊戲能在現代系統上跑得更穩，同時不改動原檔案",
+    "ja": "オリジナルの『The Settlers IV』の重要な関数をC++で書き直し、古いバイナリを残したまま現代のシステムで動きやすくする",
+    "ko": "오리지널 더 세틀러스 4의 중요한 함수를 C++로 다시 써서, 옛 바이너리를 그대로 둔 채 현대 시스템에서 더 잘 돌아가게 함"
   }
 }
