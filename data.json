@@ -5448,6 +5448,222 @@
     "Open-source binary analysis framework and decompiler based on LLVM and QEMU; powers rev.ng Studio for agents."
   ],
   [
+    "ps1",
+    "remake",
+    "aoxzh/digimon-rumble-arena-recomp",
+    "https://github.com/aoxzh/digimon-rumble-arena-recomp",
+    "No",
+    "Native Windows/Linux/Android static recompilation of Digimon Rumble Arena (PS1). Bring your own disc."
+  ],
+  [
+    "pc",
+    "remake",
+    "soyjxck/dod3-recomp",
+    "https://github.com/soyjxck/dod3-recomp",
+    "No",
+    "Native Windows/macOS/Linux static recompilation of Drakengard 3 (PS3). Bring your own US copy + update."
+  ],
+  [
+    "switch",
+    "remake",
+    "MithrandirTheBrave/re6-recomp",
+    "https://github.com/MithrandirTheBrave/re6-recomp",
+    "No",
+    "Native Android port of Resident Evil 6 (Switch version) via static recompilation. Bring your own dump."
+  ],
+  [
+    "tooling",
+    "",
+    "bgyss/SwitchRecomp",
+    "https://github.com/bgyss/SwitchRecomp",
+    "No",
+    "Preservation-focused static recompilation research specs for Nintendo Switch."
+  ],
+  [
+    "tooling",
+    "",
+    "sp00nznet/recompclass",
+    "https://github.com/sp00nznet/recompclass",
+    "No",
+    "Open course on static binary recompilation: theory to practice with labs."
+  ],
+  [
+    "tooling",
+    "",
+    "txchen/cpp2cs",
+    "https://github.com/txchen/cpp2cs",
+    "No",
+    "Recover verified C# source from Unity IL2CPP binaries without executing them."
+  ],
+  [
+    "pc",
+    "remake",
+    "LoptrGit/rayman2-dc-port",
+    "https://github.com/LoptrGit/rayman2-dc-port",
+    "No",
+    "Static recompilation of Rayman 2 (Dreamcast) to native Windows; bring your own disc."
+  ],
+  [
+    "gba",
+    "remake",
+    "Lofitron/Sacktap",
+    "https://github.com/Lofitron/Sacktap",
+    "No",
+    "Static recompilation of Tony Hawk's Pro Skater 4 (GBA) to native C with SDL2."
+  ],
+  [
+    "tooling",
+    "",
+    "charles-cty/Win32Wasmify",
+    "https://github.com/charles-cty/Win32Wasmify",
+    "No",
+    "Translate Win32 binaries (x86/x64) to WASM via Sail formal model."
+  ],
+  [
+    "tooling",
+    "",
+    "nabvbl/kestrel",
+    "https://github.com/nabvbl/kestrel",
+    "No",
+    "High-performance 64-bit Windows process memory scanner and RE workstation."
+  ],
+  [
+    "xbox",
+    "remake",
+    "PanosK92/sega_gt_online_recompilation",
+    "https://github.com/PanosK92/sega_gt_online_recompilation",
+    "No",
+    "PC recompilation of Sega GT Online (Original Xbox)."
+  ],
+  [
+    "ps1",
+    "remake",
+    "leoncon99/Spyro-Recomp-Trilogy",
+    "https://github.com/leoncon99/Spyro-Recomp-Trilogy",
+    "No",
+    "Static recompilation of the original Spyro the Dragon trilogy (PS1) for PC."
+  ],
+  [
+    "wii",
+    "remake",
+    "RenaeTheRaven/BrawlRecompiled-Android",
+    "https://github.com/RenaeTheRaven/BrawlRecompiled-Android",
+    "No",
+    "Unofficial Android build of Super Smash Bros. Brawl static recompilation."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "khasinski/final-fantasy-x-decomp",
+    "https://github.com/khasinski/final-fantasy-x-decomp",
+    "No",
+    "Byte-matching decompilation of Final Fantasy X (PS2, PAL)."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Almamu/gtasa-pc-matching",
+    "https://github.com/Almamu/gtasa-pc-matching",
+    "No",
+    "Compact exe byte-matching decompilation of GTA: San Andreas PC."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "Pallypots/Project-Soul-Robber",
+    "https://github.com/Pallypots/Project-Soul-Robber",
+    "No",
+    "Source reconstruction and decompilation of The Nightmare Before Christmas: Oogie's Revenge (Xbox)."
+  ],
+  [
+    "xbox",
+    "remake",
+    "760hdz-creator/Project-Blacklist-360",
+    "https://github.com/760hdz-creator/Project-Blacklist-360",
+    "No",
+    "Static recompilation of Splinter Cell: Blacklist (Xbox 360) to native PC."
+  ],
+  [
+    "pc",
+    "remake",
+    "fthomys/ReSettlered2",
+    "https://github.com/fthomys/ReSettlered2",
+    "No",
+    "Static recompilation of The Settlers II Gold Edition to native C with SDL3."
+  ],
+  [
+    "switch",
+    "remake",
+    "Thaolia/FZeroGX-nx",
+    "https://github.com/Thaolia/FZeroGX-nx",
+    "No",
+    "Native Nintendo Switch port of F-Zero GX from decomp sources; bring your own disc."
+  ],
+  [
+    "tooling",
+    "",
+    "4lwayz/portwatch-vi",
+    "https://github.com/4lwayz/portwatch-vi",
+    "No",
+    "Live tracker of GTA VI PC recompilation and emulation community efforts."
+  ],
+  [
+    "gc",
+    "remake",
+    "IlluminaeX/recompful-joe",
+    "https://github.com/IlluminaeX/recompful-joe",
+    "No",
+    "Static recompilation PC port of Viewtiful Joe (GameCube). Built from your own disc; no game data included."
+  ],
+  [
+    "wii",
+    "remake",
+    "eaxiumnet/swbf3-recomp",
+    "https://github.com/eaxiumnet/swbf3-recomp",
+    "No",
+    "Open static recompilation of Star Wars Battlefront III (Wii) to native PC. Bring your own disc; no game code included."
+  ],
+  [
+    "switch",
+    "remake",
+    "Erikssen04/tkdr-nx",
+    "https://github.com/Erikssen04/tkdr-nx",
+    "No",
+    "Native Nintendo Switch homebrew port of Tekken: Dark Resurrection (PSP) via static recompilation. Bring your own ISO."
+  ],
+  [
+    "switch2",
+    "remake",
+    "MorpheusCode117/xc1de-ns2-recomp",
+    "https://github.com/MorpheusCode117/xc1de-ns2-recomp",
+    "No",
+    "Static recompilation of Xenoblade Chronicles 1 DE (Switch 2 Edition) to Windows + Vulkan. No game data included."
+  ],
+  [
+    "pc",
+    "remake",
+    "zwaetschge/assassins-creed-revelations-android",
+    "https://github.com/zwaetschge/assassins-creed-revelations-android",
+    "No",
+    "Android arm64 port of Assassin's Creed: Revelations (PC) using clean-room lazy JIT and static recompilation. Bring your own Steam copy."
+  ],
+  [
+    "xbox",
+    "remake",
+    "jeremybris/Riddick-Recompiled",
+    "https://github.com/jeremybris/Riddick-Recompiled",
+    "No",
+    "Unofficial native PC port (static recompilation) of the Xbox version of The Chronicles of Riddick: Escape from Butcher Bay. No game files included."
+  ],
+  [
+    "ps1",
+    "remake",
+    "Mabec-games/ISSDRecomp",
+    "https://github.com/Mabec-games/ISSDRecomp",
+    "No",
+    "Native PC port of International Superstar Soccer Deluxe (PS1) via static recompilation: 16:9 widescreen, rollback online. Bring your own disc."
+  ],
+  [
     "pc",
     "remake",
     "PipeKnight/drig-race-driver",

@@ -4766,6 +4766,195 @@
     "ja": "機械語を読みやすい C に変えるオープンソース逆コンパイル・解析ツール。新しい rev.ng Studio で AI エージェントが使える",
     "ko": "기계어를 읽기 쉬운 C로 바꾸는 오픈소스 디컴파일러·바이너리 분석 도구. 새 rev.ng Studio로 AI 에이전트가 사용"
   },
+  "aoxzh/digimon-rumble-arena-recomp": {
+    "en": "Turns the original PlayStation Digimon Rumble Arena (and its Japanese version Digimon Tamers: Battle Evolution) into a native Windows, Linux and Android game by statically recompiling its code. No emulator needed; you supply your own disc.",
+    "zh-CN": "把原版 PlayStation 的《数码宝贝格斗竞技场》（以及日版《数码宝贝驯兽师：战斗进化》）的代码静态重编译成可在 Windows、Linux 和 Android 上原生运行的游戏。不需要模拟器，自己提供光盘镜像即可。",
+    "zh-TW": "把原版 PlayStation 的《數碼寶貝格鬥競技場》（以及日版《數碼寶貝馴獸師：戰鬥進化》）的程式碼靜態重編譯成可在 Windows、Linux 和 Android 上原生執行的遊戲。不需要模擬器，自己提供光碟映像即可。",
+    "ja": "オリジナルの PlayStation 版『デジモンテイマーズ バトルエボリューション』（北米版 Digimon Rumble Arena）のコードを静的に再コンパイルして、Windows・Linux・Android でエミュレータなしにネイティブ実行できるようにしたポート。自分のディスクを用意してください。",
+    "ko": "오리지널 플레이스테이션 게임 『디지몬 럼블 아레나』(일본판 디지몬 테이머즈: 배틀 에볼루션)의 코드를 정적으로 재컴파일하여 에뮬레이터 없이 Windows, Linux, Android에서 네이티브로 실행되게 한 포트. 본인 디스크를 준비하세요."
+  },
+  "soyjxck/dod3-recomp": {
+    "en": "A native Windows, macOS and Linux port of the PlayStation 3 game Drakengard 3, made by statically recompiling its PowerPC/SPU code with ps3recomp. You need your own US copy of the game plus the update.",
+    "zh-CN": "把 PlayStation 3 游戏《龙背上的骑士 3》的代码静态重编译成可在 Windows、macOS 和 Linux 上原生运行的端口。需要自己提供美版游戏光盘或数字版以及补丁。",
+    "zh-TW": "把 PlayStation 3 遊戲《龍背上的騎士 3》的程式碼靜態重編譯成可在 Windows、macOS 和 Linux 上原生執行的移植版。需要自己提供美版遊戲光碟或數位版以及更新檔。",
+    "ja": "PlayStation 3 の『ドラッグ オン ドラグーン 3』（Drakengard 3）を静的再コンパイルで Windows・macOS・Linux 向けネイティブポートにしたプロジェクト。自分の北米版ゲームとアップデートが必要です。",
+    "ko": "PlayStation 3 게임 『드라켄가드 3』의 코드를 정적으로 재컴파일하여 Windows, macOS, Linux에서 네이티브로 실행하는 포트. 본인의 미국판 게임과 업데이트가 필요합니다."
+  },
+  "MithrandirTheBrave/re6-recomp": {
+    "en": "Runs the Nintendo Switch version of Resident Evil 6 natively on Android by translating its ARM64 code and graphics. No full emulator; dump your own Switch copy.",
+    "zh-CN": "把任天堂 Switch 版《生化危机 6》的代码静态重编译，让它能在 Android 手机上原生运行。不是完整模拟器，需要自己从 Switch 导出游戏文件。",
+    "zh-TW": "把任天堂 Switch 版《惡靈古堡 6》的程式碼靜態重編譯，讓它能在 Android 手機上原生執行。不是完整模擬器，需要自己從 Switch 匯出遊戲檔案。",
+    "ja": "Nintendo Switch 版『バイオハザード 6』の ARM64 コードを静的に再コンパイルして、Android でネイティブに動かすポート。完全なエミュレータではなく、自分の Switch からダンプが必要です。",
+    "ko": "닌텐도 스위치 버전의 『바이오하자드 6』 코드를 정적으로 재컴파일하여 안드로이드에서 네이티브로 실행하는 포트. 완전 에뮬레이터가 아니며 본인 스위치에서 덤프가 필요합니다."
+  },
+  "bgyss/SwitchRecomp": {
+    "en": "Research documents and draft specifications for a preservation-focused static recompiler targeting Nintendo Switch games. No game assets included.",
+    "zh-CN": "面向任天堂 Switch 游戏的、以保存为目的的静态重编译研究文档和规范草案。不包含任何游戏资源。",
+    "zh-TW": "面向任天堂 Switch 遊戲的、以保存為目的的靜態重編譯研究文件和規範草案。不包含任何遊戲資源。",
+    "ja": "Nintendo Switch 向けの保存目的の静的再コンパイルに関する研究ドキュメントと仕様草案。ゲームアセットは含まれません。",
+    "ko": "닌텐도 스위치 게임을 대상으로 한 보존 목적 정적 재컴파일 연구 문서와 사양 초안. 게임 자산은 포함되지 않습니다."
+  },
+  "sp00nznet/recompclass": {
+    "en": "An open course teaching static binary recompilation — how to lift compiled programs to C and recompile them for modern hardware, with labs and reference solutions.",
+    "zh-CN": "一门公开课程，教你静态二进制重编译：如何把已编译的程序提升成 C 代码再编译到现代硬件上运行，附带实验和参考解答。",
+    "zh-TW": "一門公開課程，教你靜態二進位重編譯：如何把已編譯的程式提升成 C 程式碼再編譯到現代硬體上執行，附帶實驗和參考解答。",
+    "ja": "静的バイナリ再コンパイルの公開講座。コンパイル済みプログラムを C にリフトして現代のハードウェア向けに再コンパイルする方法を、ラボと参考解答付きで学べます。",
+    "ko": "정적 바이너리 재컴파일을 가르치는 공개 강좌. 컴파일된 프로그램을 C로 리프트하여 현대 하드웨어용으로 재컴파일하는 방법을 실험과 참고 해답과 함께 배웁니다."
+  },
+  "txchen/cpp2cs": {
+    "en": "Recover verified C# source from Unity IL2CPP game binaries without running them",
+    "zh-CN": "从 Unity IL2CPP 游戏二进制文件中恢复经过验证的 C# 源代码，无需运行游戏",
+    "zh-TW": "從 Unity IL2CPP 遊戲二進位檔案中還原經過驗證的 C# 原始碼，無需執行遊戲",
+    "ja": "Unity IL2CPP のゲームバイナリから検証済みの C# ソースを実行せずに復元する",
+    "ko": "Unity IL2CPP 게임 바이너리에서 검증된 C# 소스를 실행 없이 복원"
+  },
+  "LoptrGit/rayman2-dc-port": {
+    "en": "Static recompilation of Rayman 2: The Great Escape (Dreamcast) to native Windows PC",
+    "zh-CN": "把 Dreamcast 版《雷曼2：大逃亡》静态重编译成原生 Windows 程序",
+    "zh-TW": "把 Dreamcast 版《雷曼2：大逃亡》靜態重編譯成原生 Windows 程式",
+    "ja": "Dreamcast 版『レイマン2 ザ・グレート・エスケープ』をネイティブ Windows に静的再コンパイル",
+    "ko": "드림캐스트판 『레이맨 2: 더 그레이트 이스케이프』를 네이티브 Windows로 정적 재컴파일"
+  },
+  "Lofitron/Sacktap": {
+    "en": "Static recompilation of Tony Hawk's Pro Skater 4 (GBA) to native C with SDL2",
+    "zh-CN": "把 GBA 版《托尼·霍克职业滑板4》静态重编译成带 SDL2 的原生 C 代码",
+    "zh-TW": "把 GBA 版《東尼·霍克職業滑板4》靜態重編譯成帶 SDL2 的原生 C 程式碼",
+    "ja": "GBA 版『トニー・ホーク プロスケーター4』を SDL2 付きネイティブ C に静的再コンパイル",
+    "ko": "GBA판 『토니 호크 프로 스케이터 4』를 SDL2가 포함된 네이티브 C로 정적 재컴파일"
+  },
+  "charles-cty/Win32Wasmify": {
+    "en": "Translate Windows Win32 binaries (x86/x64) into WebAssembly using a formal Sail model",
+    "zh-CN": "用形式化 Sail 模型把 Windows Win32 二进制（x86/x64）翻译成 WebAssembly",
+    "zh-TW": "用形式化 Sail 模型把 Windows Win32 二進位（x86/x64）翻譯成 WebAssembly",
+    "ja": "形式的 Sail モデルを使って Windows Win32 バイナリ（x86/x64）を WebAssembly に変換",
+    "ko": "형식적 Sail 모델을 사용해 Windows Win32 바이너리(x86/x64)를 WebAssembly로 변환"
+  },
+  "nabvbl/kestrel": {
+    "en": "High-performance 64-bit Windows process memory scanner, structure dissector, and reverse-engineering workstation",
+    "zh-CN": "高性能 64 位 Windows 进程内存扫描器、结构剖析器和逆向工程工作站",
+    "zh-TW": "高效能 64 位元 Windows 行程記憶體掃描器、結構剖析器與逆向工程工作站",
+    "ja": "高性能 64-bit Windows プロセスメモリスキャナー、構造解析ツール、リバースエンジニアリングワークステーション",
+    "ko": "고성능 64비트 Windows 프로세스 메모리 스캐너, 구조 분석기, 리버스 엔지니어링 워크스테이션"
+  },
+  "PanosK92/sega_gt_online_recompilation": {
+    "en": "PC recompilation of Sega GT Online (Original Xbox racing game)",
+    "zh-CN": "把初代 Xbox 赛车游戏《世嘉GT在线》重编译成 PC 版",
+    "zh-TW": "把初代 Xbox 賽車遊戲《世嘉GT線上》重編譯成 PC 版",
+    "ja": "初代 Xbox レーシングゲーム『セガGTオンライン』を PC に再コンパイル",
+    "ko": "초판 Xbox 레이싱 게임 『세가 GT 온라인』을 PC로 재컴파일"
+  },
+  "leoncon99/Spyro-Recomp-Trilogy": {
+    "en": "Static recompilation of the original Spyro the Dragon trilogy (PlayStation 1) for modern PC",
+    "zh-CN": "把初代 PlayStation《小龙斯派罗》三部曲静态重编译成现代 PC 版",
+    "zh-TW": "把初代 PlayStation《小龍斯派羅》三部曲靜態重編譯成現代 PC 版",
+    "ja": "初代 PlayStation『スパイロ・ザ・ドラゴン』三部作を現代の PC に静的再コンパイル",
+    "ko": "초판 플레이스테이션 『스파이로 더 드래곤』 삼부작을 현대 PC로 정적 재컴파일"
+  },
+  "RenaeTheRaven/BrawlRecompiled-Android": {
+    "en": "Unofficial Android port of the Super Smash Bros. Brawl static recompilation (bring your own disc)",
+    "zh-CN": "非官方 Android 版《任天堂明星大乱斗X》静态重编译移植（需自备光盘）",
+    "zh-TW": "非官方 Android 版《任天堂明星大亂鬥X》靜態重編譯移植（需自備光碟）",
+    "ja": "非公式 Android 版『大乱闘スマッシュブラザーズX』静的再コンパイル移植（ディスク持参）",
+    "ko": "비공식 안드로이드판 『슈퍼 스매시 브라더스 X』 정적 재컴파일 이식 (디스크 직접 준비)"
+  },
+  "khasinski/final-fantasy-x-decomp": {
+    "en": "Byte-matching decompilation of Final Fantasy X (PlayStation 2, PAL version)",
+    "zh-CN": "《最终幻想10》（PS2，PAL 版）的逐字节匹配反编译项目",
+    "zh-TW": "《最終幻想10》（PS2，PAL 版）的逐位元組匹配反編譯專案",
+    "ja": "『ファイナルファンタジーX』（PS2、PAL版）のバイト単位一致デコンパイル",
+    "ko": "『파이널 판타지 X』(PS2, PAL 버전)의 바이트 단위 일치 디컴파일"
+  },
+  "Almamu/gtasa-pc-matching": {
+    "en": "Compact byte-matching decompilation of the GTA: San Andreas PC executable",
+    "zh-CN": "《侠盗猎车手：圣安地列斯》PC 版可执行文件的紧凑逐字节匹配反编译",
+    "zh-TW": "《俠盜獵車手：聖安地列斯》PC 版可執行檔的精簡逐位元組匹配反編譯",
+    "ja": "『グランド・セフト・オート：サンアンドレアス』PC版実行ファイルのコンパクトなバイト単位一致デコンパイル",
+    "ko": "『그랜드 세프트 오토: 산 안드레아스』PC 버전 실행 파일의 컴팩트 바이트 단위 일치 디컴파일"
+  },
+  "Pallypots/Project-Soul-Robber": {
+    "en": "Source reconstruction and decompilation of The Nightmare Before Christmas: Oogie's Revenge (Xbox 2005)",
+    "zh-CN": "《圣诞夜惊魂：奥吉的复仇》（Xbox 2005）的源代码重构与反编译项目",
+    "zh-TW": "《聖誕夜驚魂：奧吉的復仇》（Xbox 2005）的原始碼重構與反編譯專案",
+    "ja": "『ナイトメアー・ビフォア・クリスマス：ウギーの逆襲』（Xbox 2005）のソース再構築とデコンパイル",
+    "ko": "『크리스마스의 악몽: 우기의 복수』(Xbox 2005)의 소스 재구성 및 디컴파일"
+  },
+  "760hdz-creator/Project-Blacklist-360": {
+    "en": "Static recompilation of Tom Clancy's Splinter Cell: Blacklist (Xbox 360) to native PC",
+    "zh-CN": "把 Xbox 360 版《细胞分裂：黑名单》静态重编译成原生 PC 程序",
+    "zh-TW": "把 Xbox 360 版《細胞分裂：黑名單》靜態重編譯成原生 PC 程式",
+    "ja": "Xbox 360 版『スプリンターセル：ブラックリスト』をネイティブ PC に静的再コンパイル",
+    "ko": "Xbox 360판 『톰 클랜시의 스플린터 셀: 블랙리스트』를 네이티브 PC로 정적 재컴파일"
+  },
+  "fthomys/ReSettlered2": {
+    "en": "Static recompilation of The Settlers II Gold Edition to native C with SDL3",
+    "zh-CN": "把《工人物语2：黄金版》静态重编译成带 SDL3 的原生 C 代码",
+    "zh-TW": "把《工人物語2：黃金版》靜態重編譯成帶 SDL3 的原生 C 程式碼",
+    "ja": "『The Settlers II Gold Edition』を SDL3 付きネイティブ C に静的再コンパイル",
+    "ko": "『더 세틀러스 II 골드 에디션』을 SDL3가 포함된 네이티브 C로 정적 재컴파일"
+  },
+  "Thaolia/FZeroGX-nx": {
+    "en": "Native Nintendo Switch port of F-Zero GX built from decompilation sources (bring your own disc)",
+    "zh-CN": "基于反编译源码的《F-Zero GX》原生 Nintendo Switch 移植（需自备光盘）",
+    "zh-TW": "基於反編譯原始碼的《F-Zero GX》原生 Nintendo Switch 移植（需自備光碟）",
+    "ja": "デコンパイルソースからビルドした『F-ZERO GX』のネイティブ Nintendo Switch 移植（ディスク持参）",
+    "ko": "디컴파일 소스에서 빌드한 『F-제로 GX』의 네이티브 닌텐도 스위치 이식 (디스크 직접 준비)"
+  },
+  "4lwayz/portwatch-vi": {
+    "en": "Live tracker of community efforts to recompile or emulate GTA VI for PC",
+    "zh-CN": "实时追踪社区把《GTA6》重编译或模拟到 PC 的进展",
+    "zh-TW": "即時追蹤社群把《GTA6》重編譯或模擬到 PC 的進展",
+    "ja": "GTA VI を PC に再コンパイルまたはエミュレートするコミュニティの取り組みをリアルタイム追跡",
+    "ko": "GTA VI를 PC로 재컴파일하거나 에뮬레이트하는 커뮤니티 노력을 실시간으로 추적"
+  },
+  "IlluminaeX/recompful-joe": {
+    "en": "Turns the closed-source GameCube game Viewtiful Joe into a native Windows program by static recompilation. You need your own disc.",
+    "zh-CN": "把闭源的 GameCube 游戏《Viewtiful Joe》通过静态重编译做成能在 Windows 上原生运行的程序。需要自己的光盘。",
+    "zh-TW": "把閉源的 GameCube 遊戲《Viewtiful Joe》透過靜態重編譯做成能在 Windows 上原生執行的程式。需要自己的光碟。",
+    "ja": "クローズドソースの GameCube ゲーム『Viewtiful Joe』を静的再コンパイルでネイティブ Windows プログラムに変換。自分のディスクが必要。",
+    "ko": "클로즈드 소스 GameCube 게임 Viewtiful Joe를 정적 재컴파일로 네이티브 Windows 프로그램으로 바꿈. 자신의 디스크가 필요함."
+  },
+  "eaxiumnet/swbf3-recomp": {
+    "en": "Turns the closed-source Wii game Star Wars Battlefront III into a native PC program by static recompilation. You need your own disc.",
+    "zh-CN": "把闭源的 Wii 游戏《星球大战：前线 III》通过静态重编译做成能在 PC 上原生运行的程序。需要自己的光盘。",
+    "zh-TW": "把閉源的 Wii 遊戲《星際大戰：前線 III》透過靜態重編譯做成能在 PC 上原生執行的程式。需要自己的光碟。",
+    "ja": "クローズドソースの Wii ゲーム『Star Wars Battlefront III』を静的再コンパイルでネイティブ PC プログラムに変換。自分のディスクが必要。",
+    "ko": "클로즈드 소스 Wii 게임 Star Wars Battlefront III를 정적 재컴파일로 네이티브 PC 프로그램으로 바꿈. 자신의 디스크가 필요함."
+  },
+  "Erikssen04/tkdr-nx": {
+    "en": "Turns the closed-source PSP game Tekken: Dark Resurrection into native Nintendo Switch homebrew by static recompilation. You need your own ISO.",
+    "zh-CN": "把闭源的 PSP 游戏《铁拳：黑暗复苏》通过静态重编译做成能在 Nintendo Switch 上原生运行的自制软件。需要自己的 ISO。",
+    "zh-TW": "把閉源的 PSP 遊戲《鐵拳：黑暗復甦》透過靜態重編譯做成能在 Nintendo Switch 上原生執行的自製軟體。需要自己的 ISO。",
+    "ja": "クローズドソースの PSP ゲーム『Tekken: Dark Resurrection』を静的再コンパイルでネイティブ Nintendo Switch ホームブリューに変換。自分の ISO が必要。",
+    "ko": "클로즈드 소스 PSP 게임 Tekken: Dark Resurrection를 정적 재컴파일로 네이티브 Nintendo Switch 홈브류로 바꿈. 자신의 ISO가 필요함."
+  },
+  "MorpheusCode117/xc1de-ns2-recomp": {
+    "en": "Turns the closed-source Nintendo Switch 2 version of Xenoblade Chronicles: Definitive Edition into a native Windows program with Vulkan by static recompilation. You need your own dump.",
+    "zh-CN": "把闭源的 Nintendo Switch 2 版《异度神剑：决定版》通过静态重编译做成能在 Windows 上用 Vulkan 原生运行的程序。需要自己的转储。",
+    "zh-TW": "把閉源的 Nintendo Switch 2 版《異度神劍：決定版》透過靜態重編譯做成能在 Windows 上用 Vulkan 原生執行的程式。需要自己的轉儲。",
+    "ja": "クローズドソースの Nintendo Switch 2 版『Xenoblade Chronicles: Definitive Edition』を静的再コンパイルで Vulkan 対応ネイティブ Windows プログラムに変換。自分のダンプが必要。",
+    "ko": "클로즈드 소스 Nintendo Switch 2 버전 Xenoblade Chronicles: Definitive Edition를 정적 재컴파일로 Vulkan 네이티브 Windows 프로그램으로 바꿈. 자신의 덤프가 필요함."
+  },
+  "zwaetschge/assassins-creed-revelations-android": {
+    "en": "Turns the closed-source PC game Assassin's Creed: Revelations into a native Android app using clean-room lazy JIT and static recompilation. You need your own Steam copy.",
+    "zh-CN": "把闭源的 PC 游戏《刺客信条：启示录》通过洁净室惰性 JIT 和静态重编译做成能在 Android 上原生运行的应用。需要自己的 Steam 副本。",
+    "zh-TW": "把閉源的 PC 遊戲《刺客信條：啟示錄》透過潔淨室惰性 JIT 和靜態重編譯做成能在 Android 上原生執行的應用。需要自己的 Steam 副本。",
+    "ja": "クローズドソースの PC ゲーム『Assassin's Creed: Revelations』をクリーンルーム遅延 JIT と静的再コンパイルでネイティブ Android アプリに変換。自分の Steam コピーが必要。",
+    "ko": "클로즈드 소스 PC 게임 Assassin's Creed: Revelations를 클린룸 레이지 JIT와 정적 재컴파일로 네이티브 Android 앱으로 바꿈. 자신의 Steam 복사본이 필요함."
+  },
+  "jeremybris/Riddick-Recompiled": {
+    "en": "Turns the closed-source Xbox game The Chronicles of Riddick: Escape from Butcher Bay into a native PC program by static recompilation. You need your own game files.",
+    "zh-CN": "把闭源的 Xbox 游戏《星际战警：逃离屠夫湾》通过静态重编译做成能在 PC 上原生运行的程序。需要自己的游戏文件。",
+    "zh-TW": "把閉源的 Xbox 遊戲《星際戰警：逃離屠夫灣》透過靜態重編譯做成能在 PC 上原生執行的程式。需要自己的遊戲檔案。",
+    "ja": "クローズドソースの Xbox ゲーム『The Chronicles of Riddick: Escape from Butcher Bay』を静的再コンパイルでネイティブ PC プログラムに変換。自分のゲームファイルが必要。",
+    "ko": "클로즈드 소스 Xbox 게임 The Chronicles of Riddick: Escape from Butcher Bay를 정적 재컴파일로 네이티브 PC 프로그램으로 바꿈. 자신의 게임 파일이 필요함."
+  },
+  "Mabec-games/ISSDRecomp": {
+    "en": "Turns the closed-source PS1 game International Superstar Soccer Deluxe into a native PC program by static recompilation, with widescreen and online play. You need your own disc.",
+    "zh-CN": "把闭源的 PS1 游戏《国际超级明星足球豪华版》通过静态重编译做成能在 PC 上原生运行的程序，支持宽屏和在线对战。需要自己的光盘。",
+    "zh-TW": "把閉源的 PS1 遊戲《國際超級明星足球豪華版》透過靜態重編譯做成能在 PC 上原生執行的程式，支援寬螢幕和線上對戰。需要自己的光碟。",
+    "ja": "クローズドソースの PS1 ゲーム『International Superstar Soccer Deluxe』を静的再コンパイルでワイドスクリーンとオンライン対応のネイティブ PC プログラムに変換。自分のディスクが必要。",
+    "ko": "클로즈드 소스 PS1 게임 International Superstar Soccer Deluxe를 정적 재컴파일로 와이드스크린과 온라인 지원 네이티브 PC 프로그램으로 바꿈. 자신의 디스크가 필요함."
+  },
   "PipeKnight/drig-race-driver": {
     "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
     "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
