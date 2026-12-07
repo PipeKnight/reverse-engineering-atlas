@@ -5606,5 +5606,61 @@
     "https://github.com/4lwayz/portwatch-vi",
     "No",
     "Live tracker of GTA VI PC recompilation and emulation community efforts."
+  ],
+  [
+    "gc",
+    "remake",
+    "IlluminaeX/recompful-joe",
+    "https://github.com/IlluminaeX/recompful-joe",
+    "No",
+    "Static recompilation PC port of Viewtiful Joe (GameCube). Built from your own disc; no game data included."
+  ],
+  [
+    "wii",
+    "remake",
+    "eaxiumnet/swbf3-recomp",
+    "https://github.com/eaxiumnet/swbf3-recomp",
+    "No",
+    "Open static recompilation of Star Wars Battlefront III (Wii) to native PC. Bring your own disc; no game code included."
+  ],
+  [
+    "switch",
+    "remake",
+    "Erikssen04/tkdr-nx",
+    "https://github.com/Erikssen04/tkdr-nx",
+    "No",
+    "Native Nintendo Switch homebrew port of Tekken: Dark Resurrection (PSP) via static recompilation. Bring your own ISO."
+  ],
+  [
+    "switch2",
+    "remake",
+    "MorpheusCode117/xc1de-ns2-recomp",
+    "https://github.com/MorpheusCode117/xc1de-ns2-recomp",
+    "No",
+    "Static recompilation of Xenoblade Chronicles 1 DE (Switch 2 Edition) to Windows + Vulkan. No game data included."
+  ],
+  [
+    "pc",
+    "remake",
+    "zwaetschge/assassins-creed-revelations-android",
+    "https://github.com/zwaetschge/assassins-creed-revelations-android",
+    "No",
+    "Android arm64 port of Assassin's Creed: Revelations (PC) using clean-room lazy JIT and static recompilation. Bring your own Steam copy."
+  ],
+  [
+    "xbox",
+    "remake",
+    "jeremybris/Riddick-Recompiled",
+    "https://github.com/jeremybris/Riddick-Recompiled",
+    "No",
+    "Unofficial native PC port (static recompilation) of the Xbox version of The Chronicles of Riddick: Escape from Butcher Bay. No game files included."
+  ],
+  [
+    "ps1",
+    "remake",
+    "Mabec-games/ISSDRecomp",
+    "https://github.com/Mabec-games/ISSDRecomp",
+    "No",
+    "Native PC port of International Superstar Soccer Deluxe (PS1) via static recompilation: 16:9 widescreen, rollback online. Bring your own disc."
   ]
 ]

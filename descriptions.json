@@ -4905,5 +4905,54 @@
     "zh-TW": "即時追蹤社群把《GTA6》重編譯或模擬到 PC 的進展",
     "ja": "GTA VI を PC に再コンパイルまたはエミュレートするコミュニティの取り組みをリアルタイム追跡",
     "ko": "GTA VI를 PC로 재컴파일하거나 에뮬레이트하는 커뮤니티 노력을 실시간으로 추적"
+  },
+  "IlluminaeX/recompful-joe": {
+    "en": "Turns the closed-source GameCube game Viewtiful Joe into a native Windows program by static recompilation. You need your own disc.",
+    "zh-CN": "把闭源的 GameCube 游戏《Viewtiful Joe》通过静态重编译做成能在 Windows 上原生运行的程序。需要自己的光盘。",
+    "zh-TW": "把閉源的 GameCube 遊戲《Viewtiful Joe》透過靜態重編譯做成能在 Windows 上原生執行的程式。需要自己的光碟。",
+    "ja": "クローズドソースの GameCube ゲーム『Viewtiful Joe』を静的再コンパイルでネイティブ Windows プログラムに変換。自分のディスクが必要。",
+    "ko": "클로즈드 소스 GameCube 게임 Viewtiful Joe를 정적 재컴파일로 네이티브 Windows 프로그램으로 바꿈. 자신의 디스크가 필요함."
+  },
+  "eaxiumnet/swbf3-recomp": {
+    "en": "Turns the closed-source Wii game Star Wars Battlefront III into a native PC program by static recompilation. You need your own disc.",
+    "zh-CN": "把闭源的 Wii 游戏《星球大战：前线 III》通过静态重编译做成能在 PC 上原生运行的程序。需要自己的光盘。",
+    "zh-TW": "把閉源的 Wii 遊戲《星際大戰：前線 III》透過靜態重編譯做成能在 PC 上原生執行的程式。需要自己的光碟。",
+    "ja": "クローズドソースの Wii ゲーム『Star Wars Battlefront III』を静的再コンパイルでネイティブ PC プログラムに変換。自分のディスクが必要。",
+    "ko": "클로즈드 소스 Wii 게임 Star Wars Battlefront III를 정적 재컴파일로 네이티브 PC 프로그램으로 바꿈. 자신의 디스크가 필요함."
+  },
+  "Erikssen04/tkdr-nx": {
+    "en": "Turns the closed-source PSP game Tekken: Dark Resurrection into native Nintendo Switch homebrew by static recompilation. You need your own ISO.",
+    "zh-CN": "把闭源的 PSP 游戏《铁拳：黑暗复苏》通过静态重编译做成能在 Nintendo Switch 上原生运行的自制软件。需要自己的 ISO。",
+    "zh-TW": "把閉源的 PSP 遊戲《鐵拳：黑暗復甦》透過靜態重編譯做成能在 Nintendo Switch 上原生執行的自製軟體。需要自己的 ISO。",
+    "ja": "クローズドソースの PSP ゲーム『Tekken: Dark Resurrection』を静的再コンパイルでネイティブ Nintendo Switch ホームブリューに変換。自分の ISO が必要。",
+    "ko": "클로즈드 소스 PSP 게임 Tekken: Dark Resurrection를 정적 재컴파일로 네이티브 Nintendo Switch 홈브류로 바꿈. 자신의 ISO가 필요함."
+  },
+  "MorpheusCode117/xc1de-ns2-recomp": {
+    "en": "Turns the closed-source Nintendo Switch 2 version of Xenoblade Chronicles: Definitive Edition into a native Windows program with Vulkan by static recompilation. You need your own dump.",
+    "zh-CN": "把闭源的 Nintendo Switch 2 版《异度神剑：决定版》通过静态重编译做成能在 Windows 上用 Vulkan 原生运行的程序。需要自己的转储。",
+    "zh-TW": "把閉源的 Nintendo Switch 2 版《異度神劍：決定版》透過靜態重編譯做成能在 Windows 上用 Vulkan 原生執行的程式。需要自己的轉儲。",
+    "ja": "クローズドソースの Nintendo Switch 2 版『Xenoblade Chronicles: Definitive Edition』を静的再コンパイルで Vulkan 対応ネイティブ Windows プログラムに変換。自分のダンプが必要。",
+    "ko": "클로즈드 소스 Nintendo Switch 2 버전 Xenoblade Chronicles: Definitive Edition를 정적 재컴파일로 Vulkan 네이티브 Windows 프로그램으로 바꿈. 자신의 덤프가 필요함."
+  },
+  "zwaetschge/assassins-creed-revelations-android": {
+    "en": "Turns the closed-source PC game Assassin's Creed: Revelations into a native Android app using clean-room lazy JIT and static recompilation. You need your own Steam copy.",
+    "zh-CN": "把闭源的 PC 游戏《刺客信条：启示录》通过洁净室惰性 JIT 和静态重编译做成能在 Android 上原生运行的应用。需要自己的 Steam 副本。",
+    "zh-TW": "把閉源的 PC 遊戲《刺客信條：啟示錄》透過潔淨室惰性 JIT 和靜態重編譯做成能在 Android 上原生執行的應用。需要自己的 Steam 副本。",
+    "ja": "クローズドソースの PC ゲーム『Assassin's Creed: Revelations』をクリーンルーム遅延 JIT と静的再コンパイルでネイティブ Android アプリに変換。自分の Steam コピーが必要。",
+    "ko": "클로즈드 소스 PC 게임 Assassin's Creed: Revelations를 클린룸 레이지 JIT와 정적 재컴파일로 네이티브 Android 앱으로 바꿈. 자신의 Steam 복사본이 필요함."
+  },
+  "jeremybris/Riddick-Recompiled": {
+    "en": "Turns the closed-source Xbox game The Chronicles of Riddick: Escape from Butcher Bay into a native PC program by static recompilation. You need your own game files.",
+    "zh-CN": "把闭源的 Xbox 游戏《星际战警：逃离屠夫湾》通过静态重编译做成能在 PC 上原生运行的程序。需要自己的游戏文件。",
+    "zh-TW": "把閉源的 Xbox 遊戲《星際戰警：逃離屠夫灣》透過靜態重編譯做成能在 PC 上原生執行的程式。需要自己的遊戲檔案。",
+    "ja": "クローズドソースの Xbox ゲーム『The Chronicles of Riddick: Escape from Butcher Bay』を静的再コンパイルでネイティブ PC プログラムに変換。自分のゲームファイルが必要。",
+    "ko": "클로즈드 소스 Xbox 게임 The Chronicles of Riddick: Escape from Butcher Bay를 정적 재컴파일로 네이티브 PC 프로그램으로 바꿈. 자신의 게임 파일이 필요함."
+  },
+  "Mabec-games/ISSDRecomp": {
+    "en": "Turns the closed-source PS1 game International Superstar Soccer Deluxe into a native PC program by static recompilation, with widescreen and online play. You need your own disc.",
+    "zh-CN": "把闭源的 PS1 游戏《国际超级明星足球豪华版》通过静态重编译做成能在 PC 上原生运行的程序，支持宽屏和在线对战。需要自己的光盘。",
+    "zh-TW": "把閉源的 PS1 遊戲《國際超級明星足球豪華版》透過靜態重編譯做成能在 PC 上原生執行的程式，支援寬螢幕和線上對戰。需要自己的光碟。",
+    "ja": "クローズドソースの PS1 ゲーム『International Superstar Soccer Deluxe』を静的再コンパイルでワイドスクリーンとオンライン対応のネイティブ PC プログラムに変換。自分のディスクが必要。",
+    "ko": "클로즈드 소스 PS1 게임 International Superstar Soccer Deluxe를 정적 재컴파일로 와이드스크린과 온라인 지원 네이티브 PC 프로그램으로 바꿈. 자신의 디스크가 필요함."
   }
 }
