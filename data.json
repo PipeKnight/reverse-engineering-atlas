@@ -5678,5 +5678,37 @@
     "https://github.com/aBothe/open-s4",
     "No",
     "Partial matching C++ rewrite of key functions from The Settlers IV (S4_Main.exe) that hooks the original binary without modifying it."
+  ],
+  [
+    "xbox",
+    "remake",
+    "PotatoRecomp/Tekken6-XEXRecomp",
+    "https://github.com/PotatoRecomp/Tekken6-XEXRecomp",
+    "No",
+    "Unofficial native PC port of Tekken 6 (Xbox 360) via static recompilation. Bring your own copy."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "gustavocanepa/tt-decomp",
+    "https://github.com/gustavocanepa/tt-decomp",
+    "No",
+    "Matching decompilation of Tourist Trophy (PS2), sister project of the GT4 decomp. Bring your own disc."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "kazuyette/rr-decomp",
+    "https://github.com/kazuyette/rr-decomp",
+    "No",
+    "Matching decompilation of Ridge Racer (PS1, 1994) plus a playable static recompilation. Bring your own disc."
+  ],
+  [
+    "tooling",
+    "",
+    "lemiur/Game-Decompilation-Skill-For-Claude",
+    "https://github.com/lemiur/Game-Decompilation-Skill-For-Claude",
+    "No",
+    "Claude Code skills for building byte-matching game decompilations."
   ]
 ]

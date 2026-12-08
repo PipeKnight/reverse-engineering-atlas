@@ -4968,5 +4968,33 @@
     "zh-TW": "用C++重寫了《工人物語4》原版主程式裡的重要函式，讓老遊戲能在現代系統上跑得更穩，同時不改動原檔案",
     "ja": "オリジナルの『The Settlers IV』の重要な関数をC++で書き直し、古いバイナリを残したまま現代のシステムで動きやすくする",
     "ko": "오리지널 더 세틀러스 4의 중요한 함수를 C++로 다시 써서, 옛 바이너리를 그대로 둔 채 현대 시스템에서 더 잘 돌아가게 함"
+  },
+  "PotatoRecomp/Tekken6-XEXRecomp": {
+    "en": "Unofficial native PC version of Tekken 6 (Xbox 360) made by statically recompiling the original game so it runs without an emulator. Bring your own copy.",
+    "zh-CN": "把 Xbox 360 版《铁拳6》静态重编译成原生 PC 版本，不用模拟器就能跑。自己准备游戏文件。",
+    "zh-TW": "把 Xbox 360 版《鐵拳6》靜態重編譯成原生 PC 版本，不用模擬器就能跑。自己準備遊戲檔案。",
+    "ja": "Xbox 360版鉄拳6を静的再コンパイルして、エミュレーターなしで動くネイティブPC版にした非公式ポート。自分のコピーが必要。",
+    "ko": "Xbox 360용 철권 6을 정적 재컴파일해서 에뮬레이터 없이 네이티브 PC에서 돌아가게 만든 비공식 포트. 본인 게임 파일 필요."
+  },
+  "gustavocanepa/tt-decomp": {
+    "en": "Matching decompilation of the PS2 motorcycle racing game Tourist Trophy, rebuilding its code so it compiles to the exact same bytes as the original. Related to the Gran Turismo 4 decomp. Bring your own disc.",
+    "zh-CN": "PS2 摩托车竞速游戏《Tourist Trophy》的逐字节匹配反编译，重写的代码编译出来和原版完全一样。和 GT4 反编译是姐妹项目。自己准备光盘。",
+    "zh-TW": "PS2 摩托車競速遊戲《Tourist Trophy》的逐位元組匹配反編譯，重寫的程式碼編譯出來和原版完全一樣。和 GT4 反編譯是姐妹專案。自己準備光碟。",
+    "ja": "PS2のバイクレーシングゲーム Tourist Trophy のバイト単位で一致するデコンパイル。書き直したコードを元のコンパイラでコンパイルすると元のバイナリと完全に同じになる。GT4 デコンパイルの姉妹プロジェクト。自分のディスクが必要。",
+    "ko": "PS2 오토바이 레이싱 게임 Tourist Trophy의 바이트 단위 매칭 디컴파일. 다시 쓴 코드를 원본 컴파일러로 빌드하면 원본과 완전히 같은 바이너리가 나온다. GT4 디컴파일의 자매 프로젝트. 본인 디스크 필요."
+  },
+  "kazuyette/rr-decomp": {
+    "en": "Matching decompilation of the original 1994 PlayStation Ridge Racer, plus a static recompilation that boots and plays natively on modern PCs. Bring your own disc.",
+    "zh-CN": "1994 年原版 PS1《Ridge Racer》的逐字节匹配反编译，另外还有一个能在现代电脑上原生启动并游玩的静态重编译版本。自己准备光盘。",
+    "zh-TW": "1994 年原版 PS1《Ridge Racer》的逐位元組匹配反編譯，另外還有一個能在現代電腦上原生啟動並遊玩的靜態重編譯版本。自己準備光碟。",
+    "ja": "1994年の初代PlayStation版リッジレーサーのバイト単位で一致するデコンパイルに加え、現代のPCでネイティブに起動して遊べる静的再コンパイル版もある。自分のディスクが必要。",
+    "ko": "1994년 원작 PlayStation용 Ridge Racer의 바이트 단위 매칭 디컴파일과, 현대 PC에서 네이티브로 부팅해서 플레이할 수 있는 정적 재컴파일 버전. 본인 디스크 필요."
+  },
+  "lemiur/Game-Decompilation-Skill-For-Claude": {
+    "en": "A set of Claude Code skills that help AI agents build byte-matching decompilations of games, guiding them on how to reconstruct functions so the rebuilt code matches the original binary exactly.",
+    "zh-CN": "一套给 Claude Code 用的技能包，教 AI 代理怎么做游戏的逐字节匹配反编译，让重写的代码编译出来和原版二进制完全一致。",
+    "zh-TW": "一套給 Claude Code 用的技能包，教 AI 代理怎麼做遊戲的逐位元組匹配反編譯，讓重寫的程式碼編譯出來和原版二進位完全一致。",
+    "ja": "Claude Code 用のスキルセット。AIエージェントがゲームのバイト単位一致デコンパイルを作るのを助け、再構築したコードが元のバイナリと完全に一致するように導く。",
+    "ko": "Claude Code용 스킬 모음. AI 에이전트가 게임의 바이트 단위 매칭 디컴파일을 만들 수 있도록 도와, 재작성한 코드가 원본 바이너리와 정확히 일치하도록 안내한다."
   }
 }
