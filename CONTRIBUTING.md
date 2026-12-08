@@ -1,12 +1,12 @@
 # Contributing to Reverse Engineering Atlas
 
-1. Add one canonical entry per project to `data.json`: `[section, subsection, name, url, uses_rea, note]`, and matching five-language keys in `descriptions.json`. Use a factual one-sentence summary; do not add duplicate entries just to place a project in another workflow.
-2. **Uses rea: Yes** needs public evidence (README, repo docs, official rea.tools showcase). Link it in the PR.
+1. Add one canonical entry per project to `data.json`: `[section, subsection, name, url, uses_rea, note]`, and matching five-language keys in `descriptions.json`. Use a factual one-sentence summary; do not add duplicate entries just to place a project in another workflow. Independent projects for the same game stay as separate rows; list them together in `game_groups.json` (same source platform only — do not mix Switch and Switch 2). Do not delete lower-star rows. Game subsections are `decomp` / `remake` / `tools` (`recomp` is not rendered).
+2. **Uses rea: Yes** needs public evidence (README, repo docs, official rea.tools showcase). Link it in the PR. Generated catalog tables do not show a Uses rea column; the field still selects the optional REA subset.
 3. Put entries under the right platform and type (Decompilation / Recomp, Remake / Port, Asset extraction & tools) or the non-game sections.
 4. Not accepted: cracks, DRM bypass, piracy, projects that ship ROMs, game files or other copyrighted assets.
 5. Links must return HTTP 200 (or a valid redirect).
 6. Update the source data and regenerate all five READMEs (en, zh-CN, zh-TW, ja, ko) in the same PR. Every description needs all five language keys; an English summary in each key is an acceptable fallback until reviewed translations are available. Shared navigation and guidance live in `readme_content.py` and are localized in all five languages.
-7. Images: only redistributable images, with source and license credited.
+7. Images: only redistributable images, with source and license credited in `images.json`. Generated catalog tables show one cover thumbnail, not an Image source column. When a project names target runtimes, `render.py` composites official **icons** onto a copy of the cover in `images/badged/` (bottom-right, modest fill retint + dual hard reverse-color hook). Do not rewrite `images/systems/` SVGs. Do not overwrite original cover files. Do not place logos under the thumbnail or add Windows/Linux/macOS captions. Do not mark the original host console. Do not guess. Official logos are trademarks and are **not** CC0; see [`images/systems/CREDITS.md`](images/systems/CREDITS.md). Rebuild `target_systems.json` with `python3 build_target_systems.py` after evidence changes, then `python render.py`.
 
 ## Skill technology map
 
@@ -14,7 +14,7 @@
 - Related projects are editorial technology matches. Do not present them as upstream dependencies, endorsements or proof of REA usage without evidence.
 - Every mapped repository must also exist in `data.json` / `descriptions.json`. Add a `project_evidence` record with its checked README, metadata URL, license status and limitations.
 - Keep unclear licenses explicit. A license for one subdirectory is not a license for the whole repository. Mark archived or maintenance-limited projects visibly.
-- `Uses rea` concerns the analysis runtime/workflow. Merely comparing against REA in a benchmark does not make an independent alternative an REA-based project.
+- `Uses rea` concerns the analysis runtime/workflow and is stored in `data.json` for the optional REA subset, not as a catalog table column. Merely comparing against REA in a benchmark does not make an independent alternative an REA-based project.
 - Run `python render.py` and `python validate.py`; commit both generated `SKILL_MAP` guides and all five READMEs with the data change. Regeneration should produce no further changes.
 
 Validation checks local structure and references, not live link availability or project execution. Check new external links against their official repositories separately, and distinguish documentation review from runtime verification.

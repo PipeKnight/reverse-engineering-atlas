@@ -333,8 +333,8 @@
       "additional_sources": [
         "https://github.com/morluto/rea/blob/main/docs/reverse-engineering-tools.md",
         "https://github.com/morluto/rea/blob/main/THIRD_PARTY_NOTICES.md",
-        "https://github.com/morluto/rea/blob/main/docs/javascript-application-workflows.md",
-        "https://github.com/morluto/rea/blob/main/docs/browser-observation.md"
+        "https://github.com/morluto/rea/blob/main/docs/javascript-route-inventory.md",
+        "https://github.com/morluto/rea/blob/main/docs/desktop-application-capture.md"
       ],
       "rea_role": "source-toolkit-not-a-user-project"
     },

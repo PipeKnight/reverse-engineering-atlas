@@ -1,0 +1,5078 @@
+{
+  "note": "Target runtimes for Image-cell official logos. Keys are catalog project names. systems is the ordered list of logos to draw; empty means no logo. This is not a source-console map. Official logos are trademarks and are not covered by this repository's CC0 license; see images/systems/CREDITS.md.",
+  "logos": {
+    "windows": {
+      "file": "windows.svg",
+      "width": 32,
+      "height": 32,
+      "alt": {
+        "en": "Windows",
+        "zh-CN": "Windows",
+        "zh-TW": "Windows",
+        "ja": "Windows",
+        "ko": "Windows"
+      }
+    },
+    "linux": {
+      "file": "linux.svg",
+      "width": 32,
+      "height": 32,
+      "alt": {
+        "en": "Linux",
+        "zh-CN": "Linux",
+        "zh-TW": "Linux",
+        "ja": "Linux",
+        "ko": "Linux"
+      }
+    },
+    "macos": {
+      "file": "macos.svg",
+      "width": 28,
+      "height": 32,
+      "alt": {
+        "en": "macOS",
+        "zh-CN": "macOS",
+        "zh-TW": "macOS",
+        "ja": "macOS",
+        "ko": "macOS"
+      }
+    },
+    "android": {
+      "file": "android.svg",
+      "width": 32,
+      "height": 32,
+      "alt": {
+        "en": "Android",
+        "zh-CN": "Android",
+        "zh-TW": "Android",
+        "ja": "Android",
+        "ko": "Android"
+      }
+    },
+    "ios": {
+      "file": "ios.svg",
+      "width": 56,
+      "height": 32,
+      "alt": {
+        "en": "iOS",
+        "zh-CN": "iOS",
+        "zh-TW": "iOS",
+        "ja": "iOS",
+        "ko": "iOS"
+      }
+    },
+    "web": {
+      "file": "web.svg",
+      "width": 32,
+      "height": 32,
+      "alt": {
+        "en": "Web / HTML5",
+        "zh-CN": "Web / HTML5",
+        "zh-TW": "Web / HTML5",
+        "ja": "Web / HTML5",
+        "ko": "Web / HTML5"
+      }
+    },
+    "ps5": {
+      "file": "ps5.svg",
+      "width": 40,
+      "height": 32,
+      "alt": {
+        "en": "PlayStation 5",
+        "zh-CN": "PlayStation 5",
+        "zh-TW": "PlayStation 5",
+        "ja": "PlayStation 5",
+        "ko": "PlayStation 5"
+      }
+    }
+  },
+  "entries": {
+    "DX-Ball: sound-pan function": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Notion: Electron clipboard bridge": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "TH04: PC-98 bullet-ring maths": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Aegis: TOTP code generation": {
+      "systems": [
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "CTF: flag checker": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "N0zoM1z0/dx-ball": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "N0zoM1z0/th04": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "N0zoM1z0/th08": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "N0zoM1z0/th10": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ucodia/desktop-games-nostalgia": {
+      "systems": [
+        "macos",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "tuunanet/rea-ski-or-die-reconstruction": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Moxnatiy/OpenBattlefield2": {
+      "systems": [
+        "windows",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "OpenRsG/GunZRs": {
+      "systems": [
+        "windows",
+        "linux",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "a-barzanti/ai-rebuilds": {
+      "systems": [
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "OpenRCT2/OpenRCT2": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "OpenMW/openmw": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "zeldaret/oot": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "n64decomp/sm64": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "HarbourMasters/Shipwright": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "ethteck/splat": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "NEstelami/ZAPD": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "sonicretro/s1disasm": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "sonicretro/s2disasm": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "snesrev/zelda3": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "snesrev/sm": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "pret/pokeemerald": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "pret/pokefirered": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "zeldaret/tmc": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "pret/pokered": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "pret/pokegold": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Xeeynamo/sotn-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "michaelshimeles/sketch": {
+      "systems": [
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "michaelshimeles/rec-rs": {
+      "systems": [
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "iammukeshm/hexgrab": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "AdamLinCodes/AdamTerm": {
+      "systems": [
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "az9713/wispr-flow-rea-teardown": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "cudanexus/vd-streamer-linux": {
+      "systems": [
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "a-funk/open-appleremote": {
+      "systems": [
+        "linux"
+      ],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Catalog text names the tool's own runtime, not an analysis subject."
+    },
+    "Slyvan25/OpenGHub": {
+      "systems": [
+        "linux"
+      ],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Catalog text names the tool's own runtime, not an analysis subject."
+    },
+    "grisuno/VSL-DSP": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ReFirmLabs/binwalk": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "NullLabTests/OpenBSD_netcat_REA": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "REA discussion #2254": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ShadowSwaps/REA-Reconstruction-Companion": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "NationalSecurityAgency/ghidra": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "skylot/jadx": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ran-j/PS2Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "snesrev/smw": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "LaurieWired/GhidraMCP": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "x64dbg/x64dbg": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "encounter/decomp-toolkit": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "HarbourMasters/Starship": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "iBotPeaches/Apktool": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "zeldaret/tww": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "pret/pokeruby": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "angr/angr": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "zeldaret/ss": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "hedge-dev/XenonRecomp": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "pret/pokeplatinum": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "n64decomp/mk64": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "avast/retdec": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "encounter/objdiff": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "rizinorg/cutter": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ata4/disunity": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "3DSGuy/Project_CTR": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "julianxhokaxhiu/FFNx": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "DarkRTA/rb3": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "pret/pokeyellow": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "aldonunez/zelda1-disassembly": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "mitmproxy/mitmproxy": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Zelda64Recomp/Zelda64Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "pret/pokecrystal": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ghidraninja/ghidra_scripts": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Interkarma/daggerfall-unity": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "radareorg/radare2": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "mandiant/flare-floss": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "zeldaret/mm": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "OpenXcom/OpenXcom": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "WerWolv/ImHex": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Perfare/AssetStudio": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "open-goal/jak-project": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "zeldaret/ph": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "mandiant/capa": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "frida/frida": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "qilingframework/qiling": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "SourMesen/Mesen2": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "dnSpyEx/dnSpy": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "decompme/decomp.me": {
+      "systems": [
+        "web"
+      ],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Catalog text names the tool's own runtime, not an analysis subject."
+    },
+    "mrexodia/ida-pro-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "doldecomp/sms": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "AssetRipper/AssetRipper": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ladislav-zezula/CascLib": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "isledecomp/isle": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "pmret/papermario": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "postlund/pyatv": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "hedge-dev/UnleashedRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "ghidraninja/game-and-watch-backup": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "jiangzhengwenjz/katam": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "scummvm/scummvm": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "wireshark/wireshark": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "RSDKModding/RSDKv5-Decompilation": {
+      "systems": [
+        "windows",
+        "linux",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "pret/pmd-red": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "attify/firmware-analysis-toolkit": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "RSDKModding/RSDKv4-Decompilation": {
+      "systems": [
+        "windows",
+        "linux",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "onekey-sec/unblob": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "doldecomp/melee": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "zeldaret/tp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "yaz0r/Azel": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "electron/asar": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "rizinorg/jsdec": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "diasurgical/DevilutionX": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "fallout2-ce/fallout2-ce": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "rizinorg/rizin": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "OpenTTD/OpenTTD": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "projectPiki/pikmin2": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "N64Recomp/N64Recomp": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "pret/pokeheartgold": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "zladx/LADX-Disassembly": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "icsharpcode/ILSpy": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "xemu-project/xemu": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "sonicretro/skdisasm": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "OpenRA/OpenRA": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "n64decomp/perfect_dark": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "travisgoodspeed/md380tools": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "google/bindiff": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "2ship2harkinian/2ship2harkinian": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "perfect-dark-pc-port/perfect_dark": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "shdecompilations/silent-hill-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "N0zoM1z0/th09": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "N0zoM1z0/th095": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "N0zoM1z0/th105": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "N0zoM1z0/th08-web": {
+      "systems": [
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "N0zoM1z0/touhou-reconstruction-factory": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "N0zoM1z0/touhou-reverse-engineering": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "AsyncFinn/rook": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "tallowmere/free-heroes4": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "KarlssonChristoffer/DiskLens": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "LilZeeCN/zee-rp": {
+      "systems": [
+        "windows",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "lxistired/ledger-reborn": {
+      "systems": [
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "michaelshimeles/terminal": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "plxnative/plx-native": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "storytold/photocraft": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "sickpyramid/ReaFuse": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "laaielichter/Reverseport": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "0xshlomil/ida-free-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "HexRaysSA/ida-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Nowng/rea-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "alexmi256/rea-agent-docker": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "cognixws/cognix-rea": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "czcdr/dsh-plugin-rea": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "sheilacraig/dsh-rea-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ya123-4/rea-dsh-plugin": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "zhaofeng130/dsh-rea": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "pablodiazjorge/rea-casebook": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "jinshi666888/rea-playbook": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "dav1dngy/era-agent": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "UnknownHacker1/rea-groundtruth": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "az9713/REA-demo": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "pablodiazjorge/rea-lab": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "EndLess728/MiTV-Remote": {
+      "systems": [
+        "macos",
+        "android",
+        "ios"
+      ],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Catalog text names the tool's own runtime, not an analysis subject."
+    },
+    "B-Howell/soundconnect-desktop": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Catalog text names the tool's own runtime, not an analysis subject."
+    },
+    "Xiangyu-CAS/ReaCut": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "chilliesdev/fmseasonhub-re": {
+      "systems": [
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "rodneypantonial/sims3-modernization": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "nicolvus/a6000-fw-decomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "tanepiper/game-frame": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "agioracle/rea-unity-game": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Caho1/open-claude-ui": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "glauberlima/open-scrantic": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "aicodeking/leanrea": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "cranebeaker/coop-anything": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "MiaAI-Lab/sparkDash": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "carlhako/keen-clone": {
+      "systems": [
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "NathanKanaeru/samp-client-re": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "orikami048/gea": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Stijnus/dsh-rev-eng": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "CurLeaf/dsh-command-rea": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "storytold/vectorcraft": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "storytold/filmcraft": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "storytold/lightcraft": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "storytold/wordcraft": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "storytold/pdfcraft": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "alexgaoth/awesome-reverse-engineered": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "SubmitGame/awesome-decomp-games": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "wtsxDev/reverse-engineering": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "cyberkaida/reverse-engineering-assistant": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "radareorg/radare2-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "radareorg/r2ai": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "SFTtech/openage": {
+      "systems": [
+        "windows",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "storytold/effectcraft": {
+      "systems": [
+        "windows",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "storytold/cadcraft": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "storytold/figcraft": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "storytold/designcraft": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "storytold/deckcraft": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "storytold/soundcraft": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "storytold/gridcraft": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "fosdickio/binary_ninja_mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "zinja-coder/jadx-ai-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "JusticeRage/Gepetto": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "symgraph/GhidrAssist": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "albertan017/LLM4Decompile": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "alphaSeclab/awesome-reverse-engineering": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "morluto/awesome-reverse-engineering": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "nforest/awesome-decompilation": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "SlickAmogus/silent-hill-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "tangosdev/sm64ds-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "openblack/bw1-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "TheRealestNwah/sotc-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "Aspirational or source-only; not a current runnable target."
+    },
+    "thiagordsfx/urban-reign-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "tmcleroy/cps2recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "MysteriousAeon/rayman3-hd-recompiled": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "smm2recomp/smm2recomp": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "giveen/decomp.anything": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "monatis/okur": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "bryantmh/rush2recompiled": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Hero88go/melee-unlocked": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "DinosaurPlanetRecomp/dino-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "DatanoiseTV/revenant": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Sage-is/CleanRoom": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "valentderah/totk-pc-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "gothamor/gta-vcs-recomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "yamahuser/mhfz-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "cheviman/outrunners-port": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "LostArtefacts/decomp-tools": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "AsobiCodes/rac-rs": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "josiahg2502-glitch/BrawlRecompiled": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "crabsmack/xmen2-pc": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "i2kiselev/fm4-static-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "YuutaTsubasa/ChaotixRecompiled": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "jmars125/xcx-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Yaz-Myst/ZOE-Recompiled": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "MistblastClear/UEBulkExport-rpocket": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "FurkanAnc/totk-launcher": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "C-GBL/P3FES-Decompilation": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "TekRantGaming/cartoon-network-racing-recompiled": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "cdetv/conker-live-recompiled": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "0xd34db8/LF2-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "TekRantGaming/muppet-racemania-recompiled": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "kazuyette/senjin-recomped": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "timboat/demons-souls-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "jaenster/setup-msvc": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "yefan911/automated-recompilers": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "phys-winner/pc_decomp_ut3": {
+      "systems": [
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "thepoprock/mudbrick": {
+      "systems": [
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "zarvox32/vb-native-decompiler": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "awkto/deadly-tide-decomp": {
+      "systems": [
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "NostalgiaRealm/A2-Racer-4": {
+      "systems": [
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "alemigav/re2-64-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "hk21x/pgr2-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "OpenRAC/rac1-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "KevinBonnoron/xc2-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "RetroPulse03/WinBackRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "BurnoutDecomp/BP-Decomp_Workflow": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Shagg88/COGBox": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "RussoPhone/tomodachi-ltd-recomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "OpenRAC/rac5-sm-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "Aspirational or source-only; not a current runnable target."
+    },
+    "Megami-Decomps/smt3-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "NextrixVFX/Hydro-Recomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "TheBozos/ChampionsOfNorrath_Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Ptraaah/godhand-recompiled-android": {
+      "systems": [
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "albovsky/nd-blackmoor-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "fabox-os/Pro-Wave": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "crowdere/Awesome-RE-MCP": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "gryszzz/reverse-engineer-everything": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "isledecomp/racers": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "sp00nznet/saintsrow": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "mr-finster/vf3-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "pablocpas/OpenCMR2": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "AndrewAltimit/legend-of-legaia-re": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "RuiNelson/StreetsOfRageProject": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "sp00nznet/pcrecomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "veritr1x/recomp-kit": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ectrc/dishonoredrecompiled": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "RetroReversing/v-rally-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "RetroReversing/turok-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "linuxopt/mp4-recomp": {
+      "systems": [
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "andrewnakas/thug-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "AksharDP/xc2-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "MarkMcCaskey/dolphin-decomp-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "WeAreTommyBruh/Legaia2-Decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "Aspirational or source-only; not a current runnable target."
+    },
+    "YuutaTsubasa/MarbleKnightsRecompiled": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "jkoehler11/stargate-alliance-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "OpenRAC/rac2-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "MrPowerUp82/superman_returns_recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "fuddlesworth/pokebw2": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Karlos-fr/fun-tracks-recomp-releases": {
+      "systems": [
+        "windows",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "storytold/craft-anything": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp": {
+      "systems": [
+        "windows",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "ccbury/MGSPOStaticRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "itsbybanshee/wwe2k14-pc": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "lemonadesaltbagel/crab": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ValveResourceFormat/Source2Mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Dicklesworthstone/frankentorch": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Open-BFME/Open-BFME-1": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "LostArtefacts/tr01": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "exoteric33/ps2-native-recomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Mava-b/folklore-decomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "karamzov123/fzero-gx-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "mattkuhnQAAI/sfiii-native": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Trick230/DualizeRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "ItsNotRexed/Hookshot": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "peiikai/LASRecomp": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "drakolordx7/switch2-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "jaenster/ghidra-reconstruct": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Lucas-blip-png/dkb-pc-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "TheBozos/VP2S_Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "MrJackSpade/SuperMetroidDecomp": {
+      "systems": [
+        "windows",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "dev-camo/shadow-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "raulcorreia7/bof3-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "LuckyLuke00/sadx-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "Aspirational or source-only; not a current runnable target."
+    },
+    "cdlewis/snowboardkidsplus-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "morluto/rea": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "zhaoxuya520/reverse-skill": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "SimoneAvogadro/android-reverse-engineering-skill": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ljagiello/ctf-skills": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "P4nda0s/reverse-skills": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "LING71671/open-reverselab": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "androguard/androguard": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "sensepost/objection": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "unicorn-engine/unicorn": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "pwndbg/pwndbg": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Gallopsled/pwntools": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "zinja-coder/jadx-mcp-server": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "dnakov/frida-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "P4nda0s/IDA-NO-MCP": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "MobSF/Mobile-Security-Framework-MobSF": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Jakeschincariol/replica-skill": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "WhiteNightShadow/hello_js_reverse_skill": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Fausto-404/js-reverse-automation--skill": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ChromeDevTools/chrome-devtools-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "microsoft/playwright-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "microsoft/playwright-cli": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "j4k0xb/webcrack": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "pionxzh/wakaru": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "WhiteNightShadow/camoufox-reverse-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "WebAssembly/wabt": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "webrecorder/browsertrix-crawler": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "RyanDFIR/hindsight": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "doyensec/electronegativity": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "doyensec/ElectroNG": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "vahokif/I26": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "NoRain211/doaxvb-re": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "n-delic/decompdecomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "sostenesfreitas/ocarina-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "qybaihe/bla": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Odrannnn/MetroidPrime2Port": {
+      "systems": [
+        "windows",
+        "linux",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Odrannnn/MetroidPrimePort": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ElKev118/ghostrecon2-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "ElKev118/summitstrike-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "TK22-26/JetForceGemini-Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "seifhassine/REasy": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "andrewnakas/recompsoftware": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck": {
+      "systems": [
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "phobos665/split2-recomp": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "RetroReversing/penny-racers-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "RealZotto/oot2-native": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Dittobyte/Recompia": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "RenanQueiroz/mcla-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "comoria08/defjam_recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "fliperama86/cvlod_recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "HarvestMoon64Recomp/HarvestMoon64Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "OpenReliant/openreliant": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "sp00nznet/snesrecomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Megami-Decomps/raidou-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "bmbelo87/decomp-it-up-Perfect-Collection": {
+      "systems": [
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "Renzo-MGRR/Tenkaichi3Decomp": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "indieindie7/congo-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "frootloops-1/resortcompiled": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "austinkregel/corpus_mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ethanntann/massage-chair-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "romangalaxys10-spec/zcode-rea": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "sosiman/re-code-mode": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "SwitchRECOMP-Dev/Switch2RECOMP": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "SerenityG4K/SpaceAnimalsRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "gminustwo/RondoRecomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "octavioCuatrochio/nfsu2-gcpc": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "YuutaTsubasa/Free-Riders-Recompiled": {
+      "systems": [
+        "windows",
+        "linux",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "mwdmwd/sc26re": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "itsgrimetime/decomp-me-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "LemonHaze420/shenmue": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Zexyen/Witch-Time": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Revivedx/SavageWindRecomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "captainj-sparrow/astral-chain-pc-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "yozander2009-stack/Metroid-Dread-Recomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Minuteworld94/Dawn-of-the-dragon-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Subarasheese/powerstone-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "dudhasch/ff7-pc-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "abedegno/borland-reborn": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "carlhako/puchicarat-recomp": {
+      "systems": [
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "LomoXSoft/ZoidsAssaultRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "darkuni/resident-evil-darkside-chronicles-recomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Producdevity/gc-recomp": {
+      "systems": [
+        "linux"
+      ],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Catalog text names the tool's own runtime, not an analysis subject."
+    },
+    "ShiromiyaG/Solstice": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "rac08241988/MegaMan7-Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Wifly413/ape-escape-3-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "pingw33n/OpenRB-338": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Legend-of-Dragoon-Modding/Severed-Chains": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "arcanite24/pinyon-shift": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "metrist38/fefw-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "adriadam10/mkw-recomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Simon3Sarkis/super-odyssey-pc-recomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "tukidev-lgtm/Tera-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "LexLuthorPrimero/rxre-cleanroom": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "calfonso/rusternetes": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "bhuiyah/infamous2-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "cheviman/simpsons-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "sunkpoet-lang/SUNSET-RIDERS-RECOMP": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "MIXIDtheSilly/kart-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "RivierGrullon/kirby-epic-yarn-recomp": {
+      "systems": [
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Lazaer-YZY/ff13-lr-recomp": {
+      "systems": [
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "bio-colab/bintra": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Okxmir/chibi-robo-zip-lash-recompiled": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Producdevity/sms-linux-arm-port": {
+      "systems": [
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "AnvitDevadiga/ree": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "kadohack12/binscope": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Dimi42FR/OcaDim": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "gekoii/grandia_xtreme": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "MisterAlex95/Xrecomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "PumLFxTH-Code/deeptrace": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Catalog text names the tool's own runtime, not an analysis subject."
+    },
+    "RivaExits0/patchlens": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Gl1ch5555/f1-2012-android": {
+      "systems": [
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "jindrapetrik/jpexs-decompiler": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ruffle-rs/ruffle": {
+      "systems": [
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "dail8859/NotepadNext": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "captbaritone/webamp": {
+      "systems": [
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Try/OpenGothic": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "ZeldaWWHDRecomp/ZeldaWWHDRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "bryanthaboi/gen1recomp": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Laupetin/OpenAssetTools": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "bethington/ghidra-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ruvnet/open-claude-code": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "venshine/decompile-apk": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ratman-bit/Rewind-IL2CPP-Decompiler": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "lemiur/shsm-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "RetroReversing/decompdecomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "dexedrne/txra-decomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "deoka31/gp4-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "sal063/AC3-decomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "FoxWorkshop/ShadowRecomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "OpenIGI/OpenIGI": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "horizon-rust/horizon": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "open-conche/OpenConche": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "NightSightProductions/DOOM-Recomp": {
+      "systems": [
+        "windows",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "NightSightProductions/Recomp-Framework": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "sirgwain/stars-decompile": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "DQIX/dqix-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "Aspirational or source-only; not a current runnable target."
+    },
+    "isledecomp/reccmp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "isledecomp/isle-portable": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "raulzrrs/swsh-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Dipshet/GracemeriaRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Okxmir/super-mario-3d-land-recompiled": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Berny23/slingshot-animals-recomp": {
+      "systems": [
+        "linux",
+        "macos",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "ILFforever/YW4Recomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "var-flotsam/dread-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "Aspirational or source-only; not a current runnable target."
+    },
+    "MaChInEgUn3/tg3000-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Noelo-Lab/kuna": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "djsaunde/1080-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "egeozcan/glasnost": {
+      "systems": [
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "squirelworks/Graal_analysis": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ChupathingyCE/chupathingyce": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "SAT-R/sa3": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "RetroReversing/twine-n64-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "TheSaltsmith69/chronocross_decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "pedryvo/comanche3-decomp": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "batinium/gta-stories-recompiled": {
+      "systems": [
+        "windows",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "LostArtefacts/tr04": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "SlickAmogus/GTAAdvanceRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "owmyback/backbreaker-recomp": {
+      "systems": [
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "RetroReversing/decomp-repair": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "ps4star/WhiteRecomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "tangosdev/sm64ds-pc-port": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "nextcode4u/jEnesisDS-Decomp-REA": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "RangerXT/terminator-1991-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "MarquitoK/TTTRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "IamWilmar/xenoblade3-recomp": {
+      "systems": [
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "OpenMaker-Dev/openmaker": {
+      "systems": [
+        "ios"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "Jstar269/Nakagawa-Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "macielrecomp/triunit-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "T4ctica1YT/UEWASM": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "AlienTechSoftware/notecraft": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "aliasfoxkde/FireCraft": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "oliverjessner/OpenEmperor": {
+      "systems": [
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "daijro/paint.rs": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "master4824/gta4-reversed": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "s-b-repo/nfsmw-2005-re": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "willzmkv/gta-vcs-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "arelkair/wiiparty-recomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "bhuiyah/ff7-recomp-android": {
+      "systems": [
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Tokatta007/OpenTM2": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Freminet/ScarlettX": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "lingbol088-spec/local-binary-index": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "momusdigital/f3_decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Artesiana/bridge-anything": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "XDD0043/dotd-decomp": {
+      "systems": [
+        "windows",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "GRAnimated/MinecraftLCE": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "GF007/game-rebuild-kit": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "DanimanX/Taitof3Decomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "bwalsh321/dc-recomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "OpenSCCT/scct-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "wishofalifetime/re2gba-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "Aspirational or source-only; not a current runnable target."
+    },
+    "VoltTMC/SonicColorsRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "zanettevini/ProtectorOfEarth-Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "JidouGhost-TL/gbakit": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "persecom/fe10-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "jaigner-hub/metroid-prime-4-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "maluramichael/awesome-reverse-engineer-anything": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "songshikang0111/awesome-REA-cases": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Mudcrab-Team/skyrim_decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "axx0/Civ2-clone": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "jaenster/redivivus": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ItsNotRexed/Leonida": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "Aspirational or source-only; not a current runnable target."
+    },
+    "captainsouthbird/smb3": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Herringway/ebsrc": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "Aspirational or source-only; not a current runnable target."
+    },
+    "n64decomp/banjo-kazooie": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Kirby64Ret/kirby64": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "snailspeed3/mkw": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "pret/pokediamond": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "zeldaret/st": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "pret/pmd-sky": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "doldecomp/ttyd": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "projectPiki/pikmin": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "FireEmblemUniverse/fireemblem8u": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "SAT-R/sa2": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "zeldaret/oot3d": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "CorsixTH/CorsixTH": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "dkfans/keeperfx": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "chipsec/chipsec": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "LongSoft/UEFITool": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "secdev/scapy": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "capstone-engine/capstone": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Crusader: No Regret DECOMP": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Crusader: No Remorse DECOMP": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "OpenToshi": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "LBP-PSP-Decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "formae-group/ducktales-recompiled": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "ptfpinho23/rule-of-rose-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "otonomy/vampire-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Aghostinbloom/otogi2-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Cenzo239/radiant-dawn-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "Aspirational or source-only; not a current runnable target."
+    },
+    "Krilliac/OmegaStrain-Reimplementation": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Chiuauaa/oot-pc-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "R0Y00/Xbox2Windows": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "gibbo101/ra2-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "kirklandsig/halo2-decompiled": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ADHD-TISM/Dave-Mirra-2-Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Recoi1/RE-DEX": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "nynjardin/motorstorm-apocalypse-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom": {
+      "systems": [
+        "windows",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "ManoloEightBits/whirl-tour-ps2-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "smurflabs/league_decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Syn34/openTIT": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "andrewnakas/gtav-recomp": {
+      "systems": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "PocketLucho/Virtua-Tennis---Recompilation": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Mikompilation/ReiPan": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Mikompilation/MioPan": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "1llu50ry/Decompile": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Peggle2Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "islands-of-wakfu-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Grand-Theft-Auto-2-Recompiled": {
+      "systems": [
+        "windows",
+        "linux",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "aw-recomp": {
+      "systems": [
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "darksector-recomp": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Wolfenstein-TOB-Recomp": {
+      "systems": [
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "OrbitalsPCRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "ProjectReCity": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "opencode-rea": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Rested-RE": {
+      "systems": [
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "pokeblack2-pc": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "PQMarine/UnderworldRevisited": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "JonathanDC64/Soulbrandt": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "aoxzh/bayo3-recomp": {
+      "systems": [
+        "windows",
+        "linux",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "OpenSmash-Ultimate/OpenSmash-Ultimate": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "santiquiroz/gears-of-war-2-pc-port": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "saintiron82/macross30-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "ripleyXLR8/basecraft": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "sholdee/conker-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Buyukcaglar/worms-united": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "verdite-project/sta-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ComfyShorts/Carnage-Heart-EXA-Decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "demerest/boogerman-pc": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "psxrecomp-decomp-bridge": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Open Decomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "SegaSonic The Hedgehog decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Mario Party: Recompiled": {
+      "systems": [
+        "windows",
+        "web"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "DKR-R": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "nv-rs": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "jamescoward/ff8-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "possessed1911/AATS-XEXRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "dalves408/automodellista-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "metis-reverse": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "reversing-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "dejared-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "RetroReversing/decomp-assets": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Asteroids Hyper 64 decompilation": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "gage-marshall/psx-bios-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "openrecomp/open-recomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "nullbrik/RageForge": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "williamlavant7-dev/LM2-Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "ReverseForge": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Catalog text names the tool's own runtime, not an analysis subject."
+    },
+    "Midnight Club: Los Angeles Recomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Lumix UPD Toolkit": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Crystal Caves clean-room decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Mashed: Fully Loaded recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Rugrats in Paris N64 decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Micro Machines 64 Turbo decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "RecompLauncher": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Lost Odyssey recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "TGP482/XboxXBERecomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "OpenPortroid/ArmyOfTwoRecompilation": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "JRickey/gba-recomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "bloodborne-native/bloodborne-recomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "smokingonthatgeorgebush/morrowind-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "clang-retro/softgfx": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Megami-Decomps/p3fes-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "TheShmupDev/terra-diver-enhanced-edition": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "KushagraSingh78/MotorStormAEPS2Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "jwfeniello/Warioware-D.I.Y.-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "praydog/re-engine-mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Virtua Fighter 2 decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Call of Mini Squad": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "ruvnet/rudevolution": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "DiscoverBox/awesome-ai-reverse-engineering": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "peiikai/ReTri": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "simonizer2409/EverybodysTennis-Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "akitaonrails/rea-launcher-sdk": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "spacestate1/albw-native": {
+      "systems": [
+        "windows",
+        "linux",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Alien Trilogy: Remastered": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "nvdriver": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Ghost Recon 2 XBE Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Hollywood High decompiled": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "godofknife/TMSRecomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "elmonomalvad0/PortWorld-PS5": {
+      "systems": [
+        "ps5"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Cloudiny/dkb-ps5-recomp": {
+      "systems": [
+        "ps5"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "mario-ttide/Inhale": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Mnehmos/mnehmos.reverse-engineer.mcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Spartan: Total Warrior (GameCube)": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Robin Hood: The Legend of Sherwood": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "File Locksmith RS": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "Mr. Do!+ native port": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Far Cry Instincts / Evolution recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Revelations: Persona decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "mashbox-decomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Spore decompilation": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "Aspirational or source-only; not a current runnable target."
+    },
+    "NPPS4": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "5th Echelon": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "aitorcachero/breath4-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Torisutan/racers2-pc-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "kejoat/open-atrain4": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "DannyGT97/BT2-DX-Recomp": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "savagewindrecomp/savagewind-recomp": {
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "zevatov/RetroTAS": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "matrixblad77/mtg-dreamcast-recomp-alpha": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Plastic-time/System35-rs": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "UniqueName54321/gd1recomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "Aspirational or source-only; not a current runnable target."
+    },
+    "760hdz-creator/Xbox360-Recomp-Tools": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "RobinDigitalPro/yr-1001-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ErikBergamim/ben10-vilgax-attacks-recomp": {
+      "systems": [
+        "linux"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "GrubGrubgit/cv2-recomp": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "JungHoonGhae/binstudio": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Componentopierce/redec": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Veyra-rust/Veyra": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Linkatplug/DoubleTroubleRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
+    },
+    "Majora's Mask 3D decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Fatal Frame II decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Sacred Gold reimplementation": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Harry Potter PS1 recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "PatchHound": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "gree-local": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "PROJECTNORTH": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "pg-decomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Miyoo64": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Scarface: The World Is Yours decompilation": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "awesome-rea": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "Remade": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "eendor/battle-realms-recomp": {
+      "systems": [
+        "windows",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "unbalanced69/ThrillKillRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Keyaku/OpenGroove": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "BlashtedPC/Uno-2006-Xbox-360-Recompilation": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Vorlain/PhantasyStarPortable-Recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "RetroWave64/re3-recomp": {
+      "systems": [
+        "windows",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "revng/revng": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "aoxzh/digimon-rumble-arena-recomp": {
+      "systems": [
+        "windows",
+        "linux",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "soyjxck/dod3-recomp": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "MithrandirTheBrave/re6-recomp": {
+      "systems": [
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "bgyss/SwitchRecomp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "sp00nznet/recompclass": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "txchen/cpp2cs": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "LoptrGit/rayman2-dc-port": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Lofitron/Sacktap": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "charles-cty/Win32Wasmify": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "nabvbl/kestrel": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "PanosK92/sega_gt_online_recompilation": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "leoncon99/Spyro-Recomp-Trilogy": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "RenaeTheRaven/BrawlRecompiled-Android": {
+      "systems": [
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "khasinski/final-fantasy-x-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Almamu/gtasa-pc-matching": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Pallypots/Project-Soul-Robber": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "760hdz-creator/Project-Blacklist-360": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "fthomys/ReSettlered2": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Thaolia/FZeroGX-nx": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "4lwayz/portwatch-vi": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Tool/analysis row with no explicit host runtime."
+    },
+    "IlluminaeX/recompful-joe": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "eaxiumnet/swbf3-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Erikssen04/tkdr-nx": {
+      "systems": [],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "MorpheusCode117/xc1de-ns2-recomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "zwaetschge/assassins-creed-revelations-android": {
+      "systems": [
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "jeremybris/Riddick-Recompiled": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "Mabec-games/ISSDRecomp": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "God of War II Recompiled": {
+      "systems": [
+        "windows"
+      ],
+      "kind": "playable",
+      "source": "catalog",
+      "evidence": "Catalog note and English description name these runtimes."
+    },
+    "S4Rebuild": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "PipeKnight/dirt3-apple-silicon-launcher": {
+      "systems": [
+        "macos"
+      ],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Catalog text names the tool's own runtime, not an analysis subject."
+    }
+  }
+}

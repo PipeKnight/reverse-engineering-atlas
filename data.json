@@ -1114,16 +1114,16 @@
   [
     "app",
     "",
-    "michaelshimeles/terminal-rs",
-    "https://github.com/michaelshimeles/terminal-rs",
+    "michaelshimeles/terminal",
+    "https://github.com/michaelshimeles/terminal",
     "Yes",
     "Bloomberg-style trading terminal in Rust; README mentions REA."
   ],
   [
     "app",
     "",
-    "GLinnik21/plx-native",
-    "https://github.com/GLinnik21/plx-native",
+    "plxnative/plx-native",
+    "https://github.com/plxnative/plx-native",
     "No",
     "Native Plex client for LG TVs (AI-assisted RE, no REA claim). GPL-3.0."
   ],
@@ -1186,8 +1186,8 @@
   [
     "tooling",
     "",
-    "cognixws/picode-rea",
-    "https://github.com/cognixws/picode-rea",
+    "cognixws/cognix-rea",
+    "https://github.com/cognixws/cognix-rea",
     "Yes",
     "PiCode extension exposing REA static-analysis tools. Apache-2.0."
   ],
@@ -1290,8 +1290,8 @@
   [
     "app",
     "",
-    "Xiangyu-CAS/rea-capcut",
-    "https://github.com/Xiangyu-CAS/rea-capcut",
+    "Xiangyu-CAS/ReaCut",
+    "https://github.com/Xiangyu-CAS/ReaCut",
     "Yes",
     "README: video editor informed by REA-assisted research into CapCut/Jianying."
   ],
@@ -1506,8 +1506,8 @@
   [
     "pc",
     "remake",
-    "openage/openage",
-    "https://github.com/openage/openage",
+    "SFTtech/openage",
+    "https://github.com/SFTtech/openage",
     "No",
     "Open-source engine reimplementation for Age of Empires II and other RTS. GPL-3.0."
   ],
@@ -2392,14 +2392,6 @@
     "Experimental native PC static recompilation of Shining Force III (Sega Saturn) Scenarios 1–3. Widescreen preview; needs your own discs."
   ],
   [
-    "tooling",
-    "",
-    "1llu50ry/mcp-reverse",
-    "https://github.com/1llu50ry/mcp-reverse",
-    "No",
-    "MCP server that aggregates reverse-engineering tools (Ghidra, IDA, etc.) and a large skill knowledge base for AI agents."
-  ],
-  [
     "gc",
     "remake",
     "Trick230/DualizeRecomp",
@@ -2410,8 +2402,8 @@
   [
     "switch2",
     "remake",
-    "NotRexed/Hookshot",
-    "https://github.com/NotRexed/Hookshot",
+    "ItsNotRexed/Hookshot",
+    "https://github.com/ItsNotRexed/Hookshot",
     "No",
     "Static recompilation of the Nintendo Switch 2 Ocarina of Time remake to native Windows with Vulkan. Bring your own dump."
   ],
@@ -2826,8 +2818,8 @@
   [
     "ps2",
     "decomp",
-    "Destinity13/TimeSplitters-2-Native-Linux-Recomp",
-    "https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp",
+    "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
+    "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
     "No",
     "Static recompilation of TimeSplitters 2 (PS2 NTSC-U) into a native Linux/Steam Deck executable with PCSX2 GS/SPU2 bridge, 60 FPS, true 16:9, verified against PCSX2."
   ],
@@ -2945,9 +2937,9 @@
   ],
   [
     "wii",
-    "decomp",
-    "frootloops-1/SlopSportsResort",
-    "https://github.com/frootloops-1/SlopSportsResort",
+    "remake",
+    "frootloops-1/resortcompiled",
+    "https://github.com/frootloops-1/resortcompiled",
     "No",
     "AI-assisted decompilation of Wii Sports Resort. Work in progress; bring your own ROM."
   ],
@@ -3090,8 +3082,8 @@
   [
     "pc",
     "decomp",
-    "Subarasheese/pwrstn-decomp",
-    "https://github.com/Subarasheese/pwrstn-decomp",
+    "Subarasheese/powerstone-decomp",
+    "https://github.com/Subarasheese/powerstone-decomp",
     "No",
     "Decompilation of Power Stone (Dreamcast). Rebuilds the executable byte for byte; no game data included."
   ],
@@ -3146,8 +3138,8 @@
   [
     "3ds",
     "decomp",
-    "Tsukimi-Labs/Solstice",
-    "https://github.com/Tsukimi-Labs/Solstice",
+    "ShiromiyaG/Solstice",
+    "https://github.com/ShiromiyaG/Solstice",
     "No",
     "Matching decompilation of Pokémon Ultra Sun and Ultra Moon (3DS). C++ that armcc turns into the game's bytes; no game files included."
   ],
@@ -3194,8 +3186,8 @@
   [
     "switch2",
     "remake",
-    "Goldoire/fefw-recomp",
-    "https://github.com/Goldoire/fefw-recomp",
+    "metrist38/fefw-recomp",
+    "https://github.com/metrist38/fefw-recomp",
     "No",
     "Native PC port of Fire Emblem: Fortune's Weave (Switch 2) via static recompilation. Bring your own dump; no game files included."
   ],
@@ -3328,7 +3320,7 @@
     "One-command triage for Linux ELF and Windows PE binaries: multi-pass strace/ltrace or Speakeasy emulation to reveal expected inputs and real behaviour without raw syscall dumps."
   ],
   [
-    "n64",
+    "switch2",
     "remake",
     "Dimi42FR/OcaDim",
     "https://github.com/Dimi42FR/OcaDim",
@@ -3646,14 +3638,6 @@
     "https://github.com/MaChInEgUn3/tg3000-decomp",
     "No",
     "Top Gear 3000 (SNES) annotated disassembly + readable C verified routine by routine."
-  ],
-  [
-    "pc",
-    "decomp",
-    "awarebayes/skyrim_decomp",
-    "https://github.com/awarebayes/skyrim_decomp",
-    "No",
-    "Matching decompilation of Skyrim Special Edition (Steam 1.7.104) with AI-assisted contributions."
   ],
   [
     "tooling",
@@ -4369,7 +4353,7 @@
   ],
   [
     "ps2",
-    "recomp",
+    "remake",
     "ADHD-TISM/Dave-Mirra-2-Recomp",
     "https://github.com/ADHD-TISM/Dave-Mirra-2-Recomp",
     "No",
@@ -4377,7 +4361,7 @@
   ],
   [
     "3ds",
-    "recomp",
+    "remake",
     "Recoi1/RE-DEX",
     "https://github.com/Recoi1/RE-DEX",
     "No",
@@ -4385,7 +4369,7 @@
   ],
   [
     "pc",
-    "recomp",
+    "remake",
     "nynjardin/motorstorm-apocalypse-recomp",
     "https://github.com/nynjardin/motorstorm-apocalypse-recomp",
     "No",
@@ -4393,7 +4377,7 @@
   ],
   [
     "ps2",
-    "recomp",
+    "remake",
     "dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom",
     "https://github.com/dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom",
     "No",
@@ -4425,7 +4409,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "andrewnakas/gtav-recomp",
     "https://github.com/andrewnakas/gtav-recomp",
     "No",
@@ -4433,7 +4417,7 @@
   ],
   [
     "pc",
-    "recomp",
+    "remake",
     "PocketLucho/Virtua-Tennis---Recompilation",
     "https://github.com/PocketLucho/Virtua-Tennis---Recompilation",
     "No",
@@ -4494,14 +4478,6 @@
     "https://github.com/yassinsolim/aw-recomp",
     "No",
     "Call of Duty: Advanced Warfare (Xbox 360) natively on Android via static recompilation."
-  ],
-  [
-    "ps2",
-    "decomp",
-    "sta-decomp",
-    "https://github.com/Voicedrew11/sta-decomp",
-    "No",
-    "Matching decompilation of Shadow Tower Abyss (PS2, FromSoftware)."
   ],
   [
     "xbox",
@@ -4681,7 +4657,7 @@
   ],
   [
     "n64",
-    "recomp",
+    "remake",
     "Mario Party: Recompiled",
     "https://github.com/n64hub/mario-party-recomp",
     "No",
@@ -4689,7 +4665,7 @@
   ],
   [
     "n64",
-    "recomp",
+    "remake",
     "DKR-R",
     "https://github.com/ThatGuyMcd/DKR-R",
     "No",
@@ -4713,7 +4689,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "possessed1911/AATS-XEXRecomp",
     "https://github.com/possessed1911/AATS-XEXRecomp",
     "No",
@@ -4721,7 +4697,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "dalves408/automodellista-recomp",
     "https://github.com/dalves408/automodellista-recomp",
     "No",
@@ -4778,8 +4754,8 @@
   [
     "tooling",
     "",
-    "leonardochappuis/open-recomp",
-    "https://github.com/leonardochappuis/open-recomp",
+    "openrecomp/open-recomp",
+    "https://github.com/openrecomp/open-recomp",
     "No",
     "Shared knowledge system for console recompilation projects using coding agents and GitHub as the backend, with local MCP servers."
   ],
@@ -4793,7 +4769,7 @@
   ],
   [
     "3ds",
-    "recomp",
+    "remake",
     "williamlavant7-dev/LM2-Recomp",
     "https://github.com/williamlavant7-dev/LM2-Recomp",
     "No",
@@ -4809,7 +4785,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "Midnight Club: Los Angeles Recomp",
     "https://github.com/holdmysocks/mcla-recomp",
     "No",
@@ -4819,7 +4795,7 @@
     "firmware",
     "",
     "Lumix UPD Toolkit",
-    "https://github.com/iampaulc/lumix-upd-toolkit",
+    "https://github.com/iampaulc/open-camera-firmware",
     "No",
     "Command-line tool to decrypt, unpack, repack and fully decompile Panasonic Lumix camera firmwares that use the UPD Mode 2 format."
   ],
@@ -4833,7 +4809,7 @@
   ],
   [
     "pc",
-    "recomp",
+    "remake",
     "Mashed: Fully Loaded recomp",
     "https://github.com/mashed-reverse-engineering/MFL-recomp",
     "No",
@@ -4865,7 +4841,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "Lost Odyssey recomp",
     "https://github.com/freefrank/LostOdysseyRecomp",
     "No",
@@ -4881,7 +4857,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "OpenPortroid/ArmyOfTwoRecompilation",
     "https://github.com/OpenPortroid/ArmyOfTwoRecompilation",
     "No",
@@ -4930,8 +4906,8 @@
   [
     "saturn",
     "decomp",
-    "TheShmupDev/terra-diver-recomp",
-    "https://github.com/TheShmupDev/terra-diver-recomp",
+    "TheShmupDev/terra-diver-enhanced-edition",
+    "https://github.com/TheShmupDev/terra-diver-enhanced-edition",
     "No",
     "Native recompilation of Terra Diver / Soukyugurentai (Saturn & ST-V). Needs your own disc/cartridge."
   ],
@@ -4969,7 +4945,7 @@
   ],
   [
     "pc",
-    "recomp",
+    "remake",
     "Call of Mini Squad",
     "https://github.com/Decomp-And-Recomp/Call-Of-Mini-Squad",
     "No",
@@ -4993,7 +4969,7 @@
   ],
   [
     "switch",
-    "recomp",
+    "remake",
     "peiikai/ReTri",
     "https://github.com/peiikai/ReTri",
     "No",
@@ -5001,7 +4977,7 @@
   ],
   [
     "pc",
-    "recomp",
+    "remake",
     "simonizer2409/EverybodysTennis-Recomp",
     "https://github.com/simonizer2409/EverybodysTennis-Recomp",
     "No",
@@ -5041,7 +5017,7 @@
   ],
   [
     "xbox",
-    "recomp",
+    "remake",
     "Ghost Recon 2 XBE Recomp",
     "https://github.com/PepperBelly01/GR2-XBERecomp",
     "No",
@@ -5056,11 +5032,691 @@
     "Preservation-focused decompilation and static recompilation of Hollywood High (1996)."
   ],
   [
+    "switch",
+    "remake",
+    "godofknife/TMSRecomp",
+    "https://github.com/godofknife/TMSRecomp",
+    "No",
+    "Static recompilation of Tokyo Mirage Sessions #FE Encore (Switch) to native Windows and experimental Linux with Vulkan. Bring your own dump."
+  ],
+  [
+    "switch2",
+    "remake",
+    "elmonomalvad0/PortWorld-PS5",
+    "https://github.com/elmonomalvad0/PortWorld-PS5",
+    "No",
+    "Static recompilation port of Mario Kart World (Switch 2) to native PlayStation 5 with Vulkan/RADV. Build from your own dump."
+  ],
+  [
+    "switch2",
+    "remake",
+    "Cloudiny/dkb-ps5-recomp",
+    "https://github.com/Cloudiny/dkb-ps5-recomp",
+    "No",
+    "Static recompilation port of Donkey Kong Bananza (Switch 2) to native PlayStation 5 with Vulkan and FSR 3.1. Build from your own dump."
+  ],
+  [
+    "switch2",
+    "remake",
+    "mario-ttide/Inhale",
+    "https://github.com/mario-ttide/Inhale",
+    "No",
+    "Static recompilation of Kirby and the Forgotten Land (Switch 2 Edition) to native Windows and Linux with Vulkan. Bring your own dump."
+  ],
+  [
+    "tooling",
+    "",
+    "Mnehmos/mnehmos.reverse-engineer.mcp",
+    "https://github.com/Mnehmos/mnehmos.reverse-engineer.mcp",
+    "No",
+    "Read-only MCP server for binary analysis: PE/ELF/Mach-O, disassembly, JVM decompilation, crypto identification."
+  ],
+  [
+    "gc",
+    "decomp",
+    "Spartan: Total Warrior (GameCube)",
+    "https://github.com/alydarus/stw-decomp",
+    "No",
+    "Matching decompilation of the 2005 GameCube game Spartan: Total Warrior; 96.6% of functions matched."
+  ],
+  [
+    "pc",
+    "remake",
+    "Robin Hood: The Legend of Sherwood",
+    "https://github.com/maximo1400/RobinHood",
+    "No",
+    "Clean-room Rust engine reimplementation of the 2002 game Robin Hood: The Legend of Sherwood."
+  ],
+  [
+    "app",
+    "remake",
+    "File Locksmith RS",
+    "https://github.com/mewisme/file-locksmith",
+    "No",
+    "Native Rust reimplementation of Microsoft PowerToys File Locksmith tool."
+  ],
+  [
+    "pc",
+    "remake",
+    "Mr. Do!+ native port",
+    "https://github.com/darkuni/mrdo-arcade",
+    "No",
+    "Native Go port of the 1982 arcade game Mr. Do! with widescreen layout and extra stats panels."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "Far Cry Instincts / Evolution recomp",
+    "https://github.com/VinceIP/fci-recomp",
+    "No",
+    "Static recompilation of Far Cry Instincts and Instincts: Evolution (original Xbox) into native Windows programs with D3D12 enhancements."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "Revelations: Persona decomp",
+    "https://github.com/lunavyqo/persona-decomp",
+    "No",
+    "Byte-matching clean-room decompilation of Revelations: Persona / Megami Ibunroku Persona (PS1)."
+  ],
+  [
+    "tooling",
+    "",
+    "mashbox-decomp",
+    "https://github.com/mashbox-labs/mashbox-decomp",
+    "No",
+    "Fast Rust static decompiler and RE engine for x86-64/AArch64 binaries, kernel drivers, with MCP server for agents."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Spore decompilation",
+    "https://github.com/b63691816-beep/Spore-Decomp",
+    "No",
+    "Collaborative decompilation project reconstructing the source of the 2008 game Spore in C++."
+  ],
+  [
+    "protocol",
+    "",
+    "NPPS4",
+    "https://github.com/DarkEnergyProcessor/NPPS4",
+    "No",
+    "Comprehensive private server implementation for Love Live! School Idol Festival (SIF1)."
+  ],
+  [
+    "protocol",
+    "",
+    "5th Echelon",
+    "https://github.com/unixoide/5th-echelon",
+    "No",
+    "Community dedicated server for Splinter Cell multiplayer modes (focused on Blacklist)."
+  ],
+  [
+    "ps1",
+    "remake",
+    "aitorcachero/breath4-recomp",
+    "https://github.com/aitorcachero/breath4-recomp",
+    "No",
+    "Native PC static recompilation of Breath of Fire IV (PS1 PAL Europe)."
+  ],
+  [
+    "ps2",
+    "remake",
+    "TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp",
+    "https://github.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp",
+    "No",
+    "Native Windows PC port of Yu-Gi-Oh! The Duelists of the Roses (PS2) via static recompilation."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Torisutan/racers2-pc-decomp",
+    "https://github.com/Torisutan/racers2-pc-decomp",
+    "No",
+    "Work-in-progress byte-matching decompilation of LEGO Racers 2 (PC)."
+  ],
+  [
+    "pc",
+    "remake",
+    "kejoat/open-atrain4",
+    "https://github.com/kejoat/open-atrain4",
+    "No",
+    "Open-source reverse engineering and reimplementation of A-Train IV (DOS, 1995)."
+  ],
+  [
+    "ps2",
+    "remake",
+    "DannyGT97/BT2-DX-Recomp",
+    "https://github.com/DannyGT97/BT2-DX-Recomp",
+    "No",
+    "Adaptation of BT2 Recomp for the Dragon Ball Z Budokai Tenkaichi 2 DX V1.04 disc."
+  ],
+  [
+    "switch",
+    "remake",
+    "savagewindrecomp/savagewind-recomp",
+    "https://github.com/savagewindrecomp/savagewind-recomp",
+    "No",
+    "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch) to native desktop."
+  ],
+  [
+    "tooling",
+    "",
+    "zevatov/RetroTAS",
+    "https://github.com/zevatov/RetroTAS",
+    "No",
+    "Local MCP server and CLI for NES reverse engineering, TAS creation and glitch hunting."
+  ],
+  [
+    "pc",
+    "remake",
+    "matrixblad77/mtg-dreamcast-recomp-alpha",
+    "https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha",
+    "No",
+    "Windows alpha of Magic: The Gathering (Dreamcast) via static recompilation."
+  ],
+  [
+    "pc",
+    "remake",
+    "Plastic-time/System35-rs",
+    "https://github.com/Plastic-time/System35-rs",
+    "No",
+    "Rust reimplementation of the AliceSoft System 3.5 visual novel engine; runs original scenarios with your own game files."
+  ],
+  [
+    "pc",
+    "decomp",
+    "UniqueName54321/gd1recomp",
+    "https://github.com/UniqueName54321/gd1recomp",
+    "No",
+    "Matching C++ reconstruction of the Android Geometry Dash 1.0 binary (source + verification only)."
+  ],
+  [
+    "tooling",
+    "",
+    "760hdz-creator/Xbox360-Recomp-Tools",
+    "https://github.com/760hdz-creator/Xbox360-Recomp-Tools",
+    "No",
+    "Shared toolkit for Xbox 360 static recompilation ports: runtime, disc tools, GPU/XMA helpers, etc."
+  ],
+  [
+    "pc",
+    "decomp",
+    "RobinDigitalPro/yr-1001-decomp",
+    "https://github.com/RobinDigitalPro/yr-1001-decomp",
+    "No",
+    "Readable C++ that rebuilds the Steam Yuri's Revenge gamemd.exe 1.001 byte-for-byte."
+  ],
+  [
+    "pc",
+    "remake",
+    "ErikBergamim/ben10-vilgax-attacks-recomp",
+    "https://github.com/ErikBergamim/ben10-vilgax-attacks-recomp",
+    "No",
+    "Experimental static recompilation of Ben 10: Alien Force – Vilgax Attacks to native Linux (own copy required)."
+  ],
+  [
+    "nes",
+    "remake",
+    "GrubGrubgit/cv2-recomp",
+    "https://github.com/GrubGrubgit/cv2-recomp",
+    "No",
+    "Static recompilation of Castlevania II: Simon's Quest (NES) plus an English retranslation variant."
+  ],
+  [
+    "tooling",
+    "",
+    "JungHoonGhae/binstudio",
+    "https://github.com/JungHoonGhae/binstudio",
+    "No",
+    "Desktop tool that turns compiled binaries into readable C and control-flow graphs, with live AI agent renaming/explanation."
+  ],
+  [
+    "tooling",
+    "",
+    "Componentopierce/redec",
+    "https://github.com/Componentopierce/redec",
+    "No",
+    "Fast multithreaded Rust x86/x64 decompiler with CLI and MCP server for AI agents."
+  ],
+  [
+    "tooling",
+    "",
+    "Veyra-rust/Veyra",
+    "https://github.com/Veyra-rust/Veyra",
+    "No",
+    "Terminal-native Rust tool for binary inspection and decompilation of native executables."
+  ],
+  [
+    "pc",
+    "remake",
+    "Linkatplug/DoubleTroubleRecomp",
+    "https://github.com/Linkatplug/DoubleTroubleRecomp",
+    "No",
+    "Static recompilation of Bud Tucker in Double Trouble (DOS 1996) to native C with HD/4K and mod support."
+  ],
+  [
+    "3ds",
+    "decomp",
+    "Majora's Mask 3D decomp",
+    "https://github.com/nojcc/mm3d-decomp",
+    "No",
+    "Decompilation of The Legend of Zelda: Majora's Mask 3D (3DS)."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "Fatal Frame II decomp",
+    "https://github.com/ApisitKhorchitklang/fatal-frame-2-decomp",
+    "No",
+    "Matching decompilation of Fatal Frame II: Crimson Butterfly (PS2)."
+  ],
+  [
+    "pc",
+    "remake",
+    "Sacred Gold reimplementation",
+    "https://github.com/maluramichael/re-sacredgold",
+    "No",
+    "From-scratch C++ engine for Sacred Gold that reads original game data."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "Harry Potter PS1 recomp",
+    "https://github.com/reynelfe/H-P-1-PIEDRA-FILOSOFAL-RECOMP",
+    "No",
+    "Recompilation of Harry Potter and the Philosopher's Stone (PS1) to PC."
+  ],
+  [
+    "tooling",
+    "",
+    "PatchHound",
+    "https://github.com/AdilKhan19/patchhound",
+    "No",
+    "Local-first AI binary patch diff and vulnerability analyzer with MCP server."
+  ],
+  [
+    "protocol",
+    "",
+    "gree-local",
+    "https://github.com/koprjaa/gree-local",
+    "No",
+    "Local control and reverse engineering of Gree air conditioner WiFi protocol."
+  ],
+  [
+    "firmware",
+    "",
+    "PROJECTNORTH",
+    "https://github.com/AZGDO/PROJECTNORTH",
+    "No",
+    "Clean-room Rust reimplementation of the Windows NT kernel."
+  ],
+  [
+    "protocol",
+    "",
+    "pg-decomp",
+    "https://github.com/notBlubbll/pg-decomp",
+    "No",
+    "Protocol and server documentation from reverse engineering Pangenesis (2014)."
+  ],
+  [
+    "n64",
+    "tools",
+    "Miyoo64",
+    "https://github.com/mr-finster/miyoo64",
+    "No",
+    "Native ports of sixteen N64 games to Miyoo Mini handhelds, built from community decompilation projects. Bring your own ROM."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Scarface: The World Is Yours decompilation",
+    "https://github.com/scarface-decomp/scarface_decomp",
+    "No",
+    "Matching decompilation of the 2006 PC game Scarface: The World Is Yours, recovering C/C++ source that rebuilds the original binary for mods and preservation."
+  ],
+  [
+    "tooling",
+    "",
+    "awesome-rea",
+    "https://github.com/yibie/awesome-rea",
+    "No",
+    "Curated list of AI-assisted reverse engineering projects (decomp, recomp, native ports) that explicitly state their correctness verification method."
+  ],
+  [
+    "tooling",
+    "",
+    "Remade",
+    "https://github.com/replicraft/remade",
+    "No",
+    "Community-maintained directory of independently developed open-source reimplementations and clean-room rebuilds of closed-source software."
+  ],
+  [
+    "pc",
+    "remake",
+    "eendor/battle-realms-recomp",
+    "https://github.com/eendor/battle-realms-recomp",
+    "No",
+    "Static x86-to-C recompilation of Battle Realms: Zen Edition for ARM64 Android (Win32/D3D9 to GLES3)."
+  ],
+  [
+    "ps1",
+    "remake",
+    "unbalanced69/ThrillKillRecomp",
+    "https://github.com/unbalanced69/ThrillKillRecomp",
+    "No",
+    "Native PC build of Thrill Kill (PS1) via static recompilation with psxrecomp; no game data included."
+  ],
+  [
+    "ps1",
+    "remake",
+    "Keyaku/OpenGroove",
+    "https://github.com/Keyaku/OpenGroove",
+    "No",
+    "Open-source engine for Bust a Groove (PS1) that plays the game from your own disc."
+  ],
+  [
+    "xbox",
+    "remake",
+    "BlashtedPC/Uno-2006-Xbox-360-Recompilation",
+    "https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation",
+    "No",
+    "Xbox 360 recompilation of UNO (2006) for native PC with multiplayer and HD."
+  ],
+  [
+    "pc",
+    "remake",
+    "Vorlain/PhantasyStarPortable-Recomp",
+    "https://github.com/Vorlain/PhantasyStarPortable-Recomp",
+    "No",
+    "Static recompilation of Phantasy Star Portable 1 & 2 (PSP) to native PC with launcher and multiplayer."
+  ],
+  [
+    "pc",
+    "remake",
+    "RetroWave64/re3-recomp",
+    "https://github.com/RetroWave64/re3-recomp",
+    "No",
+    "Static recompilation of PC Resident Evil 3 (GOG) for Android, with dual-screen tracker."
+  ],
+  [
+    "tooling",
+    "",
+    "revng/revng",
+    "https://github.com/revng/revng",
+    "No",
+    "Open-source binary analysis framework and decompiler based on LLVM and QEMU; powers rev.ng Studio for agents."
+  ],
+  [
+    "ps1",
+    "remake",
+    "aoxzh/digimon-rumble-arena-recomp",
+    "https://github.com/aoxzh/digimon-rumble-arena-recomp",
+    "No",
+    "Native Windows/Linux/Android static recompilation of Digimon Rumble Arena (PS1). Bring your own disc."
+  ],
+  [
+    "pc",
+    "remake",
+    "soyjxck/dod3-recomp",
+    "https://github.com/soyjxck/dod3-recomp",
+    "No",
+    "Native Windows/macOS/Linux static recompilation of Drakengard 3 (PS3). Bring your own US copy + update."
+  ],
+  [
+    "switch",
+    "remake",
+    "MithrandirTheBrave/re6-recomp",
+    "https://github.com/MithrandirTheBrave/re6-recomp",
+    "No",
+    "Native Android port of Resident Evil 6 (Switch version) via static recompilation. Bring your own dump."
+  ],
+  [
+    "tooling",
+    "",
+    "bgyss/SwitchRecomp",
+    "https://github.com/bgyss/SwitchRecomp",
+    "No",
+    "Preservation-focused static recompilation research specs for Nintendo Switch."
+  ],
+  [
+    "tooling",
+    "",
+    "sp00nznet/recompclass",
+    "https://github.com/sp00nznet/recompclass",
+    "No",
+    "Open course on static binary recompilation: theory to practice with labs."
+  ],
+  [
+    "tooling",
+    "",
+    "txchen/cpp2cs",
+    "https://github.com/txchen/cpp2cs",
+    "No",
+    "Recover verified C# source from Unity IL2CPP binaries without executing them."
+  ],
+  [
+    "pc",
+    "remake",
+    "LoptrGit/rayman2-dc-port",
+    "https://github.com/LoptrGit/rayman2-dc-port",
+    "No",
+    "Static recompilation of Rayman 2 (Dreamcast) to native Windows; bring your own disc."
+  ],
+  [
+    "gba",
+    "remake",
+    "Lofitron/Sacktap",
+    "https://github.com/Lofitron/Sacktap",
+    "No",
+    "Static recompilation of Tony Hawk's Pro Skater 4 (GBA) to native C with SDL2."
+  ],
+  [
+    "tooling",
+    "",
+    "charles-cty/Win32Wasmify",
+    "https://github.com/charles-cty/Win32Wasmify",
+    "No",
+    "Translate Win32 binaries (x86/x64) to WASM via Sail formal model."
+  ],
+  [
+    "tooling",
+    "",
+    "nabvbl/kestrel",
+    "https://github.com/nabvbl/kestrel",
+    "No",
+    "High-performance 64-bit Windows process memory scanner and RE workstation."
+  ],
+  [
+    "xbox",
+    "remake",
+    "PanosK92/sega_gt_online_recompilation",
+    "https://github.com/PanosK92/sega_gt_online_recompilation",
+    "No",
+    "PC recompilation of Sega GT Online (Original Xbox)."
+  ],
+  [
+    "ps1",
+    "remake",
+    "leoncon99/Spyro-Recomp-Trilogy",
+    "https://github.com/leoncon99/Spyro-Recomp-Trilogy",
+    "No",
+    "Static recompilation of the original Spyro the Dragon trilogy (PS1) for PC."
+  ],
+  [
+    "wii",
+    "remake",
+    "RenaeTheRaven/BrawlRecompiled-Android",
+    "https://github.com/RenaeTheRaven/BrawlRecompiled-Android",
+    "No",
+    "Unofficial Android build of Super Smash Bros. Brawl static recompilation."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "khasinski/final-fantasy-x-decomp",
+    "https://github.com/khasinski/final-fantasy-x-decomp",
+    "No",
+    "Byte-matching decompilation of Final Fantasy X (PS2, PAL)."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Almamu/gtasa-pc-matching",
+    "https://github.com/Almamu/gtasa-pc-matching",
+    "No",
+    "Compact exe byte-matching decompilation of GTA: San Andreas PC."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "Pallypots/Project-Soul-Robber",
+    "https://github.com/Pallypots/Project-Soul-Robber",
+    "No",
+    "Source reconstruction and decompilation of The Nightmare Before Christmas: Oogie's Revenge (Xbox)."
+  ],
+  [
+    "xbox",
+    "remake",
+    "760hdz-creator/Project-Blacklist-360",
+    "https://github.com/760hdz-creator/Project-Blacklist-360",
+    "No",
+    "Static recompilation of Splinter Cell: Blacklist (Xbox 360) to native PC."
+  ],
+  [
+    "pc",
+    "remake",
+    "fthomys/ReSettlered2",
+    "https://github.com/fthomys/ReSettlered2",
+    "No",
+    "Static recompilation of The Settlers II Gold Edition to native C with SDL3."
+  ],
+  [
+    "switch",
+    "remake",
+    "Thaolia/FZeroGX-nx",
+    "https://github.com/Thaolia/FZeroGX-nx",
+    "No",
+    "Native Nintendo Switch port of F-Zero GX from decomp sources; bring your own disc."
+  ],
+  [
+    "tooling",
+    "",
+    "4lwayz/portwatch-vi",
+    "https://github.com/4lwayz/portwatch-vi",
+    "No",
+    "Live tracker of GTA VI PC recompilation and emulation community efforts."
+  ],
+  [
+    "gc",
+    "remake",
+    "IlluminaeX/recompful-joe",
+    "https://github.com/IlluminaeX/recompful-joe",
+    "No",
+    "Static recompilation PC port of Viewtiful Joe (GameCube). Built from your own disc; no game data included."
+  ],
+  [
+    "wii",
+    "remake",
+    "eaxiumnet/swbf3-recomp",
+    "https://github.com/eaxiumnet/swbf3-recomp",
+    "No",
+    "Open static recompilation of Star Wars Battlefront III (Wii) to native PC. Bring your own disc; no game code included."
+  ],
+  [
+    "switch",
+    "remake",
+    "Erikssen04/tkdr-nx",
+    "https://github.com/Erikssen04/tkdr-nx",
+    "No",
+    "Native Nintendo Switch homebrew port of Tekken: Dark Resurrection (PSP) via static recompilation. Bring your own ISO."
+  ],
+  [
+    "switch2",
+    "remake",
+    "MorpheusCode117/xc1de-ns2-recomp",
+    "https://github.com/MorpheusCode117/xc1de-ns2-recomp",
+    "No",
+    "Static recompilation of Xenoblade Chronicles 1 DE (Switch 2 Edition) to Windows + Vulkan. No game data included."
+  ],
+  [
+    "pc",
+    "remake",
+    "zwaetschge/assassins-creed-revelations-android",
+    "https://github.com/zwaetschge/assassins-creed-revelations-android",
+    "No",
+    "Android arm64 port of Assassin's Creed: Revelations (PC) using clean-room lazy JIT and static recompilation. Bring your own Steam copy."
+  ],
+  [
+    "xbox",
+    "remake",
+    "jeremybris/Riddick-Recompiled",
+    "https://github.com/jeremybris/Riddick-Recompiled",
+    "No",
+    "Unofficial native PC port (static recompilation) of the Xbox version of The Chronicles of Riddick: Escape from Butcher Bay. No game files included."
+  ],
+  [
+    "ps1",
+    "remake",
+    "Mabec-games/ISSDRecomp",
+    "https://github.com/Mabec-games/ISSDRecomp",
+    "No",
+    "Native PC port of International Superstar Soccer Deluxe (PS1) via static recompilation: 16:9 widescreen, rollback online. Bring your own disc."
+  ],
+  [
+    "ps2",
+    "remake",
+    "God of War II Recompiled",
+    "https://github.com/almost-drowned-rat/God-of-War-2-Recompiled",
+    "No",
+    "Static recompilation of God of War II (PS2 Europe/PAL) into native PC code with a Vulkan renderer; translates your own disc on first start. AI-assisted (Claude Code)."
+  ],
+  [
+    "pc",
+    "decomp",
+    "S4Rebuild",
+    "https://github.com/aBothe/open-s4",
+    "No",
+    "Partial matching C++ rewrite of key functions from The Settlers IV (S4_Main.exe) that hooks the original binary without modifying it."
+  ],
+  [
+    "xbox",
+    "remake",
+    "PotatoRecomp/Tekken6-XEXRecomp",
+    "https://github.com/PotatoRecomp/Tekken6-XEXRecomp",
+    "No",
+    "Unofficial native PC port of Tekken 6 (Xbox 360) via static recompilation. Bring your own copy."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "gustavocanepa/tt-decomp",
+    "https://github.com/gustavocanepa/tt-decomp",
+    "No",
+    "Matching decompilation of Tourist Trophy (PS2), sister project of the GT4 decomp. Bring your own disc."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "kazuyette/rr-decomp",
+    "https://github.com/kazuyette/rr-decomp",
+    "No",
+    "Matching decompilation of Ridge Racer (PS1, 1994) plus a playable static recompilation. Bring your own disc."
+  ],
+  [
+    "tooling",
+    "",
+    "lemiur/Game-Decompilation-Skill-For-Claude",
+    "https://github.com/lemiur/Game-Decompilation-Skill-For-Claude",
+    "No",
+    "Claude Code skills for building byte-matching game decompilations."
+  ],
+  [
     "pc",
     "tools",
     "PipeKnight/dirt3-apple-silicon-launcher",
     "https://github.com/PipeKnight/dirt3-apple-silicon-launcher",
     "No",
-    "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later."
+    "Compatibility launcher for Mac that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later."
   ]
 ]
