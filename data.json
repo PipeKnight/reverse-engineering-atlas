@@ -5710,5 +5710,45 @@
     "https://github.com/lemiur/Game-Decompilation-Skill-For-Claude",
     "No",
     "Claude Code skills for building byte-matching game decompilations."
+  ],
+  [
+    "pc",
+    "recomp",
+    "eadaradhiraj/whacked-recomp",
+    "https://github.com/eadaradhiraj/whacked-recomp",
+    "No",
+    "Static recompilation of Whacked! (2002 Original Xbox) to native PC with D3D11 renderer."
+  ],
+  [
+    "pc",
+    "recomp",
+    "TheAndersMadsen/d2-recomp",
+    "https://github.com/TheAndersMadsen/d2-recomp",
+    "No",
+    "Experimental static recompilation of Diablo II: Lord of Destruction 1.14d to native code (Linux, iOS etc.)."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Jauidev/halo4recomp",
+    "https://github.com/Jauidev/halo4recomp",
+    "No",
+    "Unofficial Android port of Halo 4 (Xbox 360) by static recompilation with Vulkan."
+  ],
+  [
+    "pc",
+    "recomp",
+    "hcc35980-ai/FASTRMX-Recomp",
+    "https://github.com/hcc35980-ai/FASTRMX-Recomp",
+    "No",
+    "Static recompilation of FAST RMX (Nintendo Switch) to native Windows program."
+  ],
+  [
+    "pc",
+    "recomp",
+    "klark231/ge3-recomp",
+    "https://github.com/klark231/ge3-recomp",
+    "No",
+    "Native Android port of GOD EATER 3; reimplements console SDK while running the game's own ARM64 code."
   ]
 ]

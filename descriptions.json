@@ -4996,5 +4996,40 @@
     "zh-TW": "一套給 Claude Code 用的技能包，教 AI 代理怎麼做遊戲的逐位元組匹配反編譯，讓重寫的程式碼編譯出來和原版二進位完全一致。",
     "ja": "Claude Code 用のスキルセット。AIエージェントがゲームのバイト単位一致デコンパイルを作るのを助け、再構築したコードが元のバイナリと完全に一致するように導く。",
     "ko": "Claude Code용 스킬 모음. AI 에이전트가 게임의 바이트 단위 매칭 디컴파일을 만들 수 있도록 도와, 재작성한 코드가 원본 바이너리와 정확히 일치하도록 안내한다."
+  },
+  "eadaradhiraj/whacked-recomp": {
+    "en": "Turns the old Xbox game Whacked! into a program that runs directly on your PC, no emulator needed. Bring your own disc.",
+    "zh-CN": "把老 Xbox 游戏《Whacked!》的机器码翻译成能在电脑上直接跑的程序，不用模拟器。需要自备游戏盘。",
+    "zh-TW": "把老 Xbox 遊戲《Whacked!》的機器碼翻譯成能在電腦上直接跑的程式，不用模擬器。需要自備遊戲盤。",
+    "ja": "昔の Xbox ゲーム『Whacked!』のマシンコードを、エミュレータなしで PC で直接動くプログラムに翻訳。自分のディスクが必要。",
+    "ko": "오래된 Xbox 게임 Whacked!의 기계 코드를 에뮬레이터 없이 PC에서 바로 실행되는 프로그램으로 번역. 자신의 디스크가 필요합니다."
+  },
+  "TheAndersMadsen/d2-recomp": {
+    "en": "Takes Diablo II: Lord of Destruction and rebuilds it as native code that runs on Linux, phones and more, without an emulator. Still experimental.",
+    "zh-CN": "把《暗黑破坏神2：毁灭之王》的程序翻译成能在 Linux、手机等设备上直接运行的原生代码，不用模拟器。还在实验阶段。",
+    "zh-TW": "把《暗黑破壞神2：毀滅之王》的程式翻譯成能在 Linux、手機等裝置上直接執行的原生程式碼，不用模擬器。還在實驗階段。",
+    "ja": "Diablo II: Lord of Destruction のプログラムを、エミュレータなしで Linux やスマホで直接動くネイティブコードに翻訳。まだ実験段階。",
+    "ko": "디아블로 II: 파괴의 군주의 프로그램을 에뮬레이터 없이 Linux와 휴대폰 등에서 바로 실행되는 네이티브 코드로 번역. 아직 실험 단계."
+  },
+  "Jauidev/halo4recomp": {
+    "en": "Makes Halo 4 from Xbox 360 run as a native Android app with its own Vulkan graphics. You supply the game files.",
+    "zh-CN": "把 Xbox 360 上的《光环4》做成能在安卓手机上直接跑的原生应用，自带 Vulkan 画面。需要自备游戏文件。",
+    "zh-TW": "把 Xbox 360 上的《光環4》做成能在安卓手機上直接跑的原生應用，自帶 Vulkan 畫面。需要自備遊戲檔案。",
+    "ja": "Xbox 360 の Halo 4 を、独自の Vulkan グラフィックスで Android 上で直接動くネイティブアプリに。ゲームファイルは自分で用意。",
+    "ko": "Xbox 360의 헤일로 4를 자체 Vulkan 그래픽으로 안드로이드에서 바로 실행되는 네이티브 앱으로 만듦. 게임 파일은 직접 준비."
+  },
+  "hcc35980-ai/FASTRMX-Recomp": {
+    "en": "Turns the Switch racing game FAST RMX into a Windows program that runs natively at high resolution. Bring your own dump.",
+    "zh-CN": "把 Switch 竞速游戏《FAST RMX》翻译成能在 Windows 上高分辨率直接运行的程序。需要自备游戏文件。",
+    "zh-TW": "把 Switch 競速遊戲《FAST RMX》翻譯成能在 Windows 上高解析度直接執行的程式。需要自備遊戲檔案。",
+    "ja": "Switch のレーシングゲーム FAST RMX を、高解像度で Windows 上で直接動くプログラムに翻訳。自分のダンプが必要。",
+    "ko": "스위치 레이싱 게임 FAST RMX를 고해상도로 Windows에서 바로 실행되는 프로그램으로 번역. 자신의 덤프가 필요합니다."
+  },
+  "klark231/ge3-recomp": {
+    "en": "Lets GOD EATER 3 run natively on Android by writing new versions of the console parts the game talks to. You need your own game files.",
+    "zh-CN": "为《噬神者3》重写它依赖的主机系统部分，让游戏自己的代码能在安卓手机上直接跑。需要自备游戏文件。",
+    "zh-TW": "為《噬神者3》重寫它依賴的主機系統部分，讓遊戲自己的程式碼能在安卓手機上直接跑。需要自備遊戲檔案。",
+    "ja": "GOD EATER 3 が依存するコンソール部分を新しく書き直して、ゲーム自身のコードが Android で直接動くように。自分のゲームファイルが必要。",
+    "ko": "갓 이터 3가 의존하는 콘솔 부분을 새로 작성해 게임 자체 코드가 안드로이드에서 바로 실행되도록 함. 자신의 게임 파일이 필요."
   }
 }
