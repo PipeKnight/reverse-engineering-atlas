@@ -2698,5 +2698,35 @@
     "readme",
     "images/SwitchRecomp.png",
     "GitHub opengraph card for SwitchRecomp research"
+  ],
+  "NoRain211/doa2u-re": [
+    "og",
+    "https://opengraph.githubassets.com/4ac4d7696116f0e89c3a08b4c38e60fe3da9b2cd43a796979ee8e5cc126d21ce/NoRain211/doa2u-re",
+    "GitHub OpenGraph image"
+  ],
+  "MormonFTP-hub/gt5-recomp": [
+    "og",
+    "https://opengraph.githubassets.com/288de9bedcbbe4cc4a4e8c1dc84aa94bb01469bff7f803004d9bdc583b44d887/MormonFTP-hub/gt5-recomp",
+    "GitHub OpenGraph image"
+  ],
+  "ArthurReboulSalze/RetroRecomp": [
+    "og",
+    "https://opengraph.githubassets.com/f0b96fd8cd917c32906eac2bbe15fc4baec712f5d10bd3dda9a086f29911704a/ArthurReboulSalze/RetroRecomp",
+    "GitHub OpenGraph image"
+  ],
+  "johnatan28/GabrielRecomp": [
+    "og",
+    "https://opengraph.githubassets.com/39d54dcc98dbecf61ae92e9e67a255992b1c223b2d6fe9d1567b64b486696b50/johnatan28/GabrielRecomp",
+    "GitHub OpenGraph image"
+  ],
+  "llesieur99/rac6-totd-decomp": [
+    "og",
+    "https://opengraph.githubassets.com/2e9ba5d81ef90eb5397ec4e81d8def0d47faf828aaa2eaf8f7653e3565b6c597/llesieur99/rac6-totd-decomp",
+    "GitHub OpenGraph image"
+  ],
+  "alex09x/xref": [
+    "og",
+    "https://repository-images.githubusercontent.com/1441448861/5056fab4-d5ab-4962-a538-c011bedf6948",
+    "GitHub repository image"
   ]
 }

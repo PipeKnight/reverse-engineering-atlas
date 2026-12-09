@@ -5750,5 +5750,61 @@
     "https://github.com/klark231/ge3-recomp",
     "No",
     "Native Android port of GOD EATER 3; reimplements console SDK while running the game's own ARM64 code."
+  ],
+  [
+    "pc",
+    "recomp",
+    "NoRain211/doa2u-re",
+    "https://github.com/NoRain211/doa2u-re",
+    "No",
+    "Native Windows port of Dead or Alive 2 Ultimate (original Xbox) via static recompilation with a hand-written runtime. Bring your own copy."
+  ],
+  [
+    "pc",
+    "recomp",
+    "MormonFTP-hub/gt5-recomp",
+    "https://github.com/MormonFTP-hub/gt5-recomp",
+    "No",
+    "Unofficial PC port of Gran Turismo 5 (PS3) by static recompilation on ps3recomp. Bring your own disc (BCES00569 or BCUS98114)."
+  ],
+  [
+    "tooling",
+    "",
+    "ArthurReboulSalze/RetroRecomp",
+    "https://github.com/ArthurReboulSalze/RetroRecomp",
+    "No",
+    "Static recompiler for 26 retro machines: turns your own dumps into native Windows/Linux executables with interpreter fallback and netplay."
+  ],
+  [
+    "pc",
+    "recomp",
+    "johnatan28/GabrielRecomp",
+    "https://github.com/johnatan28/GabrielRecomp",
+    "No",
+    "Static recompilation of Van Helsing (2004 original Xbox) to native Windows PC port using xboxrecomp. Bring your own disc."
+  ],
+  [
+    "pc",
+    "decomp",
+    "llesieur99/rac6-totd-decomp",
+    "https://github.com/llesieur99/rac6-totd-decomp",
+    "No",
+    "Matching decompilation of Ratchet & Clank Future: Tools of Destruction (PS3 BCUS98127): byte-exact C bodies proved by public gates."
+  ],
+  [
+    "tooling",
+    "",
+    "alex09x/xref",
+    "https://github.com/alex09x/xref",
+    "No",
+    "Ultra-fast reverse engineering tool for x86-64 ELF and thin Mach-O binaries: cross-refs, call graphs, pseudo-C, JSON/MCP, profiling."
+  ],
+  [
+    "tooling",
+    "",
+    "kumarjayaranga/buildbac",
+    "https://github.com/kumarjayaranga/buildbac",
+    "No",
+    "Zero-dependency reverse-engineering CLI + MCP server for AI agents: inspect websites/apps/binaries (PE/ELF/Mach-O/APK/Electron), design tokens, rebuild scoring."
   ]
 ]
