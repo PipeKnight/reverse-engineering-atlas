@@ -4997,6 +4997,90 @@
     "ja": "Claude Code 用のスキルセット。AIエージェントがゲームのバイト単位一致デコンパイルを作るのを助け、再構築したコードが元のバイナリと完全に一致するように導く。",
     "ko": "Claude Code용 스킬 모음. AI 에이전트가 게임의 바이트 단위 매칭 디컴파일을 만들 수 있도록 도와, 재작성한 코드가 원본 바이너리와 정확히 일치하도록 안내한다."
   },
+  "eadaradhiraj/whacked-recomp": {
+    "en": "Turns the old Xbox game Whacked! into a program that runs directly on your PC, no emulator needed. Bring your own disc.",
+    "zh-CN": "把老 Xbox 游戏《Whacked!》的机器码翻译成能在电脑上直接跑的程序，不用模拟器。需要自备游戏盘。",
+    "zh-TW": "把老 Xbox 遊戲《Whacked!》的機器碼翻譯成能在電腦上直接跑的程式，不用模擬器。需要自備遊戲盤。",
+    "ja": "昔の Xbox ゲーム『Whacked!』のマシンコードを、エミュレータなしで PC で直接動くプログラムに翻訳。自分のディスクが必要。",
+    "ko": "오래된 Xbox 게임 Whacked!의 기계 코드를 에뮬레이터 없이 PC에서 바로 실행되는 프로그램으로 번역. 자신의 디스크가 필요합니다."
+  },
+  "TheAndersMadsen/d2-recomp": {
+    "en": "Takes Diablo II: Lord of Destruction and rebuilds it as native code that runs on Linux, phones and more, without an emulator. Still experimental.",
+    "zh-CN": "把《暗黑破坏神2：毁灭之王》的程序翻译成能在 Linux、手机等设备上直接运行的原生代码，不用模拟器。还在实验阶段。",
+    "zh-TW": "把《暗黑破壞神2：毀滅之王》的程式翻譯成能在 Linux、手機等裝置上直接執行的原生程式碼，不用模擬器。還在實驗階段。",
+    "ja": "Diablo II: Lord of Destruction のプログラムを、エミュレータなしで Linux やスマホで直接動くネイティブコードに翻訳。まだ実験段階。",
+    "ko": "디아블로 II: 파괴의 군주의 프로그램을 에뮬레이터 없이 Linux와 휴대폰 등에서 바로 실행되는 네이티브 코드로 번역. 아직 실험 단계."
+  },
+  "Jauidev/halo4recomp": {
+    "en": "Makes Halo 4 from Xbox 360 run as a native Android app with its own Vulkan graphics. You supply the game files.",
+    "zh-CN": "把 Xbox 360 上的《光环4》做成能在安卓手机上直接跑的原生应用，自带 Vulkan 画面。需要自备游戏文件。",
+    "zh-TW": "把 Xbox 360 上的《光環4》做成能在安卓手機上直接跑的原生應用，自帶 Vulkan 畫面。需要自備遊戲檔案。",
+    "ja": "Xbox 360 の Halo 4 を、独自の Vulkan グラフィックスで Android 上で直接動くネイティブアプリに。ゲームファイルは自分で用意。",
+    "ko": "Xbox 360의 헤일로 4를 자체 Vulkan 그래픽으로 안드로이드에서 바로 실행되는 네이티브 앱으로 만듦. 게임 파일은 직접 준비."
+  },
+  "hcc35980-ai/FASTRMX-Recomp": {
+    "en": "Turns the Switch racing game FAST RMX into a Windows program that runs natively at high resolution. Bring your own dump.",
+    "zh-CN": "把 Switch 竞速游戏《FAST RMX》翻译成能在 Windows 上高分辨率直接运行的程序。需要自备游戏文件。",
+    "zh-TW": "把 Switch 競速遊戲《FAST RMX》翻譯成能在 Windows 上高解析度直接執行的程式。需要自備遊戲檔案。",
+    "ja": "Switch のレーシングゲーム FAST RMX を、高解像度で Windows 上で直接動くプログラムに翻訳。自分のダンプが必要。",
+    "ko": "스위치 레이싱 게임 FAST RMX를 고해상도로 Windows에서 바로 실행되는 프로그램으로 번역. 자신의 덤프가 필요합니다."
+  },
+  "klark231/ge3-recomp": {
+    "en": "Lets GOD EATER 3 run natively on Android by writing new versions of the console parts the game talks to. You need your own game files.",
+    "zh-CN": "为《噬神者3》重写它依赖的主机系统部分，让游戏自己的代码能在安卓手机上直接跑。需要自备游戏文件。",
+    "zh-TW": "為《噬神者3》重寫它依賴的主機系統部分，讓遊戲自己的程式碼能在安卓手機上直接跑。需要自備遊戲檔案。",
+    "ja": "GOD EATER 3 が依存するコンソール部分を新しく書き直して、ゲーム自身のコードが Android で直接動くように。自分のゲームファイルが必要。",
+    "ko": "갓 이터 3가 의존하는 콘솔 부분을 새로 작성해 게임 자체 코드가 안드로이드에서 바로 실행되도록 함. 자신의 게임 파일이 필요."
+  },
+  "NoRain211/doa2u-re": {
+    "en": "Turns the original Xbox fighting game Dead or Alive 2 Ultimate into a native Windows program by statically recompiling its code, so you can play it without an emulator if you own the disc.",
+    "zh-CN": "把原版 Xbox 的格斗游戏《死或生 2 终极版》通过静态重编译做成原生 Windows 程序，拥有光盘的话就能直接玩，不用模拟器。",
+    "zh-TW": "把原版 Xbox 的格鬥遊戲《死或生 2 終極版》透過靜態重編譯做成原生 Windows 程式，擁有光碟的話就能直接玩，不用模擬器。",
+    "ja": "オリジナル Xbox の対戦格闘ゲーム『デッド・オア・アライブ 2 アルティメット』のコードを静的再コンパイルして、ネイティブな Windows プログラムにするプロジェクト。ディスクを持っていればエミュレーターなしで遊べる。",
+    "ko": "오리지널 Xbox 격투 게임 《데드 오어 얼라이브 2 얼티밋》을 정적 재컴파일로 네이티브 Windows 프로그램으로 만드는 프로젝트. 디스크만 있으면 에뮬레이터 없이 플레이 가능."
+  },
+  "MormonFTP-hub/gt5-recomp": {
+    "en": "A native PC port of the PS3 racing game Gran Turismo 5 made by statically recompiling its PowerPC code, so you can play it at higher resolutions and frame rates with your own dumped disc.",
+    "zh-CN": "把 PS3 赛车游戏《GT赛车5》的代码静态重编译成原生 PC 端口，用自己的光盘就能在更高分辨率和帧率下玩。",
+    "zh-TW": "把 PS3 賽車遊戲《GT賽車5》的程式碼靜態重編譯成原生 PC 端口，用自己的光碟就能在更高解析度和幀率下玩。",
+    "ja": "PS3 のレースゲーム『グランツーリスモ 5』の PowerPC コードを静的再コンパイルしてネイティブな PC ポートにするプロジェクト。自分のディスクがあれば高解像度・高フレームレートで遊べる。",
+    "ko": "PS3 레이싱 게임 《그란 투리스모 5》의 PowerPC 코드를 정적 재컴파일해 네이티브 PC 포트로 만드는 프로젝트. 자신의 디스크만 있으면 더 높은 해상도와 프레임레이트로 플레이 가능."
+  },
+  "ArthurReboulSalze/RetroRecomp": {
+    "en": "A tool that statically recompiles games from 26 old consoles and computers into standalone native Windows and Linux programs from your own ROM dumps, plus online multiplayer.",
+    "zh-CN": "一个静态重编译工具，能把 26 种老主机和电脑的游戏 ROM 变成独立的原生 Windows/Linux 程序，还带在线联机。",
+    "zh-TW": "一個靜態重編譯工具，能把 26 種老主機和電腦的遊戲 ROM 變成獨立的原生 Windows/Linux 程式，還帶線上連線。",
+    "ja": "26 種類のレトロゲーム機やパソコンのゲームを、自分の ROM ダンプから独立したネイティブな Windows/Linux プログラムに静的再コンパイルするツール。オンライン対戦も対応。",
+    "ko": "26종의 레트로 콘솔과 컴퓨터 게임을 자신의 ROM 덤프에서 독립적인 네이티브 Windows/Linux 프로그램으로 정적 재컴파일하는 도구. 온라인 멀티플레이도 지원."
+  },
+  "johnatan28/GabrielRecomp": {
+    "en": "Turns the 2004 original Xbox action game Van Helsing into a native Windows program by statically recompiling its code, so you can play it on modern PCs with your own copy.",
+    "zh-CN": "把 2004 年原版 Xbox 的动作游戏《范海辛》通过静态重编译做成原生 Windows 程序，拥有光盘就能在现代电脑上玩。",
+    "zh-TW": "把 2004 年原版 Xbox 的動作遊戲《范海辛》透過靜態重編譯做成原生 Windows 程式，擁有光碟就能在現代電腦上玩。",
+    "ja": "2004年のオリジナル Xbox アクションゲーム『ヴァン・ヘルシング』のコードを静的再コンパイルしてネイティブな Windows プログラムにするプロジェクト。自分のディスクがあれば現代の PC で遊べる。",
+    "ko": "2004년 오리지널 Xbox 액션 게임 《반 헬싱》을 정적 재컴파일로 네이티브 Windows 프로그램으로 만드는 프로젝트. 자신의 디스크만 있으면 최신 PC에서 플레이 가능."
+  },
+  "llesieur99/rac6-totd-decomp": {
+    "en": "A matching decompilation of the PS3 game Ratchet & Clank Future: Tools of Destruction that rebuilds its code into C that matches the original binary byte for byte.",
+    "zh-CN": "把 PS3 游戏《瑞奇与叮当：未来 毁灭工具》的代码做匹配反编译，重写成与原二进制逐字节一致的 C 代码。",
+    "zh-TW": "把 PS3 遊戲《瑞奇與叮噹：未來 毀滅工具》的程式碼做匹配反編譯，重寫成與原二進位逐位元組一致的 C 程式碼。",
+    "ja": "PS3 ゲーム『ラチェット＆クランク FUTURE 破壊のツール』のコードを、元のバイナリとバイト単位で一致する C コードにマッチング逆コンパイルするプロジェクト。",
+    "ko": "PS3 게임 《래칫 앤 클랭크 퓨처: 툴스 오브 디스트럭션》의 코드를 원본 바이너리와 바이트 단위로 일치하는 C 코드로 매칭 디컴파일하는 프로젝트."
+  },
+  "alex09x/xref": {
+    "en": "A blazing-fast reverse engineering tool that analyzes x86-64 Linux and macOS binaries to show cross-references, call graphs and readable pseudo-C, built for both humans and AI agents.",
+    "zh-CN": "一个超快的逆向工程工具，能分析 x86-64 Linux 和 macOS 二进制文件，显示交叉引用、调用图和可读的伪 C 代码，适合人和 AI 代理使用。",
+    "zh-TW": "一個超快的逆向工程工具，能分析 x86-64 Linux 和 macOS 二進位檔案，顯示交叉引用、呼叫圖和可讀的偽 C 程式碼，適合人和 AI 代理使用。",
+    "ja": "x86-64 の Linux と macOS バイナリを超高速に解析し、クロスリファレンス、コールグラフ、読みやすい疑似 C を表示するリバースエンジニアリングツール。人間と AI エージェントの両方向け。",
+    "ko": "x86-64 Linux와 macOS 바이너리를 초고속으로 분석해 크로스 레퍼런스, 콜 그래프, 읽기 쉬운 의사 C를 보여주는 리버스 엔지니어링 도구. 사람과 AI 에이전트 모두에 적합."
+  },
+  "kumarjayaranga/buildbac": {
+    "en": "A simple command-line reverse-engineering toolkit with an MCP server that lets AI coding agents look inside websites, apps and binaries and help rebuild similar original versions.",
+    "zh-CN": "一个零依赖的逆向工程命令行工具加 MCP 服务器，让 AI 编程代理能检查网站、应用和二进制文件，并帮助重写类似的原创版本。",
+    "zh-TW": "一個零依賴的逆向工程命令列工具加 MCP 伺服器，讓 AI 程式設計代理能檢查網站、應用和二進位檔案，並幫助重寫類似的原創版本。",
+    "ja": "ウェブサイトやアプリ、バイナリの中を調べ、AI コーディングエージェントが似たようなオリジナル版を作り直すのを助ける、依存ゼロのリバースエンジニアリング CLI と MCP サーバー。",
+    "ko": "웹사이트, 앱, 바이너리 내부를 살펴보고 AI 코딩 에이전트가 비슷한 오리지널 버전을 다시 만들도록 돕는 의존성 없는 리버스 엔지니어링 CLI + MCP 서버."
+  },
   "PipeKnight/drig-race-driver": {
     "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
     "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
