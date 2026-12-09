@@ -2728,5 +2728,20 @@
     "og",
     "https://repository-images.githubusercontent.com/1441448861/5056fab4-d5ab-4962-a538-c011bedf6948",
     "GitHub repository image"
+  ],
+  "OpenRAC/OpenRAC": [
+    "readme",
+    "https://raw.githubusercontent.com/OpenRAC/OpenRAC/develop/docs/assets/launcher.gif",
+    "OpenRAC launcher in use"
+  ],
+  "reshaped/sonic-adventure": [
+    "readme",
+    "https://raw.githubusercontent.com/reshaped/sonic-adventure/main/.github/logo.png",
+    "sonic-adventure project logo"
+  ],
+  "psi29a/d2decomped": [
+    "shot",
+    "images/d2decomped-widescreen.png",
+    "Gameplay screenshot from project README (widescreen Rogue Encampment)"
   ]
 }

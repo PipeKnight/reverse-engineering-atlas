@@ -6,7 +6,7 @@
 
 依目標、平台與技術整理逆向專案、工具及 Agent 工作流程。開始實作前先查看既有成果：遊戲反編譯與重編譯、應用程式重新實作、Android 與 JavaScript 分析、協定、韌體及配套工具。
 
-**726 筆目錄記錄 · 720 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
+**738 筆目錄記錄 · 732 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
 
 Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內沿用累計 Star 快照排序，並非即時趨勢；原快照未記錄擷取時間，缺少數據者排在最後。所有項目皆保留。
 
@@ -559,6 +559,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/shdecompilations/silent-hill-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/9/96/Silent_Hill_video_game_cover.png" width="160" alt="shdecompilations/silent-hill-decomp"></a></td><td><a href="https://github.com/shdecompilations/silent-hill-decomp"><b>silent-hill-decomp</b></a><br><sub>shdecompilations</sub></td><td>沉默之丘（PS1）反編譯進行中</td></tr>
 <tr><td><a href="https://github.com/SlickAmogus/silent-hill-decomp"><img src="images/silent-hill-decomp-card.png" width="160" alt="SlickAmogus/silent-hill-decomp"></a></td><td><a href="https://github.com/SlickAmogus/silent-hill-decomp"><b>silent-hill-decomp</b></a><br><sub>SlickAmogus</sub></td><td>基於對原版《沉默之丘1》PS1 版本的反編譯，做成了可以在多平台玩的開源移植版。</td></tr>
 <tr><td><a href="https://github.com/Legend-of-Dragoon-Modding/Severed-Chains"><img src="images/badged/Legend-of-Dragoon-Modding-Severed-Chains.webp" alt="Legend-of-Dragoon-Modding/Severed-Chains (Windows)" width="160"></a></td><td><a href="https://github.com/Legend-of-Dragoon-Modding/Severed-Chains"><b>Severed-Chains</b></a><br><sub>Legend-of-Dragoon-Modding</sub></td><td>經典 PS1 角色扮演遊戲《龍騎士傳說》被完整反編譯成可讀的 Java，可以在電腦上原生執行，還修了原版的 bug 並支援模組</td></tr>
+<tr><td></td><td><a href="https://github.com/virtualonno/lain"><b>lain</b></a><br><sub>virtualonno</sub></td><td>把 PS1 的《玲音》逐函數反編譯，爭取跟原版位元組完全一樣</td></tr>
 <tr><td><a href="https://github.com/gage-marshall/psx-bios-decomp"><img src="https://raw.githubusercontent.com/gage-marshall/psx-bios-decomp/main/docs/demo.gif" width="160" alt="gage-marshall/psx-bios-decomp"></a></td><td><a href="https://github.com/gage-marshall/psx-bios-decomp"><b>psx-bios-decomp</b></a><br><sub>gage-marshall</sub></td><td>把所有版本的原版 PlayStation BIOS 從零反編譯並重寫，編譯出來的程式碼和原版二進位檔逐位元組完全一致。</td></tr>
 <tr><td><a href="https://github.com/Tokatta007/OpenTM2"><img src="images/badged/Tokatta007-OpenTM2.webp" alt="Tokatta007/OpenTM2 (Windows)" width="160"></a></td><td><a href="https://github.com/Tokatta007/OpenTM2"><b>OpenTM2</b></a><br><sub>Tokatta007</sub></td><td>把 1996 年的 PlayStation 遊戲《Twisted Metal 2》重編譯成能在 Windows 上原生執行的免費 PC 版。</td></tr>
 <tr><td></td><td><a href="https://github.com/kazuyette/rr-decomp"><b>rr-decomp</b></a><br><sub>kazuyette</sub></td><td>1994 年原版 PS1《Ridge Racer》的逐位元組匹配反編譯，另外還有一個能在現代電腦上原生啟動並遊玩的靜態重編譯版本。自己準備光碟。</td></tr>
@@ -602,6 +603,8 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
 <tr><td><a href="https://github.com/ran-j/PS2Recomp"><img src="images/badged/ran-j-PS2Recomp.webp" alt="ran-j/PS2Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/ran-j/PS2Recomp"><b>PS2Recomp</b></a><br><sub>ran-j</sub></td><td>把 PS2 遊戲重新編譯成原生 PC 程式</td></tr>
 <tr><td><a href="https://github.com/open-goal/jak-project"><img src="images/badged/open-goal-jak-project.webp" alt="open-goal/jak-project (Windows)" width="160"></a></td><td><a href="https://github.com/open-goal/jak-project"><b>jak-project</b></a><br><sub>open-goal</sub></td><td>在 PC 上原生執行 Jak and Daxter（光碟需自備）</td></tr>
+<tr><td><a href="https://github.com/OpenRAC/OpenRAC"><img src="https://raw.githubusercontent.com/OpenRAC/OpenRAC/develop/docs/assets/launcher.gif" width="160" alt="OpenRAC/OpenRAC"></a></td><td><a href="https://github.com/OpenRAC/OpenRAC"><b>OpenRAC</b></a><br><sub>OpenRAC</sub></td><td>把 PS2 上的《瑞奇與叮噹》系列從零反編譯，做成能在電腦上原生執行的遊戲</td></tr>
+<tr><td></td><td><a href="https://github.com/gustavocanepa/gt4-decomp"><b>gt4-decomp</b></a><br><sub>gustavocanepa</sub></td><td>用 AI 輔助把 PS2《GT 賽車 4》的引擎做匹配反編譯（不含遊戲資料）</td></tr>
 <tr><td><a href="https://github.com/batinium/gta-stories-recompiled"><img src="images/badged/batinium-gta-stories-recompiled.webp" alt="batinium/gta-stories-recompiled (Windows, Android)" width="160"></a></td><td><a href="https://github.com/batinium/gta-stories-recompiled"><b>gta-stories-recompiled</b></a><br><sub>batinium</sub></td><td>把閉源的PS2遊戲《GTA自由城故事》和《罪惡都市故事》靜態重編譯到PC和安卓，並把兩個城市連成一個世界，還帶模組載入器。需要自備光碟。</td></tr>
 <tr><td><a href="https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck"><img src="images/badged/Destinity13-TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck.webp" alt="Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck (Linux)" width="160"></a></td><td><a href="https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck"><b>TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck</b></a><br><sub>Destinity13</sub></td><td>把原版 PlayStation 2《時空分裂者2》變成能在 Linux 和 Steam Deck 上以 60 幀、真正寬螢幕執行的原生遊戲，用你自己的光碟。</td></tr>
 <tr><td><a href="https://github.com/OpenRAC/rac1-decomp"><img src="https://opengraph.githubassets.com/1/OpenRAC/rac1-decomp" width="160" alt="OpenRAC/rac1-decomp"></a></td><td><a href="https://github.com/OpenRAC/rac1-decomp"><b>rac1-decomp</b></a><br><sub>OpenRAC</sub></td><td>PS2原版《瑞奇與叮噹》的匹配反編譯：能逐位元組重建原版執行檔的C/C++原始碼。</td></tr>
@@ -613,15 +616,15 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/willzmkv/gta-vcs-recomp"><img src="images/badged/icons/windows.webp" alt="willzmkv/gta-vcs-recomp (Windows)"></a></td><td><a href="https://github.com/willzmkv/gta-vcs-recomp"><b>gta-vcs-recomp</b></a><br><sub>willzmkv</sub></td><td>《俠盜獵車手：罪惡城故事》（原PS2遊戲）的增強版原生PC移植。在靜態重編譯基礎上增加了更好的城市細節、模組支援和更好的啟動器。需要自己的光碟。</td></tr>
 <tr><td><a href="https://github.com/OpenRAC/rac5-sm-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/4/44/Size_Matters.jpg" width="160" alt="OpenRAC/rac5-sm-decomp"></a></td><td><a href="https://github.com/OpenRAC/rac5-sm-decomp"><b>rac5-sm-decomp</b></a><br><sub>OpenRAC</sub></td><td>對 PS2 遊戲《瑞奇與叮噹：大小戰爭》進行匹配式反編譯，目標是還原出能編譯出原始二進位的可讀 C 程式碼。</td></tr>
 <tr><td><a href="https://github.com/Megami-Decomps/smt3-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/7/7c/Shin_Megami_Tensei_Nocturne_NA_cover.png" width="160" alt="Megami-Decomps/smt3-decomp"></a></td><td><a href="https://github.com/Megami-Decomps/smt3-decomp"><b>smt3-decomp</b></a><br><sub>Megami-Decomps</sub></td><td>對 PS2 RPG《真·女神轉生 III：夜曲》進行匹配式反編譯，還原出接近原始的 C 程式碼。</td></tr>
-<tr><td></td><td><a href="https://github.com/khasinski/final-fantasy-x-decomp"><b>final-fantasy-x-decomp</b></a><br><sub>khasinski</sub></td><td>《最終幻想10》（PS2，PAL 版）的逐位元組匹配反編譯專案</td></tr>
-<tr><td></td><td><a href="https://github.com/gustavocanepa/tt-decomp"><b>tt-decomp</b></a><br><sub>gustavocanepa</sub></td><td>PS2 摩托車競速遊戲《Tourist Trophy》的逐位元組匹配反編譯，重寫的程式碼編譯出來和原版完全一樣。和 GT4 反編譯是姐妹專案。自己準備光碟。</td></tr>
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+8)</summary>
+<summary>查看此分類的所有專案 (+11)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
+<tr><td></td><td><a href="https://github.com/khasinski/final-fantasy-x-decomp"><b>final-fantasy-x-decomp</b></a><br><sub>khasinski</sub></td><td>《最終幻想10》（PS2，PAL 版）的逐位元組匹配反編譯專案</td></tr>
+<tr><td></td><td><a href="https://github.com/gustavocanepa/tt-decomp"><b>tt-decomp</b></a><br><sub>gustavocanepa</sub></td><td>PS2 摩托車競速遊戲《Tourist Trophy》的逐位元組匹配反編譯，重寫的程式碼編譯出來和原版完全一樣。和 GT4 反編譯是姐妹專案。自己準備光碟。</td></tr>
 <tr><td><a href="https://github.com/WeAreTommyBruh/Legaia2-Decomp"><img src="https://raw.githubusercontent.com/WeAreTommyBruh/Legaia2-Decomp/main/logo.png" width="160" alt="WeAreTommyBruh/Legaia2-Decomp"></a></td><td><a href="https://github.com/WeAreTommyBruh/Legaia2-Decomp"><b>Legaia2-Decomp</b></a><br><sub>WeAreTommyBruh</sub></td><td>把閉源的 PlayStation 2 遊戲《Legaia 2: Duel Saga》反編譯成可讀的 C 程式碼，目標是位元組級一致地重建原版可執行檔。</td></tr>
 <tr><td><a href="https://github.com/zanettevini/ProtectorOfEarth-Recomp"><img src="images/badged/zanettevini-ProtectorOfEarth-Recomp.webp" alt="zanettevini/ProtectorOfEarth-Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/zanettevini/ProtectorOfEarth-Recomp"><b>ProtectorOfEarth-Recomp</b></a><br><sub>zanettevini</sub></td><td>用靜態重編譯把閉源的 PS2 遊戲《Ben 10：地球保衛者》做成能在 PC 上原生執行的程式。</td></tr>
 <tr><td><a href="https://github.com/verdite-project/sta-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/0/01/Shadow_Tower_Abyss.jpg" width="160" alt="verdite-project/sta-decomp"></a></td><td><a href="https://github.com/verdite-project/sta-decomp"><b>sta-decomp</b></a><br><sub>verdite-project</sub></td><td>把閉源的 PS2 遊戲《Shadow Tower Abyss》（FromSoftware，2003）做匹配反編譯，覆蓋部分能逐位元組還原成原版 ROM。</td></tr>
@@ -630,6 +633,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/gekoii/grandia_xtreme"><img src="images/badged/gekoii-grandia_xtreme.webp" alt="gekoii/grandia_xtreme (Windows)" width="160"></a></td><td><a href="https://github.com/gekoii/grandia_xtreme"><b>grandia_xtreme</b></a><br><sub>gekoii</sub></td><td>從零反編譯了閉源的 PS2 遊戲《Grandia Xtreme》，大部分程式碼還原成 C，還能在 Windows 上原生執行。自己準備光碟。</td></tr>
 <tr><td><a href="https://github.com/ManoloEightBits/whirl-tour-ps2-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/a/ad/Whirl_Tour.jpg" width="160" alt="ManoloEightBits/whirl-tour-ps2-decomp"></a></td><td><a href="https://github.com/ManoloEightBits/whirl-tour-ps2-decomp"><b>whirl-tour-ps2-decomp</b></a><br><sub>ManoloEightBits</sub></td><td>把 PS2 遊戲《Whirl Tour》的二進位從零還原成可讀 C++ 原始碼的早期愛好者專案。需要自備遊戲光碟，倉庫裡沒有遊戲檔案。</td></tr>
 <tr><td><a href="https://github.com/ApisitKhorchitklang/fatal-frame-2-decomp"><img src="https://opengraph.githubassets.com/1/ApisitKhorchitklang/fatal-frame-2-decomp" width="160" alt="Fatal Frame II decomp"></a></td><td><a href="https://github.com/ApisitKhorchitklang/fatal-frame-2-decomp"><b>Fatal Frame II decomp</b></a></td><td>《零～紅蝶～》（PS2）的匹配反編譯，將原閉源遊戲可執行檔還原成能逐位元組重建的可讀 C 程式碼。</td></tr>
+<tr><td></td><td><a href="https://github.com/ObeseCatLord/Galaxy-Angel-II-Decompilation"><b>Galaxy-Angel-II-Decompilation</b></a><br><sub>ObeseCatLord</sub></td><td>把《銀河天使II》PS2 三部曲按函式逐個反編譯成原生 C++，目標是做出 PC 移植版。</td></tr>
 </table>
 
 </details>
@@ -641,6 +645,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
 <tr><td><a href="https://github.com/gothamor/gta-vcs-recomp"><img src="images/badged/gothamor-gta-vcs-recomp.webp" alt="gothamor/gta-vcs-recomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/gothamor/gta-vcs-recomp"><b>gta-vcs-recomp</b></a><br><sub>gothamor</sub></td><td>把原版 PS2 遊戲《GTA：罪惡都市傳奇》的可執行檔重編譯成原生 Windows 和 Linux 程式。需要自己提供光碟映像。</td></tr>
 <tr><td><a href="https://github.com/AsobiCodes/rac-rs"><img src="images/badged/AsobiCodes-rac-rs.webp" alt="AsobiCodes/rac-rs (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/AsobiCodes/rac-rs"><b>rac-rs</b></a><br><sub>AsobiCodes</sub></td><td>把 2002 年的 PS2 遊戲《Ratchet &amp; Clank》（拉切特與克拉克）靜態重編譯成原生 PC 程式，無需模擬器即可運行。需要自己的光碟。</td></tr>
+<tr><td></td><td><a href="https://github.com/skuza-oss/downhill-revived"><b>downhill-revived</b></a><br><sub>skuza-oss</sub></td><td>把 PS2 的《滑板登山》用匹配反編譯做成能在電腦上原生玩的遊戲</td></tr>
 <tr><td><a href="https://github.com/thiagordsfx/urban-reign-recomp"><img src="images/badged/thiagordsfx-urban-reign-recomp.webp" alt="thiagordsfx/urban-reign-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/thiagordsfx/urban-reign-recomp"><b>urban-reign-recomp</b></a><br><sub>thiagordsfx</sub></td><td>把 PS2 格鬥遊戲《都市統治》透過靜態重編譯做成原生 PC 移植版，支援 60 幀、高解析度和 HD 貼圖。</td></tr>
 <tr><td><a href="https://github.com/ptfpinho23/rule-of-rose-recomp"><img src="images/badged/ptfpinho23-rule-of-rose-recomp.webp" alt="ptfpinho23/rule-of-rose-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/ptfpinho23/rule-of-rose-recomp"><b>rule-of-rose-recomp</b></a><br><sub>ptfpinho23</sub></td><td>把 PS2 邪典生存恐怖遊戲《薔薇守則》的原始二進位靜態重編譯成原生 PC 版的免費開源專案。</td></tr>
 <tr><td><a href="https://github.com/TheBozos/VP2S_Recomp"><img src="images/badged/TheBozos-VP2S_Recomp.webp" alt="TheBozos/VP2S_Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/TheBozos/VP2S_Recomp"><b>VP2S_Recomp</b></a><br><sub>TheBozos</sub></td><td>把閉源的 PlayStation 2 遊戲《女神側寫 2：希爾梅莉婭》透過靜態重編譯做成原生 PC 移植。需要自己的光碟，倉庫不含遊戲檔案。</td></tr>
@@ -653,14 +658,14 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/ADHD-TISM/Dave-Mirra-2-Recomp"><img src="images/badged/ADHD-TISM-Dave-Mirra-2-Recomp.webp" alt="ADHD-TISM/Dave-Mirra-2-Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/ADHD-TISM/Dave-Mirra-2-Recomp"><b>Dave-Mirra-2-Recomp</b></a><br><sub>ADHD-TISM</sub></td><td>用靜態重編譯把閉源的 PS2 版《戴夫·米拉自由式 BMX 2》變成可以在 Windows 上原生執行的程式（需自備光碟）。</td></tr>
 <tr><td><a href="https://github.com/Ptraaah/godhand-recompiled-android"><img src="images/badged/Ptraaah-godhand-recompiled-android.webp" alt="Ptraaah/godhand-recompiled-android (Android)" width="160"></a></td><td><a href="https://github.com/Ptraaah/godhand-recompiled-android"><b>godhand-recompiled-android</b></a><br><sub>Ptraaah</sub></td><td>把 PS2 格鬥遊戲《神之手》靜態重編譯，使其能在 Android 手機上原生執行的免費專案（需要自備遊戲拷貝）。</td></tr>
 <tr><td><a href="https://github.com/Wifly413/ape-escape-3-recomp"><img src="images/badged/Wifly413-ape-escape-3-recomp.webp" alt="Wifly413/ape-escape-3-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/Wifly413/ape-escape-3-recomp"><b>ape-escape-3-recomp</b></a><br><sub>Wifly413</sub></td><td>把閉源PS2遊戲《猿人逃出3》（PAL版）透過靜態重編譯做成原生PC啟動器。無需模擬器，需自備光碟映像。</td></tr>
-<tr><td><a href="https://github.com/Krilliac/OmegaStrain-Reimplementation"><img src="https://upload.wikimedia.org/wikipedia/en/9/9d/Syphon_Filter_The_Omega_Strain.jpg" width="160" alt="Krilliac/OmegaStrain-Reimplementation"></a></td><td><a href="https://github.com/Krilliac/OmegaStrain-Reimplementation"><b>OmegaStrain-Reimplementation</b></a><br><sub>Krilliac</sub></td><td>從零重寫《虹吸戰士：歐米茄行動》（PS2）的純原生相容研究專案。以 PCSX2 作為行為參考，需要自備正版遊戲資料。不包含任何原版程式碼或資源。</td></tr>
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+2)</summary>
+<summary>查看此分類的所有專案 (+3)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
+<tr><td><a href="https://github.com/Krilliac/OmegaStrain-Reimplementation"><img src="https://upload.wikimedia.org/wikipedia/en/9/9d/Syphon_Filter_The_Omega_Strain.jpg" width="160" alt="Krilliac/OmegaStrain-Reimplementation"></a></td><td><a href="https://github.com/Krilliac/OmegaStrain-Reimplementation"><b>OmegaStrain-Reimplementation</b></a><br><sub>Krilliac</sub></td><td>從零重寫《虹吸戰士：歐米茄行動》（PS2）的純原生相容研究專案。以 PCSX2 作為行為參考，需要自備正版遊戲資料。不包含任何原版程式碼或資源。</td></tr>
 <tr><td><a href="https://github.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp"><img src="images/badged/TheBozos-YuGiOh_The_Duelists_Of_The_Roses_Recomp.webp" alt="TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp"><b>YuGiOh_The_Duelists_Of_The_Roses_Recomp</b></a><br><sub>TheBozos</sub></td><td>把閉源的 PlayStation 2 遊戲《遊戲王：決鬥者傳說》透過靜態重編譯，變成可以在 Windows 上原生執行的程式。</td></tr>
 <tr><td><a href="https://github.com/DannyGT97/BT2-DX-Recomp"><img src="https://raw.githubusercontent.com/DannyGT97/BT2-DX-Recomp/master/assets/BT2%20Recomp%20Banner.png" width="160" alt="DannyGT97/BT2-DX-Recomp"></a></td><td><a href="https://github.com/DannyGT97/BT2-DX-Recomp"><b>BT2-DX-Recomp</b></a><br><sub>DannyGT97</sub></td><td>把現有的《七龍珠 Z 武道會 2》原生重編譯端口適配到修改版 DX V1.04 光碟。</td></tr>
 </table>
@@ -784,19 +789,20 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/openblack/bw1-decomp"><img src="images/bw1-decomp-card.png" width="160" alt="openblack/bw1-decomp"></a></td><td><a href="https://github.com/openblack/bw1-decomp"><b>bw1-decomp</b></a><br><sub>openblack</sub></td><td>經典 PC 神遊戲《黑與白1》的反編譯專案，把原版閉源程式碼重建成開源。</td></tr>
 <tr><td><a href="https://github.com/momusdigital/f3_decomp"><img src="https://opengraph.githubassets.com/1/momusdigital/f3_decomp" width="160" alt="momusdigital/f3_decomp"></a></td><td><a href="https://github.com/momusdigital/f3_decomp"><b>f3_decomp</b></a><br><sub>momusdigital</sub></td><td>把原本閉源的《異塵餘生3》遊戲還原成可讀的 C++ 原始碼，編譯出來和官方 PC 版完全一樣的機器碼。</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/dx-ball"><img src="https://raw.githubusercontent.com/N0zoM1z0/dx-ball/main/resources/dxball-title.png" width="160" alt="N0zoM1z0/dx-ball"></a></td><td><a href="https://github.com/N0zoM1z0/dx-ball"><b>dx-ball</b></a><br><sub>N0zoM1z0</sub></td><td>用 C/C++ 重建 DX-Ball 1.07，並對照原版 x86 測試</td></tr>
+<tr><td><a href="https://github.com/reshaped/sonic-adventure"><img src="https://raw.githubusercontent.com/reshaped/sonic-adventure/main/.github/logo.png" width="160" alt="reshaped/sonic-adventure"></a></td><td><a href="https://github.com/reshaped/sonic-adventure"><b>sonic-adventure</b></a><br><sub>reshaped</sub></td><td>把初代 Dreamcast《索尼克大冒險》完整匹配反編譯，並做出增強移植版</td></tr>
 <tr><td><a href="https://github.com/isledecomp/racers"><img src="https://upload.wikimedia.org/wikipedia/en/9/91/Lego_Racers_cover.png" width="160" alt="isledecomp/racers"></a></td><td><a href="https://github.com/isledecomp/racers"><b>racers</b></a><br><sub>isledecomp</sub></td><td>把 1999 年的閉源 PC 遊戲《樂高賽車》（LEGO Racers）反編譯成可讀的 C++ 原始碼，盡量與原版機器碼逐位元組匹配，重新編譯後已經可以玩。</td></tr>
 <tr><td><a href="https://github.com/jaenster/redivivus"><img src="https://opengraph.githubassets.com/ce8ce2c0ac6db493b405cf772277fa6be2875329f6c748cb70fcf73124483364/jaenster/redivivus" width="160" alt="jaenster/redivivus"></a></td><td><a href="https://github.com/jaenster/redivivus"><b>redivivus</b></a><br><sub>jaenster</sub></td><td>把閉源的《暗黑破壞神II》1.14d 一個函式一個函式還原成能編譯執行的 C++ 原始碼</td></tr>
 <tr><td></td><td><a href="https://github.com/Almamu/gtasa-pc-matching"><b>gtasa-pc-matching</b></a><br><sub>Almamu</sub></td><td>《俠盜獵車手：聖安地列斯》PC 版可執行檔的精簡逐位元組匹配反編譯</td></tr>
 <tr><td><a href="https://github.com/LemonHaze420/shenmue"><img src="https://opengraph.githubassets.com/e003de0019a2a07d76e39559d0d599677adcb84551e818dc640f17ddba1d4d30/LemonHaze420/shenmue" width="160" alt="LemonHaze420/shenmue"></a></td><td><a href="https://github.com/LemonHaze420/shenmue"><b>shenmue</b></a><br><sub>LemonHaze420</sub></td><td>基於已完成的反編譯，從零用 C/C++ 重寫了原本閉源的《莎木 I &amp; II》（Dreamcast、Xbox 和 PC 版）。</td></tr>
 <tr><td><a href="https://github.com/NightSightProductions/DOOM-Recomp"><img src="images/badged/NightSightProductions-DOOM-Recomp.webp" alt="NightSightProductions/DOOM-Recomp (Windows, macOS)" width="160"></a></td><td><a href="https://github.com/NightSightProductions/DOOM-Recomp"><b>DOOM-Recomp</b></a><br><sub>NightSightProductions</sub></td><td>把閉源的《毀滅戰士》（2016）Windows 版透過靜態重編譯做成能在蘋果晶片 Mac 上原生執行的程式。你需要自己提供遊戲副本，倉庫裡不包含遊戲檔案。</td></tr>
-<tr><td><a href="https://github.com/Mudcrab-Team/skyrim_decomp"><img src="https://opengraph.githubassets.com/7c08f77a5ca023a3be42e3d2ba363ed4534f202cf60645ad2b1b96328bcceb91/Mudcrab-Team/skyrim_decomp" width="160" alt="Mudcrab-Team/skyrim_decomp"></a></td><td><a href="https://github.com/Mudcrab-Team/skyrim_decomp"><b>skyrim_decomp</b></a><br><sub>Mudcrab-Team</sub></td><td>AI 代理正在把《上古卷軸5：天際》特別版一個函式一個函式地還原成逐位元組一致的 C++</td></tr>
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+50)</summary>
+<summary>查看此分類的所有專案 (+53)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
+<tr><td><a href="https://github.com/Mudcrab-Team/skyrim_decomp"><img src="https://opengraph.githubassets.com/7c08f77a5ca023a3be42e3d2ba363ed4534f202cf60645ad2b1b96328bcceb91/Mudcrab-Team/skyrim_decomp" width="160" alt="Mudcrab-Team/skyrim_decomp"></a></td><td><a href="https://github.com/Mudcrab-Team/skyrim_decomp"><b>skyrim_decomp</b></a><br><sub>Mudcrab-Team</sub></td><td>AI 代理正在把《上古卷軸5：天際》特別版一個函式一個函式地還原成逐位元組一致的 C++</td></tr>
 <tr><td><a href="https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"><img src="images/badged/Grand-Theft-Auto-2-Recompiled.webp" alt="Grand-Theft-Auto-2-Recompiled (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"><b>Grand-Theft-Auto-2-Recompiled</b></a></td><td>把閉源的 PC 版俠盜獵車手 2 靜態重編譯成帶 Vulkan 渲染的原生 Linux/Windows/Android 版本。</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/th08"><img src="https://raw.githubusercontent.com/N0zoM1z0/th08/main/resources/title-screen.png" width="160" alt="N0zoM1z0/th08"></a></td><td><a href="https://github.com/N0zoM1z0/th08"><b>th08</b></a><br><sub>N0zoM1z0</sub></td><td>東方永夜抄，重建成原始碼</td></tr>
 <tr><td><a href="https://github.com/sebsebseb1982/crusader-no-remorse-decomp"><img src="images/crusader-no-remorse-og.jpg" width="160" alt="Crusader: No Remorse DECOMP"></a></td><td><a href="https://github.com/sebsebseb1982/crusader-no-remorse-decomp"><b>Crusader: No Remorse DECOMP</b></a></td><td>從零重寫的開源引擎，對應 1995 年 Origin 出品的閉源等距射擊遊戲《Crusader: No Remorse》，用自己的原版資料就能在現代 Windows 和 Linux 上完整遊玩，還加了 3D 光照和手把支援等現代功能。</td></tr>
@@ -847,6 +853,8 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/UniqueName54321/gd1recomp"><b>gd1recomp</b></a><br><sub>UniqueName54321</sub></td><td>把 Android 版幾何衝刺（Geometry Dash）1.0 的二進位檔還原成可驗證的 C++ 原始碼，做到逐位元組一致（不是可玩的移植版）。</td></tr>
 <tr><td></td><td><a href="https://github.com/RobinDigitalPro/yr-1001-decomp"><b>yr-1001-decomp</b></a><br><sub>RobinDigitalPro</sub></td><td>把 Steam 版《命令與征服：尤里的復仇》1.001 的 exe 還原成可讀的 C++ 原始碼，編譯出來和原版逐位元組一致。</td></tr>
 <tr><td><a href="https://github.com/smurflabs/league_decomp"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/League_of_Legends_2019_vector.svg/960px-League_of_Legends_2019_vector.svg.png" width="160" alt="smurflabs/league_decomp"></a></td><td><a href="https://github.com/smurflabs/league_decomp"><b>league_decomp</b></a><br><sub>smurflabs</sub></td><td>把舊版《英雄聯盟》客戶端（4.20 補丁）的二進位還原成逐位元組匹配的 C/C++ 原始碼。CC0 協議。</td></tr>
+<tr><td></td><td><a href="https://github.com/Torisutan/rayman2-pc-sdl"><b>rayman2-pc-sdl</b></a><br><sub>Torisutan</sub></td><td>把《雷曼2：大逃亡》的 PC 版反編譯原始碼改造成可攜式的開源引擎，能在 Windows 和 Linux 上執行（需要原版遊戲資源）。</td></tr>
+<tr><td></td><td><a href="https://github.com/maluramichael/re-stta"><b>re-stta</b></a><br><sub>maluramichael</sub></td><td>把 2000 年的即時戰略遊戲《星河戰隊：地球升天》按函式逐個逆向重寫成能執行的可執行檔（需要自己的遊戲副本）。</td></tr>
 </table>
 
 </details>
@@ -874,7 +882,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+65)</summary>
+<summary>查看此分類的所有專案 (+66)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -895,8 +903,8 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/bhuiyah/infamous2-recomp"><img src="images/badged/bhuiyah-infamous2-recomp.webp" alt="bhuiyah/infamous2-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/bhuiyah/infamous2-recomp"><b>infamous2-recomp</b></a><br><sub>bhuiyah</sub></td><td>把 PS3 上的《inFamous 2》遊戲翻譯成能直接在 Windows 電腦上跑的原生程式，不用模擬器。你需要自己有遊戲光碟和更新。</td></tr>
 <tr><td><a href="https://github.com/Moxnatiy/OpenBattlefield2"><img src="images/badged/Moxnatiy-OpenBattlefield2.webp" alt="Moxnatiy/OpenBattlefield2 (Windows, macOS)" width="160"></a></td><td><a href="https://github.com/Moxnatiy/OpenBattlefield2"><b>OpenBattlefield2</b></a><br><sub>Moxnatiy</sub></td><td>戰地風雲 2 引擎的 C++20 淨室重寫（讀取你自己的遊戲檔案）</td></tr>
 <tr><td><a href="https://github.com/vahokif/I26"><img src="https://upload.wikimedia.org/wikipedia/en/b/b3/Interstate_%2776_Coverart.png" width="160" alt="vahokif/I26"></a></td><td><a href="https://github.com/vahokif/I26"><b>I26</b></a><br><sub>vahokif</sub></td><td>用 Godot 從零重寫的 1997 年汽車戰鬥遊戲 Interstate &#x27;76，支援現代畫面和多人連線。</td></tr>
-<tr><td><a href="https://github.com/OpenReliant/openreliant"><img src="images/badged/OpenReliant-openreliant.webp" alt="OpenReliant/openreliant (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/OpenReliant/openreliant"><b>openreliant</b></a><br><sub>OpenReliant</sub></td><td>用現代電腦玩 2000 年的太空戰鬥遊戲《星際航線》：從零重寫的引擎，使用你自己的遊戲檔案，支援高解析度和模組。</td></tr>
 <tr><td><a href="https://github.com/Atlantean98/Alien-Trilogy-Remastered"><img src="images/badged/Alien-Trilogy-Remastered.webp" alt="Alien Trilogy: Remastered (Windows)" width="160"></a></td><td><a href="https://github.com/Atlantean98/Alien-Trilogy-Remastered"><b>Alien Trilogy: Remastered</b></a></td><td>從零重寫的免費開源原生 Windows 版《異形三部曲》（1996 FPS），遊戲邏輯從原可執行檔中還原。需自備 PS1 光碟。</td></tr>
+<tr><td><a href="https://github.com/OpenReliant/openreliant"><img src="images/badged/OpenReliant-openreliant.webp" alt="OpenReliant/openreliant (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/OpenReliant/openreliant"><b>openreliant</b></a><br><sub>OpenReliant</sub></td><td>用現代電腦玩 2000 年的太空戰鬥遊戲《星際航線》：從零重寫的引擎，使用你自己的遊戲檔案，支援高解析度和模組。</td></tr>
 <tr><td><a href="https://github.com/Karlos-fr/fun-tracks-recomp-releases"><img src="images/badged/Karlos-fr-fun-tracks-recomp-releases.webp" alt="Karlos-fr/fun-tracks-recomp-releases (Windows, Android)" width="160"></a></td><td><a href="https://github.com/Karlos-fr/fun-tracks-recomp-releases"><b>fun-tracks-recomp-releases</b></a><br><sub>Karlos-fr</sub></td><td>閉源 1997 年遊戲《Fun Tracks》的反編譯與重編譯多平台（Windows、Android）發布。需要原版遊戲檔案。</td></tr>
 <tr><td><a href="https://github.com/PQMarine/UnderworldRevisited"><img src="https://opengraph.githubassets.com/1/PQMarine/UnderworldRevisited" width="160" alt="PQMarine/UnderworldRevisited"></a></td><td><a href="https://github.com/PQMarine/UnderworldRevisited"><b>UnderworldRevisited</b></a><br><sub>PQMarine</sub></td><td>用 Unity 從零重寫了 1992 年的經典地牢 RPG《Ultima Underworld: The Stygian Abyss》，可以用你自己的遊戲資料完整遊玩。</td></tr>
 <tr><td><a href="https://github.com/oliverjessner/OpenEmperor"><img src="images/badged/oliverjessner-OpenEmperor.webp" alt="oliverjessner/OpenEmperor (macOS)" width="160"></a></td><td><a href="https://github.com/oliverjessner/OpenEmperor"><b>OpenEmperor</b></a><br><sub>oliverjessner</sub></td><td>從零重寫的開源《皇帝：龍之崛起》城市建造遊戲引擎，用 C++20 和 SDL3 寫的乾淨室重實現，優先支援蘋果晶片 macOS。需要自己的原版遊戲資料。</td></tr>
@@ -943,6 +951,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha"><img src="images/badged/matrixblad77-mtg-dreamcast-recomp-alpha.webp" alt="matrixblad77/mtg-dreamcast-recomp-alpha (Windows)" width="160"></a></td><td><a href="https://github.com/matrixblad77/mtg-dreamcast-recomp-alpha"><b>mtg-dreamcast-recomp-alpha</b></a><br><sub>matrixblad77</sub></td><td>透過靜態重編譯，把閉源的 Dreamcast 版《萬智牌》做成早期 Windows 可執行版本。</td></tr>
 <tr><td><a href="https://github.com/ErikBergamim/ben10-vilgax-attacks-recomp"><img src="images/badged/icons/linux.webp" alt="ErikBergamim/ben10-vilgax-attacks-recomp (Linux)"></a></td><td><a href="https://github.com/ErikBergamim/ben10-vilgax-attacks-recomp"><b>ben10-vilgax-attacks-recomp</b></a><br><sub>ErikBergamim</sub></td><td>實驗性地把《Ben 10：異形力量 – Vilgax 攻擊》靜態重編譯成原生 Linux 程式（需要自己提供遊戲檔案）。</td></tr>
 <tr><td><a href="https://github.com/horizon-rust/horizon"><img src="images/horizon-cover.jpg" width="160" alt="horizon-rust/horizon"></a></td><td><a href="https://github.com/horizon-rust/horizon"><b>horizon</b></a><br><sub>horizon-rust</sub></td><td>用 Rust 從零重寫的 Minecraft Java 版 26.3 免費開源版。能打開你已有的世界並遵循相同規則，用數百個測試與原版對比驗證。使用 REA 工具檢查 Java 位元組碼。</td></tr>
+<tr><td><a href="https://github.com/psi29a/d2decomped"><img src="images/d2decomped-widescreen.png" width="160" alt="psi29a/d2decomped"></a></td><td><a href="https://github.com/psi29a/d2decomped"><b>d2decomped</b></a><br><sub>psi29a</sub></td><td>從零重寫了一個類似《暗黑破壞神2》的免費開源引擎，讓你能在 Linux 等系統上原生玩這款經典遊戲（需要自己的遊戲檔案）。</td></tr>
 </table>
 
 </details>
@@ -1113,7 +1122,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+165)</summary>
+<summary>查看此分類的所有專案 (+166)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -1263,6 +1272,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/txchen/cpp2cs"><b>cpp2cs</b></a><br><sub>txchen</sub></td><td>從 Unity IL2CPP 遊戲二進位檔案中還原經過驗證的 C# 原始碼，無需執行遊戲</td></tr>
 <tr><td></td><td><a href="https://github.com/charles-cty/Win32Wasmify"><b>Win32Wasmify</b></a><br><sub>charles-cty</sub></td><td>用形式化 Sail 模型把 Windows Win32 二進位（x86/x64）翻譯成 WebAssembly</td></tr>
 <tr><td></td><td><a href="https://github.com/nabvbl/kestrel"><b>kestrel</b></a><br><sub>nabvbl</sub></td><td>高效能 64 位元 Windows 行程記憶體掃描器、結構剖析器與逆向工程工作站</td></tr>
+<tr><td></td><td><a href="https://github.com/Arsylk/dexrs"><b>dexrs</b></a><br><sub>Arsylk</sub></td><td>用 Rust 從零寫的 Android APK/DEX 反組譯器和 Java/Kotlin 反編譯器，帶分析功能，還能選裝字串解密外掛。</td></tr>
 <tr><td></td><td><a href="https://github.com/CurLeaf/dsh-command-rea"><b>dsh-command-rea</b></a><br><sub>CurLeaf</sub></td><td>DSH /rea 斜線命令，將逆向分析請求路由到 REA 技能與 MCP 工具。</td></tr>
 <tr><td></td><td><a href="https://github.com/austinkregel/corpus_mcp"><b>corpus_mcp</b></a><br><sub>austinkregel</sub></td><td>一個 MCP 伺服器，讓 AI 智能體能搜尋 Ghidra 反編譯結果、Lua 程式碼和專案文件，加快對閉源程式的逆向。</td></tr>
 <tr><td></td><td><a href="https://github.com/romangalaxys10-spec/zcode-rea"><b>zcode-rea</b></a><br><sub>romangalaxys10-spec</sub></td><td>ZCode 插件，封裝了官方 REA 工具包，讓 AI 智能體能帶證據地對閉源二進位、應用和網站做逆向。</td></tr>
