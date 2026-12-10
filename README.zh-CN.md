@@ -6,7 +6,7 @@
 
 按目标、平台和技术整理逆向项目、工具与 Agent 工作流。开始自己动手前，先看看已有成果：游戏反编译与重编译、应用重实现、Android 与 JavaScript 分析、协议、固件及配套工具。
 
-**743 条目录记录 · 737 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
+**749 条目录记录 · 743 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
 
 Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累计 Star 快照排序，不是实时趋势；原快照未记录采集时间，缺失计数排在最后。所有条目均保留。
 
@@ -335,8 +335,10 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td><a href="https://github.com/SAT-R/sa2"><img src="https://upload.wikimedia.org/wikipedia/en/a/a1/Sonic_Advance_2_Coverart.png" width="160" alt="SAT-R/sa2"></a></td><td><a href="https://github.com/SAT-R/sa2"><b>sa2</b></a><br><sub>SAT-R</sub></td><td>《索尼克冲刺》1 与 2 的匹配反编译，并带有 SDL 等移植。需要自备 ROM。</td></tr>
 <tr><td><a href="https://github.com/pret/pmd-red"><img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Pok%C3%A9mon_Mystery_Dungeon_Blue_and_Red_Rescue_Team_cover_arts.jpg" width="160" alt="pret/pmd-red"></a></td><td><a href="https://github.com/pret/pmd-red"><b>pmd-red</b></a><br><sub>pret</sub></td><td>宝可梦不可思议的迷宫 赤之救助队，反编译为 C</td></tr>
 <tr><td><a href="https://github.com/FireEmblemUniverse/fireemblem8u"><img src="https://upload.wikimedia.org/wikipedia/en/1/1e/Fire_Emblem_The_Sacred_Stones.JPG" width="160" alt="FireEmblemUniverse/fireemblem8u"></a></td><td><a href="https://github.com/FireEmblemUniverse/fireemblem8u"><b>fireemblem8u</b></a><br><sub>FireEmblemUniverse</sub></td><td>《火焰纹章：圣魔之光石》（美版 GBA）的匹配反汇编。需要自备 ROM。</td></tr>
+<tr><td><a href="https://github.com/metroidret/mzm"><img src="https://opengraph.githubassets.com/1/metroidret/mzm" width="160" alt="metroidret/mzm"></a></td><td><a href="https://github.com/metroidret/mzm"><b>mzm</b></a><br><sub>metroidret</sub></td><td>《密特罗德：零点任务》GBA版的匹配反编译项目。</td></tr>
 <tr><td><a href="https://github.com/jiangzhengwenjz/katam"><img src="https://upload.wikimedia.org/wikipedia/en/0/0b/Kirby_%26_the_Amazing_Mirror.jpg" width="160" alt="jiangzhengwenjz/katam"></a></td><td><a href="https://github.com/jiangzhengwenjz/katam"><b>katam</b></a><br><sub>jiangzhengwenjz</sub></td><td>星之卡比：镜之大迷宫，反编译为 C</td></tr>
 <tr><td><a href="https://github.com/SAT-R/sa3"><img src="https://opengraph.githubassets.com/04a7ad56b46d58e3f1461ea3dd8693293ee4f6390b18767a4d84d13fdc417270/SAT-R/sa3" width="160" alt="SAT-R/sa3"></a></td><td><a href="https://github.com/SAT-R/sa3"><b>sa3</b></a><br><sub>SAT-R</sub></td><td>把 GBA 上的《索尼克冲刺 3》逆向成可编译的 C 代码，能逐字节还原出原版欧洲 ROM。</td></tr>
+<tr><td><a href="https://github.com/metroidret/mf"><img src="https://opengraph.githubassets.com/1/metroidret/mf" width="160" alt="metroidret/mf"></a></td><td><a href="https://github.com/metroidret/mf"><b>mf</b></a><br><sub>metroidret</sub></td><td>《密特罗德融合》GBA版的匹配反编译项目，力求从源码重编译出与原版完全一致的ROM。</td></tr>
 <tr><td><a href="https://github.com/SlickAmogus/GTAAdvanceRecomp"><img src="images/badged/icons/windows.webp" alt="SlickAmogus/GTAAdvanceRecomp (Windows)"></a></td><td><a href="https://github.com/SlickAmogus/GTAAdvanceRecomp"><b>GTAAdvanceRecomp</b></a><br><sub>SlickAmogus</sub></td><td>用gbarecomp把闭源GBA游戏《侠盗猎车手Advance》静态重编译到PC，带现代控制。需要自备ROM和BIOS。</td></tr>
 <tr><td><a href="https://github.com/dexedrne/txra-decomp"><img src="images/badged/dexedrne-txra-decomp.webp" alt="dexedrne/txra-decomp (Windows)" width="160"></a></td><td><a href="https://github.com/dexedrne/txra-decomp"><b>txra-decomp</b></a><br><sub>dexedrne</sub></td><td>对 GBA 赛车游戏《东京极限赛 Advance》的完整匹配反编译，还附带原生 PC 重编译器。需要自己的 ROM。</td></tr>
 <tr><td></td><td><a href="https://github.com/wishofalifetime/re2gba-decomp"><b>re2gba-decomp</b></a><br><sub>wishofalifetime</sub></td><td>把闭源的 GBA 版《生化危机 2》还原成能对上原版字节的源代码。</td></tr>
@@ -388,7 +390,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 </table>
 
 <details>
-<summary>查看该分类全部项目 (+8)</summary>
+<summary>查看该分类全部项目 (+9)</summary>
 
 <table>
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
@@ -400,6 +402,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td></td><td><a href="https://github.com/RetroReversing/asteroids-hyper-64-decomp"><b>Asteroids Hyper 64 decompilation</b></a></td><td>把任天堂64游戏《Asteroids Hyper 64》还原成能编译出一模一样机器码的C代码。</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/rugrats-in-paris-n64-decomp"><b>Rugrats in Paris N64 decomp</b></a></td><td>正在进行的任天堂64平台游戏《Rugrats in Paris》反编译项目。</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/micromachines64turbo-n64-decomp"><b>Micro Machines 64 Turbo decomp</b></a></td><td>任天堂64赛车游戏《Micro Machines 64 Turbo》的反编译项目。</td></tr>
+<tr><td><a href="https://github.com/RetroReversing/shadowman-decomp"><img src="https://opengraph.githubassets.com/1/RetroReversing/shadowman-decomp" width="160" alt="RetroReversing/shadowman-decomp"></a></td><td><a href="https://github.com/RetroReversing/shadowman-decomp"><b>shadowman-decomp</b></a><br><sub>RetroReversing</sub></td><td>任天堂64版《暗影人》的匹配反编译项目。</td></tr>
 </table>
 
 </details>
@@ -486,6 +489,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <table>
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
 <tr><td><a href="https://github.com/josiahg2502-glitch/BrawlRecompiled"><img src="images/badged/josiahg2502-glitch-BrawlRecompiled.webp" alt="josiahg2502-glitch/BrawlRecompiled (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/josiahg2502-glitch/BrawlRecompiled"><b>BrawlRecompiled</b></a><br><sub>josiahg2502-glitch</sub></td><td>把 2008 年 Wii 游戏《大乱斗 特别版》（Super Smash Bros. Brawl）的 PowerPC 代码静态重编译成原生 PC 程序，支持 4K、高帧率和模组。需要自己的光盘。</td></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/RE4Wii-Android"><img src="https://opengraph.githubassets.com/1/PotatoRecomp/RE4Wii-Android" width="160" alt="PotatoRecomp/RE4Wii-Android"></a></td><td><a href="https://github.com/PotatoRecomp/RE4Wii-Android"><b>RE4Wii-Android</b></a><br><sub>PotatoRecomp</sub></td><td>《生化危机4》Wii版的原生Android移植，通过将PowerPC游戏代码静态重编译为C++实现，无需模拟器。需自备光盘。</td></tr>
 <tr><td><a href="https://github.com/RivierGrullon/kirby-epic-yarn-recomp"><img src="images/badged/RivierGrullon-kirby-epic-yarn-recomp.webp" alt="RivierGrullon/kirby-epic-yarn-recomp (Linux)" width="160"></a></td><td><a href="https://github.com/RivierGrullon/kirby-epic-yarn-recomp"><b>kirby-epic-yarn-recomp</b></a><br><sub>RivierGrullon</sub></td><td>把Wii游戏《毛线卡比》静态重编译成原生Linux程序的原型，使用Vulkan。自备光盘镜像。</td></tr>
 <tr><td><a href="https://github.com/arelkair/wiiparty-recomp"><img src="images/badged/arelkair-wiiparty-recomp.webp" alt="arelkair/wiiparty-recomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/arelkair/wiiparty-recomp"><b>wiiparty-recomp</b></a><br><sub>arelkair</sub></td><td>把闭源的 Wii Party 游戏通过提前翻译代码，做成原生电脑程序，用自己的光盘就能在高分辨率下玩桌游和小游戏。</td></tr>
 <tr><td><a href="https://github.com/darkuni/resident-evil-darkside-chronicles-recomp"><img src="images/badged/darkuni-resident-evil-darkside-chronicles-recomp.webp" alt="darkuni/resident-evil-darkside-chronicles-recomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/darkuni/resident-evil-darkside-chronicles-recomp"><b>resident-evil-darkside-chronicles-recomp</b></a><br><sub>darkuni</sub></td><td>把闭源Wii游戏《生化危机：黑暗编年史》通过静态重编译做成原生Windows和Linux版。目前可玩，需自备光盘镜像。</td></tr>
@@ -798,6 +802,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td><a href="https://github.com/timboat/demons-souls-recomp"><img src="images/badged/timboat-demons-souls-recomp.webp" alt="timboat/demons-souls-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/timboat/demons-souls-recomp"><b>demons-souls-recomp</b></a><br><sub>timboat</sub></td><td>用 ps3recomp 静态重编译把闭源的《恶魔之魂》（PS3）做成了能在 Windows 上原生运行的版本。需要自己带光盘镜像。</td></tr>
 <tr><td><a href="https://github.com/ps4star/WhiteRecomp"><img src="images/badged/ps4star-WhiteRecomp.webp" alt="ps4star/WhiteRecomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/ps4star/WhiteRecomp"><b>WhiteRecomp</b></a><br><sub>ps4star</sub></td><td>一个免费开源工具，通过静态重编译把你自己的Steam版闭源《最终幻想13》变成能在现代Windows或Linux上原生运行的程序。不含任何游戏数据。</td></tr>
 <tr><td><a href="https://github.com/Open-BFME/Open-BFME-1"><img src="https://opengraph.githubassets.com/6e61087d192d2ca439dcfc002c615a58e1e2b117568508112c1cba84bee30301/Open-BFME/Open-BFME-1" width="160" alt="Open-BFME/Open-BFME-1"></a></td><td><a href="https://github.com/Open-BFME/Open-BFME-1"><b>Open-BFME-1</b></a><br><sub>Open-BFME</sub></td><td>从零用 C++ 重写了《指环王：中土大战》第一部，让代码能逐字节还原原版游戏可执行文件</td></tr>
+<tr><td><a href="https://github.com/dashr9230/SA-MP"><img src="https://opengraph.githubassets.com/1/dashr9230/SA-MP" width="160" alt="dashr9230/SA-MP"></a></td><td><a href="https://github.com/dashr9230/SA-MP"><b>SA-MP</b></a><br><sub>dashr9230</sub></td><td>《圣安地列斯多人游戏》（SA-MP）0.3.7版客户端与服务器二进制的匹配反编译项目。</td></tr>
 <tr><td><a href="https://github.com/openblack/bw1-decomp"><img src="images/bw1-decomp-card.png" width="160" alt="openblack/bw1-decomp"></a></td><td><a href="https://github.com/openblack/bw1-decomp"><b>bw1-decomp</b></a><br><sub>openblack</sub></td><td>经典 PC 神游戏《黑与白1》的反编译项目，把原版闭源代码重建成开源。</td></tr>
 <tr><td><a href="https://github.com/momusdigital/f3_decomp"><img src="https://opengraph.githubassets.com/1/momusdigital/f3_decomp" width="160" alt="momusdigital/f3_decomp"></a></td><td><a href="https://github.com/momusdigital/f3_decomp"><b>f3_decomp</b></a><br><sub>momusdigital</sub></td><td>把原本闭源的《辐射3》游戏还原成可读的 C++ 源码，编译出来和官方 PC 版完全一样的机器码。</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/dx-ball"><img src="https://raw.githubusercontent.com/N0zoM1z0/dx-ball/main/resources/dxball-title.png" width="160" alt="N0zoM1z0/dx-ball"></a></td><td><a href="https://github.com/N0zoM1z0/dx-ball"><b>dx-ball</b></a><br><sub>N0zoM1z0</sub></td><td>用 C/C++ 重建 DX-Ball 1.07，并对照原版 x86 测试</td></tr>
@@ -806,14 +811,14 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td><a href="https://github.com/jaenster/redivivus"><img src="https://opengraph.githubassets.com/ce8ce2c0ac6db493b405cf772277fa6be2875329f6c748cb70fcf73124483364/jaenster/redivivus" width="160" alt="jaenster/redivivus"></a></td><td><a href="https://github.com/jaenster/redivivus"><b>redivivus</b></a><br><sub>jaenster</sub></td><td>把闭源的《暗黑破坏神II》1.14d 一个函数一个函数还原成能编译运行的 C++ 源码</td></tr>
 <tr><td></td><td><a href="https://github.com/Almamu/gtasa-pc-matching"><b>gtasa-pc-matching</b></a><br><sub>Almamu</sub></td><td>《侠盗猎车手：圣安地列斯》PC 版可执行文件的紧凑逐字节匹配反编译</td></tr>
 <tr><td><a href="https://github.com/LemonHaze420/shenmue"><img src="https://opengraph.githubassets.com/e003de0019a2a07d76e39559d0d599677adcb84551e818dc640f17ddba1d4d30/LemonHaze420/shenmue" width="160" alt="LemonHaze420/shenmue"></a></td><td><a href="https://github.com/LemonHaze420/shenmue"><b>shenmue</b></a><br><sub>LemonHaze420</sub></td><td>基于已完成的反编译，从零用 C/C++ 重写了原本闭源的《莎木 I &amp; II》（Dreamcast、Xbox 和 PC 版）。</td></tr>
-<tr><td><a href="https://github.com/NightSightProductions/DOOM-Recomp"><img src="images/badged/NightSightProductions-DOOM-Recomp.webp" alt="NightSightProductions/DOOM-Recomp (Windows, macOS)" width="160"></a></td><td><a href="https://github.com/NightSightProductions/DOOM-Recomp"><b>DOOM-Recomp</b></a><br><sub>NightSightProductions</sub></td><td>把闭源的《毁灭战士》（2016）Windows 版通过静态重编译做成能在苹果芯片 Mac 上原生运行的程序。你需要自己提供游戏副本，仓库里不包含游戏文件。</td></tr>
 </table>
 
 <details>
-<summary>查看该分类全部项目 (+54)</summary>
+<summary>查看该分类全部项目 (+56)</summary>
 
 <table>
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
+<tr><td><a href="https://github.com/NightSightProductions/DOOM-Recomp"><img src="images/badged/NightSightProductions-DOOM-Recomp.webp" alt="NightSightProductions/DOOM-Recomp (Windows, macOS)" width="160"></a></td><td><a href="https://github.com/NightSightProductions/DOOM-Recomp"><b>DOOM-Recomp</b></a><br><sub>NightSightProductions</sub></td><td>把闭源的《毁灭战士》（2016）Windows 版通过静态重编译做成能在苹果芯片 Mac 上原生运行的程序。你需要自己提供游戏副本，仓库里不包含游戏文件。</td></tr>
 <tr><td><a href="https://github.com/Mudcrab-Team/skyrim_decomp"><img src="https://opengraph.githubassets.com/7c08f77a5ca023a3be42e3d2ba363ed4534f202cf60645ad2b1b96328bcceb91/Mudcrab-Team/skyrim_decomp" width="160" alt="Mudcrab-Team/skyrim_decomp"></a></td><td><a href="https://github.com/Mudcrab-Team/skyrim_decomp"><b>skyrim_decomp</b></a><br><sub>Mudcrab-Team</sub></td><td>AI 代理正在把《上古卷轴5：天际》特别版一个函数一个函数地还原成逐字节一致的 C++</td></tr>
 <tr><td><a href="https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"><img src="images/badged/Grand-Theft-Auto-2-Recompiled.webp" alt="Grand-Theft-Auto-2-Recompiled (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"><b>Grand-Theft-Auto-2-Recompiled</b></a></td><td>把闭源的 PC 版侠盗猎车手 2 静态重编译成带 Vulkan 渲染的原生 Linux/Windows/Android 版本。</td></tr>
 <tr><td></td><td><a href="https://github.com/gibletto/cvs2-naomi-dc"><b>cvs2-naomi-dc</b></a><br><sub>gibletto</sub></td><td>街机 NAOMI 平台《Capcom vs. SNK 2》的 100% 字节匹配反编译与移植。支持 MiSTer 等目标。需要自备游戏数据。</td></tr>
@@ -821,6 +826,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td><a href="https://github.com/sebsebseb1982/crusader-no-remorse-decomp"><img src="images/crusader-no-remorse-og.jpg" width="160" alt="Crusader: No Remorse DECOMP"></a></td><td><a href="https://github.com/sebsebseb1982/crusader-no-remorse-decomp"><b>Crusader: No Remorse DECOMP</b></a></td><td>从零重写的开源引擎，对应 1995 年 Origin 出品的闭源等距射击游戏《Crusader: No Remorse》，用自己的原版数据就能在现代 Windows 和 Linux 上完整游玩，还加了 3D 光照和手柄支持等现代功能。</td></tr>
 <tr><td><a href="https://github.com/AdventureT/OpenToshi"><img src="images/opentoshi-og.jpg" width="160" alt="OpenToshi"></a></td><td><a href="https://github.com/AdventureT/OpenToshi"><b>OpenToshi</b></a></td><td>对闭源的 Toshi 游戏引擎（用于《de Blob》等 Blue Tongue Entertainment 游戏）的持续反编译，把原版代码还原出来供研究和可能的移植使用。</td></tr>
 <tr><td><a href="https://github.com/Jstar269/Nakagawa-Recomp"><img src="images/badged/Jstar269-Nakagawa-Recomp.webp" alt="Jstar269/Nakagawa-Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/Jstar269/Nakagawa-Recomp"><b>Nakagawa-Recomp</b></a><br><sub>Jstar269</sub></td><td>把你自己拥有的 PSP 游戏通过静态重编译变成能在 Windows 上原生运行的程序。需要自己的光盘镜像，不包含任何游戏数据。</td></tr>
+<tr><td><a href="https://github.com/Dryxio/samp-source"><img src="https://opengraph.githubassets.com/1/Dryxio/samp-source" width="160" alt="Dryxio/samp-source"></a></td><td><a href="https://github.com/Dryxio/samp-source"><b>samp-source</b></a><br><sub>Dryxio</sub></td><td>用AI辅助对SA-MP 0.3.7 R5的samp.dll进行匹配重建，目标是从源码编译出与原版完全一致的二进制。</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/th04"><img src="https://raw.githubusercontent.com/N0zoM1z0/th04/main/resources/title-screen.png" width="160" alt="N0zoM1z0/th04"></a></td><td><a href="https://github.com/N0zoM1z0/th04"><b>th04</b></a><br><sub>N0zoM1z0</sub></td><td>东方幻想乡（PC-98）的可读源码，对照原编译器校验</td></tr>
 <tr><td><a href="https://github.com/otonomy/vampire-decomp"><img src="https://opengraph.githubassets.com/1/otonomy/vampire-decomp" width="160" alt="otonomy/vampire-decomp"></a></td><td><a href="https://github.com/otonomy/vampire-decomp"><b>vampire-decomp</b></a><br><sub>otonomy</sub></td><td>社区对闭源 PC 游戏《吸血鬼：避世血族》进行的匹配反编译，从零售二进制还原原始源代码。</td></tr>
 <tr><td></td><td><a href="https://github.com/scarface-decomp/scarface_decomp"><b>Scarface: The World Is Yours decompilation</b></a></td><td>把 2006 年 PC 游戏《疤面煞星：你的世界》的原始 C/C++ 源码反编译出来，做到逐字节一致重建，方便改模和保存。</td></tr>
