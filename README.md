@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**738 catalog entries · 732 GitHub repositories · 10 skill workflows · 5 README languages**
+**743 catalog entries · 737 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -380,18 +380,19 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/n64decomp/banjo-kazooie"><img src="https://upload.wikimedia.org/wikipedia/en/1/12/Banjo_Kazooie_Cover.png" width="160" alt="n64decomp/banjo-kazooie"></a></td><td><a href="https://github.com/n64decomp/banjo-kazooie"><b>banjo-kazooie</b></a><br><sub>n64decomp</sub></td><td>Matching decompilation of Banjo-Kazooie that rebuilds the original N64 ROM from C. GitHub mirror of the GitLab project. CC0-1.0. Bring your own ROM.</td></tr>
 <tr><td><a href="https://github.com/DinosaurPlanetRecomp/dino-recomp"><img src="images/badged/DinosaurPlanetRecomp-dino-recomp.webp" alt="DinosaurPlanetRecomp/dino-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/DinosaurPlanetRecomp/dino-recomp"><b>dino-recomp</b></a><br><sub>DinosaurPlanetRecomp</sub></td><td>Dinosaur Planet (N64 prototype) turned into a native PC port via static recompilation with better graphics.</td></tr>
 <tr><td><a href="https://github.com/Kirby64Ret/kirby64"><img src="https://upload.wikimedia.org/wikipedia/en/c/c1/Kirby64_box.jpg" width="160" alt="Kirby64Ret/kirby64"></a></td><td><a href="https://github.com/Kirby64Ret/kirby64"><b>kirby64</b></a><br><sub>Kirby64Ret</sub></td><td>WIP decompilation of Kirby 64: The Crystal Shards. Bring your own ROM.</td></tr>
+<tr><td></td><td><a href="https://github.com/harvestwhisperer/hm64-decomp"><b>hm64-decomp</b></a><br><sub>harvestwhisperer</sub></td><td>Matching decompilation of Harvest Moon 64 for N64. The US version is fully matched in C; useful for modding. Requires your own ROM.</td></tr>
 <tr><td><a href="https://github.com/fliperama86/cvlod_recomp"><img src="images/badged/fliperama86-cvlod_recomp.webp" alt="fliperama86/cvlod_recomp (Windows)" width="160"></a></td><td><a href="https://github.com/fliperama86/cvlod_recomp"><b>cvlod_recomp</b></a><br><sub>fliperama86</sub></td><td>Uses N64Recomp to turn Castlevania: Legacy of Darkness (Nintendo 64) into a native PC executable. You need your own ROM.</td></tr>
 <tr><td><a href="https://github.com/bryantmh/rush2recompiled"><img src="images/badged/bryantmh-rush2recompiled.webp" alt="bryantmh/rush2recompiled (Windows)" width="160"></a></td><td><a href="https://github.com/bryantmh/rush2recompiled"><b>rush2recompiled</b></a><br><sub>bryantmh</sub></td><td>Rush 2: Extreme Racing USA running natively on PC, translated from the N64 ROM ahead of time.</td></tr>
 <tr><td><a href="https://github.com/sholdee/conker-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/9/99/Conkersbfdbox.jpg" width="160" alt="sholdee/conker-decomp"></a></td><td><a href="https://github.com/sholdee/conker-decomp"><b>conker-decomp</b></a><br><sub>sholdee</sub></td><td>Byte-for-byte matching decompilation of the closed-source N64 game Conker&#x27;s Bad Fur Day (US version).</td></tr>
 <tr><td><a href="https://github.com/djsaunde/1080-decomp"><img src="images/1080-decomp-og.png" width="160" alt="djsaunde/1080-decomp"></a></td><td><a href="https://github.com/djsaunde/1080-decomp"><b>1080-decomp</b></a><br><sub>djsaunde</sub></td><td>A complete matching decompilation of the N64 game 1080 Snowboarding that rebuilds a byte-identical ROM from readable C/C++ source.</td></tr>
-<tr><td></td><td><a href="https://github.com/RetroReversing/v-rally-decomp"><b>v-rally-decomp</b></a><br><sub>RetroReversing</sub></td><td>A matching decompilation of the Nintendo 64 game V-Rally Edition 99 (Europe version), recovered with AI assistance and verified byte-for-byte against the original ROM.</td></tr>
 </table>
 
 <details>
-<summary>Browse the complete category (+7)</summary>
+<summary>Browse the complete category (+8)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td></td><td><a href="https://github.com/RetroReversing/v-rally-decomp"><b>v-rally-decomp</b></a><br><sub>RetroReversing</sub></td><td>A matching decompilation of the Nintendo 64 game V-Rally Edition 99 (Europe version), recovered with AI assistance and verified byte-for-byte against the original ROM.</td></tr>
 <tr><td><a href="https://github.com/alemigav/re2-64-decomp"><img src="https://opengraph.githubassets.com/1/alemigav/re2-64-decomp" width="160" alt="alemigav/re2-64-decomp"></a></td><td><a href="https://github.com/alemigav/re2-64-decomp"><b>re2-64-decomp</b></a><br><sub>alemigav</sub></td><td>Took apart Resident Evil 2 on the Nintendo 64 with AI tools (REA + Ghidra). Thousands of decompiled functions and a verification suite; no game ROM included.</td></tr>
 <tr><td><a href="https://github.com/RetroReversing/turok-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/8/86/Turok-dinosaur_hunter_n64_cover.png" width="160" alt="RetroReversing/turok-decomp"></a></td><td><a href="https://github.com/RetroReversing/turok-decomp"><b>turok-decomp</b></a><br><sub>RetroReversing</sub></td><td>A partial matching decompilation of the Nintendo 64 game Turok: Dinosaur Hunter (Europe version), recovered from the ROM with AI assistance. Bring your own ROM.</td></tr>
 <tr><td><a href="https://github.com/RetroReversing/penny-racers-decomp"><img src="images/penny-racers-decomp-og.png" width="160" alt="RetroReversing/penny-racers-decomp"></a></td><td><a href="https://github.com/RetroReversing/penny-racers-decomp"><b>penny-racers-decomp</b></a><br><sub>RetroReversing</sub></td><td>Open progress of a matching decompilation of the Nintendo 64 game Penny Racers, where AI agents only keep C that rebuilds the original bytes exactly.</td></tr>
@@ -563,14 +564,25 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/gage-marshall/psx-bios-decomp"><img src="https://raw.githubusercontent.com/gage-marshall/psx-bios-decomp/main/docs/demo.gif" width="160" alt="gage-marshall/psx-bios-decomp"></a></td><td><a href="https://github.com/gage-marshall/psx-bios-decomp"><b>psx-bios-decomp</b></a><br><sub>gage-marshall</sub></td><td>A matching decompilation that rebuilds every version of the original PlayStation BIOS from scratch so the compiled code matches the original bytes exactly.</td></tr>
 <tr><td><a href="https://github.com/Tokatta007/OpenTM2"><img src="images/badged/Tokatta007-OpenTM2.webp" alt="Tokatta007/OpenTM2 (Windows)" width="160"></a></td><td><a href="https://github.com/Tokatta007/OpenTM2"><b>OpenTM2</b></a><br><sub>Tokatta007</sub></td><td>A free PC version of the old PlayStation game Twisted Metal 2, made by translating the original game code so it runs natively on Windows.</td></tr>
 <tr><td></td><td><a href="https://github.com/kazuyette/rr-decomp"><b>rr-decomp</b></a><br><sub>kazuyette</sub></td><td>Matching decompilation of the original 1994 PlayStation Ridge Racer, plus a static recompilation that boots and plays natively on modern PCs. Bring your own disc.</td></tr>
+<tr><td><a href="https://github.com/afsenovilla/Tombi-Decomp"><img src="https://opengraph.githubassets.com/e8a818cb860e92caae4606023350db0f21b2be24026ef34bfde36ed26ff91ce9/afsenovilla/Tombi-Decomp" width="160" alt="afsenovilla/Tombi-Decomp"></a></td><td><a href="https://github.com/afsenovilla/Tombi-Decomp"><b>Tombi-Decomp</b></a><br><sub>afsenovilla</sub></td><td>Matching decompilation and native PC/Android/3DS port of the PS1 platformer Tombi! (Tomba!). Requires your own disc image.</td></tr>
 <tr><td><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled"><img src="images/badged/TekRantGaming-muppet-racemania-recompiled.webp" alt="TekRantGaming/muppet-racemania-recompiled (Windows)" width="160"></a></td><td><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled"><b>muppet-racemania-recompiled</b></a><br><sub>TekRantGaming</sub></td><td>Native PC port of the closed-source Muppet RaceMania (PlayStation), made by static recompilation. Supports 16:9 and 60 FPS.</td></tr>
 <tr><td><a href="https://github.com/raulcorreia7/bof3-decomp"><img src="images/bof3-decomp.png" width="160" alt="raulcorreia7/bof3-decomp"></a></td><td><a href="https://github.com/raulcorreia7/bof3-decomp"><b>bof3-decomp</b></a><br><sub>raulcorreia7</sub></td><td>Matching decompilation of the closed-source PlayStation game Breath of Fire III (US version).</td></tr>
 <tr><td><a href="https://github.com/cdlewis/snowboardkidsplus-decomp">Preview unavailable · view original project</a></td><td><a href="https://github.com/cdlewis/snowboardkidsplus-decomp"><b>snowboardkidsplus-decomp</b></a><br><sub>cdlewis</sub></td><td>Matching decompilation of the closed-source PlayStation game Snowboard Kids Plus.</td></tr>
 <tr><td></td><td><a href="https://github.com/lunavyqo/persona-decomp"><b>Revelations: Persona decomp</b></a></td><td>Clean-room project that turns the PS1 game Revelations: Persona back into matching C source code, byte for byte.</td></tr>
 <tr><td><a href="https://github.com/TheSaltsmith69/chronocross_decomp"><img src="https://upload.wikimedia.org/wikipedia/en/9/9a/Chronocrossbox.jpg" width="160" alt="TheSaltsmith69/chronocross_decomp"></a></td><td><a href="https://github.com/TheSaltsmith69/chronocross_decomp"><b>chronocross_decomp</b></a><br><sub>TheSaltsmith69</sub></td><td>Work-in-progress byte-matching decompilation of the closed-source PS1 game Chrono Cross (USA). The main EXE rebuilds identically so far. Bring your own disc.</td></tr>
 <tr><td><a href="https://github.com/jamescoward/ff8-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/5/5d/Final_Fantasy_8_ntsc-front.jpg" width="160" alt="jamescoward/ff8-decomp"></a></td><td><a href="https://github.com/jamescoward/ff8-decomp"><b>ff8-decomp</b></a><br><sub>jamescoward</sub></td><td>Free open-source project that is reverse-engineering and rewriting the code of the classic PS1 game Final Fantasy VIII from scratch so it can be rebuilt and understood.</td></tr>
+</table>
+
+<details>
+<summary>Browse the complete category (+1)</summary>
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
 <tr><td><a href="https://github.com/reynelfe/H-P-1-PIEDRA-FILOSOFAL-RECOMP"><img src="images/badged/Harry-Potter-PS1-recomp.webp" alt="Harry Potter PS1 recomp (Windows)" width="160"></a></td><td><a href="https://github.com/reynelfe/H-P-1-PIEDRA-FILOSOFAL-RECOMP"><b>Harry Potter PS1 recomp</b></a></td><td>Static recompilation of the closed-source PlayStation 1 game Harry Potter and the Philosopher&#x27;s Stone into a native PC runtime, for preservation and play with your own copy.</td></tr>
 </table>
+
+</details>
+
 
 #### Remake / Port
 
@@ -798,12 +810,13 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+53)</summary>
+<summary>Browse the complete category (+54)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
 <tr><td><a href="https://github.com/Mudcrab-Team/skyrim_decomp"><img src="https://opengraph.githubassets.com/7c08f77a5ca023a3be42e3d2ba363ed4534f202cf60645ad2b1b96328bcceb91/Mudcrab-Team/skyrim_decomp" width="160" alt="Mudcrab-Team/skyrim_decomp"></a></td><td><a href="https://github.com/Mudcrab-Team/skyrim_decomp"><b>skyrim_decomp</b></a><br><sub>Mudcrab-Team</sub></td><td>AI agents are matching-decompiling Skyrim Special Edition function by function into byte-exact C++</td></tr>
 <tr><td><a href="https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"><img src="images/badged/Grand-Theft-Auto-2-Recompiled.webp" alt="Grand-Theft-Auto-2-Recompiled (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"><b>Grand-Theft-Auto-2-Recompiled</b></a></td><td>Statically recompiles the closed-source PC version of Grand Theft Auto 2 into native Linux/Windows/Android builds with a Vulkan renderer.</td></tr>
+<tr><td></td><td><a href="https://github.com/gibletto/cvs2-naomi-dc"><b>cvs2-naomi-dc</b></a><br><sub>gibletto</sub></td><td>100% byte-matching decompilation and ports of Capcom vs. SNK 2 for NAOMI arcade hardware. Includes MiSTer and other targets. Requires own game data.</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/th08"><img src="https://raw.githubusercontent.com/N0zoM1z0/th08/main/resources/title-screen.png" width="160" alt="N0zoM1z0/th08"></a></td><td><a href="https://github.com/N0zoM1z0/th08"><b>th08</b></a><br><sub>N0zoM1z0</sub></td><td>Touhou 8: Imperishable Night reconstructed as source</td></tr>
 <tr><td><a href="https://github.com/sebsebseb1982/crusader-no-remorse-decomp"><img src="images/crusader-no-remorse-og.jpg" width="160" alt="Crusader: No Remorse DECOMP"></a></td><td><a href="https://github.com/sebsebseb1982/crusader-no-remorse-decomp"><b>Crusader: No Remorse DECOMP</b></a></td><td>Open-source from-scratch reimplementation of the engine for the 1995 closed-source Origin game Crusader: No Remorse, fully playable on modern Windows and Linux with your own copy, plus modern features like 3D lighting and gamepad support.</td></tr>
 <tr><td><a href="https://github.com/AdventureT/OpenToshi"><img src="images/opentoshi-og.jpg" width="160" alt="OpenToshi"></a></td><td><a href="https://github.com/AdventureT/OpenToshi"><b>OpenToshi</b></a></td><td>Ongoing decompilation of the closed-source Toshi game engine (used in de Blob and other Blue Tongue Entertainment titles), recovering the original code for study and potential ports.</td></tr>

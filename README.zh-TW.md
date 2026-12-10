@@ -6,7 +6,7 @@
 
 依目標、平台與技術整理逆向專案、工具及 Agent 工作流程。開始實作前先查看既有成果：遊戲反編譯與重編譯、應用程式重新實作、Android 與 JavaScript 分析、協定、韌體及配套工具。
 
-**738 筆目錄記錄 · 732 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
+**743 筆目錄記錄 · 737 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
 
 Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內沿用累計 Star 快照排序，並非即時趨勢；原快照未記錄擷取時間，缺少數據者排在最後。所有項目皆保留。
 
@@ -380,18 +380,19 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/n64decomp/banjo-kazooie"><img src="https://upload.wikimedia.org/wikipedia/en/1/12/Banjo_Kazooie_Cover.png" width="160" alt="n64decomp/banjo-kazooie"></a></td><td><a href="https://github.com/n64decomp/banjo-kazooie"><b>banjo-kazooie</b></a><br><sub>n64decomp</sub></td><td>《班卓熊大冒險》的匹配反編譯，可用 C 程式碼重建原版 N64 ROM。GitHub 鏡像對應 GitLab 主倉。CC0-1.0。需要自備 ROM。</td></tr>
 <tr><td><a href="https://github.com/DinosaurPlanetRecomp/dino-recomp"><img src="images/badged/DinosaurPlanetRecomp-dino-recomp.webp" alt="DinosaurPlanetRecomp/dino-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/DinosaurPlanetRecomp/dino-recomp"><b>dino-recomp</b></a><br><sub>DinosaurPlanetRecomp</sub></td><td>把 N64 原型遊戲 Dinosaur Planet 靜態重編譯成原生 PC 移植，帶圖形增強。</td></tr>
 <tr><td><a href="https://github.com/Kirby64Ret/kirby64"><img src="https://upload.wikimedia.org/wikipedia/en/c/c1/Kirby64_box.jpg" width="160" alt="Kirby64Ret/kirby64"></a></td><td><a href="https://github.com/Kirby64Ret/kirby64"><b>kirby64</b></a><br><sub>Kirby64Ret</sub></td><td>《星之卡比64：水晶碎片》的進行中反編譯。需要自備 ROM。</td></tr>
+<tr><td></td><td><a href="https://github.com/harvestwhisperer/hm64-decomp"><b>hm64-decomp</b></a><br><sub>harvestwhisperer</sub></td><td>任天堂 64 上《牧場物語 64》的位元組匹配反編譯。美版已完全匹配為 C 程式碼，方便模組製作。需要自備 ROM。</td></tr>
 <tr><td><a href="https://github.com/fliperama86/cvlod_recomp"><img src="images/badged/fliperama86-cvlod_recomp.webp" alt="fliperama86/cvlod_recomp (Windows)" width="160"></a></td><td><a href="https://github.com/fliperama86/cvlod_recomp"><b>cvlod_recomp</b></a><br><sub>fliperama86</sub></td><td>用 N64Recomp 把任天堂 64 上的《惡魔城：暗夜之光》變成可以在電腦上直接執行的原生程式。需要自己準備 ROM。</td></tr>
 <tr><td><a href="https://github.com/bryantmh/rush2recompiled"><img src="images/badged/bryantmh-rush2recompiled.webp" alt="bryantmh/rush2recompiled (Windows)" width="160"></a></td><td><a href="https://github.com/bryantmh/rush2recompiled"><b>rush2recompiled</b></a><br><sub>bryantmh</sub></td><td>把 N64 上的 Rush 2 賽車遊戲靜態重編譯成原生 PC 版本，支援寬螢幕和高幀率。</td></tr>
 <tr><td><a href="https://github.com/sholdee/conker-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/9/99/Conkersbfdbox.jpg" width="160" alt="sholdee/conker-decomp"></a></td><td><a href="https://github.com/sholdee/conker-decomp"><b>conker-decomp</b></a><br><sub>sholdee</sub></td><td>把閉源的任天堂 64 遊戲《Conker&#x27;s Bad Fur Day》美國版逐位元組匹配地反編譯成可編譯的原始碼。</td></tr>
 <tr><td><a href="https://github.com/djsaunde/1080-decomp"><img src="images/1080-decomp-og.png" width="160" alt="djsaunde/1080-decomp"></a></td><td><a href="https://github.com/djsaunde/1080-decomp"><b>1080-decomp</b></a><br><sub>djsaunde</sub></td><td>對N64遊戲《1080°滑雪》做完整的匹配反編譯，用可讀的C/C++原始碼重新生成和原版完全一致的ROM。</td></tr>
-<tr><td></td><td><a href="https://github.com/RetroReversing/v-rally-decomp"><b>v-rally-decomp</b></a><br><sub>RetroReversing</sub></td><td>任天堂64遊戲《V-Rally 99歐洲版》的匹配反編譯專案，用AI輔助從ROM還原，並逐位元組驗證與原版一致。</td></tr>
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+7)</summary>
+<summary>查看此分類的所有專案 (+8)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
+<tr><td></td><td><a href="https://github.com/RetroReversing/v-rally-decomp"><b>v-rally-decomp</b></a><br><sub>RetroReversing</sub></td><td>任天堂64遊戲《V-Rally 99歐洲版》的匹配反編譯專案，用AI輔助從ROM還原，並逐位元組驗證與原版一致。</td></tr>
 <tr><td><a href="https://github.com/alemigav/re2-64-decomp"><img src="https://opengraph.githubassets.com/1/alemigav/re2-64-decomp" width="160" alt="alemigav/re2-64-decomp"></a></td><td><a href="https://github.com/alemigav/re2-64-decomp"><b>re2-64-decomp</b></a><br><sub>alemigav</sub></td><td>用 AI 工具（REA + Ghidra）拆解任天堂64版《惡靈古堡2》。有數千個反編譯函式和驗證套件，不含遊戲ROM。</td></tr>
 <tr><td><a href="https://github.com/RetroReversing/turok-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/8/86/Turok-dinosaur_hunter_n64_cover.png" width="160" alt="RetroReversing/turok-decomp"></a></td><td><a href="https://github.com/RetroReversing/turok-decomp"><b>turok-decomp</b></a><br><sub>RetroReversing</sub></td><td>任天堂64遊戲《恐龍獵人》（Turok: Dinosaur Hunter，歐洲版）的部分匹配反編譯，用AI輔助從ROM還原。需要你自己擁有的ROM。</td></tr>
 <tr><td><a href="https://github.com/RetroReversing/penny-racers-decomp"><img src="images/penny-racers-decomp-og.png" width="160" alt="RetroReversing/penny-racers-decomp"></a></td><td><a href="https://github.com/RetroReversing/penny-racers-decomp"><b>penny-racers-decomp</b></a><br><sub>RetroReversing</sub></td><td>任天堂 64 遊戲《Penny Racers》的匹配反編譯公開進度，AI 助手只保留能逐位元組重建原版的 C 程式碼。</td></tr>
@@ -563,14 +564,25 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/gage-marshall/psx-bios-decomp"><img src="https://raw.githubusercontent.com/gage-marshall/psx-bios-decomp/main/docs/demo.gif" width="160" alt="gage-marshall/psx-bios-decomp"></a></td><td><a href="https://github.com/gage-marshall/psx-bios-decomp"><b>psx-bios-decomp</b></a><br><sub>gage-marshall</sub></td><td>把所有版本的原版 PlayStation BIOS 從零反編譯並重寫，編譯出來的程式碼和原版二進位檔逐位元組完全一致。</td></tr>
 <tr><td><a href="https://github.com/Tokatta007/OpenTM2"><img src="images/badged/Tokatta007-OpenTM2.webp" alt="Tokatta007/OpenTM2 (Windows)" width="160"></a></td><td><a href="https://github.com/Tokatta007/OpenTM2"><b>OpenTM2</b></a><br><sub>Tokatta007</sub></td><td>把 1996 年的 PlayStation 遊戲《Twisted Metal 2》重編譯成能在 Windows 上原生執行的免費 PC 版。</td></tr>
 <tr><td></td><td><a href="https://github.com/kazuyette/rr-decomp"><b>rr-decomp</b></a><br><sub>kazuyette</sub></td><td>1994 年原版 PS1《Ridge Racer》的逐位元組匹配反編譯，另外還有一個能在現代電腦上原生啟動並遊玩的靜態重編譯版本。自己準備光碟。</td></tr>
+<tr><td><a href="https://github.com/afsenovilla/Tombi-Decomp"><img src="https://opengraph.githubassets.com/e8a818cb860e92caae4606023350db0f21b2be24026ef34bfde36ed26ff91ce9/afsenovilla/Tombi-Decomp" width="160" alt="afsenovilla/Tombi-Decomp"></a></td><td><a href="https://github.com/afsenovilla/Tombi-Decomp"><b>Tombi-Decomp</b></a><br><sub>afsenovilla</sub></td><td>把 PS1 平台跳躍遊戲《Tombi!》（北美叫 Tomba!）做成位元組級匹配的 C 反編譯，並提供原生 PC、Android 和 3DS 移植。需要自備光碟映像。</td></tr>
 <tr><td><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled"><img src="images/badged/TekRantGaming-muppet-racemania-recompiled.webp" alt="TekRantGaming/muppet-racemania-recompiled (Windows)" width="160"></a></td><td><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled"><b>muppet-racemania-recompiled</b></a><br><sub>TekRantGaming</sub></td><td>把閉源的《布偶賽車》（PlayStation）透過靜態重編譯做成了 PC 原生版。支援 16:9 和 60 幀。</td></tr>
 <tr><td><a href="https://github.com/raulcorreia7/bof3-decomp"><img src="images/bof3-decomp.png" width="160" alt="raulcorreia7/bof3-decomp"></a></td><td><a href="https://github.com/raulcorreia7/bof3-decomp"><b>bof3-decomp</b></a><br><sub>raulcorreia7</sub></td><td>對閉源的 PlayStation 遊戲《龍戰士 III》（美版）進行的匹配反編譯。</td></tr>
 <tr><td><a href="https://github.com/cdlewis/snowboardkidsplus-decomp">預覽暫時無法顯示 · 查看原始專案</a></td><td><a href="https://github.com/cdlewis/snowboardkidsplus-decomp"><b>snowboardkidsplus-decomp</b></a><br><sub>cdlewis</sub></td><td>對閉源的 PlayStation 遊戲《滑雪板小子 Plus》進行的匹配反編譯。</td></tr>
 <tr><td></td><td><a href="https://github.com/lunavyqo/persona-decomp"><b>Revelations: Persona decomp</b></a></td><td>從零開始、嚴格潔淨室的專案，把 PS1 遊戲《女神異聞錄》逐位元組還原成能對上原版的 C 原始碼。</td></tr>
 <tr><td><a href="https://github.com/TheSaltsmith69/chronocross_decomp"><img src="https://upload.wikimedia.org/wikipedia/en/9/9a/Chronocrossbox.jpg" width="160" alt="TheSaltsmith69/chronocross_decomp"></a></td><td><a href="https://github.com/TheSaltsmith69/chronocross_decomp"><b>chronocross_decomp</b></a><br><sub>TheSaltsmith69</sub></td><td>正在進行的、對閉源PS1遊戲《時空之輪》（美版）做位元組級匹配反編譯。目前主程式已經能重建成完全一樣的檔案。需要自備光碟。</td></tr>
 <tr><td><a href="https://github.com/jamescoward/ff8-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/5/5d/Final_Fantasy_8_ntsc-front.jpg" width="160" alt="jamescoward/ff8-decomp"></a></td><td><a href="https://github.com/jamescoward/ff8-decomp"><b>ff8-decomp</b></a><br><sub>jamescoward</sub></td><td>從零重寫經典 PS1 遊戲《最終幻想 VIII》程式碼的開源專案，正在進行反編譯，方便重建和研究。</td></tr>
+</table>
+
+<details>
+<summary>查看此分類的所有專案 (+1)</summary>
+
+<table>
+<tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
 <tr><td><a href="https://github.com/reynelfe/H-P-1-PIEDRA-FILOSOFAL-RECOMP"><img src="images/badged/Harry-Potter-PS1-recomp.webp" alt="Harry Potter PS1 recomp (Windows)" width="160"></a></td><td><a href="https://github.com/reynelfe/H-P-1-PIEDRA-FILOSOFAL-RECOMP"><b>Harry Potter PS1 recomp</b></a></td><td>將閉源 PS1 遊戲《哈利波特與魔法石》靜態重編譯成原生 PC 執行環境，用於保存並用自己的正版副本遊玩。</td></tr>
 </table>
+
+</details>
+
 
 #### 重製 / 移植
 
@@ -798,12 +810,13 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+53)</summary>
+<summary>查看此分類的所有專案 (+54)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
 <tr><td><a href="https://github.com/Mudcrab-Team/skyrim_decomp"><img src="https://opengraph.githubassets.com/7c08f77a5ca023a3be42e3d2ba363ed4534f202cf60645ad2b1b96328bcceb91/Mudcrab-Team/skyrim_decomp" width="160" alt="Mudcrab-Team/skyrim_decomp"></a></td><td><a href="https://github.com/Mudcrab-Team/skyrim_decomp"><b>skyrim_decomp</b></a><br><sub>Mudcrab-Team</sub></td><td>AI 代理正在把《上古卷軸5：天際》特別版一個函式一個函式地還原成逐位元組一致的 C++</td></tr>
 <tr><td><a href="https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"><img src="images/badged/Grand-Theft-Auto-2-Recompiled.webp" alt="Grand-Theft-Auto-2-Recompiled (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"><b>Grand-Theft-Auto-2-Recompiled</b></a></td><td>把閉源的 PC 版俠盜獵車手 2 靜態重編譯成帶 Vulkan 渲染的原生 Linux/Windows/Android 版本。</td></tr>
+<tr><td></td><td><a href="https://github.com/gibletto/cvs2-naomi-dc"><b>cvs2-naomi-dc</b></a><br><sub>gibletto</sub></td><td>街機 NAOMI 平台《Capcom vs. SNK 2》的 100% 位元組匹配反編譯與移植。支援 MiSTer 等目標。需要自備遊戲資料。</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/th08"><img src="https://raw.githubusercontent.com/N0zoM1z0/th08/main/resources/title-screen.png" width="160" alt="N0zoM1z0/th08"></a></td><td><a href="https://github.com/N0zoM1z0/th08"><b>th08</b></a><br><sub>N0zoM1z0</sub></td><td>東方永夜抄，重建成原始碼</td></tr>
 <tr><td><a href="https://github.com/sebsebseb1982/crusader-no-remorse-decomp"><img src="images/crusader-no-remorse-og.jpg" width="160" alt="Crusader: No Remorse DECOMP"></a></td><td><a href="https://github.com/sebsebseb1982/crusader-no-remorse-decomp"><b>Crusader: No Remorse DECOMP</b></a></td><td>從零重寫的開源引擎，對應 1995 年 Origin 出品的閉源等距射擊遊戲《Crusader: No Remorse》，用自己的原版資料就能在現代 Windows 和 Linux 上完整遊玩，還加了 3D 光照和手把支援等現代功能。</td></tr>
 <tr><td><a href="https://github.com/AdventureT/OpenToshi"><img src="images/opentoshi-og.jpg" width="160" alt="OpenToshi"></a></td><td><a href="https://github.com/AdventureT/OpenToshi"><b>OpenToshi</b></a></td><td>對閉源的 Toshi 遊戲引擎（用於《de Blob》等 Blue Tongue Entertainment 遊戲）的持續反編譯，把原版程式碼還原出來供研究和可能的移植使用。</td></tr>

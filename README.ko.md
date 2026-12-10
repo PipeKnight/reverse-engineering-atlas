@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 738개 · GitHub 저장소 732개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 743개 · GitHub 저장소 737개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -380,18 +380,19 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/n64decomp/banjo-kazooie"><img src="https://upload.wikimedia.org/wikipedia/en/1/12/Banjo_Kazooie_Cover.png" width="160" alt="n64decomp/banjo-kazooie"></a></td><td><a href="https://github.com/n64decomp/banjo-kazooie"><b>banjo-kazooie</b></a><br><sub>n64decomp</sub></td><td>『반조와 카주이의 대모험』 매칭 디컴파일. C로 원본 N64 ROM을 재구축. GitLab의 GitHub 미러. CC0-1.0. 자신의 ROM 필요.</td></tr>
 <tr><td><a href="https://github.com/DinosaurPlanetRecomp/dino-recomp"><img src="images/badged/DinosaurPlanetRecomp-dino-recomp.webp" alt="DinosaurPlanetRecomp/dino-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/DinosaurPlanetRecomp/dino-recomp"><b>dino-recomp</b></a><br><sub>DinosaurPlanetRecomp</sub></td><td>N64 프로토타입 Dinosaur Planet을 정적 재컴파일로 네이티브 PC 포트로 만듦.</td></tr>
 <tr><td><a href="https://github.com/Kirby64Ret/kirby64"><img src="https://upload.wikimedia.org/wikipedia/en/c/c1/Kirby64_box.jpg" width="160" alt="Kirby64Ret/kirby64"></a></td><td><a href="https://github.com/Kirby64Ret/kirby64"><b>kirby64</b></a><br><sub>Kirby64Ret</sub></td><td>『별의 커비 64』의 진행 중 디컴파일. 자신의 ROM 필요.</td></tr>
+<tr><td></td><td><a href="https://github.com/harvestwhisperer/hm64-decomp"><b>hm64-decomp</b></a><br><sub>harvestwhisperer</sub></td><td>N64 Harvest Moon 64의 바이트 단위 매칭 디컴파일. 미국판은 C로 완전히 매칭됨. 모드 제작에 유용. 자신의 ROM이 필요합니다.</td></tr>
 <tr><td><a href="https://github.com/fliperama86/cvlod_recomp"><img src="images/badged/fliperama86-cvlod_recomp.webp" alt="fliperama86/cvlod_recomp (Windows)" width="160"></a></td><td><a href="https://github.com/fliperama86/cvlod_recomp"><b>cvlod_recomp</b></a><br><sub>fliperama86</sub></td><td>N64Recomp를 사용해 닌텐도 64의 『캐슬바니아: 레거시 오브 다크니스』를 PC에서 바로 실행되는 네이티브 프로그램으로 만듭니다. 자신의 ROM이 필요합니다.</td></tr>
 <tr><td><a href="https://github.com/bryantmh/rush2recompiled"><img src="images/badged/bryantmh-rush2recompiled.webp" alt="bryantmh/rush2recompiled (Windows)" width="160"></a></td><td><a href="https://github.com/bryantmh/rush2recompiled"><b>rush2recompiled</b></a><br><sub>bryantmh</sub></td><td>N64의 Rush 2를 미리 번역해서 네이티브 PC에서 실행하는 프로젝트.</td></tr>
 <tr><td><a href="https://github.com/sholdee/conker-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/9/99/Conkersbfdbox.jpg" width="160" alt="sholdee/conker-decomp"></a></td><td><a href="https://github.com/sholdee/conker-decomp"><b>conker-decomp</b></a><br><sub>sholdee</sub></td><td>폐쇄형 N64 게임 Conker&#x27;s Bad Fur Day(미국판)을 바이트 단위로 일치하는 소스 코드로 디컴파일했다.</td></tr>
 <tr><td><a href="https://github.com/djsaunde/1080-decomp"><img src="images/1080-decomp-og.png" width="160" alt="djsaunde/1080-decomp"></a></td><td><a href="https://github.com/djsaunde/1080-decomp"><b>1080-decomp</b></a><br><sub>djsaunde</sub></td><td>N64 게임 《1080 스노보딩》의 완전한 매칭 디컴파일. 읽기 쉬운 C/C++ 소스로 바이트 단위 동일한 ROM을 재구축.</td></tr>
-<tr><td></td><td><a href="https://github.com/RetroReversing/v-rally-decomp"><b>v-rally-decomp</b></a><br><sub>RetroReversing</sub></td><td>닌텐도 64 게임 『V-Rally Edition 99』(유럽판)의 매칭 디컴파일. AI 지원으로 ROM에서 복원하고 원본 ROM과 바이트 단위로 검증.</td></tr>
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+7)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+8)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
+<tr><td></td><td><a href="https://github.com/RetroReversing/v-rally-decomp"><b>v-rally-decomp</b></a><br><sub>RetroReversing</sub></td><td>닌텐도 64 게임 『V-Rally Edition 99』(유럽판)의 매칭 디컴파일. AI 지원으로 ROM에서 복원하고 원본 ROM과 바이트 단위로 검증.</td></tr>
 <tr><td><a href="https://github.com/alemigav/re2-64-decomp"><img src="https://opengraph.githubassets.com/1/alemigav/re2-64-decomp" width="160" alt="alemigav/re2-64-decomp"></a></td><td><a href="https://github.com/alemigav/re2-64-decomp"><b>re2-64-decomp</b></a><br><sub>alemigav</sub></td><td>AI 도구(REA + Ghidra)로 닌텐도 64판 『바이오하자드 2』를 분석. 수천 개의 디컴파일 함수와 검증 스위트 포함. 게임 ROM은 포함되지 않음.</td></tr>
 <tr><td><a href="https://github.com/RetroReversing/turok-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/8/86/Turok-dinosaur_hunter_n64_cover.png" width="160" alt="RetroReversing/turok-decomp"></a></td><td><a href="https://github.com/RetroReversing/turok-decomp"><b>turok-decomp</b></a><br><sub>RetroReversing</sub></td><td>닌텐도 64 게임 『Turok: Dinosaur Hunter』(유럽판)의 부분 매칭 디컴파일. AI 지원으로 ROM에서 복원. 자신의 ROM 필요.</td></tr>
 <tr><td><a href="https://github.com/RetroReversing/penny-racers-decomp"><img src="images/penny-racers-decomp-og.png" width="160" alt="RetroReversing/penny-racers-decomp"></a></td><td><a href="https://github.com/RetroReversing/penny-racers-decomp"><b>penny-racers-decomp</b></a><br><sub>RetroReversing</sub></td><td>닌텐도 64 게임 Penny Racers의 매칭 디컴파일 공개 진행 상황. AI 에이전트는 원본 바이트를 정확히 재현하는 C만 유지합니다.</td></tr>
@@ -563,14 +564,25 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/gage-marshall/psx-bios-decomp"><img src="https://raw.githubusercontent.com/gage-marshall/psx-bios-decomp/main/docs/demo.gif" width="160" alt="gage-marshall/psx-bios-decomp"></a></td><td><a href="https://github.com/gage-marshall/psx-bios-decomp"><b>psx-bios-decomp</b></a><br><sub>gage-marshall</sub></td><td>모든 버전의 오리지널 PlayStation BIOS를 처음부터 디컴파일하고 다시 작성해서 컴파일 결과가 원본 바이트와 완전히 일치하도록 한 프로젝트.</td></tr>
 <tr><td><a href="https://github.com/Tokatta007/OpenTM2"><img src="images/badged/Tokatta007-OpenTM2.webp" alt="Tokatta007/OpenTM2 (Windows)" width="160"></a></td><td><a href="https://github.com/Tokatta007/OpenTM2"><b>OpenTM2</b></a><br><sub>Tokatta007</sub></td><td>1996년 PlayStation 게임 Twisted Metal 2의 원본 코드를 번역해 Windows에서 네이티브로 돌아가는 무료 PC 버전.</td></tr>
 <tr><td></td><td><a href="https://github.com/kazuyette/rr-decomp"><b>rr-decomp</b></a><br><sub>kazuyette</sub></td><td>1994년 원작 PlayStation용 Ridge Racer의 바이트 단위 매칭 디컴파일과, 현대 PC에서 네이티브로 부팅해서 플레이할 수 있는 정적 재컴파일 버전. 본인 디스크 필요.</td></tr>
+<tr><td><a href="https://github.com/afsenovilla/Tombi-Decomp"><img src="https://opengraph.githubassets.com/e8a818cb860e92caae4606023350db0f21b2be24026ef34bfde36ed26ff91ce9/afsenovilla/Tombi-Decomp" width="160" alt="afsenovilla/Tombi-Decomp"></a></td><td><a href="https://github.com/afsenovilla/Tombi-Decomp"><b>Tombi-Decomp</b></a><br><sub>afsenovilla</sub></td><td>PS1 플랫포머 Tombi!(북미판 Tomba!)의 바이트 단위 매칭 디컴파일과 네이티브 PC/Android/3DS 포트. 자신의 디스크 이미지가 필요합니다.</td></tr>
 <tr><td><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled"><img src="images/badged/TekRantGaming-muppet-racemania-recompiled.webp" alt="TekRantGaming/muppet-racemania-recompiled (Windows)" width="160"></a></td><td><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled"><b>muppet-racemania-recompiled</b></a><br><sub>TekRantGaming</sub></td><td>클로즈드 소스인 머펫 레이스매니아(PlayStation)를 정적 재컴파일해서 만든 PC 네이티브 포트. 16:9와 60FPS 지원.</td></tr>
 <tr><td><a href="https://github.com/raulcorreia7/bof3-decomp"><img src="images/bof3-decomp.png" width="160" alt="raulcorreia7/bof3-decomp"></a></td><td><a href="https://github.com/raulcorreia7/bof3-decomp"><b>bof3-decomp</b></a><br><sub>raulcorreia7</sub></td><td>폐쇄 소스인 플레이스테이션 게임 브레스 오브 파이어 III (북미판)의 매칭 디컴파일입니다.</td></tr>
 <tr><td><a href="https://github.com/cdlewis/snowboardkidsplus-decomp">미리보기를 표시할 수 없음 · 원본 프로젝트 보기</a></td><td><a href="https://github.com/cdlewis/snowboardkidsplus-decomp"><b>snowboardkidsplus-decomp</b></a><br><sub>cdlewis</sub></td><td>폐쇄 소스인 플레이스테이션 게임 스노보드 키즈 플러스의 매칭 디컴파일입니다.</td></tr>
 <tr><td></td><td><a href="https://github.com/lunavyqo/persona-decomp"><b>Revelations: Persona decomp</b></a></td><td>PS1 게임 Revelations: Persona를 바이트 단위로 일치하는 C 소스 코드로 되돌리는 클린룸 디컴파일 프로젝트입니다.</td></tr>
 <tr><td><a href="https://github.com/TheSaltsmith69/chronocross_decomp"><img src="https://upload.wikimedia.org/wikipedia/en/9/9a/Chronocrossbox.jpg" width="160" alt="TheSaltsmith69/chronocross_decomp"></a></td><td><a href="https://github.com/TheSaltsmith69/chronocross_decomp"><b>chronocross_decomp</b></a><br><sub>TheSaltsmith69</sub></td><td>폐쇄 소스 PS1 게임 Chrono Cross(미국판)의 바이트 단위 매칭 디컴파일 진행 중. 메인 EXE는 이미 동일하게 재구축. 자신의 디스크 필요.</td></tr>
 <tr><td><a href="https://github.com/jamescoward/ff8-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/5/5d/Final_Fantasy_8_ntsc-front.jpg" width="160" alt="jamescoward/ff8-decomp"></a></td><td><a href="https://github.com/jamescoward/ff8-decomp"><b>ff8-decomp</b></a><br><sub>jamescoward</sub></td><td>클래식 PS1 게임 파이널 판타지 VIII의 코드를 처음부터 다시 작성하는 오픈소스 역공학/디컴파일 프로젝트.</td></tr>
+</table>
+
+<details>
+<summary>이 분류의 모든 프로젝트 보기 (+1)</summary>
+
+<table>
+<tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
 <tr><td><a href="https://github.com/reynelfe/H-P-1-PIEDRA-FILOSOFAL-RECOMP"><img src="images/badged/Harry-Potter-PS1-recomp.webp" alt="Harry Potter PS1 recomp (Windows)" width="160"></a></td><td><a href="https://github.com/reynelfe/H-P-1-PIEDRA-FILOSOFAL-RECOMP"><b>Harry Potter PS1 recomp</b></a></td><td>폐쇄 소스 PS1 게임 《해리 포터와 마법사의 돌》을 정적 재컴파일하여 네이티브 PC 런타임으로 만듭니다. 자신의 정품 복사본으로 보존 및 플레이용.</td></tr>
 </table>
+
+</details>
+
 
 #### 리메이크 / 포팅
 
@@ -798,12 +810,13 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+53)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+54)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
 <tr><td><a href="https://github.com/Mudcrab-Team/skyrim_decomp"><img src="https://opengraph.githubassets.com/7c08f77a5ca023a3be42e3d2ba363ed4534f202cf60645ad2b1b96328bcceb91/Mudcrab-Team/skyrim_decomp" width="160" alt="Mudcrab-Team/skyrim_decomp"></a></td><td><a href="https://github.com/Mudcrab-Team/skyrim_decomp"><b>skyrim_decomp</b></a><br><sub>Mudcrab-Team</sub></td><td>AI 에이전트가 스카이림 스페셜 에디션을 함수별로 바이트 단위 일치하는 C++로 디컴파일 중</td></tr>
 <tr><td><a href="https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"><img src="images/badged/Grand-Theft-Auto-2-Recompiled.webp" alt="Grand-Theft-Auto-2-Recompiled (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"><b>Grand-Theft-Auto-2-Recompiled</b></a></td><td>폐쇄 소스 PC 버전 Grand Theft Auto 2를 정적 재컴파일로 Vulkan 렌더러가 있는 네이티브 Linux/Windows/Android 빌드로 만든다.</td></tr>
+<tr><td></td><td><a href="https://github.com/gibletto/cvs2-naomi-dc"><b>cvs2-naomi-dc</b></a><br><sub>gibletto</sub></td><td>NAOMI 아케이드 Capcom vs. SNK 2의 100% 바이트 매칭 디컴파일 및 포트. MiSTer 등 지원. 자신의 게임 데이터가 필요합니다.</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/th08"><img src="https://raw.githubusercontent.com/N0zoM1z0/th08/main/resources/title-screen.png" width="160" alt="N0zoM1z0/th08"></a></td><td><a href="https://github.com/N0zoM1z0/th08"><b>th08</b></a><br><sub>N0zoM1z0</sub></td><td>동방영야초를 소스 코드로 재구성</td></tr>
 <tr><td><a href="https://github.com/sebsebseb1982/crusader-no-remorse-decomp"><img src="images/crusader-no-remorse-og.jpg" width="160" alt="Crusader: No Remorse DECOMP"></a></td><td><a href="https://github.com/sebsebseb1982/crusader-no-remorse-decomp"><b>Crusader: No Remorse DECOMP</b></a></td><td>1995년 Origin의 클로즈드 소스 아이소메트릭 슈터 《Crusader: No Remorse》 엔진을 처음부터 다시 작성한 오픈소스 구현. 자신의 게임 데이터로 최신 Windows와 Linux에서 완전히 플레이 가능하며 3D 라이팅과 게임패드 지원 등 현대 기능이 추가되었다.</td></tr>
 <tr><td><a href="https://github.com/AdventureT/OpenToshi"><img src="images/opentoshi-og.jpg" width="160" alt="OpenToshi"></a></td><td><a href="https://github.com/AdventureT/OpenToshi"><b>OpenToshi</b></a></td><td>클로즈드 소스 Toshi 게임 엔진(de Blob 등 Blue Tongue Entertainment 타이틀에 사용)에 대한 진행 중인 디컴파일. 연구 및 잠재적 포팅을 위해 원본 코드를 복원한다.</td></tr>
