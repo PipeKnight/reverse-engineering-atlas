@@ -5081,6 +5081,167 @@
     "ja": "ウェブサイトやアプリ、バイナリの中を調べ、AI コーディングエージェントが似たようなオリジナル版を作り直すのを助ける、依存ゼロのリバースエンジニアリング CLI と MCP サーバー。",
     "ko": "웹사이트, 앱, 바이너리 내부를 살펴보고 AI 코딩 에이전트가 비슷한 오리지널 버전을 다시 만들도록 돕는 의존성 없는 리버스 엔지니어링 CLI + MCP 서버."
   },
+  "OpenRAC/OpenRAC": {
+    "en": "PlayStation 2 Ratchet & Clank games, decompiled and rebuilt as native PC games",
+    "zh-CN": "把 PS2 上的《瑞奇与叮当》系列从零反编译，做成能在电脑上原生运行的游戏",
+    "zh-TW": "把 PS2 上的《瑞奇與叮噹》系列從零反編譯，做成能在電腦上原生執行的遊戲",
+    "ja": "PS2 のラチェット＆クランクを逆コンパイルして、PC でネイティブに動くゲームに",
+    "ko": "PS2 래칫 & 클랭크 시리즈를 디컴파일해서 PC에서 네이티브로 돌아가는 게임으로"
+  },
+  "skuza-oss/downhill-revived": {
+    "en": "Downhill Domination from PS2, turned into a native Windows/Linux/Mac game from a matching decomp",
+    "zh-CN": "把 PS2 的《滑板登山》用匹配反编译做成能在电脑上原生玩的游戏",
+    "zh-TW": "把 PS2 的《滑板登山》用匹配反編譯做成能在電腦上原生玩的遊戲",
+    "ja": "PS2 のダウンヒル・ドミネーションをマッチング逆コンパイルで PC ネイティブ化",
+    "ko": "PS2 다운힐 도미네이션을 매칭 디컴파일로 PC 네이티브 게임으로"
+  },
+  "virtualonno/lain": {
+    "en": "Serial Experiments Lain on PS1, being decompiled function by function to match the original",
+    "zh-CN": "把 PS1 的《玲音》逐函数反编译，争取跟原版字节完全一样",
+    "zh-TW": "把 PS1 的《玲音》逐函數反編譯，爭取跟原版位元組完全一樣",
+    "ja": "PS1 のシリアルエクスペリメンツレインを関数ごとにマッチング逆コンパイル",
+    "ko": "PS1 시리얼 익스페리먼츠 레인을 함수별로 매칭 디컴파일"
+  },
+  "gustavocanepa/gt4-decomp": {
+    "en": "Gran Turismo 4's engine on PS2, AI-assisted matching decompilation (no game data)",
+    "zh-CN": "用 AI 辅助把 PS2《GT 赛车 4》的引擎做匹配反编译（不含游戏数据）",
+    "zh-TW": "用 AI 輔助把 PS2《GT 賽車 4》的引擎做匹配反編譯（不含遊戲資料）",
+    "ja": "PS2 のグランツーリスモ 4 エンジンを AI 支援でマッチング逆コンパイル（ゲームデータなし）",
+    "ko": "AI 도움으로 PS2 그란 투리스모 4 엔진을 매칭 디컴파일 (게임 데이터 없음)"
+  },
+  "reshaped/sonic-adventure": {
+    "en": "Original Dreamcast Sonic Adventure, fully matching decompiled with better ports",
+    "zh-CN": "把初代 Dreamcast《索尼克大冒险》完整匹配反编译，并做出增强移植版",
+    "zh-TW": "把初代 Dreamcast《索尼克大冒險》完整匹配反編譯，並做出增強移植版",
+    "ja": "初代ドリームキャスト版ソニックアドベンチャーを完全マッチング逆コンパイル＋強化移植",
+    "ko": "오리지널 드림캐스트 소닉 어드벤처를 완전 매칭 디컴파일하고 강화 포팅"
+  },
+  "psi29a/d2decomped": {
+    "en": "Free open-source rewrite of the Diablo II engine so you can play the classic game natively on Linux and other systems (needs your own game files).",
+    "zh-CN": "从零重写了一个类似《暗黑破坏神2》的免费开源引擎，让你能在 Linux 等系统上原生玩这款经典游戏（需要自己的游戏文件）。",
+    "zh-TW": "從零重寫了一個類似《暗黑破壞神2》的免費開源引擎，讓你能在 Linux 等系統上原生玩這款經典遊戲（需要自己的遊戲檔案）。",
+    "ja": "『ディアブロII』のエンジンをゼロから書き直した無料のオープンソース版。Linux などでネイティブに遊べる（ゲームファイルは自分で用意）。",
+    "ko": "『디아블로 II』 엔진을 처음부터 다시 만든 무료 오픈소스 버전. 리눅스 등에서 네이티브로 플레이 가능 (게임 파일은 본인 소유 필요)."
+  },
+  "Torisutan/rayman2-pc-sdl": {
+    "en": "Portable open-source engine for Rayman 2: The Great Escape, built from the decompiled PC source so it runs on Windows and Linux (needs original game assets).",
+    "zh-CN": "把《雷曼2：大逃亡》的 PC 版反编译源码改造成可移植的开源引擎，能在 Windows 和 Linux 上运行（需要原版游戏资源）。",
+    "zh-TW": "把《雷曼2：大逃亡》的 PC 版反編譯原始碼改造成可攜式的開源引擎，能在 Windows 和 Linux 上執行（需要原版遊戲資源）。",
+    "ja": "『レイマン2 ザ・グレート・エスケープ』のPC版デコンパイルソースを移植可能なオープンソースエンジンにした版。Windows/Linuxで動く（元のゲームアセットが必要）。",
+    "ko": "『레이맨 2: 더 그레이트 이스케이프』 PC 버전 디컴파일 소스를 이식 가능한 오픈소스 엔진으로 만든 버전. 윈도우/리눅스에서 실행 (원본 게임 에셋 필요)."
+  },
+  "davidptrssvea/HOTD4-recomp": {
+    "en": "Static recompilation of the arcade light-gun shooter The House of the Dead 4, with extras like trophies, chapter select, Sinden support and 4K (needs your own dump).",
+    "zh-CN": "把街机光枪射击游戏《死亡之屋4》静态重编译成可在 PC 上运行的版本，还加了奖杯、章节选择、Sinden 光枪和 4K 支持（需要自己的 ROM）。",
+    "zh-TW": "把街機光槍射擊遊戲《死亡之屋4》靜態重編譯成可在 PC 上執行的版本，還加了獎盃、章節選擇、Sinden 光槍和 4K 支援（需要自己的 ROM）。",
+    "ja": "アーケードの光銃シューター『ザ・ハウス・オブ・ザ・デッド4』を静的リコンパイルしてPCで動かせるようにした版。トロフィーや章選択、Sinden対応、4Kなどを追加（自分のダンプが必要）。",
+    "ko": "아케이드 광총 슈터 『하우스 오브 더 데드 4』를 정적 재컴파일하여 PC에서 실행할 수 있게 만든 버전. 트로피, 챕터 선택, Sinden 지원, 4K 등 추가 (본인 덤프 필요)."
+  },
+  "maluramichael/re-stta": {
+    "en": "Function-by-function reverse engineering of the 2000 real-time strategy game Starship Troopers: Terran Ascendancy, rebuilding a working executable from clean code (needs your own copy).",
+    "zh-CN": "把 2000 年的即时战略游戏《星河战队：地球升天》按函数逐个逆向重写成能运行的可执行文件（需要自己的游戏副本）。",
+    "zh-TW": "把 2000 年的即時戰略遊戲《星河戰隊：地球升天》按函式逐個逆向重寫成能執行的可執行檔（需要自己的遊戲副本）。",
+    "ja": "2000年のリアルタイムストラテジー『スターシップ・トゥルーパーズ：テラン・アセンダンシー』を関数ごとにリバースエンジニアリングし、クリーンなコードで動く実行ファイルを再構築したプロジェクト（自分のコピーが必要）。",
+    "ko": "2000년 실시간 전략 게임 『스타쉽 트루퍼스: 테란 어센던시』를 함수별로 리버스 엔지니어링하여 깨끗한 코드로 실행 파일을 재구축한 프로젝트 (본인 복사본 필요)."
+  },
+  "ObeseCatLord/Galaxy-Angel-II-Decompilation": {
+    "en": "Function-by-function native C++ decompilation of the Galaxy Angel II PlayStation 2 trilogy, aimed at enabling a PC port.",
+    "zh-CN": "把《银河天使II》PS2 三部曲按函数逐个反编译成原生 C++，目标是做出 PC 移植版。",
+    "zh-TW": "把《銀河天使II》PS2 三部曲按函式逐個反編譯成原生 C++，目標是做出 PC 移植版。",
+    "ja": "『ギャラクシーエンジェルII』PS2三部作を関数ごとにネイティブC++にデコンパイルしたプロジェクト。PC移植を目指している。",
+    "ko": "『갤럭시 엔젤 II』 PS2 삼부작을 함수별로 네이티브 C++로 디컴파일한 프로젝트. PC 포트를 목표로 함."
+  },
+  "Arsylk/dexrs": {
+    "en": "From-scratch Android APK/DEX disassembler and Java/Kotlin decompiler written in Rust, with analysis features and optional plugins for decrypting strings.",
+    "zh-CN": "用 Rust 从零写的 Android APK/DEX 反汇编器和 Java/Kotlin 反编译器，带分析功能，还能选装字符串解密插件。",
+    "zh-TW": "用 Rust 從零寫的 Android APK/DEX 反組譯器和 Java/Kotlin 反編譯器，帶分析功能，還能選裝字串解密外掛。",
+    "ja": "Rustでゼロから書いたAndroid APK/DEX逆アセンブラとJava/Kotlinデコンパイラ。解析機能付きで、文字列復号プラグインもオプション。",
+    "ko": "Rust로 처음부터 작성한 Android APK/DEX 디스어셈블러 및 Java/Kotlin 디컴파일러. 분석 기능과 문자열 복호화 플러그인 옵션 포함."
+  },
+  "SageChaozu/hook-arcade-recomp": {
+    "en": "Static recompilation of the 1992 Irem arcade beat 'em up Hook into native Windows C code, with online multiplayer added (needs your own ROM).",
+    "zh-CN": "把 1992 年 Irem 的街机清版动作游戏《Hook》静态重编译成原生 Windows C 代码，还加了联机多人功能（需要自己的 ROM）。",
+    "zh-TW": "把 1992 年 Irem 的街機清版動作遊戲《Hook》靜態重編譯成原生 Windows C 程式碼，還加了連線多人功能（需要自己的 ROM）。",
+    "ja": "1992年のIremアーケードビートエムアップ『Hook』を静的リコンパイルしてネイティブWindows Cコードにした版。オンラインマルチプレイも追加（自分のROMが必要）。",
+    "ko": "1992년 Irem 아케이드 비트 엠 업 『Hook』을 정적 재컴파일하여 네이티브 Windows C 코드로 만든 버전. 온라인 멀티플레이 추가 (본인 ROM 필요)."
+  },
+  "afsenovilla/Tombi-Decomp": {
+    "en": "Matching decompilation and native PC/Android/3DS port of the PS1 platformer Tombi! (Tomba!). Requires your own disc image.",
+    "zh-CN": "把 PS1 平台跳跃游戏《Tombi!》（北美叫 Tomba!）做成字节级匹配的 C 反编译，并提供原生 PC、安卓和 3DS 移植。需要自备光盘镜像。",
+    "zh-TW": "把 PS1 平台跳躍遊戲《Tombi!》（北美叫 Tomba!）做成位元組級匹配的 C 反編譯，並提供原生 PC、Android 和 3DS 移植。需要自備光碟映像。",
+    "ja": "PS1 のプラットフォームゲーム Tombi!（北米版 Tomba!）のバイト単位一致デコンパイルと、ネイティブ PC/Android/3DS ポート。自分のディスクイメージが必要です。",
+    "ko": "PS1 플랫포머 Tombi!(북미판 Tomba!)의 바이트 단위 매칭 디컴파일과 네이티브 PC/Android/3DS 포트. 자신의 디스크 이미지가 필요합니다."
+  },
+  "Angle-Brackets/UprisingRecompiled": {
+    "en": "Native recompilation of Kid Icarus: Uprising from 3DS to Windows, macOS, Linux and Nintendo Switch. Requires your own decrypted ROM.",
+    "zh-CN": "把 3DS 上的《新光神话 帕尔提娜之镜》静态重编译成可在 Windows、macOS、Linux 和 Switch 上原生运行的版本。需要自备解密 ROM。",
+    "zh-TW": "把 3DS 上的《新光神話 帕爾提娜之鏡》靜態重編譯成可在 Windows、macOS、Linux 和 Switch 上原生運行的版本。需要自備解密 ROM。",
+    "ja": "3DS の Kid Icarus: Uprising を Windows、macOS、Linux、Nintendo Switch 向けにネイティブ再コンパイル。自分の復号済み ROM が必要です。",
+    "ko": "3DS의 Kid Icarus: Uprising을 Windows, macOS, Linux, Nintendo Switch용으로 네이티브 재컴파일. 자신의 복호화된 ROM이 필요합니다."
+  },
+  "TGP482/BLACK-XBERecomp": {
+    "en": "Static recompilation of the original Xbox game BLACK (2006) into a native Windows program. Requires your own game files.",
+    "zh-CN": "把原版 Xbox 游戏《BLACK》（2006）静态重编译成可在 Windows 上原生运行的程序。需要自备游戏文件。",
+    "zh-TW": "把原版 Xbox 遊戲《BLACK》（2006）靜態重編譯成可在 Windows 上原生運行的程式。需要自備遊戲檔案。",
+    "ja": "オリジナル Xbox ゲーム BLACK（2006）をネイティブ Windows プログラムに静的再コンパイル。自分のゲームファイルが必要です。",
+    "ko": "오리지널 Xbox 게임 BLACK(2006)을 네이티브 Windows 프로그램으로 정적 재컴파일. 자신의 게임 파일이 필요합니다."
+  },
+  "harvestwhisperer/hm64-decomp": {
+    "en": "Matching decompilation of Harvest Moon 64 for N64. The US version is fully matched in C; useful for modding. Requires your own ROM.",
+    "zh-CN": "任天堂 64 上《牧场物语 64》的字节匹配反编译。美版已完全匹配为 C 代码，方便模组制作。需要自备 ROM。",
+    "zh-TW": "任天堂 64 上《牧場物語 64》的位元組匹配反編譯。美版已完全匹配為 C 程式碼，方便模組製作。需要自備 ROM。",
+    "ja": "N64 の Harvest Moon 64 のバイト単位一致デコンパイル。US 版は完全に C でマッチ済み。改造に便利です。自分の ROM が必要です。",
+    "ko": "N64 Harvest Moon 64의 바이트 단위 매칭 디컴파일. 미국판은 C로 완전히 매칭됨. 모드 제작에 유용. 자신의 ROM이 필요합니다."
+  },
+  "gibletto/cvs2-naomi-dc": {
+    "en": "100% byte-matching decompilation and ports of Capcom vs. SNK 2 for NAOMI arcade hardware. Includes MiSTer and other targets. Requires own game data.",
+    "zh-CN": "街机 NAOMI 平台《Capcom vs. SNK 2》的 100% 字节匹配反编译与移植。支持 MiSTer 等目标。需要自备游戏数据。",
+    "zh-TW": "街機 NAOMI 平台《Capcom vs. SNK 2》的 100% 位元組匹配反編譯與移植。支援 MiSTer 等目標。需要自備遊戲資料。",
+    "ja": "NAOMI アーケードの Capcom vs. SNK 2 の 100% バイト一致デコンパイルとポート。MiSTer など対応。自分のゲームデータが必要です。",
+    "ko": "NAOMI 아케이드 Capcom vs. SNK 2의 100% 바이트 매칭 디컴파일 및 포트. MiSTer 등 지원. 자신의 게임 데이터가 필요합니다."
+  },
+  "metroidret/mf": {
+    "en": "A matching decompilation of the Game Boy Advance classic Metroid Fusion, aiming to rebuild the original ROM byte for byte.",
+    "zh-CN": "《密特罗德融合》GBA版的匹配反编译项目，力求从源码重编译出与原版完全一致的ROM。",
+    "zh-TW": "《密特羅德融合》GBA版的匹配反編譯項目，力求從源碼重編譯出與原版完全一致的ROM。",
+    "ja": "ゲームボーイアドバンス版メトロイド フュージョンのマッチング逆コンパイル。元のROMとバイト単位で一致する再ビルドを目指す。",
+    "ko": "게임보이 어드밴스 클래식 메트로이드 퓨전의 매칭 디컴파일 프로젝트로, 원본 ROM과 바이트 단위로 동일한 재빌드를 목표로 함."
+  },
+  "metroidret/mzm": {
+    "en": "A matching decompilation of Metroid: Zero Mission for the Game Boy Advance.",
+    "zh-CN": "《密特罗德：零点任务》GBA版的匹配反编译项目。",
+    "zh-TW": "《密特羅德：零點任務》GBA版的匹配反編譯項目。",
+    "ja": "ゲームボーイアドバンス版メトロイド ゼロミッションのマッチング逆コンパイル。",
+    "ko": "게임보이 어드밴스용 메트로이드: 제로 미션의 매칭 디컴파일."
+  },
+  "PotatoRecomp/RE4Wii-Android": {
+    "en": "Native Android port of Resident Evil 4 Wii edition, built by statically recompiling the PowerPC game code to C++. Bring your own disc.",
+    "zh-CN": "《生化危机4》Wii版的原生Android移植，通过将PowerPC游戏代码静态重编译为C++实现，无需模拟器。需自备光盘。",
+    "zh-TW": "《惡靈古堡4》Wii版的原生Android移植，透過將PowerPC遊戲程式碼靜態重編譯為C++實現，無需模擬器。需自備光碟。",
+    "ja": "バイオハザード4 Wii版のネイティブAndroid移植。PowerPCのゲームコードを静的にC++へ再コンパイル。ディスクは自前で用意。",
+    "ko": "레지던트 이블 4 Wii 에디션의 네이티브 안드로이드 포트. PowerPC 게임 코드를 C++로 정적으로 재컴파일. 디스크는 직접 준비."
+  },
+  "dashr9230/SA-MP": {
+    "en": "Matching decompilation of San Andreas Multiplayer (SA-MP) 0.3.7 client and server binaries.",
+    "zh-CN": "《圣安地列斯多人游戏》（SA-MP）0.3.7版客户端与服务器二进制的匹配反编译项目。",
+    "zh-TW": "《聖安地列斯多人遊戲》（SA-MP）0.3.7版客戶端與伺服器二進制的匹配反編譯項目。",
+    "ja": "San Andreas Multiplayer (SA-MP) 0.3.7のクライアントとサーバーバイナリのマッチング逆コンパイル。",
+    "ko": "San Andreas Multiplayer (SA-MP) 0.3.7 클라이언트와 서버 바이너리의 매칭 디컴파일."
+  },
+  "Dryxio/samp-source": {
+    "en": "AI-assisted matching reconstruction of the SA-MP 0.3.7 R5 samp.dll, aiming for a byte-identical rebuild from source.",
+    "zh-CN": "用AI辅助对SA-MP 0.3.7 R5的samp.dll进行匹配重建，目标是从源码编译出与原版完全一致的二进制。",
+    "zh-TW": "用AI輔助對SA-MP 0.3.7 R5的samp.dll進行匹配重建，目標是從源碼編譯出與原版完全一致的二進制。",
+    "ja": "SA-MP 0.3.7 R5のsamp.dllをAI支援でマッチング再構築。ソースからバイト一致の再ビルドを目指す。",
+    "ko": "SA-MP 0.3.7 R5의 samp.dll을 AI 지원으로 매칭 재구축. 소스에서 바이트 일치 재빌드를 목표로 함."
+  },
+  "RetroReversing/shadowman-decomp": {
+    "en": "Matching decompilation project for the Nintendo 64 version of Shadow Man.",
+    "zh-CN": "任天堂64版《暗影人》的匹配反编译项目。",
+    "zh-TW": "任天堂64版《暗影人》的匹配反編譯項目。",
+    "ja": "ニンテンドウ64版シャドウマンのマッチング逆コンパイルプロジェクト。",
+    "ko": "닌텐도 64 버전 섀도우 맨의 매칭 디컴파일 프로젝트."
+  },
   "PipeKnight/drig-race-driver": {
     "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
     "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",

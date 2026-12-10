@@ -5808,6 +5808,190 @@
     "Zero-dependency reverse-engineering CLI + MCP server for AI agents: inspect websites/apps/binaries (PE/ELF/Mach-O/APK/Electron), design tokens, rebuild scoring."
   ],
   [
+    "ps2",
+    "decomp",
+    "OpenRAC/OpenRAC",
+    "https://github.com/OpenRAC/OpenRAC",
+    "No",
+    "Matching decompilation and native PC/macOS/Linux/Android ports of the PlayStation 2 Ratchet & Clank series. Bring your own discs."
+  ],
+  [
+    "ps2",
+    "remake",
+    "skuza-oss/downhill-revived",
+    "https://github.com/skuza-oss/downhill-revived",
+    "No",
+    "Native PC port of Downhill Domination (PS2, 2003), built from a matching decompilation. Bring your own disc."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "virtualonno/lain",
+    "https://github.com/virtualonno/lain",
+    "No",
+    "Matching decompilation of Serial Experiments Lain for PlayStation 1."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "gustavocanepa/gt4-decomp",
+    "https://github.com/gustavocanepa/gt4-decomp",
+    "No",
+    "AI-assisted matching decompilation of the Gran Turismo 4 (PS2) engine. No game data included."
+  ],
+  [
+    "pc",
+    "decomp",
+    "reshaped/sonic-adventure",
+    "https://github.com/reshaped/sonic-adventure",
+    "No",
+    "Complete matching decompilation of the original Dreamcast release of Sonic Adventure, with enhanced ports."
+  ],
+  [
+    "pc",
+    "remake",
+    "psi29a/d2decomped",
+    "https://github.com/psi29a/d2decomped",
+    "No",
+    "Open-source reimplementation of Diablo II: Lord of Destruction engine (1.14d). Cross-platform, needs your own game data. GPL-3.0."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Torisutan/rayman2-pc-sdl",
+    "https://github.com/Torisutan/rayman2-pc-sdl",
+    "No",
+    "Portable SDL engine fork of Rayman 2: The Great Escape PC decompilation. Builds for Windows/Linux. Needs original game assets."
+  ],
+  [
+    "pc",
+    "recomp",
+    "davidptrssvea/HOTD4-recomp",
+    "https://github.com/davidptrssvea/HOTD4-recomp",
+    "No",
+    "Static recompilation of The House of the Dead 4 arcade version with trophy, chapter select, Sinden lightgun and 4K support. Needs your own dump."
+  ],
+  [
+    "pc",
+    "decomp",
+    "maluramichael/re-stta",
+    "https://github.com/maluramichael/re-stta",
+    "No",
+    "Function-by-function reverse engineering of Starship Troopers: Terran Ascendancy (2000). Rebuilds a working executable from own code. Apache-2.0."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "ObeseCatLord/Galaxy-Angel-II-Decompilation",
+    "https://github.com/ObeseCatLord/Galaxy-Angel-II-Decompilation",
+    "No",
+    "Native C++ decompilation of the Galaxy Angel II PS2 trilogy (function-by-function matching). For a PC port. GPL-3.0."
+  ],
+  [
+    "tooling",
+    "",
+    "Arsylk/dexrs",
+    "https://github.com/Arsylk/dexrs",
+    "No",
+    "From-scratch Android DEX/APK disassembler and Java/Kotlin decompiler written in Rust, with SSA analysis and optional string-decrypt plugins. Apache-2.0."
+  ],
+  [
+    "pc",
+    "recomp",
+    "SageChaozu/hook-arcade-recomp",
+    "https://github.com/SageChaozu/hook-arcade-recomp",
+    "No",
+    "Static recompilation of Irem's 1992 arcade beat 'em up Hook to native Windows C + SDL2. Includes online multiplayer. Needs own ROM set."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "afsenovilla/Tombi-Decomp",
+    "https://github.com/afsenovilla/Tombi-Decomp",
+    "No",
+    "Matching decompilation and native port of Tombi! (Tomba! / Ore! Tomba) for PS1. 100% matched on retail versions; requires own disc image."
+  ],
+  [
+    "3ds",
+    "recomp",
+    "Angle-Brackets/UprisingRecompiled",
+    "https://github.com/Angle-Brackets/UprisingRecompiled",
+    "No",
+    "Native recompilation of Kid Icarus: Uprising (3DS) to PC, Switch, macOS, Linux. Requires own decrypted ROM."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "TGP482/BLACK-XBERecomp",
+    "https://github.com/TGP482/BLACK-XBERecomp",
+    "No",
+    "Static recompilation of BLACK (original Xbox, 2006) to native Windows. Requires own game files."
+  ],
+  [
+    "n64",
+    "decomp",
+    "harvestwhisperer/hm64-decomp",
+    "https://github.com/harvestwhisperer/hm64-decomp",
+    "No",
+    "Matching decompilation of Harvest Moon 64 (N64). US version fully matched; supports modding."
+  ],
+  [
+    "pc",
+    "decomp",
+    "gibletto/cvs2-naomi-dc",
+    "https://github.com/gibletto/cvs2-naomi-dc",
+    "No",
+    "100% byte-matching decompilation and ports of Capcom vs. SNK 2 (NAOMI arcade). Includes MiSTer and other targets."
+  ],
+  [
+    "gba",
+    "decomp",
+    "metroidret/mf",
+    "https://github.com/metroidret/mf",
+    "No",
+    "Work-in-progress matching decompilation of Metroid Fusion (GBA). About 96% of functions decompiled."
+  ],
+  [
+    "gba",
+    "decomp",
+    "metroidret/mzm",
+    "https://github.com/metroidret/mzm",
+    "No",
+    "Work-in-progress matching decompilation of Metroid: Zero Mission (GBA)."
+  ],
+  [
+    "wii",
+    "remake",
+    "PotatoRecomp/RE4Wii-Android",
+    "https://github.com/PotatoRecomp/RE4Wii-Android",
+    "No",
+    "Unofficial native Android port of Resident Evil 4 Wii edition via static recompilation of PowerPC to C++. Bring your own disc."
+  ],
+  [
+    "pc",
+    "decomp",
+    "dashr9230/SA-MP",
+    "https://github.com/dashr9230/SA-MP",
+    "No",
+    "Work-in-progress matching decompilation of San Andreas Multiplayer (SA-MP) 0.3.7 client and server binaries."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Dryxio/samp-source",
+    "https://github.com/Dryxio/samp-source",
+    "No",
+    "AI-assisted matching reconstruction of SA-MP 0.3.7 R5 samp.dll, aiming for byte-identical rebuild. About 43% of code verified."
+  ],
+  [
+    "n64",
+    "decomp",
+    "RetroReversing/shadowman-decomp",
+    "https://github.com/RetroReversing/shadowman-decomp",
+    "No",
+    "Matching decompilation effort for Shadow Man on Nintendo 64."
+  ],
+  [
     "pc",
     "remake",
     "PipeKnight/drig-race-driver",
