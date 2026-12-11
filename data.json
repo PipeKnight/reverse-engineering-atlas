@@ -5990,5 +5990,53 @@
     "https://github.com/RetroReversing/shadowman-decomp",
     "No",
     "Matching decompilation effort for Shadow Man on Nintendo 64."
+  ],
+  [
+    "switch",
+    "recomp",
+    "zWalt01/Country-Box",
+    "https://github.com/zWalt01/Country-Box",
+    "No",
+    "Native Linux/Steam Deck recomp of DKCR HD and Tropical Freeze"
+  ],
+  [
+    "xbox",
+    "recomp",
+    "machinebreak/mk9-lauta",
+    "https://github.com/machinebreak/mk9-lauta",
+    "No",
+    "Native PC recomp of Mortal Kombat 9 Komplete Edition with rollback netcode"
+  ],
+  [
+    "tooling",
+    "",
+    "sai2fast/zword",
+    "https://github.com/sai2fast/zword",
+    "No",
+    "Fast reverse-engineering engine for AI agents; decompiles whole binaries in seconds"
+  ],
+  [
+    "tooling",
+    "",
+    "isledecomp/reprobit",
+    "https://github.com/isledecomp/reprobit",
+    "No",
+    "Deterministic binary reproduction framework for matching decomp projects"
+  ],
+  [
+    "tooling",
+    "",
+    "sqwu/rea-gems",
+    "https://github.com/sqwu/rea-gems",
+    "Yes",
+    "Auto-updated gallery of excellent REA reverse-engineering cases"
+  ],
+  [
+    "tooling",
+    "",
+    "giacomo-folli/awesome-ai-craft",
+    "https://github.com/giacomo-folli/awesome-ai-craft",
+    "No",
+    "Curated list of AI-driven clean-room reimplementations and RE projects"
   ]
 ]

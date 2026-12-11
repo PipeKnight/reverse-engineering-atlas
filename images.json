@@ -2783,5 +2783,35 @@
     "og",
     "https://opengraph.githubassets.com/1/RetroReversing/shadowman-decomp",
     "GitHub OpenGraph image"
+  ],
+  "zWalt01/Country-Box": [
+    "og",
+    "images/country-box-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "machinebreak/mk9-lauta": [
+    "og",
+    "images/mk9-lauta-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "sai2fast/zword": [
+    "og",
+    "images/zword-og.png",
+    "Project OpenGraph / repository image"
+  ],
+  "isledecomp/reprobit": [
+    "og",
+    "images/reprobit-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "sqwu/rea-gems": [
+    "og",
+    "images/rea-gems-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "giacomo-folli/awesome-ai-craft": [
+    "og",
+    "images/awesome-ai-craft-og.png",
+    "GitHub OpenGraph image"
   ]
 }

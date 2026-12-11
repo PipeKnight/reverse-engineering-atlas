@@ -5241,5 +5241,47 @@
     "zh-TW": "任天堂64版《暗影人》的匹配反編譯項目。",
     "ja": "ニンテンドウ64版シャドウマンのマッチング逆コンパイルプロジェクト。",
     "ko": "닌텐도 64 버전 섀도우 맨의 매칭 디컴파일 프로젝트."
+  },
+  "zWalt01/Country-Box": {
+    "en": "Turns the Switch versions of Donkey Kong Country Returns HD and Tropical Freeze into native Linux and Steam Deck games you build from your own dump.",
+    "zh-CN": "把 Switch 版的《大金刚 国家归来 HD》和《大金刚 热带冻原》做成原生 Linux / Steam Deck 游戏，用你自己的卡带提取文件在本地编译。",
+    "zh-TW": "把 Switch 版的《大金剛 國家歸來 HD》和《大金剛 熱帶凍原》做成原生 Linux / Steam Deck 遊戲，用你自己的卡帶提取檔案在本地編譯。",
+    "ja": "Switch版『ドンキーコング リターンズ HD』と『トロピカルフリーズ』を、自分のダンプからネイティブなLinux/Steam Deck用ゲームに変換する。",
+    "ko": "스위치 버전의 동키콩 컨트리 리턴즈 HD와 트로피컬 프리즈를 자신의 덤프에서 네이티브 리눅스/스팀덱 게임으로 만드는 재컴파일 프로젝트."
+  },
+  "machinebreak/mk9-lauta": {
+    "en": "Runs the Xbox 360 version of Mortal Kombat 9 Komplete Edition as a native Windows/Linux game with rollback netcode, built from your own disc image.",
+    "zh-CN": "把 Xbox 360 版《真人快打9 完整版》做成原生 Windows/Linux 游戏，带回滚联机，用你自己的光盘镜像在本地构建。",
+    "zh-TW": "把 Xbox 360 版《真人快打9 完整版》做成原生 Windows/Linux 遊戲，帶回滾聯機，用你自己的光碟映像在本地建置。",
+    "ja": "Xbox 360版『モータルコンバット9 コンプリートエディション』を、自分のディスクイメージからロールバックネットコード付きのネイティブWindows/Linuxゲームにする。",
+    "ko": "Xbox 360 버전 모탈 컴뱃 9 컴플리트 에디션을 자신의 디스크 이미지로 롤백 넷코드가 있는 네이티브 Windows/Linux 게임으로 실행."
+  },
+  "sai2fast/zword": {
+    "en": "A fast reverse-engineering engine made for AI agents: decompiles entire binaries in seconds and backs every answer with the original bytes.",
+    "zh-CN": "专为 AI 代理打造的快速逆向工程引擎：几秒钟内反编译整个二进制文件，每个答案都有原始字节作为证据。",
+    "zh-TW": "專為 AI 代理打造的快速逆向工程引擎：幾秒鐘內反編譯整個二進位檔案，每個答案都有原始位元組作為證據。",
+    "ja": "AIエージェント向けの高速リバースエンジニアリングエンジン。バイナリ全体を数秒で逆コンパイルし、すべての回答を元のバイトで裏付ける。",
+    "ko": "AI 에이전트를 위해 만든 빠른 리버스 엔지니어링 엔진: 전체 바이너리를 몇 초 만에 디컴파일하고 모든 답변을 원본 바이트로 뒷받침."
+  },
+  "isledecomp/reprobit": {
+    "en": "Helps matching decompilation projects rebuild old software byte-for-byte with the original compiler and prove the result is trustworthy.",
+    "zh-CN": "帮助匹配反编译项目用原版编译器逐字节重建老软件，并证明结果可信。",
+    "zh-TW": "幫助匹配反編譯專案用原版編譯器逐位元組重建老軟體，並證明結果可信。",
+    "ja": "マッチングデコンパイルプロジェクトがオリジナルコンパイラで古いソフトウェアをバイト単位で再構築し、結果が信頼できることを証明するのを助ける。",
+    "ko": "매칭 디컴파일 프로젝트가 원래 컴파일러로 오래된 소프트웨어를 바이트 단위로 재구축하고 결과를 신뢰할 수 있음을 증명하도록 돕습니다."
+  },
+  "sqwu/rea-gems": {
+    "en": "A curated, automatically updated gallery of the best reverse-engineering cases people have done with the REA toolkit.",
+    "zh-CN": "精选并自动更新的 REA 工具包优秀逆向工程案例画廊。",
+    "zh-TW": "精選並自動更新的 REA 工具包優秀逆向工程案例畫廊。",
+    "ja": "REAツールキットで作られた優秀なリバースエンジニアリング事例の厳選・自動更新ギャラリー。",
+    "ko": "REA 툴킷으로 만든 훌륭한 리버스 엔지니어링 사례의 엄선된 자동 업데이트 갤러리."
+  },
+  "giacomo-folli/awesome-ai-craft": {
+    "en": "A curated list of software and games rebuilt from scratch with AI-driven clean-room reimplementation and reverse engineering.",
+    "zh-CN": "精选列表：用 AI 驱动的净室重实现和逆向工程从零重写的软件与游戏。",
+    "zh-TW": "精選列表：用 AI 驅動的淨室重實現和逆向工程從零重寫的軟體與遊戲。",
+    "ja": "AI駆動のクリーンルーム再実装とリバースエンジニアリングでゼロから再構築されたソフトウェアとゲームの厳選リスト。",
+    "ko": "AI 기반 클린룸 재구현과 리버스 엔지니어링으로 처음부터 다시 만든 소프트웨어와 게임의 엄선된 목록."
   }
 }
