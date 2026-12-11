@@ -6038,5 +6038,53 @@
     "https://github.com/giacomo-folli/awesome-ai-craft",
     "No",
     "Curated list of AI-driven clean-room reimplementations and RE projects"
+  ],
+  [
+    "tooling",
+    "",
+    "finalpantasy/recomp-forge",
+    "https://github.com/finalpantasy/recomp-forge",
+    "Yes",
+    "Static recompilation toolkit in Rust for PC and Switch binaries you own, with Ghidra/REA export and differential testing."
+  ],
+  [
+    "pc",
+    "recomp",
+    "kiiro94/ViperRecomp",
+    "https://github.com/kiiro94/ViperRecomp",
+    "No",
+    "Static recompilation of the 1998 PC racing game Viper Racing for native Linux and Windows."
+  ],
+  [
+    "pc",
+    "decomp",
+    "sushi-shi/homm3-decomp",
+    "https://github.com/sushi-shi/homm3-decomp",
+    "No",
+    "Matching decompilation of the PC strategy game Heroes of Might and Magic III."
+  ],
+  [
+    "wii",
+    "decomp",
+    "Producdevity/botw-wiiu-decomp",
+    "https://github.com/Producdevity/botw-wiiu-decomp",
+    "No",
+    "Community C++ reconstruction of The Legend of Zelda: Breath of the Wild for Wii U with matching and agent tools."
+  ],
+  [
+    "pc",
+    "decomp",
+    "consolesplayingconsoles/crazy-taxi-naomi-decomp",
+    "https://github.com/consolesplayingconsoles/crazy-taxi-naomi-decomp",
+    "No",
+    "Decompilation of the arcade game Crazy Taxi (Sega NAOMI) with example mods; builds from your own cart."
+  ],
+  [
+    "switch",
+    "recomp",
+    "ProjectHorizons/Horizons",
+    "https://github.com/ProjectHorizons/Horizons",
+    "No",
+    "Fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android via static recompilation."
   ]
 ]

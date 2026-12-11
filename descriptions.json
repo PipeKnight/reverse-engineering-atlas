@@ -5283,5 +5283,47 @@
     "zh-TW": "精選列表：用 AI 驅動的淨室重實現和逆向工程從零重寫的軟體與遊戲。",
     "ja": "AI駆動のクリーンルーム再実装とリバースエンジニアリングでゼロから再構築されたソフトウェアとゲームの厳選リスト。",
     "ko": "AI 기반 클린룸 재구현과 리버스 엔지니어링으로 처음부터 다시 만든 소프트웨어와 게임의 엄선된 목록."
+  },
+  "finalpantasy/recomp-forge": {
+    "en": "A free open-source toolkit written in Rust that turns the machine code of PC games or Nintendo Switch games you already own into readable C or Rust code, so you can run them natively, with support for exporting from Ghidra and REA.",
+    "zh-CN": "用 Rust 写的免费开源工具箱，能把你已经拥有的 PC 游戏或任天堂 Switch 游戏的机器码转换成可读的 C 或 Rust 代码，从而原生运行，并支持从 Ghidra 和 REA 导出。",
+    "zh-TW": "用 Rust 寫的免費開源工具箱，能把你已經擁有的 PC 遊戲或任天堂 Switch 遊戲的機器碼轉換成可讀的 C 或 Rust 程式碼，從而原生執行，並支援從 Ghidra 和 REA 匯出。",
+    "ja": "Rust で書かれた無料のオープンソースツールキット。所有している PC ゲームや Nintendo Switch ゲームの機械語を読みやすい C や Rust コードに変換してネイティブ実行できるようにし、Ghidra と REA からのエクスポートにも対応。",
+    "ko": "Rust로 작성된 무료 오픈소스 툴킷. 이미 소유한 PC 게임이나 닌텐도 스위치 게임의 기계어를 읽기 쉬운 C나 Rust 코드로 변환해 네이티브로 실행할 수 있게 하며, Ghidra와 REA 내보내기를 지원합니다."
+  },
+  "kiiro94/ViperRecomp": {
+    "en": "A static recompilation that turns the 1998 PC racing game Viper Racing into a native program for modern Linux and Windows, so you can play the original without an emulator.",
+    "zh-CN": "把 1998 年的 PC 赛车游戏《Viper Racing》静态重编译成现代 Linux 和 Windows 的原生程序，不用模拟器就能玩原版。",
+    "zh-TW": "把 1998 年的 PC 賽車遊戲《Viper Racing》靜態重編譯成現代 Linux 和 Windows 的原生程式，不用模擬器就能玩原版。",
+    "ja": "1998年のPCレーシングゲーム『Viper Racing』を静的再コンパイルして、現代の Linux と Windows でエミュレータなしにネイティブ実行できるようにしたプロジェクト。",
+    "ko": "1998년 PC 레이싱 게임 Viper Racing을 정적 재컴파일하여 현대 Linux와 Windows에서 에뮬레이터 없이 네이티브로 실행할 수 있게 한 프로젝트입니다."
+  },
+  "sushi-shi/homm3-decomp": {
+    "en": "A matching decompilation of the classic PC strategy game Heroes of Might and Magic III, reconstructing its code so it can be rebuilt and understood.",
+    "zh-CN": "经典 PC 策略游戏《英雄无敌 III》的匹配反编译项目，把原版代码还原成可重新编译、便于理解的源代码。",
+    "zh-TW": "經典 PC 策略遊戲《英雄無敵 III》的匹配反編譯專案，把原版程式碼還原成可重新編譯、便於理解的原始碼。",
+    "ja": "クラシックPCストラテジーゲーム『Heroes of Might and Magic III』のマッチング逆コンパイル。元のコードを再ビルド可能なソースとして復元。",
+    "ko": "클래식 PC 전략 게임 Heroes of Might and Magic III의 매칭 디컴파일 프로젝트로, 원본 코드를 재빌드 가능하고 이해하기 쉬운 소스로 복원합니다."
+  },
+  "Producdevity/botw-wiiu-decomp": {
+    "en": "A community project that reconstructs the code of The Legend of Zelda: Breath of the Wild for the Wii U version into matching C++, with tools to help AI agents contribute.",
+    "zh-CN": "社区项目，把《塞尔达传说：旷野之息》Wii U 版的代码还原成可匹配的 C++，并提供工具帮助 AI 代理参与贡献。",
+    "zh-TW": "社群專案，把《薩爾達傳說：曠野之息》Wii U 版的程式碼還原成可匹配的 C++，並提供工具幫助 AI 代理參與貢獻。",
+    "ja": "『ゼルダの伝説 ブレス オブ ザ ワイルド』Wii U版のコードをマッチングする C++ に再構築するコミュニティプロジェクト。AIエージェントの貢献を助けるツール付き。",
+    "ko": "젤다의 전설: 브레스 오브 더 와일드 Wii U 버전의 코드를 매칭되는 C++로 재구성하는 커뮤니티 프로젝트로, AI 에이전트 기여를 돕는 도구가 포함되어 있습니다."
+  },
+  "consolesplayingconsoles/crazy-taxi-naomi-decomp": {
+    "en": "A decompilation of the Sega NAOMI arcade game Crazy Taxi, with example mods. You build it from your own game cart; no original code is included.",
+    "zh-CN": "世嘉 NAOMI 街机游戏《疯狂出租车》的反编译项目，附带示例模组。用你自己的卡带构建，仓库里不含原版代码。",
+    "zh-TW": "世嘉 NAOMI 街機遊戲《瘋狂計程車》的反編譯專案，附帶範例模組。用你自己的卡帶建構，倉庫裡不含原版程式碼。",
+    "ja": "セガ NAOMI アーケードゲーム『クレイジータクシー』の逆コンパイル。サンプルMOD付き。自分のカートからビルドし、オリジナルコードは含まれません。",
+    "ko": "세가 NAOMI 아케이드 게임 Crazy Taxi의 디컴파일 프로젝트로, 예시 모드가 포함되어 있습니다. 자신의 카트에서 빌드하며 원본 코드는 포함되지 않습니다."
+  },
+  "ProjectHorizons/Horizons": {
+    "en": "A fan-made static recompilation that turns Animal Crossing: New Horizons from the Nintendo Switch into a native port for Windows, Linux, macOS and Android.",
+    "zh-CN": "粉丝制作的静态重编译项目，把任天堂 Switch 上的《动物森友会：新地平线》做成 Windows、Linux、macOS 和 Android 的原生移植。",
+    "zh-TW": "粉絲製作的靜態重編譯專案，把任天堂 Switch 上的《動物森友會：新地平線》做成 Windows、Linux、macOS 和 Android 的原生移植。",
+    "ja": "ニンテンドースイッチの『あつまれ どうぶつの森』を静的再コンパイルで Windows、Linux、macOS、Android 向けネイティブポートにしたファンプロジェクト。",
+    "ko": "닌텐도 스위치의 모여봐요 동물의 숲을 정적 재컴파일로 Windows, Linux, macOS, Android용 네이티브 포트로 만든 팬 프로젝트입니다."
   }
 }

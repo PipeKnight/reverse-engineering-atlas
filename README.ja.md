@@ -6,7 +6,7 @@
 
 逆解析プロジェクト、ツール、エージェントのワークフローを対象・プラットフォーム・技術別に整理したカタログです。ゲームの逆コンパイルと再コンパイル、アプリの再実装、Android・JavaScript 解析、プロトコル、ファームウェアの既存成果を探せます。
 
-**755 件の項目 · 749 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
+**761 件の項目 · 755 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
 
 Switch 2 は編集上の優先項目であり、人気の実測順位ではありません。各分類は既存の累計 Star スナップショット順で、リアルタイムのトレンドではありません。取得日時は未記録、件数不明の項目は末尾です。全項目を保持しています。
 
@@ -480,6 +480,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/DarkRTA/rb3"><img src="https://upload.wikimedia.org/wikipedia/en/3/3b/Rock_Band_3_Game_Cover.jpg" width="160" alt="DarkRTA/rb3"></a></td><td><a href="https://github.com/DarkRTA/rb3"><b>rb3</b></a><br><sub>DarkRTA</sub></td><td>ロックバンド 3（Wii）を C++ へ逆コンパイル</td></tr>
 <tr><td><a href="https://github.com/VoltTMC/SonicColorsRecomp"><img src="images/badged/VoltTMC-SonicColorsRecomp.webp" alt="VoltTMC/SonicColorsRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/VoltTMC/SonicColorsRecomp"><b>SonicColorsRecomp</b></a><br><sub>VoltTMC</sub></td><td>クローズドソースの Wii ゲーム『ソニック カラーズ』を静的リコンパイルして PC ネイティブで動かせるようにしたもの。</td></tr>
 <tr><td><a href="https://github.com/Cenzo239/radiant-dawn-decomp"><img src="https://opengraph.githubassets.com/1/Cenzo239/radiant-dawn-decomp" width="160" alt="Cenzo239/radiant-dawn-decomp"></a></td><td><a href="https://github.com/Cenzo239/radiant-dawn-decomp"><b>radiant-dawn-decomp</b></a><br><sub>Cenzo239</sub></td><td>クローズドソースWiiゲーム『ファイアーエムブレム 暁の女神』のリテールROMからバイト単位で元のソースコードを再構築するマッチング逆コンパイルプロジェクト。</td></tr>
+<tr><td><a href="https://github.com/Producdevity/botw-wiiu-decomp"><img src="images/botw-wiiu-decomp-og.png" width="160" alt="Producdevity/botw-wiiu-decomp"></a></td><td><a href="https://github.com/Producdevity/botw-wiiu-decomp"><b>botw-wiiu-decomp</b></a><br><sub>Producdevity</sub></td><td>『ゼルダの伝説 ブレス オブ ザ ワイルド』Wii U版のコードをマッチングする C++ に再構築するコミュニティプロジェクト。AIエージェントの貢献を助けるツール付き。</td></tr>
 <tr><td><a href="https://github.com/lemiur/shsm-decomp">プレビューを表示できません · 元のプロジェクトへ</a></td><td><a href="https://github.com/lemiur/shsm-decomp"><b>shsm-decomp</b></a><br><sub>lemiur</sub></td><td>Wii のホラーゲーム『サイレントヒル シャッタードメモリーズ』のマッチング逆コンパイル。元のコンパイラが同じコードを出力する。</td></tr>
 <tr><td><a href="https://github.com/persecom/fe10-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/d/d4/Fire_Emblem_Radiant_Dawn_Box_Art.jpg" width="160" alt="persecom/fe10-decomp"></a></td><td><a href="https://github.com/persecom/fe10-decomp"><b>fe10-decomp</b></a><br><sub>persecom</sub></td><td>クローズドソースの Wii ゲーム『ファイアーエムブレム 暁の女神』を、自分のダンプからバイト単位で一致するソースに戻すデコンパイル。</td></tr>
 </table>
@@ -814,7 +815,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+56)</summary>
+<summary>このカテゴリをすべて表示 (+58)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -831,6 +832,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/otonomy/vampire-decomp"><img src="https://opengraph.githubassets.com/1/otonomy/vampire-decomp" width="160" alt="otonomy/vampire-decomp"></a></td><td><a href="https://github.com/otonomy/vampire-decomp"><b>vampire-decomp</b></a><br><sub>otonomy</sub></td><td>クローズドソースPCゲーム『ヴァンパイア：ザ・マスカレード – ブラッドラインズ』のリテールバイナリから元のソースコードを再構築するマッチング逆コンパイル。</td></tr>
 <tr><td></td><td><a href="https://github.com/scarface-decomp/scarface_decomp"><b>Scarface: The World Is Yours decompilation</b></a></td><td>2006年のPCゲーム『スカーフェイス：ザ・ワールド・イズ・ユアーズ』の元のC/C++ソースを逆コンパイルし、バイト単位で一致する再ビルドを可能にする。</td></tr>
 <tr><td><a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp"><img src="images/badged/Crusader-No-Regret-DECOMP.webp" alt="Crusader: No Regret DECOMP (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp"><b>Crusader: No Regret DECOMP</b></a></td><td>1996年のOrigin製クローズドソース等距シューター『Crusader: No Regret』のエンジンをゼロから書き直したオープンソース実装。自分のゲームデータを使って現代のWindowsとLinuxでネイティブに遊べる。</td></tr>
+<tr><td><a href="https://github.com/sushi-shi/homm3-decomp"><img src="images/homm3-decomp-og.png" width="160" alt="sushi-shi/homm3-decomp"></a></td><td><a href="https://github.com/sushi-shi/homm3-decomp"><b>homm3-decomp</b></a><br><sub>sushi-shi</sub></td><td>クラシックPCストラテジーゲーム『Heroes of Might and Magic III』のマッチング逆コンパイル。元のコードを再ビルド可能なソースとして復元。</td></tr>
 <tr><td><a href="https://github.com/gibbo101/ra2-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/d/d2/Cncyr-cover.jpg" width="160" alt="gibbo101/ra2-decomp"></a></td><td><a href="https://github.com/gibbo101/ra2-decomp"><b>ra2-decomp</b></a><br><sub>gibbo101</sub></td><td>クローズドソースの『コマンド＆コンカー：レッドアラート2 ユーリの復讐』を、元のバイナリとバイト単位で一致する読みやすい C++ ソースに復元。</td></tr>
 <tr><td><a href="https://github.com/cheviman/simpsons-decomp"><img src="https://upload.wikimedia.org/wikipedia/commons/0/00/The_Simpsons_Arcade_Game.jpg" width="160" alt="cheviman/simpsons-decomp"></a></td><td><a href="https://github.com/cheviman/simpsons-decomp"><b>simpsons-decomp</b></a><br><sub>cheviman</sub></td><td>コナミの1991年アーケード『ザ・シンプソンズ』を読みやすいCコードに逆コンパイル。フレーム単位でオリジナルと一致。ROMは自分で用意。</td></tr>
 <tr><td><a href="https://github.com/0xd34db8/LF2-decomp"><img src="https://raw.githubusercontent.com/0xd34db8/LF2-decomp/main/assets/hero.png" width="160" alt="0xd34db8/LF2-decomp"></a></td><td><a href="https://github.com/0xd34db8/LF2-decomp"><b>LF2-decomp</b></a><br><sub>0xd34db8</sub></td><td>クローズドソースの『Little Fighter 2』を現代の C++20 ソースに完全に逆コンパイルしたもの。元の x86 機械語とバイト単位で一致する。</td></tr>
@@ -867,6 +869,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/b63691816-beep/Spore-Decomp"><b>Spore decompilation</b></a></td><td>2008 年のゲーム『Spore』のバイナリからソースコードを再構築するコミュニティプロジェクト。一致する C++ デコンパイルを目指す。</td></tr>
 <tr><td><a href="https://github.com/Torisutan/racers2-pc-decomp"><img src="https://opengraph.githubassets.com/1/Torisutan/racers2-pc-decomp" width="160" alt="Torisutan/racers2-pc-decomp"></a></td><td><a href="https://github.com/Torisutan/racers2-pc-decomp"><b>racers2-pc-decomp</b></a><br><sub>Torisutan</sub></td><td>クローズドソースの PC 版レゴレーサーズ2 をゼロから逆コンパイルし、再コンパイルすると元のバイナリと完全に同じになることを目指します。</td></tr>
 <tr><td></td><td><a href="https://github.com/aBothe/open-s4"><b>S4Rebuild</b></a></td><td>オリジナルの『The Settlers IV』の重要な関数をC++で書き直し、古いバイナリを残したまま現代のシステムで動きやすくする</td></tr>
+<tr><td><a href="https://github.com/consolesplayingconsoles/crazy-taxi-naomi-decomp"><img src="images/crazy-taxi-naomi-og.png" width="160" alt="consolesplayingconsoles/crazy-taxi-naomi-decomp"></a></td><td><a href="https://github.com/consolesplayingconsoles/crazy-taxi-naomi-decomp"><b>crazy-taxi-naomi-decomp</b></a><br><sub>consolesplayingconsoles</sub></td><td>セガ NAOMI アーケードゲーム『クレイジータクシー』の逆コンパイル。サンプルMOD付き。自分のカートからビルドし、オリジナルコードは含まれません。</td></tr>
 <tr><td><a href="https://github.com/albovsky/nd-blackmoor-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/7/7e/Curse_of_Blackmoor_Manor_Coverart.png" width="160" alt="albovsky/nd-blackmoor-decomp"></a></td><td><a href="https://github.com/albovsky/nd-blackmoor-decomp"><b>nd-blackmoor-decomp</b></a><br><sub>albovsky</sub></td><td>PC アドベンチャー『Nancy Drew: Curse of Blackmoor Manor』の実行ファイルをマッチングするネイティブ C コードに再構築し、macOS ARM64 移植も提供するプロジェクト。</td></tr>
 <tr><td><a href="https://github.com/RangerXT/terminator-1991-decomp"><img src="https://opengraph.githubassets.com/1/RangerXT/terminator-1991-decomp" width="160" alt="RangerXT/terminator-1991-decomp"></a></td><td><a href="https://github.com/RangerXT/terminator-1991-decomp"><b>terminator-1991-decomp</b></a><br><sub>RangerXT</sub></td><td>クローズドソースのThe Terminator（1991年DOSゲーム）の無料オープンソース完全C逆コンパイル。すべてのルーチンをエミュレータ上のオリジナルと検証。ゲームファイルなし。</td></tr>
 <tr><td><a href="https://github.com/Syn34/openTIT"><img src="https://upload.wikimedia.org/wikipedia/en/4/40/Sly_Cooper_-_Thieves_in_Time_Cover_Art.jpg" width="160" alt="Syn34/openTIT"></a></td><td><a href="https://github.com/Syn34/openTIT"><b>openTIT</b></a><br><sub>Syn34</sub></td><td>PS3 ゲーム『Sly Cooper: Thieves in Time』を読みやすい C++ に戻し、PC でビルドして動かせるようにするデコンパイル。進捗約 29%。ゲームデータなし。</td></tr>
@@ -1141,7 +1144,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+170)</summary>
+<summary>このカテゴリをすべて表示 (+171)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -1312,6 +1315,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/JungHoonGhae/binstudio"><img src="https://raw.githubusercontent.com/JungHoonGhae/binstudio/main/assets/banner-light.svg" width="160" alt="JungHoonGhae/binstudio"></a></td><td><a href="https://github.com/JungHoonGhae/binstudio"><b>binstudio</b></a><br><sub>JungHoonGhae</sub></td><td>コンパイル済みの Windows/macOS/Linux プログラムを素早く読みやすい C とフローチャートに変換し、AI エージェントがその場で関数名を付けたり説明したりできるデスクトップアプリ。</td></tr>
 <tr><td><a href="https://github.com/AdilKhan19/patchhound"><img src="https://opengraph.githubassets.com/1/AdilKhan19/patchhound" width="160" alt="PatchHound"></a></td><td><a href="https://github.com/AdilKhan19/patchhound"><b>PatchHound</b></a></td><td>クローズドソースのバイナリ（ゲームパッチやファームウェアなど）の2バージョンを比較し、変更された関数を見つけ、ローカル AI でセキュリティ修正を説明するツール。エージェント向け MCP サーバー付き。</td></tr>
 <tr><td></td><td><a href="https://github.com/kumarjayaranga/buildbac"><b>buildbac</b></a><br><sub>kumarjayaranga</sub></td><td>ウェブサイトやアプリ、バイナリの中を調べ、AI コーディングエージェントが似たようなオリジナル版を作り直すのを助ける、依存ゼロのリバースエンジニアリング CLI と MCP サーバー。</td></tr>
+<tr><td><a href="https://github.com/finalpantasy/recomp-forge"><img src="images/recomp-forge-og.png" width="160" alt="finalpantasy/recomp-forge"></a></td><td><a href="https://github.com/finalpantasy/recomp-forge"><b>recomp-forge</b></a><br><sub>finalpantasy</sub></td><td>Rust で書かれた無料のオープンソースツールキット。所有している PC ゲームや Nintendo Switch ゲームの機械語を読みやすい C や Rust コードに変換してネイティブ実行できるようにし、Ghidra と REA からのエクスポートにも対応。</td></tr>
 <tr><td></td><td><a href="https://github.com/MistblastClear/UEBulkExport-rpocket"><b>UEBulkExport-rpocket</b></a><br><sub>MistblastClear</sub></td><td>Unreal Engine のゲームコンテナ（.pak / .utoc / .ucas）を丸ごと、テクスチャ・メッシュ・アニメ・音声・レベルが入ったフォルダに一括書き出すコマンドラインツール。</td></tr>
 <tr><td></td><td><a href="https://github.com/R0Y00/Xbox2Windows"><b>Xbox2Windows</b></a><br><sub>R0Y00</sub></td><td>Xbox Series X|S（Scarlett）の静的再コンパイル研究。マシンコードを C++、シェーダーを DXIL に変換し、x64 Windows + D3D12 でネイティブ実行。ソースビルドの CPU/GPU テストあり。フルゲーム起動は未検証。</td></tr>
 <tr><td></td><td><a href="https://github.com/nullbrik/RageForge"><b>RageForge</b></a><br><sub>nullbrik</sub></td><td>Rockstar の RAGE エンジン（GTA V、GTA VI、レッド・デッド・リデンプション2 で使われている）をリバースエンジニアリングするための独立したツールキット。ファイル形式とアセット検査に重点。</td></tr>
@@ -1340,7 +1344,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 この根拠付きサブセットは上のプラットフォーム・分野別一覧の項目を再掲します。REA に依存しない独立したツールやプロジェクトも収録しています。
 
 <details>
-<summary>REA タグ付き 67 項目を展開</summary>
+<summary>REA タグ付き 68 項目を展開</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -1405,6 +1409,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/romangalaxys10-spec/zcode-rea"><b>zcode-rea</b></a><br><sub>romangalaxys10-spec</sub></td><td>公式REAツールキットをラップしたZCodeプラグイン。AIエージェントが証拠付きでクローズドソースのバイナリやアプリ、サイトを逆解析できるようにする。</td></tr>
 <tr><td></td><td><a href="https://github.com/nextcode4u/jEnesisDS-Decomp-REA"><b>jEnesisDS-Decomp-REA</b></a><br><sub>nextcode4u</sub></td><td>REAとGhidraを使ったクローズドソースjEnesisDS 0.7.4（ニンテンドーDSのセガジェネシスエミュレータ）の無料オープンソース静的逆コンパイル。バイト単位で一致するROM再ビルド付き。</td></tr>
 <tr><td><a href="https://github.com/johnathanwbranson-commits/ReverseForge"><img src="images/badged/ReverseForge.webp" alt="ReverseForge (Windows)" width="160"></a></td><td><a href="https://github.com/johnathanwbranson-commits/ReverseForge"><b>ReverseForge</b></a></td><td>REA とその他のリバースエンジニアリングツールを一つのグラフィカルな画面にまとめた無料の Windows アプリ。クローズドソースのソフトを調べて、その結果をコーディング AI に渡せます。</td></tr>
+<tr><td><a href="https://github.com/finalpantasy/recomp-forge"><img src="images/recomp-forge-og.png" width="160" alt="finalpantasy/recomp-forge"></a></td><td><a href="https://github.com/finalpantasy/recomp-forge"><b>recomp-forge</b></a><br><sub>finalpantasy</sub></td><td>Rust で書かれた無料のオープンソースツールキット。所有している PC ゲームや Nintendo Switch ゲームの機械語を読みやすい C や Rust コードに変換してネイティブ実行できるようにし、Ghidra と REA からのエクスポートにも対応。</td></tr>
 <tr><td><a href="https://rea.tools/showcase/dx-ball/"><img src="images/showcase-dx-ball.png" width="160" alt="DX-Ball: sound-pan function"></a></td><td><a href="https://rea.tools/showcase/dx-ball/"><b>DX-Ball: sound-pan function</b></a></td><td>REA が DX-Ball の音響関数をバイト単位で一致する C に戻す過程</td></tr>
 <tr><td><a href="https://rea.tools/showcase/notion/"><img src="images/showcase-notion.png" width="160" alt="Notion: Electron clipboard bridge"></a></td><td><a href="https://rea.tools/showcase/notion/"><b>Notion: Electron clipboard bridge</b></a></td><td>Notion のコピー操作をページから IPC、メインプロセスまで追跡</td></tr>
 <tr><td><a href="https://rea.tools/showcase/th04/"><img src="images/showcase-th04.png" width="160" alt="TH04: PC-98 bullet-ring maths"></a></td><td><a href="https://rea.tools/showcase/th04/"><b>TH04: PC-98 bullet-ring maths</b></a></td><td>16 ビット DOS コードから東方幻想郷の弾幕角度計算を復元</td></tr>

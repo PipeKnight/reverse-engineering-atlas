@@ -2813,5 +2813,35 @@
     "og",
     "images/awesome-ai-craft-og.png",
     "GitHub OpenGraph image"
+  ],
+  "finalpantasy/recomp-forge": [
+    "og",
+    "images/recomp-forge-og.png",
+    "GitHub OpenGraph image for the recomp-forge repository"
+  ],
+  "kiiro94/ViperRecomp": [
+    "og",
+    "images/viperrecomp-og.png",
+    "GitHub OpenGraph image for ViperRecomp"
+  ],
+  "sushi-shi/homm3-decomp": [
+    "og",
+    "images/homm3-decomp-og.png",
+    "GitHub OpenGraph image for the homm3-decomp repository"
+  ],
+  "Producdevity/botw-wiiu-decomp": [
+    "og",
+    "images/botw-wiiu-decomp-og.png",
+    "GitHub OpenGraph image for botw-wiiu-decomp"
+  ],
+  "consolesplayingconsoles/crazy-taxi-naomi-decomp": [
+    "og",
+    "images/crazy-taxi-naomi-og.png",
+    "GitHub OpenGraph image for crazy-taxi-naomi-decomp"
+  ],
+  "ProjectHorizons/Horizons": [
+    "og",
+    "images/horizons-og.png",
+    "GitHub OpenGraph image for Project Horizons"
   ]
 }
