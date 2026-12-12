@@ -5325,5 +5325,40 @@
     "zh-TW": "粉絲製作的靜態重編譯專案，把任天堂 Switch 上的《動物森友會：新地平線》做成 Windows、Linux、macOS 和 Android 的原生移植。",
     "ja": "ニンテンドースイッチの『あつまれ どうぶつの森』を静的再コンパイルで Windows、Linux、macOS、Android 向けネイティブポートにしたファンプロジェクト。",
     "ko": "닌텐도 스위치의 모여봐요 동물의 숲을 정적 재컴파일로 Windows, Linux, macOS, Android용 네이티브 포트로 만든 팬 프로젝트입니다."
+  },
+  "ADHD-TISM/N2O-Nitrous-Oxide-Recomp": {
+    "en": "Turns the old PlayStation game N2O: Nitrous Oxide into a native PC program that runs without an emulator. You still need your own game disc.",
+    "zh-CN": "把老的PlayStation游戏《N2O: Nitrous Oxide》做成可以在电脑上直接运行的开源项目，不用模拟器。需要自己有游戏光盘。",
+    "zh-TW": "把老的PlayStation遊戲《N2O: Nitrous Oxide》做成可以在電腦上直接運行的開源專案，不用模擬器。需要自己有遊戲光碟。",
+    "ja": "古いPlayStationゲーム『N2O: Nitrous Oxide』をエミュレーターなしでPC上で動くネイティブプログラムにするオープンソースプロジェクト。自分のゲームディスクが必要です。",
+    "ko": "오래된 PlayStation 게임 N2O: Nitrous Oxide를 에뮬레이터 없이 PC에서 직접 실행되는 네이티브 프로그램으로 만드는 오픈소스 프로젝트. 자신의 게임 디스크가 필요합니다."
+  },
+  "gw2/armored-core-4-recomp": {
+    "en": "A native Windows version of the Xbox 360 game Armored Core 4, made by statically recompiling the original code with ReXGlue. Bring your own disc. Also has an early port of Armored Core: For Answer.",
+    "zh-CN": "用ReXGlue把Xbox 360游戏《装甲核心4》静态重编译成可以在Windows上直接运行的版本。需要自己有游戏光盘。里面还有早期的《装甲核心：答案》移植。",
+    "zh-TW": "用ReXGlue把Xbox 360遊戲《裝甲核心4》靜態重編譯成可以在Windows上直接運行的版本。需要自己有遊戲光碟。裡面還有早期的《裝甲核心：答案》移植。",
+    "ja": "ReXGlueを使ってXbox 360ゲーム『アーマード・コア4』を静的再コンパイルし、Windowsでネイティブに動くバージョンにしたもの。自分のディスクが必要。『アーマード・コア フォーアンサー』の初期ポートも含む。",
+    "ko": "ReXGlue를 사용해 Xbox 360 게임 아머드 코어 4를 정적 재컴파일하여 Windows에서 네이티브로 실행되는 버전으로 만든 프로젝트. 자신의 디스크가 필요. 아머드 코어: 포 앤서의 초기 포트도 포함."
+  },
+  "Zekken01/prey-decomp": {
+    "en": "A byte-matching decompilation of the 2006 game Prey, specifically the Mac i386 version of the closed-source original.",
+    "zh-CN": "对2006年游戏《掠食》（Prey）的字节级匹配反编译，针对的是原闭源游戏的Mac i386版本。",
+    "zh-TW": "對2006年遊戲《掠食》（Prey）的位元組級匹配反編譯，針對的是原閉源遊戲的Mac i386版本。",
+    "ja": "2006年のゲーム『Prey』のバイト一致デコンパイル。元のクローズドソースゲームのMac i386版を対象。",
+    "ko": "2006년 게임 Prey의 바이트 매칭 디컴파일. 원본 클로즈드 소스 게임의 Mac i386 버전을 대상으로 함."
+  },
+  "OhrElyon26/dplayx": {
+    "en": "A clean-room open-source Rust rewrite of Microsoft’s old DirectPlay networking library (versions 2/3/4 plus Lobby) so Windows programs can use it without the original closed-source DLL.",
+    "zh-CN": "用Rust从零干净重写了微软老的DirectPlay网络库（2/3/4版加Lobby），让Windows程序不用原来的闭源DLL也能用它。",
+    "zh-TW": "用Rust從零乾淨重寫了微軟老的DirectPlay網路庫（2/3/4版加Lobby），讓Windows程式不用原來的閉源DLL也能用它。",
+    "ja": "Microsoftの古いDirectPlayネットワークライブラリ（バージョン2/3/4＋Lobby）をクリーンルームでRustでゼロから書き直したもの。元のクローズドソースDLLなしでWindowsプログラムが使える。",
+    "ko": "Microsoft의 오래된 DirectPlay 네트워킹 라이브러리(버전 2/3/4 + Lobby)를 클린룸 방식으로 Rust로 처음부터 다시 작성한 것. 원본 클로즈드 소스 DLL 없이 Windows 프로그램이 사용할 수 있음."
+  },
+  "azlan/hhd": {
+    "en": "A clean-room open-source Rust version of the popular HxD hex editor, with support for very large files, a modern interface, data inspection, find/replace and checksums.",
+    "zh-CN": "从零干净重写了一个类似著名十六进制编辑器HxD的开源Rust版本，支持超大文件、现代界面、数据检查、查找替换和校验和。",
+    "zh-TW": "從零乾淨重寫了一個類似著名十六進位編輯器HxD的開源Rust版本，支援超大檔案、現代介面、資料檢查、尋找取代和校驗和。",
+    "ja": "人気のHxDヘックスエディタのクリーンルームRust版。超大容量ファイル対応、モダンなUI、データインスペクタ、検索・置換、チェックサム機能付き。",
+    "ko": "인기 있는 HxD 헥스 에디터의 클린룸 Rust 버전. 초대형 파일 지원, 현대적인 인터페이스, 데이터 검사, 찾기/바꾸기, 체크섬 기능 포함."
   }
 }

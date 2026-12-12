@@ -6086,5 +6086,45 @@
     "https://github.com/ProjectHorizons/Horizons",
     "No",
     "Fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android via static recompilation."
+  ],
+  [
+    "ps1",
+    "remake",
+    "ADHD-TISM/N2O-Nitrous-Oxide-Recomp",
+    "https://github.com/ADHD-TISM/N2O-Nitrous-Oxide-Recomp",
+    "No",
+    "Native PC static recompilation of N2O: Nitrous Oxide (PS1). Bring your own disc."
+  ],
+  [
+    "xbox",
+    "remake",
+    "gw2/armored-core-4-recomp",
+    "https://github.com/gw2/armored-core-4-recomp",
+    "No",
+    "Native Windows static recompilation of Armored Core 4 (Xbox 360) using ReXGlue. Bring your own disc; also early For Answer port."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Zekken01/prey-decomp",
+    "https://github.com/Zekken01/prey-decomp",
+    "No",
+    "Byte-matching decompilation of Prey (2006) Mac i386 build."
+  ],
+  [
+    "protocol",
+    "",
+    "OhrElyon26/dplayx",
+    "https://github.com/OhrElyon26/dplayx",
+    "No",
+    "Clean-room Rust reimplementation of Microsoft DirectPlay 2/3/4 + Lobby for Windows x86."
+  ],
+  [
+    "tooling",
+    "",
+    "azlan/hhd",
+    "https://github.com/azlan/hhd",
+    "No",
+    "Clean-room Rust clone of the HxD hex editor workflow with piece-table core for multi-GB files and egui frontend."
   ]
 ]
