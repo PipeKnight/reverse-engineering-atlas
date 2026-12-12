@@ -5992,6 +5992,142 @@
     "Matching decompilation effort for Shadow Man on Nintendo 64."
   ],
   [
+    "switch",
+    "recomp",
+    "zWalt01/Country-Box",
+    "https://github.com/zWalt01/Country-Box",
+    "No",
+    "Native Linux/Steam Deck recomp of DKCR HD and Tropical Freeze"
+  ],
+  [
+    "xbox",
+    "recomp",
+    "machinebreak/mk9-lauta",
+    "https://github.com/machinebreak/mk9-lauta",
+    "No",
+    "Native PC recomp of Mortal Kombat 9 Komplete Edition with rollback netcode"
+  ],
+  [
+    "tooling",
+    "",
+    "sai2fast/zword",
+    "https://github.com/sai2fast/zword",
+    "No",
+    "Fast reverse-engineering engine for AI agents; decompiles whole binaries in seconds"
+  ],
+  [
+    "tooling",
+    "",
+    "isledecomp/reprobit",
+    "https://github.com/isledecomp/reprobit",
+    "No",
+    "Deterministic binary reproduction framework for matching decomp projects"
+  ],
+  [
+    "tooling",
+    "",
+    "sqwu/rea-gems",
+    "https://github.com/sqwu/rea-gems",
+    "Yes",
+    "Auto-updated gallery of excellent REA reverse-engineering cases"
+  ],
+  [
+    "tooling",
+    "",
+    "giacomo-folli/awesome-ai-craft",
+    "https://github.com/giacomo-folli/awesome-ai-craft",
+    "No",
+    "Curated list of AI-driven clean-room reimplementations and RE projects"
+  ],
+  [
+    "tooling",
+    "",
+    "finalpantasy/recomp-forge",
+    "https://github.com/finalpantasy/recomp-forge",
+    "Yes",
+    "Static recompilation toolkit in Rust for PC and Switch binaries you own, with Ghidra/REA export and differential testing."
+  ],
+  [
+    "pc",
+    "recomp",
+    "kiiro94/ViperRecomp",
+    "https://github.com/kiiro94/ViperRecomp",
+    "No",
+    "Static recompilation of the 1998 PC racing game Viper Racing for native Linux and Windows."
+  ],
+  [
+    "pc",
+    "decomp",
+    "sushi-shi/homm3-decomp",
+    "https://github.com/sushi-shi/homm3-decomp",
+    "No",
+    "Matching decompilation of the PC strategy game Heroes of Might and Magic III."
+  ],
+  [
+    "wii",
+    "decomp",
+    "Producdevity/botw-wiiu-decomp",
+    "https://github.com/Producdevity/botw-wiiu-decomp",
+    "No",
+    "Community C++ reconstruction of The Legend of Zelda: Breath of the Wild for Wii U with matching and agent tools."
+  ],
+  [
+    "pc",
+    "decomp",
+    "consolesplayingconsoles/crazy-taxi-naomi-decomp",
+    "https://github.com/consolesplayingconsoles/crazy-taxi-naomi-decomp",
+    "No",
+    "Decompilation of the arcade game Crazy Taxi (Sega NAOMI) with example mods; builds from your own cart."
+  ],
+  [
+    "switch",
+    "recomp",
+    "ProjectHorizons/Horizons",
+    "https://github.com/ProjectHorizons/Horizons",
+    "No",
+    "Fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android via static recompilation."
+  ],
+  [
+    "ps1",
+    "remake",
+    "ADHD-TISM/N2O-Nitrous-Oxide-Recomp",
+    "https://github.com/ADHD-TISM/N2O-Nitrous-Oxide-Recomp",
+    "No",
+    "Native PC static recompilation of N2O: Nitrous Oxide (PS1). Bring your own disc."
+  ],
+  [
+    "xbox",
+    "remake",
+    "gw2/armored-core-4-recomp",
+    "https://github.com/gw2/armored-core-4-recomp",
+    "No",
+    "Native Windows static recompilation of Armored Core 4 (Xbox 360) using ReXGlue. Bring your own disc; also early For Answer port."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Zekken01/prey-decomp",
+    "https://github.com/Zekken01/prey-decomp",
+    "No",
+    "Byte-matching decompilation of Prey (2006) Mac i386 build."
+  ],
+  [
+    "protocol",
+    "",
+    "OhrElyon26/dplayx",
+    "https://github.com/OhrElyon26/dplayx",
+    "No",
+    "Clean-room Rust reimplementation of Microsoft DirectPlay 2/3/4 + Lobby for Windows x86."
+  ],
+  [
+    "tooling",
+    "",
+    "azlan/hhd",
+    "https://github.com/azlan/hhd",
+    "No",
+    "Clean-room Rust clone of the HxD hex editor workflow with piece-table core for multi-GB files and egui frontend."
+  ],
+  [
     "pc",
     "remake",
     "PipeKnight/drig-race-driver",

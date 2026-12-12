@@ -5242,6 +5242,125 @@
     "ja": "ニンテンドウ64版シャドウマンのマッチング逆コンパイルプロジェクト。",
     "ko": "닌텐도 64 버전 섀도우 맨의 매칭 디컴파일 프로젝트."
   },
+  "zWalt01/Country-Box": {
+    "en": "Turns the Switch versions of Donkey Kong Country Returns HD and Tropical Freeze into native Linux and Steam Deck games you build from your own dump.",
+    "zh-CN": "把 Switch 版的《大金刚 国家归来 HD》和《大金刚 热带冻原》做成原生 Linux / Steam Deck 游戏，用你自己的卡带提取文件在本地编译。",
+    "zh-TW": "把 Switch 版的《大金剛 國家歸來 HD》和《大金剛 熱帶凍原》做成原生 Linux / Steam Deck 遊戲，用你自己的卡帶提取檔案在本地編譯。",
+    "ja": "Switch版『ドンキーコング リターンズ HD』と『トロピカルフリーズ』を、自分のダンプからネイティブなLinux/Steam Deck用ゲームに変換する。",
+    "ko": "스위치 버전의 동키콩 컨트리 리턴즈 HD와 트로피컬 프리즈를 자신의 덤프에서 네이티브 리눅스/스팀덱 게임으로 만드는 재컴파일 프로젝트."
+  },
+  "machinebreak/mk9-lauta": {
+    "en": "Runs the Xbox 360 version of Mortal Kombat 9 Komplete Edition as a native Windows/Linux game with rollback netcode, built from your own disc image.",
+    "zh-CN": "把 Xbox 360 版《真人快打9 完整版》做成原生 Windows/Linux 游戏，带回滚联机，用你自己的光盘镜像在本地构建。",
+    "zh-TW": "把 Xbox 360 版《真人快打9 完整版》做成原生 Windows/Linux 遊戲，帶回滾聯機，用你自己的光碟映像在本地建置。",
+    "ja": "Xbox 360版『モータルコンバット9 コンプリートエディション』を、自分のディスクイメージからロールバックネットコード付きのネイティブWindows/Linuxゲームにする。",
+    "ko": "Xbox 360 버전 모탈 컴뱃 9 컴플리트 에디션을 자신의 디스크 이미지로 롤백 넷코드가 있는 네이티브 Windows/Linux 게임으로 실행."
+  },
+  "sai2fast/zword": {
+    "en": "A fast reverse-engineering engine made for AI agents: decompiles entire binaries in seconds and backs every answer with the original bytes.",
+    "zh-CN": "专为 AI 代理打造的快速逆向工程引擎：几秒钟内反编译整个二进制文件，每个答案都有原始字节作为证据。",
+    "zh-TW": "專為 AI 代理打造的快速逆向工程引擎：幾秒鐘內反編譯整個二進位檔案，每個答案都有原始位元組作為證據。",
+    "ja": "AIエージェント向けの高速リバースエンジニアリングエンジン。バイナリ全体を数秒で逆コンパイルし、すべての回答を元のバイトで裏付ける。",
+    "ko": "AI 에이전트를 위해 만든 빠른 리버스 엔지니어링 엔진: 전체 바이너리를 몇 초 만에 디컴파일하고 모든 답변을 원본 바이트로 뒷받침."
+  },
+  "isledecomp/reprobit": {
+    "en": "Helps matching decompilation projects rebuild old software byte-for-byte with the original compiler and prove the result is trustworthy.",
+    "zh-CN": "帮助匹配反编译项目用原版编译器逐字节重建老软件，并证明结果可信。",
+    "zh-TW": "幫助匹配反編譯專案用原版編譯器逐位元組重建老軟體，並證明結果可信。",
+    "ja": "マッチングデコンパイルプロジェクトがオリジナルコンパイラで古いソフトウェアをバイト単位で再構築し、結果が信頼できることを証明するのを助ける。",
+    "ko": "매칭 디컴파일 프로젝트가 원래 컴파일러로 오래된 소프트웨어를 바이트 단위로 재구축하고 결과를 신뢰할 수 있음을 증명하도록 돕습니다."
+  },
+  "sqwu/rea-gems": {
+    "en": "A curated, automatically updated gallery of the best reverse-engineering cases people have done with the REA toolkit.",
+    "zh-CN": "精选并自动更新的 REA 工具包优秀逆向工程案例画廊。",
+    "zh-TW": "精選並自動更新的 REA 工具包優秀逆向工程案例畫廊。",
+    "ja": "REAツールキットで作られた優秀なリバースエンジニアリング事例の厳選・自動更新ギャラリー。",
+    "ko": "REA 툴킷으로 만든 훌륭한 리버스 엔지니어링 사례의 엄선된 자동 업데이트 갤러리."
+  },
+  "giacomo-folli/awesome-ai-craft": {
+    "en": "A curated list of software and games rebuilt from scratch with AI-driven clean-room reimplementation and reverse engineering.",
+    "zh-CN": "精选列表：用 AI 驱动的净室重实现和逆向工程从零重写的软件与游戏。",
+    "zh-TW": "精選列表：用 AI 驅動的淨室重實現和逆向工程從零重寫的軟體與遊戲。",
+    "ja": "AI駆動のクリーンルーム再実装とリバースエンジニアリングでゼロから再構築されたソフトウェアとゲームの厳選リスト。",
+    "ko": "AI 기반 클린룸 재구현과 리버스 엔지니어링으로 처음부터 다시 만든 소프트웨어와 게임의 엄선된 목록."
+  },
+  "finalpantasy/recomp-forge": {
+    "en": "A free open-source toolkit written in Rust that turns the machine code of PC games or Nintendo Switch games you already own into readable C or Rust code, so you can run them natively, with support for exporting from Ghidra and REA.",
+    "zh-CN": "用 Rust 写的免费开源工具箱，能把你已经拥有的 PC 游戏或任天堂 Switch 游戏的机器码转换成可读的 C 或 Rust 代码，从而原生运行，并支持从 Ghidra 和 REA 导出。",
+    "zh-TW": "用 Rust 寫的免費開源工具箱，能把你已經擁有的 PC 遊戲或任天堂 Switch 遊戲的機器碼轉換成可讀的 C 或 Rust 程式碼，從而原生執行，並支援從 Ghidra 和 REA 匯出。",
+    "ja": "Rust で書かれた無料のオープンソースツールキット。所有している PC ゲームや Nintendo Switch ゲームの機械語を読みやすい C や Rust コードに変換してネイティブ実行できるようにし、Ghidra と REA からのエクスポートにも対応。",
+    "ko": "Rust로 작성된 무료 오픈소스 툴킷. 이미 소유한 PC 게임이나 닌텐도 스위치 게임의 기계어를 읽기 쉬운 C나 Rust 코드로 변환해 네이티브로 실행할 수 있게 하며, Ghidra와 REA 내보내기를 지원합니다."
+  },
+  "kiiro94/ViperRecomp": {
+    "en": "A static recompilation that turns the 1998 PC racing game Viper Racing into a native program for modern Linux and Windows, so you can play the original without an emulator.",
+    "zh-CN": "把 1998 年的 PC 赛车游戏《Viper Racing》静态重编译成现代 Linux 和 Windows 的原生程序，不用模拟器就能玩原版。",
+    "zh-TW": "把 1998 年的 PC 賽車遊戲《Viper Racing》靜態重編譯成現代 Linux 和 Windows 的原生程式，不用模擬器就能玩原版。",
+    "ja": "1998年のPCレーシングゲーム『Viper Racing』を静的再コンパイルして、現代の Linux と Windows でエミュレータなしにネイティブ実行できるようにしたプロジェクト。",
+    "ko": "1998년 PC 레이싱 게임 Viper Racing을 정적 재컴파일하여 현대 Linux와 Windows에서 에뮬레이터 없이 네이티브로 실행할 수 있게 한 프로젝트입니다."
+  },
+  "sushi-shi/homm3-decomp": {
+    "en": "A matching decompilation of the classic PC strategy game Heroes of Might and Magic III, reconstructing its code so it can be rebuilt and understood.",
+    "zh-CN": "经典 PC 策略游戏《英雄无敌 III》的匹配反编译项目，把原版代码还原成可重新编译、便于理解的源代码。",
+    "zh-TW": "經典 PC 策略遊戲《英雄無敵 III》的匹配反編譯專案，把原版程式碼還原成可重新編譯、便於理解的原始碼。",
+    "ja": "クラシックPCストラテジーゲーム『Heroes of Might and Magic III』のマッチング逆コンパイル。元のコードを再ビルド可能なソースとして復元。",
+    "ko": "클래식 PC 전략 게임 Heroes of Might and Magic III의 매칭 디컴파일 프로젝트로, 원본 코드를 재빌드 가능하고 이해하기 쉬운 소스로 복원합니다."
+  },
+  "Producdevity/botw-wiiu-decomp": {
+    "en": "A community project that reconstructs the code of The Legend of Zelda: Breath of the Wild for the Wii U version into matching C++, with tools to help AI agents contribute.",
+    "zh-CN": "社区项目，把《塞尔达传说：旷野之息》Wii U 版的代码还原成可匹配的 C++，并提供工具帮助 AI 代理参与贡献。",
+    "zh-TW": "社群專案，把《薩爾達傳說：曠野之息》Wii U 版的程式碼還原成可匹配的 C++，並提供工具幫助 AI 代理參與貢獻。",
+    "ja": "『ゼルダの伝説 ブレス オブ ザ ワイルド』Wii U版のコードをマッチングする C++ に再構築するコミュニティプロジェクト。AIエージェントの貢献を助けるツール付き。",
+    "ko": "젤다의 전설: 브레스 오브 더 와일드 Wii U 버전의 코드를 매칭되는 C++로 재구성하는 커뮤니티 프로젝트로, AI 에이전트 기여를 돕는 도구가 포함되어 있습니다."
+  },
+  "consolesplayingconsoles/crazy-taxi-naomi-decomp": {
+    "en": "A decompilation of the Sega NAOMI arcade game Crazy Taxi, with example mods. You build it from your own game cart; no original code is included.",
+    "zh-CN": "世嘉 NAOMI 街机游戏《疯狂出租车》的反编译项目，附带示例模组。用你自己的卡带构建，仓库里不含原版代码。",
+    "zh-TW": "世嘉 NAOMI 街機遊戲《瘋狂計程車》的反編譯專案，附帶範例模組。用你自己的卡帶建構，倉庫裡不含原版程式碼。",
+    "ja": "セガ NAOMI アーケードゲーム『クレイジータクシー』の逆コンパイル。サンプルMOD付き。自分のカートからビルドし、オリジナルコードは含まれません。",
+    "ko": "세가 NAOMI 아케이드 게임 Crazy Taxi의 디컴파일 프로젝트로, 예시 모드가 포함되어 있습니다. 자신의 카트에서 빌드하며 원본 코드는 포함되지 않습니다."
+  },
+  "ProjectHorizons/Horizons": {
+    "en": "A fan-made static recompilation that turns Animal Crossing: New Horizons from the Nintendo Switch into a native port for Windows, Linux, macOS and Android.",
+    "zh-CN": "粉丝制作的静态重编译项目，把任天堂 Switch 上的《动物森友会：新地平线》做成 Windows、Linux、macOS 和 Android 的原生移植。",
+    "zh-TW": "粉絲製作的靜態重編譯專案，把任天堂 Switch 上的《動物森友會：新地平線》做成 Windows、Linux、macOS 和 Android 的原生移植。",
+    "ja": "ニンテンドースイッチの『あつまれ どうぶつの森』を静的再コンパイルで Windows、Linux、macOS、Android 向けネイティブポートにしたファンプロジェクト。",
+    "ko": "닌텐도 스위치의 모여봐요 동물의 숲을 정적 재컴파일로 Windows, Linux, macOS, Android용 네이티브 포트로 만든 팬 프로젝트입니다."
+  },
+  "ADHD-TISM/N2O-Nitrous-Oxide-Recomp": {
+    "en": "Turns the old PlayStation game N2O: Nitrous Oxide into a native PC program that runs without an emulator. You still need your own game disc.",
+    "zh-CN": "把老的PlayStation游戏《N2O: Nitrous Oxide》做成可以在电脑上直接运行的开源项目，不用模拟器。需要自己有游戏光盘。",
+    "zh-TW": "把老的PlayStation遊戲《N2O: Nitrous Oxide》做成可以在電腦上直接運行的開源專案，不用模擬器。需要自己有遊戲光碟。",
+    "ja": "古いPlayStationゲーム『N2O: Nitrous Oxide』をエミュレーターなしでPC上で動くネイティブプログラムにするオープンソースプロジェクト。自分のゲームディスクが必要です。",
+    "ko": "오래된 PlayStation 게임 N2O: Nitrous Oxide를 에뮬레이터 없이 PC에서 직접 실행되는 네이티브 프로그램으로 만드는 오픈소스 프로젝트. 자신의 게임 디스크가 필요합니다."
+  },
+  "gw2/armored-core-4-recomp": {
+    "en": "A native Windows version of the Xbox 360 game Armored Core 4, made by statically recompiling the original code with ReXGlue. Bring your own disc. Also has an early port of Armored Core: For Answer.",
+    "zh-CN": "用ReXGlue把Xbox 360游戏《装甲核心4》静态重编译成可以在Windows上直接运行的版本。需要自己有游戏光盘。里面还有早期的《装甲核心：答案》移植。",
+    "zh-TW": "用ReXGlue把Xbox 360遊戲《裝甲核心4》靜態重編譯成可以在Windows上直接運行的版本。需要自己有遊戲光碟。裡面還有早期的《裝甲核心：答案》移植。",
+    "ja": "ReXGlueを使ってXbox 360ゲーム『アーマード・コア4』を静的再コンパイルし、Windowsでネイティブに動くバージョンにしたもの。自分のディスクが必要。『アーマード・コア フォーアンサー』の初期ポートも含む。",
+    "ko": "ReXGlue를 사용해 Xbox 360 게임 아머드 코어 4를 정적 재컴파일하여 Windows에서 네이티브로 실행되는 버전으로 만든 프로젝트. 자신의 디스크가 필요. 아머드 코어: 포 앤서의 초기 포트도 포함."
+  },
+  "Zekken01/prey-decomp": {
+    "en": "A byte-matching decompilation of the 2006 game Prey, specifically the Mac i386 version of the closed-source original.",
+    "zh-CN": "对2006年游戏《掠食》（Prey）的字节级匹配反编译，针对的是原闭源游戏的Mac i386版本。",
+    "zh-TW": "對2006年遊戲《掠食》（Prey）的位元組級匹配反編譯，針對的是原閉源遊戲的Mac i386版本。",
+    "ja": "2006年のゲーム『Prey』のバイト一致デコンパイル。元のクローズドソースゲームのMac i386版を対象。",
+    "ko": "2006년 게임 Prey의 바이트 매칭 디컴파일. 원본 클로즈드 소스 게임의 Mac i386 버전을 대상으로 함."
+  },
+  "OhrElyon26/dplayx": {
+    "en": "A clean-room open-source Rust rewrite of Microsoft’s old DirectPlay networking library (versions 2/3/4 plus Lobby) so Windows programs can use it without the original closed-source DLL.",
+    "zh-CN": "用Rust从零干净重写了微软老的DirectPlay网络库（2/3/4版加Lobby），让Windows程序不用原来的闭源DLL也能用它。",
+    "zh-TW": "用Rust從零乾淨重寫了微軟老的DirectPlay網路庫（2/3/4版加Lobby），讓Windows程式不用原來的閉源DLL也能用它。",
+    "ja": "Microsoftの古いDirectPlayネットワークライブラリ（バージョン2/3/4＋Lobby）をクリーンルームでRustでゼロから書き直したもの。元のクローズドソースDLLなしでWindowsプログラムが使える。",
+    "ko": "Microsoft의 오래된 DirectPlay 네트워킹 라이브러리(버전 2/3/4 + Lobby)를 클린룸 방식으로 Rust로 처음부터 다시 작성한 것. 원본 클로즈드 소스 DLL 없이 Windows 프로그램이 사용할 수 있음."
+  },
+  "azlan/hhd": {
+    "en": "A clean-room open-source Rust version of the popular HxD hex editor, with support for very large files, a modern interface, data inspection, find/replace and checksums.",
+    "zh-CN": "从零干净重写了一个类似著名十六进制编辑器HxD的开源Rust版本，支持超大文件、现代界面、数据检查、查找替换和校验和。",
+    "zh-TW": "從零乾淨重寫了一個類似著名十六進位編輯器HxD的開源Rust版本，支援超大檔案、現代介面、資料檢查、尋找取代和校驗和。",
+    "ja": "人気のHxDヘックスエディタのクリーンルームRust版。超大容量ファイル対応、モダンなUI、データインスペクタ、検索・置換、チェックサム機能付き。",
+    "ko": "인기 있는 HxD 헥스 에디터의 클린룸 Rust 버전. 초대형 파일 지원, 현대적인 인터페이스, 데이터 검사, 찾기/바꾸기, 체크섬 기능 포함."
+  },
   "PipeKnight/drig-race-driver": {
     "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
     "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
