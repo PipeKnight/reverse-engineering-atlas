@@ -2843,5 +2843,45 @@
     "og",
     "images/horizons-og.png",
     "GitHub OpenGraph image for Project Horizons"
+  ],
+  "Vyzroh/mp7-recomp": [
+    "og",
+    "images/mp7-recomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "rages4calm/g-nome-recomp": [
+    "og",
+    "images/g-nome-recomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "ogdanimal/FFDimensions-Recomp": [
+    "og",
+    "images/ffdimensions-recomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "NivedV1/stranded2-mysteries-of-time-decompilation": [
+    "og",
+    "images/stranded2-decomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "chrisc06/NFS-The-Run-android-Recomp": [
+    "og",
+    "images/nfs-the-run-recomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "amritadyne/White-Knight-Chronicles-2-JP-Byte-Match": [
+    "og",
+    "images/wkc2-jp-decomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "idealcreativebr/gitlab-sonicdcer--starfox64recomp": [
+    "og",
+    "images/starfox64recomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "idealcreativebr/gitlab-sonicdcer--mariokart64recomp": [
+    "og",
+    "images/mariokart64recomp-og.png",
+    "GitHub OpenGraph image"
   ]
 }
