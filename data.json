@@ -6238,5 +6238,53 @@
     "https://github.com/idealcreativebr/gitlab-sonicdcer--mariokart64recomp",
     "No",
     "Public GitHub mirror of Mario Kart 64 static recompilation. Bring your own ROM."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "almost-drowned-rat/Orta-Recompiled",
+    "https://github.com/almost-drowned-rat/Orta-Recompiled",
+    "No",
+    "Static recompilation of Panzer Dragoon Orta (Xbox) to native PC with Vulkan. Bring your own disc."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "almost-drowned-rat/THPS2X-Recompiled",
+    "https://github.com/almost-drowned-rat/THPS2X-Recompiled",
+    "No",
+    "Static recompilation of Tony Hawk's Pro Skater 2X (Xbox) to native PC with Vulkan. Bring your own disc."
+  ],
+  [
+    "switch",
+    "decomp",
+    "K0NL/B2recomp",
+    "https://github.com/K0NL/B2recomp",
+    "No",
+    "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds from your own dump."
+  ],
+  [
+    "pc",
+    "decomp",
+    "TeamGDB/Yakumo",
+    "https://github.com/TeamGDB/Yakumo",
+    "No",
+    "Native port of Monster Hunter Portable 3rd HD Ver. (PSP) via static recompilation. Vulkan + SDL3. Bring your own copy."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "TheBozos/SoulCaliburIII_Recomp",
+    "https://github.com/TheBozos/SoulCaliburIII_Recomp",
+    "No",
+    "Soulcalibur III (PS2) static recompilation with PS2Recomp. Configs and notes only; no game data."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "almost-drowned-rat/ZoneOfTheEnders-Recompiled",
+    "https://github.com/almost-drowned-rat/ZoneOfTheEnders-Recompiled",
+    "No",
+    "Static recompilation of Zone of the Enders (PS2) to native PC with Vulkan. Your disc translated on first start."
   ]
 ]
