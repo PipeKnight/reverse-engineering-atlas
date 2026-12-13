@@ -5402,5 +5402,61 @@
     "zh-TW": "實驗性的乾淨室工具包，幫助把你已擁有的 Windows x86-64 遊戲移植到蘋果晶片 Mac，使用原生 Metal 圖形和 ARM64 執行時，不依賴原閉源程式碼。",
     "ja": "実験的なクリーンルームツールキット。すでに所有しているWindows x86-64ゲームをAppleシリコンMacに、ネイティブMetalグラフィックスとARM64ランタイムで移植するためのもの（元のクローズドソースコードは使用しない）。",
     "ko": "실험적인 클린룸 툴킷. 이미 소유한 Windows x86-64 게임을 Apple Silicon Mac으로 네이티브 Metal 그래픽과 ARM64 런타임으로 포팅하는 데 도움 (원본 폐쇄형 코드 사용 안 함)."
+  },
+  "Vyzroh/mp7-recomp": {
+    "en": "Turns the original closed-source GameCube game Mario Party 7 into a native PC port by static recompilation. You need your own disc.",
+    "zh-CN": "把原来闭源的 GameCube 游戏《马里奥派对 7》通过静态重编译做成能在电脑上原生运行的版本。需要你自己准备光盘。",
+    "zh-TW": "把原本閉源的 GameCube 遊戲《瑪利歐派對 7》透過靜態重編譯做成能在電腦上原生執行的版本。需要你自己準備光碟。",
+    "ja": "元のクローズドソースのゲームキューブ版『マリオパーティ7』を静的再コンパイルでネイティブPC移植にしたもの。自分のディスクが必要。",
+    "ko": "원래 폐쇄형 소스인 게임큐브 게임 마리오 파티 7을 정적 재컴파일로 네이티브 PC 포트로 만든 프로젝트. 자신의 디스크가 필요합니다."
+  },
+  "rages4calm/g-nome-recomp": {
+    "en": "Recompiles the 1997 closed-source PC mech game G-Nome so it runs natively on modern Windows with better graphics and multiplayer. Bring your own disc.",
+    "zh-CN": "把 1997 年闭源的电脑机甲游戏《G-Nome》重新编译成能在现代 Windows 上原生运行的版本，支持更好画质和多人联机。需要你自己准备光盘。",
+    "zh-TW": "把 1997 年閉源的電腦機甲遊戲《G-Nome》重新編譯成能在現代 Windows 上原生執行的版本，支援更好畫質和多人連線。需要你自己準備光碟。",
+    "ja": "1997年のクローズドソースPCメカゲーム『G-Nome』を現代のWindowsでネイティブに動くよう再コンパイル。グラフィックとマルチプレイが改善。自分のディスクが必要。",
+    "ko": "1997년 폐쇄형 소스 PC 메카 게임 G-Nome를 현대 Windows에서 네이티브로 실행되도록 재컴파일. 더 나은 그래픽과 멀티플레이 지원. 자신의 디스크 필요."
+  },
+  "ogdanimal/FFDimensions-Recomp": {
+    "en": "Static recompilation that turns the closed-source Android game Final Fantasy Dimensions into a native port for Windows, Linux and macOS. Bring your own game.",
+    "zh-CN": "通过静态重编译，把原来闭源的安卓游戏《最终幻想维度》做成能在 Windows、Linux、macOS 上原生运行的版本。需要你自己准备游戏。",
+    "zh-TW": "透過靜態重編譯，把原本閉源的 Android 遊戲《最終幻想維度》做成能在 Windows、Linux、macOS 上原生執行的版本。需要你自己準備遊戲。",
+    "ja": "クローズドソースのAndroidゲーム『ファイナルファンタジー ディメンションズ』を静的再コンパイルでWindows/Linux/macOSのネイティブ移植にしたもの。自分のゲームが必要。",
+    "ko": "폐쇄형 소스 Android 게임 파이널 판타지 디멘션스를 정적 재컴파일로 Windows/Linux/macOS 네이티브 포트로 만든 프로젝트. 자신의 게임 필요."
+  },
+  "NivedV1/stranded2-mysteries-of-time-decompilation": {
+    "en": "Decompiles and analyzes the closed-source J2ME mobile game Stranded 2: Mysteries of Time, recovering its maps, sprites and resources.",
+    "zh-CN": "反编译并分析原来闭源的 J2ME 手机游戏《搁浅2：时间之谜》，还原它的地图、精灵和资源。",
+    "zh-TW": "反編譯並分析原本閉源的 J2ME 手機遊戲《擱淺2：時間之謎》，還原它的地圖、精靈和資源。",
+    "ja": "クローズドソースのJ2MEモバイルゲーム『Stranded 2: Mysteries of Time』をデコンパイルして地図・スプライト・リソースを解析。",
+    "ko": "폐쇄형 소스 J2ME 모바일 게임 Stranded 2: Mysteries of Time를 디컴파일하고 지도, 스프라이트, 리소스를 분석."
+  },
+  "chrisc06/NFS-The-Run-android-Recomp": {
+    "en": "Native recompilation of the closed-source Android version of Need for Speed: The Run so it can run on PC. Bring your own game files.",
+    "zh-CN": "把原来闭源的安卓版《极品飞车：亡命狂飙》通过重编译做成能在电脑上原生运行的版本。需要你自己准备游戏文件。",
+    "zh-TW": "把原本閉源的 Android 版《極品飛車：亡命狂飆》透過重編譯做成能在電腦上原生執行的版本。需要你自己準備遊戲檔案。",
+    "ja": "クローズドソースのAndroid版『ニード・フォー・スピード ザ・ラン』をネイティブ再コンパイルしてPCで動かせるようにしたもの。自分のゲームファイルが必要。",
+    "ko": "폐쇄형 소스 Android 버전 니드 포 스피드: 더 런을 네이티브 재컴파일로 PC에서 실행할 수 있게 만든 프로젝트. 자신의 게임 파일 필요."
+  },
+  "amritadyne/White-Knight-Chronicles-2-JP-Byte-Match": {
+    "en": "Matching decompilation of the closed-source Japanese PS3 game White Knight Chronicles II (final patch 1.15).",
+    "zh-CN": "对原来闭源的日版 PS3 游戏《白骑士物语2》进行匹配反编译（最终补丁 1.15）。",
+    "zh-TW": "對原本閉源的日版 PS3 遊戲《白騎士物語2》進行匹配反編譯（最終補丁 1.15）。",
+    "ja": "クローズドソースの日本版PS3ゲーム『白騎士物語 -光と闇の覚醒-』のマッチングデコンパイル（最終パッチ1.15）。",
+    "ko": "폐쇄형 소스 일본판 PS3 게임 화이트 나이트 크로니클 II의 매칭 디컴파일 (최종 패치 1.15)."
+  },
+  "idealcreativebr/gitlab-sonicdcer--starfox64recomp": {
+    "en": "Public mirror of a static recompilation that turns the closed-source N64 game Star Fox 64 into a native modern port. Bring your own ROM.",
+    "zh-CN": "一个公开镜像：把原来闭源的 N64 游戏《星际火狐64》通过静态重编译做成现代原生移植版。需要你自己准备 ROM。",
+    "zh-TW": "一個公開鏡像：把原本閉源的 N64 遊戲《星際火狐64》透過靜態重編譯做成現代原生移植版。需要你自己準備 ROM。",
+    "ja": "クローズドソースのN64ゲーム『スターフォックス64』を静的再コンパイルでモダンなネイティブ移植にするプロジェクトの公開ミラー。自分のROMが必要。",
+    "ko": "폐쇄형 소스 N64 게임 스타폭스 64를 정적 재컴파일로 현대 네이티브 포트로 만든 프로젝트의 공개 미러. 자신의 ROM 필요."
+  },
+  "idealcreativebr/gitlab-sonicdcer--mariokart64recomp": {
+    "en": "Public mirror of a static recompilation that turns the closed-source N64 game Mario Kart 64 into a native modern port with enhancements. Bring your own ROM.",
+    "zh-CN": "一个公开镜像：把原来闭源的 N64 游戏《马里奥赛车64》通过静态重编译做成带增强功能的现代原生移植版。需要你自己准备 ROM。",
+    "zh-TW": "一個公開鏡像：把原本閉源的 N64 遊戲《瑪利歐賽車64》透過靜態重編譯做成帶增強功能的現代原生移植版。需要你自己準備 ROM。",
+    "ja": "クローズドソースのN64ゲーム『マリオカート64』を静的再コンパイルで機能強化されたモダンネイティブ移植にする公開ミラー。自分のROMが必要。",
+    "ko": "폐쇄형 소스 N64 게임 마리오 카트 64를 정적 재컴파일로 향상된 현대 네이티브 포트로 만든 공개 미러. 자신의 ROM 필요."
   }
 }

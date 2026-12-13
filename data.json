@@ -6174,5 +6174,69 @@
     "https://github.com/mweinbach/apple-silicon-port-factory",
     "No",
     "Experimental clean-room runtime and toolkit for porting Windows x86-64 games you already own to Apple Silicon, with native Metal graphics and ARM64 execution."
+  ],
+  [
+    "gc",
+    "recomp",
+    "Vyzroh/mp7-recomp",
+    "https://github.com/Vyzroh/mp7-recomp",
+    "No",
+    "Static recompilation of Mario Party 7 (GameCube) to native PC using DolRecomp. Bring your own disc."
+  ],
+  [
+    "pc",
+    "recomp",
+    "rages4calm/g-nome-recomp",
+    "https://github.com/rages4calm/g-nome-recomp",
+    "No",
+    "Native Windows recompilation of G-Nome (1997 PC mech game) with Direct3D 11, multiplayer and launcher. Bring your own disc."
+  ],
+  [
+    "pc",
+    "recomp",
+    "ogdanimal/FFDimensions-Recomp",
+    "https://github.com/ogdanimal/FFDimensions-Recomp",
+    "No",
+    "Static recompilation native port of Final Fantasy Dimensions (Android) for Windows/Linux/macOS. Bring your own game."
+  ],
+  [
+    "app",
+    "decomp",
+    "NivedV1/stranded2-mysteries-of-time-decompilation",
+    "https://github.com/NivedV1/stranded2-mysteries-of-time-decompilation",
+    "No",
+    "Decompilation and resource analysis of Stranded 2: Mysteries of Time (J2ME mobile game)."
+  ],
+  [
+    "pc",
+    "recomp",
+    "chrisc06/NFS-The-Run-android-Recomp",
+    "https://github.com/chrisc06/NFS-The-Run-android-Recomp",
+    "No",
+    "Native recompilation of Need for Speed: The Run (Android version) for PC. Bring your own game files."
+  ],
+  [
+    "pc",
+    "decomp",
+    "amritadyne/White-Knight-Chronicles-2-JP-Byte-Match",
+    "https://github.com/amritadyne/White-Knight-Chronicles-2-JP-Byte-Match",
+    "No",
+    "Matching decompilation of White Knight Chronicles II Japanese PS3 release (v1.15)."
+  ],
+  [
+    "n64",
+    "recomp",
+    "idealcreativebr/gitlab-sonicdcer--starfox64recomp",
+    "https://github.com/idealcreativebr/gitlab-sonicdcer--starfox64recomp",
+    "No",
+    "Public GitHub mirror of Star Fox 64 static recompilation (N64: Recompiled style). Bring your own ROM."
+  ],
+  [
+    "n64",
+    "recomp",
+    "idealcreativebr/gitlab-sonicdcer--mariokart64recomp",
+    "https://github.com/idealcreativebr/gitlab-sonicdcer--mariokart64recomp",
+    "No",
+    "Public GitHub mirror of Mario Kart 64 static recompilation. Bring your own ROM."
   ]
 ]
