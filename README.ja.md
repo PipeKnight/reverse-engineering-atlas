@@ -6,7 +6,7 @@
 
 逆解析プロジェクト、ツール、エージェントのワークフローを対象・プラットフォーム・技術別に整理したカタログです。ゲームの逆コンパイルと再コンパイル、アプリの再実装、Android・JavaScript 解析、プロトコル、ファームウェアの既存成果を探せます。
 
-**786 件の項目 · 780 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
+**791 件の項目 · 785 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
 
 Switch 2 は編集上の優先項目であり、人気の実測順位ではありません。各分類は既存の累計 Star スナップショット順で、リアルタイムのトレンドではありません。取得日時は未記録、件数不明の項目は末尾です。全項目を保持しています。
 
@@ -1126,6 +1126,17 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/maci0/ad5m-decomp"><b>ad5m-decomp</b></a><br><sub>maci0</sub></td><td>FlashForge Adventurer 5M / 5M Pro 3Dプリンターのクローズドソース純正ファームウェアとOSをバイト単位で一致するようゼロから再構築。</td></tr>
 <tr><td><a href="https://github.com/AZGDO/PROJECTNORTH"><img src="https://opengraph.githubassets.com/1/AZGDO/PROJECTNORTH" width="160" alt="PROJECTNORTH"></a></td><td><a href="https://github.com/AZGDO/PROJECTNORTH"><b>PROJECTNORTH</b></a></td><td>クローズドソースの Windows NT カーネルをクリーンルーム方式でゼロから Rust で再実装したオープンソースプロジェクト。実際の Windows ドライバーと動作との互換を目指す。</td></tr>
 </table>
+
+<details>
+<summary>このカテゴリをすべて表示 (+1)</summary>
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td></td><td><a href="https://github.com/alphalinux/mbm-decompiler"><b>mbm-decompiler</b></a></td><td>旧AlphaServerのクローズドソース Marvel MBM ファームウェアを、ビット単位で同一に再アセンブルできる NASM ソースに逆コンパイルするツール。</td></tr>
+</table>
+
+</details>
+
 
 <a id="atlas-security"></a>
 

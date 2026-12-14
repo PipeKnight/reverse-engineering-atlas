@@ -5500,5 +5500,40 @@
     "zh-TW": "把 PS2 遊戲《Zone of the Enders》靜態重編譯成帶 Vulkan 圖形的原生電腦程式。第一次執行時會處理你自己的光碟。",
     "ja": "PS2 ゲーム『Zone of the Enders』を Vulkan グラフィックス付きのネイティブ PC プログラムに静的再コンパイルします。初回起動時に自分のディスクを処理します。",
     "ko": "PS2 게임 Zone of the Enders를 Vulkan 그래픽이 있는 네이티브 PC 프로그램으로 정적 재컴파일합니다. 처음 실행할 때 본인의 디스크를 처리합니다."
+  },
+  "GTA: Chinatown Wars (PSP) decomp": {
+    "en": "Matching decompilation that rebuilds the PSP version of Grand Theft Auto: Chinatown Wars from machine code into readable C that compiles back to the exact original bytes.",
+    "zh-CN": "把 PSP 版《侠盗猎车手：唐人街战争》的机器码反编译成可读的 C 代码，编译后能和原版游戏文件逐字节一致。",
+    "zh-TW": "把 PSP 版《俠盜獵車手：唐人街戰爭》的機器碼反編譯成可讀的 C 程式碼，編譯後能和原版遊戲檔逐位元組一致。",
+    "ja": "PSP版『Grand Theft Auto: Chinatown Wars』の機械語を読みやすいCコードに逆コンパイルし、元のゲームファイルとバイト単位で一致する形で再構築するプロジェクト。",
+    "ko": "PSP 버전 『Grand Theft Auto: Chinatown Wars』의 기계어를 읽기 쉬운 C 코드로 디컴파일하여 원본 게임 파일과 바이트 단위로 일치하게 재구축하는 프로젝트."
+  },
+  "ChronoVan (Sly Cooper: Thieves in Time)": {
+    "en": "Turns the PS Vita version of Sly Cooper: Thieves in Time into a native Windows program by statically recompiling its code ahead of time, without emulating.",
+    "zh-CN": "把 PS Vita 版《神偷奶爸：时光之盗》静态重编译成原生 Windows 程序，不靠模拟器运行，需要自己提供游戏文件。",
+    "zh-TW": "把 PS Vita 版《神偷奶爸：時光之盜》靜態重編譯成原生 Windows 程式，不靠模擬器執行，需要自己提供遊戲檔案。",
+    "ja": "PS Vita版『Sly Cooper: Thieves in Time』を事前に静的再コンパイルして、エミュレータなしで動くネイティブWindowsプログラムにするプロジェクト。",
+    "ko": "PS Vita 버전 『Sly Cooper: Thieves in Time』을 정적으로 재컴파일하여 에뮬레이터 없이 실행되는 네이티브 Windows 프로그램으로 만드는 프로젝트."
+  },
+  "Super Mario Galaxy 2 Recompiled": {
+    "en": "Static recompilation that turns Super Mario Galaxy 2 for the Wii into a native PC game using DolRecomp, with no game files shipped.",
+    "zh-CN": "用 DolRecomp 把 Wii 版《超级马里奥银河 2》静态重编译成可在电脑上直接运行的原生程序，仓库里不包含任何游戏文件。",
+    "zh-TW": "用 DolRecomp 把 Wii 版《超級瑪利歐銀河 2》靜態重編譯成可在電腦上直接執行的原生程式，儲存庫裡不包含任何遊戲檔案。",
+    "ja": "DolRecomp を使って Wii版『スーパーマリオギャラクシー2』をネイティブPCゲームに静的再コンパイルするプロジェクト。ゲームファイルは同梱しない。",
+    "ko": "DolRecomp을 사용해 Wii 버전 『슈퍼 마리오 갤럭시 2』를 네이티브 PC 게임으로 정적 재컴파일하는 프로젝트. 게임 파일은 포함되지 않음."
+  },
+  "FFX Recomp": {
+    "en": "Native PC port of the PS2 European/International version of Final Fantasy X, built by statically recompiling your own disc image. No game data included.",
+    "zh-CN": "把 PS2 欧版/国际版《最终幻想 X》静态重编译成可在电脑上原生运行的程序，需要自己提供游戏光盘镜像，仓库不含任何游戏数据。",
+    "zh-TW": "把 PS2 歐版/國際版《最終幻想 X》靜態重編譯成可在電腦上原生執行的程式，需要自己提供遊戲光碟映像，儲存庫不含任何遊戲資料。",
+    "ja": "PS2 欧州/インターナショナル版『ファイナルファンタジーX』を、自分のディスクイメージから静的再コンパイルしてネイティブPC版にするプロジェクト。",
+    "ko": "PS2 유럽/인터내셔널 버전 『파이널 판타지 X』를 자신의 디스크 이미지에서 정적으로 재컴파일하여 네이티브 PC 버전으로 만드는 프로젝트."
+  },
+  "mbm-decompiler": {
+    "en": "Decompiles the closed-source Marvel MBM firmware from old AlphaServer machines into NASM assembly that reassembles bit-for-bit identical, so you can patch it at source level.",
+    "zh-CN": "把老式 AlphaServer 机器上闭源的 Marvel MBM 固件反编译成 NASM 汇编，重新汇编后和原固件逐位一致，方便在源码层面打补丁。",
+    "zh-TW": "把老式 AlphaServer 機器上閉源的 Marvel MBM 韌體反編譯成 NASM 組合語言，重新組譯後和原韌體逐位元組一致，方便在原始碼層面打補丁。",
+    "ja": "旧AlphaServerのクローズドソース Marvel MBM ファームウェアを、ビット単位で同一に再アセンブルできる NASM ソースに逆コンパイルするツール。",
+    "ko": "구형 AlphaServer의 클로즈드 소스 Marvel MBM 펌웨어를 비트 단위로 동일하게 재어셈블할 수 있는 NASM 소스로 디컴파일하는 도구."
   }
 }

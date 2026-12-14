@@ -6286,5 +6286,45 @@
     "https://github.com/almost-drowned-rat/ZoneOfTheEnders-Recompiled",
     "No",
     "Static recompilation of Zone of the Enders (PS2) to native PC with Vulkan. Your disc translated on first start."
+  ],
+  [
+    "psp",
+    "decomp",
+    "GTA: Chinatown Wars (PSP) decomp",
+    "https://github.com/IIIzaninIII/ctw-psp-decomp",
+    "No",
+    "Matching decompilation of Grand Theft Auto: Chinatown Wars (PSP, ULUS10490) into C/C++ that rebuilds the original EBOOT byte-for-byte."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "ChronoVan (Sly Cooper: Thieves in Time)",
+    "https://github.com/gotolouco/ChronoVan",
+    "No",
+    "Static recompilation of Sly Cooper: Thieves in Time (PS Vita) to a native Windows PC program using Project Nativ. Bring your own copy."
+  ],
+  [
+    "wii",
+    "recomp",
+    "Super Mario Galaxy 2 Recompiled",
+    "https://github.com/Vyzroh/smg2-recomp",
+    "No",
+    "Static recompilation of Super Mario Galaxy 2 (Wii) to native PC with DolRecomp and ModernGekko. Zero game files included."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "FFX Recomp",
+    "https://github.com/Squall1904/ffx-recomp",
+    "No",
+    "Native PC port of Final Fantasy X (PS2 European/International) built from your own disc via static recompilation. No game files included."
+  ],
+  [
+    "firmware",
+    "",
+    "mbm-decompiler",
+    "https://github.com/alphalinux/mbm-decompiler",
+    "No",
+    "Decompiles AlphaServer Marvel MBM firmware (VxWorks) into NASM source that reassembles bit-identically for source-level patching."
   ]
 ]

@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**786 catalog entries · 780 GitHub repositories · 10 skill workflows · 5 README languages**
+**791 catalog entries · 785 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -1126,6 +1126,17 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/maci0/ad5m-decomp"><b>ad5m-decomp</b></a><br><sub>maci0</sub></td><td>Byte-identical from-scratch reconstruction of the closed-source stock firmware and operating system for FlashForge Adventurer 5M / 5M Pro 3D printers.</td></tr>
 <tr><td><a href="https://github.com/AZGDO/PROJECTNORTH"><img src="https://opengraph.githubassets.com/1/AZGDO/PROJECTNORTH" width="160" alt="PROJECTNORTH"></a></td><td><a href="https://github.com/AZGDO/PROJECTNORTH"><b>PROJECTNORTH</b></a></td><td>Clean-room open-source Rust reimplementation of the closed-source Windows NT kernel, aiming for compatibility with real Windows drivers and behavior.</td></tr>
 </table>
+
+<details>
+<summary>Browse the complete category (+1)</summary>
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td></td><td><a href="https://github.com/alphalinux/mbm-decompiler"><b>mbm-decompiler</b></a></td><td>Decompiles the closed-source Marvel MBM firmware from old AlphaServer machines into NASM assembly that reassembles bit-for-bit identical, so you can patch it at source level.</td></tr>
+</table>
+
+</details>
+
 
 <a id="atlas-security"></a>
 

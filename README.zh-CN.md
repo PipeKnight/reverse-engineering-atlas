@@ -6,7 +6,7 @@
 
 按目标、平台和技术整理逆向项目、工具与 Agent 工作流。开始自己动手前，先看看已有成果：游戏反编译与重编译、应用重实现、Android 与 JavaScript 分析、协议、固件及配套工具。
 
-**786 条目录记录 · 780 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
+**791 条目录记录 · 785 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
 
 Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累计 Star 快照排序，不是实时趋势；原快照未记录采集时间，缺失计数排在最后。所有条目均保留。
 
@@ -1126,6 +1126,17 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td></td><td><a href="https://github.com/maci0/ad5m-decomp"><b>ad5m-decomp</b></a><br><sub>maci0</sub></td><td>从零重写并实现字节级完全一致的 FlashForge Adventurer 5M / 5M Pro 3D 打印机原版闭源固件和操作系统重建。</td></tr>
 <tr><td><a href="https://github.com/AZGDO/PROJECTNORTH"><img src="https://opengraph.githubassets.com/1/AZGDO/PROJECTNORTH" width="160" alt="PROJECTNORTH"></a></td><td><a href="https://github.com/AZGDO/PROJECTNORTH"><b>PROJECTNORTH</b></a></td><td>从零干净室重写的开源 Rust 实现，重新实现闭源的 Windows NT 内核，目标是兼容真实 Windows 驱动和行为。</td></tr>
 </table>
+
+<details>
+<summary>查看该分类全部项目 (+1)</summary>
+
+<table>
+<tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
+<tr><td></td><td><a href="https://github.com/alphalinux/mbm-decompiler"><b>mbm-decompiler</b></a></td><td>把老式 AlphaServer 机器上闭源的 Marvel MBM 固件反编译成 NASM 汇编，重新汇编后和原固件逐位一致，方便在源码层面打补丁。</td></tr>
+</table>
+
+</details>
+
 
 <a id="atlas-security"></a>
 

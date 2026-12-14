@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 786개 · GitHub 저장소 780개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 791개 · GitHub 저장소 785개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -1126,6 +1126,17 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td></td><td><a href="https://github.com/maci0/ad5m-decomp"><b>ad5m-decomp</b></a><br><sub>maci0</sub></td><td>FlashForge Adventurer 5M / 5M Pro 3D 프린터의 폐쇄형 스톡 펌웨어와 OS를 바이트 단위로 완전히 일치하도록 처음부터 재구성.</td></tr>
 <tr><td><a href="https://github.com/AZGDO/PROJECTNORTH"><img src="https://opengraph.githubassets.com/1/AZGDO/PROJECTNORTH" width="160" alt="PROJECTNORTH"></a></td><td><a href="https://github.com/AZGDO/PROJECTNORTH"><b>PROJECTNORTH</b></a></td><td>폐쇄 소스 Windows NT 커널을 클린룸 방식으로 처음부터 Rust로 재구현한 오픈 소스 프로젝트. 실제 Windows 드라이버와 동작과의 호환을 목표로 합니다.</td></tr>
 </table>
+
+<details>
+<summary>이 분류의 모든 프로젝트 보기 (+1)</summary>
+
+<table>
+<tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
+<tr><td></td><td><a href="https://github.com/alphalinux/mbm-decompiler"><b>mbm-decompiler</b></a></td><td>구형 AlphaServer의 클로즈드 소스 Marvel MBM 펌웨어를 비트 단위로 동일하게 재어셈블할 수 있는 NASM 소스로 디컴파일하는 도구.</td></tr>
+</table>
+
+</details>
+
 
 <a id="atlas-security"></a>
 
