@@ -6240,6 +6240,94 @@
     "Public GitHub mirror of Mario Kart 64 static recompilation. Bring your own ROM."
   ],
   [
+    "xbox",
+    "decomp",
+    "almost-drowned-rat/Orta-Recompiled",
+    "https://github.com/almost-drowned-rat/Orta-Recompiled",
+    "No",
+    "Static recompilation of Panzer Dragoon Orta (Xbox) to native PC with Vulkan. Bring your own disc."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "almost-drowned-rat/THPS2X-Recompiled",
+    "https://github.com/almost-drowned-rat/THPS2X-Recompiled",
+    "No",
+    "Static recompilation of Tony Hawk's Pro Skater 2X (Xbox) to native PC with Vulkan. Bring your own disc."
+  ],
+  [
+    "switch",
+    "decomp",
+    "K0NL/B2recomp",
+    "https://github.com/K0NL/B2recomp",
+    "No",
+    "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds from your own dump."
+  ],
+  [
+    "pc",
+    "decomp",
+    "TeamGDB/Yakumo",
+    "https://github.com/TeamGDB/Yakumo",
+    "No",
+    "Native port of Monster Hunter Portable 3rd HD Ver. (PSP) via static recompilation. Vulkan + SDL3. Bring your own copy."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "TheBozos/SoulCaliburIII_Recomp",
+    "https://github.com/TheBozos/SoulCaliburIII_Recomp",
+    "No",
+    "Soulcalibur III (PS2) static recompilation with PS2Recomp. Configs and notes only; no game data."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "almost-drowned-rat/ZoneOfTheEnders-Recompiled",
+    "https://github.com/almost-drowned-rat/ZoneOfTheEnders-Recompiled",
+    "No",
+    "Static recompilation of Zone of the Enders (PS2) to native PC with Vulkan. Your disc translated on first start."
+  ],
+  [
+    "psp",
+    "decomp",
+    "GTA: Chinatown Wars (PSP) decomp",
+    "https://github.com/IIIzaninIII/ctw-psp-decomp",
+    "No",
+    "Matching decompilation of Grand Theft Auto: Chinatown Wars (PSP, ULUS10490) into C/C++ that rebuilds the original EBOOT byte-for-byte."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "ChronoVan (Sly Cooper: Thieves in Time)",
+    "https://github.com/gotolouco/ChronoVan",
+    "No",
+    "Static recompilation of Sly Cooper: Thieves in Time (PS Vita) to a native Windows PC program using Project Nativ. Bring your own copy."
+  ],
+  [
+    "wii",
+    "recomp",
+    "Super Mario Galaxy 2 Recompiled",
+    "https://github.com/Vyzroh/smg2-recomp",
+    "No",
+    "Static recompilation of Super Mario Galaxy 2 (Wii) to native PC with DolRecomp and ModernGekko. Zero game files included."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "FFX Recomp",
+    "https://github.com/Squall1904/ffx-recomp",
+    "No",
+    "Native PC port of Final Fantasy X (PS2 European/International) built from your own disc via static recompilation. No game files included."
+  ],
+  [
+    "firmware",
+    "",
+    "mbm-decompiler",
+    "https://github.com/alphalinux/mbm-decompiler",
+    "No",
+    "Decompiles AlphaServer Marvel MBM firmware (VxWorks) into NASM source that reassembles bit-identically for source-level patching."
+  ],
+  [
     "pc",
     "remake",
     "PipeKnight/drig-race-driver",

@@ -2883,5 +2883,35 @@
     "og",
     "images/mariokart64recomp-og.png",
     "GitHub OpenGraph image"
+  ],
+  "almost-drowned-rat/Orta-Recompiled": [
+    "og",
+    "images/orta-recompiled-og.png",
+    "GitHub opengraph image for the Orta-Recompiled repository"
+  ],
+  "almost-drowned-rat/THPS2X-Recompiled": [
+    "og",
+    "images/thps2x-recompiled-og.png",
+    "GitHub opengraph image for the THPS2X-Recompiled repository"
+  ],
+  "K0NL/B2recomp": [
+    "og",
+    "images/b2recomp-og.png",
+    "GitHub opengraph image for the B2recomp repository"
+  ],
+  "TeamGDB/Yakumo": [
+    "og",
+    "images/yakumo-og.png",
+    "GitHub opengraph image for the Yakumo repository"
+  ],
+  "TheBozos/SoulCaliburIII_Recomp": [
+    "og",
+    "images/sc3-recomp-og.png",
+    "GitHub opengraph image for the SoulCaliburIII_Recomp repository"
+  ],
+  "almost-drowned-rat/ZoneOfTheEnders-Recompiled": [
+    "og",
+    "images/zoe-recompiled-og.png",
+    "GitHub opengraph image for the ZoneOfTheEnders-Recompiled repository"
   ]
 }

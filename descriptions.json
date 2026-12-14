@@ -5459,6 +5459,83 @@
     "ja": "クローズドソースのN64ゲーム『マリオカート64』を静的再コンパイルで機能強化されたモダンネイティブ移植にする公開ミラー。自分のROMが必要。",
     "ko": "폐쇄형 소스 N64 게임 마리오 카트 64를 정적 재컴파일로 향상된 현대 네이티브 포트로 만든 공개 미러. 자신의 ROM 필요."
   },
+  "almost-drowned-rat/Orta-Recompiled": {
+    "en": "Turns the original Xbox game Panzer Dragoon Orta into a native PC program that runs without an emulator. You supply your own copy of the game.",
+    "zh-CN": "把原版 Xbox 游戏《Panzer Dragoon Orta》（铁甲飞龙中代）重编译成能在电脑上原生运行的程序，不需要模拟器。你需要自己提供游戏光盘或文件。",
+    "zh-TW": "把原版 Xbox 遊戲《Panzer Dragoon Orta》（鐵甲飛龍中代）重編譯成能在電腦上原生執行的程式，不需要模擬器。你需要自己提供遊戲光碟或檔案。",
+    "ja": "オリジナルの Xbox ゲーム『Panzer Dragoon Orta』を、エミュレータなしで PC 上でネイティブに動くプログラムに静的再コンパイルします。自分のゲームデータを用意する必要があります。",
+    "ko": "원본 Xbox 게임 Panzer Dragoon Orta를 에뮬레이터 없이 PC에서 네이티브로 실행되는 프로그램으로 정적 재컴파일합니다. 본인의 게임 사본이 필요합니다."
+  },
+  "almost-drowned-rat/THPS2X-Recompiled": {
+    "en": "Converts the original Xbox version of Tony Hawk's Pro Skater 2X into a native Windows program with a Vulkan renderer. Bring your own disc.",
+    "zh-CN": "把原版 Xbox 上的《托尼·霍克职业滑板 2X》静态重编译成带 Vulkan 渲染的原生 Windows 程序。需要自己提供游戏文件。",
+    "zh-TW": "把原版 Xbox 上的《Tony Hawk's Pro Skater 2X》靜態重編譯成帶 Vulkan 渲染的原生 Windows 程式。需要自己提供遊戲檔案。",
+    "ja": "オリジナルの Xbox 版『Tony Hawk's Pro Skater 2X』を Vulkan レンダラー付きのネイティブ Windows プログラムに静的再コンパイルします。自分のディスクを用意してください。",
+    "ko": "원본 Xbox 버전의 Tony Hawk's Pro Skater 2X를 Vulkan 렌더러가 있는 네이티브 Windows 프로그램으로 정적 재컴파일합니다. 본인의 디스크가 필요합니다."
+  },
+  "K0NL/B2recomp": {
+    "en": "Unofficial static recompilation that turns the Nintendo Switch version of Bayonetta 2 into a native Windows game. Built on your PC from a dump of a copy you own.",
+    "zh-CN": "非官方静态重编译项目，把任天堂 Switch 版《猎天使魔女 2》（Bayonetta 2）变成能在 Windows 上原生运行的游戏。在你自己的电脑上用你拥有的副本转储文件构建。",
+    "zh-TW": "非官方靜態重編譯專案，把任天堂 Switch 版《獵天使魔女 2》（Bayonetta 2）變成能在 Windows 上原生執行的遊戲。在你自己的電腦上用你擁有的副本傾印檔案建置。",
+    "ja": "非公式の静的再コンパイルプロジェクト。ニンテンドースイッチ版『ベヨネッタ2』を、ネイティブな Windows ゲームに変換します。所有するコピーのダンプから自分の PC 上でビルドします。",
+    "ko": "비공식 정적 재컴파일 프로젝트로, 닌텐도 스위치 버전의 베요네타 2를 네이티브 Windows 게임으로 만듭니다. 본인이 소유한 사본의 덤프로 PC에서 빌드합니다."
+  },
+  "TeamGDB/Yakumo": {
+    "en": "Native PC (and more) port of the PSP game Monster Hunter Portable 3rd HD Ver., made by translating its code ahead of time instead of emulating. Bring your own copy.",
+    "zh-CN": "把 PSP 游戏《怪物猎人携带版 3rd HD 版》通过提前翻译代码的方式做成原生电脑（及其他平台）程序，而不是用模拟器。需要自己提供游戏副本。",
+    "zh-TW": "把 PSP 遊戲《魔物獵人攜帶版 3rd HD 版》透過提前翻譯程式碼的方式做成原生電腦（及其他平台）程式，而不是用模擬器。需要自己提供遊戲副本。",
+    "ja": "PSP ゲーム『モンスターハンターポータブル 3rd HD Ver.』のコードを事前に翻訳して、エミュレーションではなくネイティブな PC（など）プログラムにしたもの。自分のコピーが必要です。",
+    "ko": "PSP 게임 Monster Hunter Portable 3rd HD Ver.의 코드를 미리 번역해서 에뮬레이션이 아닌 네이티브 PC(등) 프로그램으로 만든 포트. 본인의 사본이 필요합니다."
+  },
+  "TheBozos/SoulCaliburIII_Recomp": {
+    "en": "Static recompilation project for the PS2 game Soulcalibur III, providing configs and notes so you can rebuild it natively. No game data included.",
+    "zh-CN": "针对 PS2 游戏《灵魂能力 III》的静态重编译项目，提供配置和笔记，方便你在自己电脑上原生重建。不包含任何游戏数据。",
+    "zh-TW": "針對 PS2 遊戲《靈魂能力 III》的靜態重編譯專案，提供設定和筆記，方便你在自己電腦上原生重建。不包含任何遊戲資料。",
+    "ja": "PS2 ゲーム『ソウルキャリバーIII』の静的再コンパイルプロジェクト。設定とノートを提供し、自分の PC 上でネイティブに再構築できるようにします。ゲームデータは含まれません。",
+    "ko": "PS2 게임 소울칼리버 III의 정적 재컴파일 프로젝트. 설정과 노트를 제공해서 본인 PC에서 네이티브로 재구축할 수 있게 합니다. 게임 데이터는 포함되지 않습니다."
+  },
+  "almost-drowned-rat/ZoneOfTheEnders-Recompiled": {
+    "en": "Turns the PS2 game Zone of the Enders into a native PC program with Vulkan graphics. Your own disc is processed the first time you run it.",
+    "zh-CN": "把 PS2 游戏《终极地带》（Zone of the Enders）静态重编译成带 Vulkan 图形的原生电脑程序。第一次运行时会处理你自己的光盘。",
+    "zh-TW": "把 PS2 遊戲《Zone of the Enders》靜態重編譯成帶 Vulkan 圖形的原生電腦程式。第一次執行時會處理你自己的光碟。",
+    "ja": "PS2 ゲーム『Zone of the Enders』を Vulkan グラフィックス付きのネイティブ PC プログラムに静的再コンパイルします。初回起動時に自分のディスクを処理します。",
+    "ko": "PS2 게임 Zone of the Enders를 Vulkan 그래픽이 있는 네이티브 PC 프로그램으로 정적 재컴파일합니다. 처음 실행할 때 본인의 디스크를 처리합니다."
+  },
+  "GTA: Chinatown Wars (PSP) decomp": {
+    "en": "Matching decompilation that rebuilds the PSP version of Grand Theft Auto: Chinatown Wars from machine code into readable C that compiles back to the exact original bytes.",
+    "zh-CN": "把 PSP 版《侠盗猎车手：唐人街战争》的机器码反编译成可读的 C 代码，编译后能和原版游戏文件逐字节一致。",
+    "zh-TW": "把 PSP 版《俠盜獵車手：唐人街戰爭》的機器碼反編譯成可讀的 C 程式碼，編譯後能和原版遊戲檔逐位元組一致。",
+    "ja": "PSP版『Grand Theft Auto: Chinatown Wars』の機械語を読みやすいCコードに逆コンパイルし、元のゲームファイルとバイト単位で一致する形で再構築するプロジェクト。",
+    "ko": "PSP 버전 『Grand Theft Auto: Chinatown Wars』의 기계어를 읽기 쉬운 C 코드로 디컴파일하여 원본 게임 파일과 바이트 단위로 일치하게 재구축하는 프로젝트."
+  },
+  "ChronoVan (Sly Cooper: Thieves in Time)": {
+    "en": "Turns the PS Vita version of Sly Cooper: Thieves in Time into a native Windows program by statically recompiling its code ahead of time, without emulating.",
+    "zh-CN": "把 PS Vita 版《神偷奶爸：时光之盗》静态重编译成原生 Windows 程序，不靠模拟器运行，需要自己提供游戏文件。",
+    "zh-TW": "把 PS Vita 版《神偷奶爸：時光之盜》靜態重編譯成原生 Windows 程式，不靠模擬器執行，需要自己提供遊戲檔案。",
+    "ja": "PS Vita版『Sly Cooper: Thieves in Time』を事前に静的再コンパイルして、エミュレータなしで動くネイティブWindowsプログラムにするプロジェクト。",
+    "ko": "PS Vita 버전 『Sly Cooper: Thieves in Time』을 정적으로 재컴파일하여 에뮬레이터 없이 실행되는 네이티브 Windows 프로그램으로 만드는 프로젝트."
+  },
+  "Super Mario Galaxy 2 Recompiled": {
+    "en": "Static recompilation that turns Super Mario Galaxy 2 for the Wii into a native PC game using DolRecomp, with no game files shipped.",
+    "zh-CN": "用 DolRecomp 把 Wii 版《超级马里奥银河 2》静态重编译成可在电脑上直接运行的原生程序，仓库里不包含任何游戏文件。",
+    "zh-TW": "用 DolRecomp 把 Wii 版《超級瑪利歐銀河 2》靜態重編譯成可在電腦上直接執行的原生程式，儲存庫裡不包含任何遊戲檔案。",
+    "ja": "DolRecomp を使って Wii版『スーパーマリオギャラクシー2』をネイティブPCゲームに静的再コンパイルするプロジェクト。ゲームファイルは同梱しない。",
+    "ko": "DolRecomp을 사용해 Wii 버전 『슈퍼 마리오 갤럭시 2』를 네이티브 PC 게임으로 정적 재컴파일하는 프로젝트. 게임 파일은 포함되지 않음."
+  },
+  "FFX Recomp": {
+    "en": "Native PC port of the PS2 European/International version of Final Fantasy X, built by statically recompiling your own disc image. No game data included.",
+    "zh-CN": "把 PS2 欧版/国际版《最终幻想 X》静态重编译成可在电脑上原生运行的程序，需要自己提供游戏光盘镜像，仓库不含任何游戏数据。",
+    "zh-TW": "把 PS2 歐版/國際版《最終幻想 X》靜態重編譯成可在電腦上原生執行的程式，需要自己提供遊戲光碟映像，儲存庫不含任何遊戲資料。",
+    "ja": "PS2 欧州/インターナショナル版『ファイナルファンタジーX』を、自分のディスクイメージから静的再コンパイルしてネイティブPC版にするプロジェクト。",
+    "ko": "PS2 유럽/인터내셔널 버전 『파이널 판타지 X』를 자신의 디스크 이미지에서 정적으로 재컴파일하여 네이티브 PC 버전으로 만드는 프로젝트."
+  },
+  "mbm-decompiler": {
+    "en": "Decompiles the closed-source Marvel MBM firmware from old AlphaServer machines into NASM assembly that reassembles bit-for-bit identical, so you can patch it at source level.",
+    "zh-CN": "把老式 AlphaServer 机器上闭源的 Marvel MBM 固件反编译成 NASM 汇编，重新汇编后和原固件逐位一致，方便在源码层面打补丁。",
+    "zh-TW": "把老式 AlphaServer 機器上閉源的 Marvel MBM 韌體反編譯成 NASM 組合語言，重新組譯後和原韌體逐位元組一致，方便在原始碼層面打補丁。",
+    "ja": "旧AlphaServerのクローズドソース Marvel MBM ファームウェアを、ビット単位で同一に再アセンブルできる NASM ソースに逆コンパイルするツール。",
+    "ko": "구형 AlphaServer의 클로즈드 소스 Marvel MBM 펌웨어를 비트 단위로 동일하게 재어셈블할 수 있는 NASM 소스로 디컴파일하는 도구."
+  },
   "PipeKnight/drig-race-driver": {
     "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
     "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
