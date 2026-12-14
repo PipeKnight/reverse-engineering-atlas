@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 791개 · GitHub 저장소 785개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 798개 · GitHub 저장소 792개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -343,6 +343,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/SlickAmogus/GTAAdvanceRecomp"><img src="images/badged/icons/windows.webp" alt="SlickAmogus/GTAAdvanceRecomp (Windows)"></a></td><td><a href="https://github.com/SlickAmogus/GTAAdvanceRecomp"><b>GTAAdvanceRecomp</b></a><br><sub>SlickAmogus</sub></td><td>폐쇄 소스 GBA 게임 Grand Theft Auto Advance를 gbarecomp으로 PC에 정적 재컴파일. 현대적인 조작 지원. 자신의 ROM과 BIOS 필요.</td></tr>
 <tr><td><a href="https://github.com/dexedrne/txra-decomp"><img src="images/badged/dexedrne-txra-decomp.webp" alt="dexedrne/txra-decomp (Windows)" width="160"></a></td><td><a href="https://github.com/dexedrne/txra-decomp"><b>txra-decomp</b></a><br><sub>dexedrne</sub></td><td>GBA 레이싱 게임 도쿄 익스트림 레이서 Advance의 완전한 매칭 디컴파일과 네이티브 PC 리컴파일러. 자신의 ROM 필요.</td></tr>
 <tr><td></td><td><a href="https://github.com/wishofalifetime/re2gba-decomp"><b>re2gba-decomp</b></a><br><sub>wishofalifetime</sub></td><td>클로즈드 소스인 GBA판 《바이오하자드 2》를 원본 바이트와 일치하는 소스 코드로 되돌리는 디컴파일.</td></tr>
+<tr><td></td><td><a href="https://github.com/RetroReversing/jackie-chan-gba-decomp"><b>Jackie Chan GBA decomp</b></a></td><td>decompdecomp로 시작한 Jackie Chan(GBA) AI 지원 매칭 디컴파일.</td></tr>
 </table>
 
 #### 리메이크 / 포팅
@@ -391,7 +392,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+9)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+11)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -404,6 +405,8 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td></td><td><a href="https://github.com/RetroReversing/asteroids-hyper-64-decomp"><b>Asteroids Hyper 64 decompilation</b></a></td><td>닌텐도 64 게임 『Asteroids Hyper 64』를 원본 기계어와 일치하는 C 코드로 되돌리는 디컴파일.</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/micromachines64turbo-n64-decomp"><b>Micro Machines 64 Turbo decomp</b></a></td><td>닌텐도 64 레이싱 게임 Micro Machines 64 Turbo의 디컴파일.</td></tr>
 <tr><td><a href="https://github.com/RetroReversing/shadowman-decomp"><img src="https://opengraph.githubassets.com/1/RetroReversing/shadowman-decomp" width="160" alt="RetroReversing/shadowman-decomp"></a></td><td><a href="https://github.com/RetroReversing/shadowman-decomp"><b>shadowman-decomp</b></a><br><sub>RetroReversing</sub></td><td>닌텐도 64 버전 섀도우 맨의 매칭 디컴파일 프로젝트.</td></tr>
+<tr><td></td><td><a href="https://github.com/RetroReversing/brunswickbowling-n64-decomp"><b>Brunswick Bowling N64 decomp</b></a></td><td>decompdecomp로 시작한 Brunswick Bowling(N64) AI 지원 매칭 디컴파일.</td></tr>
+<tr><td></td><td><a href="https://github.com/RetroReversing/a-bugs-life-n64-decomp"><b>A Bug&#x27;s Life N64 decomp</b></a></td><td>decompdecomp로 시작한 A Bug&#x27;s Life(N64) AI 지원 매칭 디컴파일.</td></tr>
 </table>
 
 </details>
@@ -446,6 +449,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/doldecomp/ttyd"><img src="https://upload.wikimedia.org/wikipedia/en/1/18/Paper_Mario_The_Thousand-Year_Door_%28artwork%29.jpg" width="160" alt="doldecomp/ttyd"></a></td><td><a href="https://github.com/doldecomp/ttyd"><b>ttyd</b></a><br><sub>doldecomp</sub></td><td>『페이퍼 마리오 천년의 문』(일본판 G8MJ01)의 진행 중 매칭 디컴파일. MIT. 자신의 디스크 필요.</td></tr>
 <tr><td><a href="https://github.com/karamzov123/fzero-gx-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/6/66/F-Zero_GX_box_artwork.png" width="160" alt="karamzov123/fzero-gx-decomp"></a></td><td><a href="https://github.com/karamzov123/fzero-gx-decomp"><b>fzero-gx-decomp</b></a><br><sub>karamzov123</sub></td><td>게임큐브 레이서 《F-Zero GX》(NTSC-U)의 매칭 디컴파일. 원본 바이너리를 바이트 단위로 재현</td></tr>
 <tr><td><a href="https://github.com/octavioCuatrochio/nfsu2-gcpc"><img src="https://opengraph.githubassets.com/1/octavioCuatrochio/nfsu2-gcpc" width="160" alt="octavioCuatrochio/nfsu2-gcpc"></a></td><td><a href="https://github.com/octavioCuatrochio/nfsu2-gcpc"><b>nfsu2-gcpc</b></a><br><sub>octavioCuatrochio</sub></td><td>니드 포 스피드: 언더그라운드 2를 함수 단위로 재작성하여 원본 PC 게임의 동작과 일치시킵니다. 게임큐브 버전의 디버그 심볼로 이름과 유형을 얻고 프록시 DLL을 통해 원본 게임 내에서 실행합니다.</td></tr>
+<tr><td></td><td><a href="https://github.com/kyleckroeger/moh-frontline-decomp"><b>moh-frontline-decomp</b></a></td><td>Medal of Honor: Frontline(GameCube)의 바이트 매칭 디컴파일. C 소스로 원본 실행 파일을 재구성.</td></tr>
 <tr><td><a href="https://github.com/dev-camo/shadow-decomp"><img src="images/shadow-decomp.png" width="160" alt="dev-camo/shadow-decomp"></a></td><td><a href="https://github.com/dev-camo/shadow-decomp"><b>shadow-decomp</b></a><br><sub>dev-camo</sub></td><td>폐쇄 소스인 게임큐브 게임 섀도우 더 헤지혹의 매칭 디컴파일 진행 중 프로젝트입니다. 자신의 게임 복사본이 필요합니다.</td></tr>
 <tr><td></td><td><a href="https://github.com/alydarus/stw-decomp"><b>Spartan: Total Warrior (GameCube)</b></a></td><td>2005년 게임큐브 게임 《스파르탄: 토탈 워리어》의 소스코드를 처음부터 복원해서 원본과 기계어가 완전히 같게 만드는 매칭 디컴파일 프로젝트.</td></tr>
 </table>
@@ -525,6 +529,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/jwfeniello/Warioware-D.I.Y.-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/8/81/WarioWare_D.I.Y._box_art.png" width="160" alt="jwfeniello/Warioware-D.I.Y.-decomp"></a></td><td><a href="https://github.com/jwfeniello/Warioware-D.I.Y.-decomp"><b>Warioware-D.I.Y.-decomp</b></a><br><sub>jwfeniello</sub></td><td>닌텐도 DS 게임 WarioWare: D.I.Y.의 초기 매칭 디컴파일. 미국판 ROM에서 소스 재구축.</td></tr>
 <tr><td></td><td><a href="https://github.com/nextcode4u/jEnesisDS-Decomp-REA"><b>jEnesisDS-Decomp-REA</b></a><br><sub>nextcode4u</sub></td><td>REA와 Ghidra를 사용한 폐쇄 소스 jEnesisDS 0.7.4(닌텐도 DS의 세가 제네시스 에뮬레이터) 무료 오픈소스 정적 디컴파일. 바이트 단위 일치 ROM 재빌드 포함.</td></tr>
 <tr><td><a href="https://github.com/Pokemon-PC/pokeblack2-pc"><img src="images/badged/pokeblack2-pc.webp" alt="pokeblack2-pc (Windows)" width="160"></a></td><td><a href="https://github.com/Pokemon-PC/pokeblack2-pc"><b>pokeblack2-pc</b></a></td><td>폐쇄 소스 DS 게임 포켓몬 블랙2의 디컴파일 결과를 정적 재컴파일로 네이티브 PC 포트로 만든다.</td></tr>
+<tr><td></td><td><a href="https://github.com/xabier2012/yugioh2011decomp"><b>yugioh2011decomp</b></a></td><td>Yu-Gi-Oh! 5D&#x27;s World Championship 2011: Over the Nexus(DS)의 매칭 디컴파일.</td></tr>
 </table>
 
 ### 닌텐도 3DS
@@ -833,7 +838,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+61)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+62)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -859,6 +864,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/cheviman/segasonic-decomp"><img src="https://raw.githubusercontent.com/cheviman/segasonic-decomp/main/docs/screenshots/title.png" width="160" alt="SegaSonic The Hedgehog decomp"></a></td><td><a href="https://github.com/cheviman/segasonic-decomp"><b>SegaSonic The Hedgehog decomp</b></a></td><td>1993년 세가 System 32 아케이드 게임 『세가소닉 더 헤지혹』을 처음부터 읽기 쉬운 C로 디컴파일하고, 에뮬레이터 없이 네이티브 포트도 제공(ROM은 직접 준비).</td></tr>
 <tr><td></td><td><a href="https://github.com/Torisutan/rayman2-pc-sdl"><b>rayman2-pc-sdl</b></a><br><sub>Torisutan</sub></td><td>『레이맨 2: 더 그레이트 이스케이프』 PC 버전 디컴파일 소스를 이식 가능한 오픈소스 엔진으로 만든 버전. 윈도우/리눅스에서 실행 (원본 게임 에셋 필요).</td></tr>
 <tr><td><a href="https://github.com/0xd34db8/LF2-decomp"><img src="https://raw.githubusercontent.com/0xd34db8/LF2-decomp/main/assets/hero.png" width="160" alt="0xd34db8/LF2-decomp"></a></td><td><a href="https://github.com/0xd34db8/LF2-decomp"><b>LF2-decomp</b></a><br><sub>0xd34db8</sub></td><td>클로즈드 소스인 리틀 파이터 2를 현대 C++20 소스로 완전히 디컴파일한 것. 원본 x86 기계어와 바이트 단위로 일치.</td></tr>
+<tr><td></td><td><a href="https://github.com/CanuckAussieKev/thug2-decomp"><b>thug2-decomp</b></a></td><td>Tony Hawk&#x27;s Underground 2(PC)를 읽기 쉬운 C++로 재구현해 자신의 게임 파일로 빌드·플레이할 수 있게 한 프로젝트. 현대적 그래픽도 추가.</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/th105"><img src="https://raw.githubusercontent.com/N0zoM1z0/th105/main/resources/title-screen.jpg" width="160" alt="N0zoM1z0/th105"></a></td><td><a href="https://github.com/N0zoM1z0/th105"><b>th105</b></a><br><sub>N0zoM1z0</sub></td><td>동방비상천을 소스 코드로 재구성</td></tr>
 <tr><td><a href="https://github.com/kazuyette/senjin-recomped"><img src="images/badged/icons/windows-linux.webp" alt="kazuyette/senjin-recomped (Windows, Linux)"></a></td><td><a href="https://github.com/kazuyette/senjin-recomped"><b>senjin-recomped</b></a><br><sub>kazuyette</sub></td><td>클로즈드 소스 아케이드 게임 센진 알레스트(APM3)를 정적 재컴파일해서 Linux x86-64 네이티브 바이너리로 만든 것. Windows용 대체 DLL도 포함.</td></tr>
 <tr><td><a href="https://github.com/MarquitoK/TTTRecomp"><img src="images/badged/MarquitoK-TTTRecomp.webp" alt="MarquitoK/TTTRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/MarquitoK/TTTRecomp"><b>TTTRecomp</b></a><br><sub>MarquitoK</sub></td><td>폐쇄 소스 Dragon Ball Z: Tenkaichi Tag Team(PSP)의 무료 오픈소스 네이티브 Windows 정적 재컴파일. 자신의 ISO 필요. 게임 데이터 없음.</td></tr>
@@ -1166,8 +1172,8 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/NationalSecurityAgency/ghidra"><img src="images/ghidra-gui.png" width="160" alt="NationalSecurityAgency/ghidra"></a></td><td><a href="https://github.com/NationalSecurityAgency/ghidra"><b>ghidra</b></a><br><sub>NationalSecurityAgency</sub></td><td>NSA가 공개한 무료 디컴파일러·디스어셈블러</td></tr>
 <tr><td></td><td><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp"><b>chrome-devtools-mcp</b></a><br><sub>ChromeDevTools</sub></td><td>Official Chrome DevTools integration for agent-driven browser inspection, network debugging, performance traces and automation.</td></tr>
 <tr><td><a href="https://github.com/WerWolv/ImHex"><img src="images/imhex-gui.png" width="160" alt="WerWolv/ImHex"></a></td><td><a href="https://github.com/WerWolv/ImHex"><b>ImHex</b></a><br><sub>WerWolv</sub></td><td>구조를 해석해 주는 패턴 언어가 있는 헥스 에디터</td></tr>
-<tr><td><a href="https://github.com/storytold/craft-anything"><img src="https://raw.githubusercontent.com/storytold/craft-anything/main/docs/images/workbench.png" width="160" alt="storytold/craft-anything"></a></td><td><a href="https://github.com/storytold/craft-anything"><b>craft-anything</b></a><br><sub>storytold</sub></td><td>웹·앱·게임용 Rust 역공학 및 AI 재구현 도구. CLI/MCP를 지원하는 초기 알파이며 일부 동적 분석과 에이전트 연동은 검증이 부족합니다.</td></tr>
 <tr><td><a href="https://github.com/skylot/jadx"><img src="https://user-images.githubusercontent.com/118523/142730720-839f017e-38db-423e-b53f-39f5f0a0316f.png" width="160" alt="skylot/jadx"></a></td><td><a href="https://github.com/skylot/jadx"><b>jadx</b></a><br><sub>skylot</sub></td><td>안드로이드 APK를 읽을 수 있는 Java로 복원</td></tr>
+<tr><td><a href="https://github.com/storytold/craft-anything"><img src="https://raw.githubusercontent.com/storytold/craft-anything/main/docs/images/workbench.png" width="160" alt="storytold/craft-anything"></a></td><td><a href="https://github.com/storytold/craft-anything"><b>craft-anything</b></a><br><sub>storytold</sub></td><td>웹·앱·게임용 Rust 역공학 및 AI 재구현 도구. CLI/MCP를 지원하는 초기 알파이며 일부 동적 분석과 에이전트 연동은 검증이 부족합니다.</td></tr>
 <tr><td><a href="https://github.com/x64dbg/x64dbg"><img src="https://raw.githubusercontent.com/x64dbg/x64dbg/development/.github/screenshots/cpu-light.png" width="160" alt="x64dbg/x64dbg"></a></td><td><a href="https://github.com/x64dbg/x64dbg"><b>x64dbg</b></a><br><sub>x64dbg</sub></td><td>Windows 바이너리용 대표 오픈소스 디버거</td></tr>
 <tr><td><a href="https://github.com/zhaoxuya520/reverse-skill"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/reverse-skill/reverse-skill.webp" width="160" alt="zhaoxuya520/reverse-skill"></a></td><td><a href="https://github.com/zhaoxuya520/reverse-skill"><b>reverse-skill</b></a><br><sub>zhaoxuya520</sub></td><td>Agent skill router and playbooks for Android, native binaries, JavaScript, CTF and firmware, with evidence and reporting workflows.</td></tr>
 <tr><td></td><td><a href="https://github.com/microsoft/playwright-mcp"><b>playwright-mcp</b></a><br><sub>microsoft</sub></td><td>Official Playwright MCP server for structured accessibility-based browser interaction and exploratory testing.</td></tr>
@@ -1397,8 +1403,8 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/Xiangyu-CAS/ReaCut"><img src="https://raw.githubusercontent.com/Xiangyu-CAS/ReaCut/main/docs/screenshots/reacut-chatgpt-sidebar.png" width="160" alt="Xiangyu-CAS/ReaCut"></a></td><td><a href="https://github.com/Xiangyu-CAS/ReaCut"><b>ReaCut</b></a><br><sub>Xiangyu-CAS</sub></td><td>REA로 CapCut을 분석해 다시 만든 오픈소스 오프라인 영상 편집기</td></tr>
 <tr><td><a href="https://github.com/ShadowSwaps/REA-Reconstruction-Companion"><img src="https://opengraph.githubassets.com/1/ShadowSwaps/REA-Reconstruction-Companion" width="160" alt="ShadowSwaps/REA-Reconstruction-Companion"></a></td><td><a href="https://github.com/ShadowSwaps/REA-Reconstruction-Companion"><b>REA-Reconstruction-Companion</b></a><br><sub>ShadowSwaps</sub></td><td>재구성을 항상 증거와 연결하는 에이전트 스킬</td></tr>
 <tr><td><a href="https://github.com/michaelshimeles/rec-rs"><img src="images/badged/michaelshimeles-rec-rs.webp" alt="michaelshimeles/rec-rs (macOS)" width="160"></a></td><td><a href="https://github.com/michaelshimeles/rec-rs"><b>rec-rs</b></a><br><sub>michaelshimeles</sub></td><td>OBS를 참고한 Rust 기반 빠른 macOS 녹화 도구</td></tr>
-<tr><td></td><td><a href="https://github.com/giveen/decomp.anything"><b>decomp.anything</b></a><br><sub>giveen</sub></td><td>업데이트 중단된 매칭 디컴파일러 decomp.wtf의 활성 포크. Windows/Linux 바이너리 지원과 REA 브리지를 추가해 게임 외 프로그램도 AI가 역공학할 수 있게 함.</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/dx-ball"><img src="https://raw.githubusercontent.com/N0zoM1z0/dx-ball/main/resources/dxball-title.png" width="160" alt="N0zoM1z0/dx-ball"></a></td><td><a href="https://github.com/N0zoM1z0/dx-ball"><b>dx-ball</b></a><br><sub>N0zoM1z0</sub></td><td>DX-Ball 1.07을 C/C++로 재구성하고 원본 x86과 대조 테스트</td></tr>
+<tr><td></td><td><a href="https://github.com/giveen/decomp.anything"><b>decomp.anything</b></a><br><sub>giveen</sub></td><td>업데이트 중단된 매칭 디컴파일러 decomp.wtf의 활성 포크. Windows/Linux 바이너리 지원과 REA 브리지를 추가해 게임 외 프로그램도 AI가 역공학할 수 있게 함.</td></tr>
 <tr><td><a href="https://github.com/michaelshimeles/sketch"><img src="images/badged/michaelshimeles-sketch.webp" alt="michaelshimeles/sketch (Linux, macOS)" width="160"></a></td><td><a href="https://github.com/michaelshimeles/sketch"><b>sketch</b></a><br><sub>michaelshimeles</sub></td><td>Paper를 연구해 만든 Rust 무한 디자인 캔버스</td></tr>
 <tr><td><a href="https://github.com/czcdr/dsh-plugin-rea"><img src="https://raw.githubusercontent.com/czcdr/dsh-plugin-rea/main/assets/screenshot-1.png" width="160" alt="czcdr/dsh-plugin-rea"></a></td><td><a href="https://github.com/czcdr/dsh-plugin-rea"><b>dsh-plugin-rea</b></a><br><sub>czcdr</sub></td><td>DeepSeek Harness에서 REA 사용, Ghidra 자동 설치</td></tr>
 <tr><td><a href="https://github.com/glauberlima/open-scrantic"><img src="images/badged/glauberlima-open-scrantic.webp" alt="glauberlima/open-scrantic (Windows, Linux, macOS)" width="160"></a></td><td><a href="https://github.com/glauberlima/open-scrantic"><b>open-scrantic</b></a><br><sub>glauberlima</sub></td><td>REA로 역공학한 1992년 Johnny Castaway 화면 보호기의 Rust 재구현</td></tr>

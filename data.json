@@ -6326,5 +6326,61 @@
     "https://github.com/alphalinux/mbm-decompiler",
     "No",
     "Decompiles AlphaServer Marvel MBM firmware (VxWorks) into NASM source that reassembles bit-identically for source-level patching."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Gran Turismo 4 ReGPU",
+    "https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU",
+    "No",
+    "Native Windows port of Gran Turismo 4 built from the gt4-decomp decompilation, with a Direct3D 12 renderer. Bring your own disc."
+  ],
+  [
+    "pc",
+    "decomp",
+    "thug2-decomp",
+    "https://github.com/CanuckAussieKev/thug2-decomp",
+    "No",
+    "Readable C++ reimplementation of Tony Hawk's Underground 2 (PC) that builds and plays with your own game data."
+  ],
+  [
+    "gc",
+    "decomp",
+    "moh-frontline-decomp",
+    "https://github.com/kyleckroeger/moh-frontline-decomp",
+    "No",
+    "Matching decompilation of Medal of Honor: Frontline (GameCube) aiming for byte-identical reconstruction."
+  ],
+  [
+    "ds",
+    "decomp",
+    "yugioh2011decomp",
+    "https://github.com/xabier2012/yugioh2011decomp",
+    "No",
+    "Matching decompilation of Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus (Nintendo DS)."
+  ],
+  [
+    "n64",
+    "decomp",
+    "Brunswick Bowling N64 decomp",
+    "https://github.com/RetroReversing/brunswickbowling-n64-decomp",
+    "No",
+    "Matching decompilation of Brunswick Bowling for Nintendo 64, started with decompdecomp."
+  ],
+  [
+    "gba",
+    "decomp",
+    "Jackie Chan GBA decomp",
+    "https://github.com/RetroReversing/jackie-chan-gba-decomp",
+    "No",
+    "Matching decompilation of Jackie Chan for Game Boy Advance, started with decompdecomp."
+  ],
+  [
+    "n64",
+    "decomp",
+    "A Bug's Life N64 decomp",
+    "https://github.com/RetroReversing/a-bugs-life-n64-decomp",
+    "No",
+    "Matching decompilation of A Bug's Life for Nintendo 64, started with decompdecomp."
   ]
 ]
