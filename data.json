@@ -6382,5 +6382,37 @@
     "https://github.com/RetroReversing/a-bugs-life-n64-decomp",
     "No",
     "Matching decompilation of A Bug's Life for Nintendo 64, started with decompdecomp."
+  ],
+  [
+    "pc",
+    "decomp",
+    "zwaetschge/outlast-android",
+    "https://github.com/zwaetschge/outlast-android",
+    "No",
+    "Clean-room Android ARM64 port of Outlast (UE3 Linux) using Cranelift JIT; bring your own copy."
+  ],
+  [
+    "gc",
+    "decomp",
+    "ethannicholas/bluestorm-recomp",
+    "https://github.com/ethannicholas/bluestorm-recomp",
+    "No",
+    "Static recompilation of Wave Race: Blue Storm (GameCube) to native with VR and motion sim support."
+  ],
+  [
+    "tooling",
+    "",
+    "ethannicholas/gcn-recomp",
+    "https://github.com/ethannicholas/gcn-recomp",
+    "No",
+    "Shared toolkit for static recompilation of Nintendo GameCube games to native code."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "TheWishin/Tekken4Recomp",
+    "https://github.com/TheWishin/Tekken4Recomp",
+    "No",
+    "Native Windows port of Tekken 4 (PS2) with rollback netcode; bring your own disc."
   ]
 ]

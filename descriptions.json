@@ -5584,5 +5584,33 @@
     "zh-TW": "用 decompdecomp 輔助的《蟲蟲危機》（N64）逐位元組匹配反編譯。",
     "ja": "decompdecompを使ったA Bug's Life（N64）のAI支援マッチング逆コンパイル。",
     "ko": "decompdecomp로 시작한 A Bug's Life(N64) AI 지원 매칭 디컴파일."
+  },
+  "zwaetschge/outlast-android": {
+    "en": "A free Android app that runs the original Outlast horror game (Unreal Engine 3 Linux version) natively on ARM phones by translating its code on the fly. Bring your own legal copy.",
+    "zh-CN": "一款免费的安卓应用，能让原始的 Outlast 恐怖游戏（虚幻引擎 3 Linux 版）在 ARM 手机上原生运行，通过即时翻译代码实现。需要自己提供合法副本。",
+    "zh-TW": "一款免費的安卓應用，能讓原始的 Outlast 恐怖遊戲（虛幻引擎 3 Linux 版）在 ARM 手機上原生運行，透過即時翻譯程式碼實現。需要自己提供合法副本。",
+    "ja": "オリジナルの Outlast ホラーゲーム（Unreal Engine 3 Linux 版）を ARM スマホ上でネイティブに動かす無料の Android アプリ。コードをその場で翻訳して動かす。自分の合法コピーが必要。",
+    "ko": "원본 Outlast 호러 게임(언리얼 엔진 3 Linux 버전)을 ARM 폰에서 네이티브로 실행하는 무료 안드로이드 앱. 코드를 즉석에서 번역해서 돌림. 자신의 합법 복사본이 필요함."
+  },
+  "ethannicholas/bluestorm-recomp": {
+    "en": "A native PC, Mac, Quest and Vision Pro port of the original GameCube racing game Wave Race: Blue Storm, rebuilt by translating its machine code ahead of time, with VR and motion-simulator support. Bring your own disc.",
+    "zh-CN": "把原版 GameCube 竞速游戏《冲浪赛艇：蓝色风暴》做成原生 PC、Mac、Quest 和 Vision Pro 版本，通过提前翻译机器码实现，支持 VR 和运动模拟器。需要自己的光盘。",
+    "zh-TW": "把原版 GameCube 競速遊戲《衝浪賽艇：藍色風暴》做成原生 PC、Mac、Quest 和 Vision Pro 版本，透過提前翻譯機器碼實現，支援 VR 和運動模擬器。需要自己的光碟。",
+    "ja": "オリジナルのゲームキューブ・レーシングゲーム『ウェーブレース：ブルーストーム』を、マシンコードを事前に翻訳してネイティブな PC・Mac・Quest・Vision Pro 版にしたもの。VR とモーションシミュレーター対応。自分のディスクが必要。",
+    "ko": "원본 게임큐브 레이싱 게임 웨이브 레이스: 블루 스톰을 기계어를 미리 번역해서 네이티브 PC·Mac·Quest·Vision Pro 버전으로 만든 것. VR과 모션 시뮬레이터 지원. 자신의 디스크가 필요함."
+  },
+  "ethannicholas/gcn-recomp": {
+    "en": "A shared toolkit that turns Nintendo GameCube game binaries into native C code and provides the hardware stand-in so multiple GameCube titles can be ported to PC without an emulator.",
+    "zh-CN": "一套共享工具包，把任天堂 GameCube 游戏的二进制文件转成原生 C 代码，并提供硬件替代层，让多个 GameCube 游戏可以不用模拟器直接移植到 PC。",
+    "zh-TW": "一套共享工具包，把任天堂 GameCube 遊戲的二進位檔案轉成原生 C 程式碼，並提供硬體替代層，讓多個 GameCube 遊戲可以不用模擬器直接移植到 PC。",
+    "ja": "任天堂ゲームキューブのゲームのバイナリをネイティブな C コードに変換し、ハードの代わりを提供する共有ツールキット。複数のゲームキューブタイトルをエミュレータなしで PC に移植できる。",
+    "ko": "닌텐도 게임큐브 게임 바이너리를 네이티브 C 코드로 바꾸고 하드웨어 대체층을 제공하는 공유 툴킷. 여러 게임큐브 타이틀을 에뮬레이터 없이 PC로 포팅할 수 있음."
+  },
+  "TheWishin/Tekken4Recomp": {
+    "en": "A native Windows port of the original PlayStation 2 fighting game Tekken 4, rebuilt by static recompilation so it runs without an emulator, with online rollback netcode. Bring your own disc image.",
+    "zh-CN": "把原版 PlayStation 2 格斗游戏《铁拳 4》做成原生 Windows 版本，通过静态重编译实现，无需模拟器即可运行，并带有在线回滚网络代码。需要自己的光盘镜像。",
+    "zh-TW": "把原版 PlayStation 2 格鬥遊戲《鐵拳 4》做成原生 Windows 版本，透過靜態重編譯實現，無需模擬器即可運行，並帶有線上回滾網路代碼。需要自己的光碟映像。",
+    "ja": "オリジナルのプレイステーション2格闘ゲーム『鉄拳4』を、静的再コンパイルでネイティブな Windows 版にしたもの。エミュレータなしで動き、オンラインロールバックネットコード付き。自分のディスクイメージが必要。",
+    "ko": "원본 플레이스테이션 2 격투 게임 철권 4를 정적 재컴파일로 네이티브 윈도우 버전으로 만든 것. 에뮬레이터 없이 실행되며 온라인 롤백 넷코드 포함. 자신의 디스크 이미지가 필요함."
   }
 }
