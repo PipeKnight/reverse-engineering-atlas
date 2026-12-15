@@ -6,7 +6,7 @@
 
 依目標、平台與技術整理逆向專案、工具及 Agent 工作流程。開始實作前先查看既有成果：遊戲反編譯與重編譯、應用程式重新實作、Android 與 JavaScript 分析、協定、韌體及配套工具。
 
-**802 筆目錄記錄 · 796 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
+**808 筆目錄記錄 · 802 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
 
 Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內沿用累計 Star 快照排序，並非即時趨勢；原快照未記錄擷取時間，缺少數據者排在最後。所有項目皆保留。
 
@@ -198,20 +198,21 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/peiikai/ReTri"><img src="images/badged/peiikai-ReTri.webp" alt="peiikai/ReTri (Windows, Linux, macOS, Android, iOS)" width="160"></a></td><td><a href="https://github.com/peiikai/ReTri"><b>ReTri</b></a><br><sub>peiikai</sub></td><td>把任天堂 Switch 遊戲《薩爾達傳說：智慧的回響》變成能在 Windows、Mac、Linux、手機和平板上直接執行的程式。需要自己擁有遊戲正版檔案。</td></tr>
 <tr><td><a href="https://github.com/tukidev-lgtm/Tera-recomp"><img src="images/badged/tukidev-lgtm-Tera-recomp.webp" alt="tukidev-lgtm/Tera-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/tukidev-lgtm/Tera-recomp"><b>Tera-recomp</b></a><br><sub>tukidev-lgtm</sub></td><td>把任天堂 Switch 上的《寶可夢 朱》靜態重編譯成帶 Vulkan 渲染的原生 Windows 程式，不用模擬器就能玩。需要自己提供遊戲轉儲和金鑰。</td></tr>
 <tr><td><a href="https://github.com/raulzrrs/swsh-recomp"><img src="images/badged/icons/windows.webp" alt="raulzrrs/swsh-recomp (Windows)"></a></td><td><a href="https://github.com/raulzrrs/swsh-recomp"><b>swsh-recomp</b></a><br><sub>raulzrrs</sub></td><td>把 Switch 上的《寶可夢 劍／盾》遊戲程式碼提前翻譯成電腦能直接跑的程式，不用模擬器就能在 Windows 上玩。你得自己準備正版遊戲檔案。</td></tr>
-<tr><td><a href="https://github.com/RussoPhone/tomodachi-ltd-recomp"><img src="images/badged/RussoPhone-tomodachi-ltd-recomp.webp" alt="RussoPhone/tomodachi-ltd-recomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/RussoPhone/tomodachi-ltd-recomp"><b>tomodachi-ltd-recomp</b></a><br><sub>RussoPhone</sub></td><td>把任天堂 Switch 遊戲《朋友收集：夢想生活》靜態重編譯成可在 PC 上原生執行的早期免費開源移植（需要自備 dump）。</td></tr>
 <tr><td><a href="https://github.com/MithrandirTheBrave/re6-recomp"><img src="images/badged/MithrandirTheBrave-re6-recomp.webp" alt="MithrandirTheBrave/re6-recomp (Android)" width="160"></a></td><td><a href="https://github.com/MithrandirTheBrave/re6-recomp"><b>re6-recomp</b></a><br><sub>MithrandirTheBrave</sub></td><td>把任天堂 Switch 版《惡靈古堡 6》的程式碼靜態重編譯，讓它能在 Android 手機上原生執行。不是完整模擬器，需要自己從 Switch 匯出遊戲檔案。</td></tr>
+<tr><td><a href="https://github.com/RussoPhone/tomodachi-ltd-recomp"><img src="images/badged/RussoPhone-tomodachi-ltd-recomp.webp" alt="RussoPhone/tomodachi-ltd-recomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/RussoPhone/tomodachi-ltd-recomp"><b>tomodachi-ltd-recomp</b></a><br><sub>RussoPhone</sub></td><td>把任天堂 Switch 遊戲《朋友收集：夢想生活》靜態重編譯成可在 PC 上原生執行的早期免費開源移植（需要自備 dump）。</td></tr>
 <tr><td><a href="https://github.com/godofknife/TMSRecomp"><img src="images/badged/godofknife-TMSRecomp.webp" alt="godofknife/TMSRecomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/godofknife/TMSRecomp"><b>TMSRecomp</b></a><br><sub>godofknife</sub></td><td>把《東京幻影會話#FE 安可》做成能在電腦上原生執行的遊戲，不需要模擬器</td></tr>
 <tr><td></td><td><a href="https://github.com/Thaolia/FZeroGX-nx"><b>FZeroGX-nx</b></a><br><sub>Thaolia</sub></td><td>基於反編譯原始碼的《F-Zero GX》原生 Nintendo Switch 移植（需自備光碟）</td></tr>
 <tr><td><a href="https://github.com/IamWilmar/xenoblade3-recomp"><img src="images/badged/IamWilmar-xenoblade3-recomp.webp" alt="IamWilmar/xenoblade3-recomp (Android)" width="160"></a></td><td><a href="https://github.com/IamWilmar/xenoblade3-recomp"><b>xenoblade3-recomp</b></a><br><sub>IamWilmar</sub></td><td>一個免費開源的閉源《異度神劍3》原生Android移植（針對特定掌機）。遊戲自己的ARM64程式碼原生執行，SDK被重新實作。需要你自己提取的檔案。</td></tr>
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+2)</summary>
+<summary>查看此分類的所有專案 (+3)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
 <tr><td></td><td><a href="https://github.com/Erikssen04/tkdr-nx"><b>tkdr-nx</b></a><br><sub>Erikssen04</sub></td><td>把閉源的 PSP 遊戲《鐵拳：黑暗復甦》透過靜態重編譯做成能在 Nintendo Switch 上原生執行的自製軟體。需要自己的 ISO。</td></tr>
 <tr><td><a href="https://github.com/savagewindrecomp/savagewind-recomp"><img src="images/badged/savagewindrecomp-savagewind-recomp.webp" alt="savagewindrecomp/savagewind-recomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/savagewindrecomp/savagewind-recomp"><b>savagewind-recomp</b></a><br><sub>savagewindrecomp</sub></td><td>把閉源的任天堂 Switch 版《薩爾達傳說：曠野之息》靜態重編譯成可以在 Windows 和 Linux 上原生執行的程式。</td></tr>
+<tr><td></td><td><a href="https://github.com/Lucas-blip-png/smg2-pc-recomp"><b>smg2-pc-recomp</b></a><br><sub>Lucas-blip-png</sub></td><td>把任天堂 Switch 上的《超級瑪利歐銀河 2》靜態重編譯成原生 PC 程式，不用模擬器就能跑。目前還很早期，能進標題畫面。</td></tr>
 </table>
 
 </details>
@@ -346,6 +347,17 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/RetroReversing/jackie-chan-gba-decomp"><b>Jackie Chan GBA decomp</b></a></td><td>用 decompdecomp 輔助的《成龍》（GBA）逐位元組匹配反編譯。</td></tr>
 </table>
 
+<details>
+<summary>查看此分類的所有專案 (+1)</summary>
+
+<table>
+<tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
+<tr><td></td><td><a href="https://github.com/MikkoMaggieMore/curious-george-gba-decomp"><b>curious-george-gba-decomp</b></a><br><sub>MikkoMaggieMore</sub></td><td>用 REA 和 Ghidra 把 GBA 遊戲《好奇猴喬治》反編譯成 C++。重編譯版本幾乎完全可玩，能通關。</td></tr>
+</table>
+
+</details>
+
+
 #### 重製 / 移植
 
 <table>
@@ -392,7 +404,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+11)</summary>
+<summary>查看此分類的所有專案 (+12)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -407,6 +419,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/RetroReversing/shadowman-decomp"><img src="https://opengraph.githubassets.com/1/RetroReversing/shadowman-decomp" width="160" alt="RetroReversing/shadowman-decomp"></a></td><td><a href="https://github.com/RetroReversing/shadowman-decomp"><b>shadowman-decomp</b></a><br><sub>RetroReversing</sub></td><td>任天堂64版《暗影人》的匹配反編譯項目。</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/brunswickbowling-n64-decomp"><b>Brunswick Bowling N64 decomp</b></a></td><td>用 decompdecomp 輔助的《Brunswick Bowling》（N64）逐位元組匹配反編譯。</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/a-bugs-life-n64-decomp"><b>A Bug&#x27;s Life N64 decomp</b></a></td><td>用 decompdecomp 輔助的《蟲蟲危機》（N64）逐位元組匹配反編譯。</td></tr>
+<tr><td></td><td><a href="https://github.com/RetroReversing/new-tetris-n64-decomp"><b>new-tetris-n64-decomp</b></a><br><sub>RetroReversing</sub></td><td>任天堂 64 益智遊戲《新俄羅斯方塊》的匹配反編譯。大部分函式現在編譯出來的機器碼和原版完全一樣。</td></tr>
 </table>
 
 </details>
@@ -489,6 +502,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/Producdevity/botw-wiiu-decomp"><img src="images/botw-wiiu-decomp-og.png" width="160" alt="Producdevity/botw-wiiu-decomp"></a></td><td><a href="https://github.com/Producdevity/botw-wiiu-decomp"><b>botw-wiiu-decomp</b></a><br><sub>Producdevity</sub></td><td>社群專案，把《薩爾達傳說：曠野之息》Wii U 版的程式碼還原成可匹配的 C++，並提供工具幫助 AI 代理參與貢獻。</td></tr>
 <tr><td><a href="https://github.com/lemiur/shsm-decomp">預覽暫時無法顯示 · 查看原始專案</a></td><td><a href="https://github.com/lemiur/shsm-decomp"><b>shsm-decomp</b></a><br><sub>lemiur</sub></td><td>從零開始對 Wii 恐怖遊戲《寂靜嶺：破碎記憶》做匹配反編譯，讓原版編譯器編出完全一樣的程式碼。</td></tr>
 <tr><td><a href="https://github.com/persecom/fe10-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/d/d4/Fire_Emblem_Radiant_Dawn_Box_Art.jpg" width="160" alt="persecom/fe10-decomp"></a></td><td><a href="https://github.com/persecom/fe10-decomp"><b>fe10-decomp</b></a><br><sub>persecom</sub></td><td>把閉源的 Wii 遊戲《火焰之紋章：曉之女神》還原成能對上原版位元組的原始碼，需要自己提供遊戲 dump。</td></tr>
+<tr><td></td><td><a href="https://github.com/SomeComputerGuy/paintsplash-decomp"><b>paintsplash-decomp</b></a><br><sub>SomeComputerGuy</sub></td><td>把任天堂 Wii U 上的《紙片瑪利歐：色彩飛濺》一點一點還原成可讀的 C++ 程式碼，用來做原生安卓移植。</td></tr>
 </table>
 
 #### 重製 / 移植
@@ -503,6 +517,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/RenaeTheRaven/BrawlRecompiled-Android"><img src="images/badged/icons/android.webp" alt="RenaeTheRaven/BrawlRecompiled-Android (Android)"></a></td><td><a href="https://github.com/RenaeTheRaven/BrawlRecompiled-Android"><b>BrawlRecompiled-Android</b></a><br><sub>RenaeTheRaven</sub></td><td>非官方 Android 版《任天堂明星大亂鬥X》靜態重編譯移植（需自備光碟）</td></tr>
 <tr><td><a href="https://github.com/eaxiumnet/swbf3-recomp"><img src="images/badged/icons/windows.webp" alt="eaxiumnet/swbf3-recomp (Windows)"></a></td><td><a href="https://github.com/eaxiumnet/swbf3-recomp"><b>swbf3-recomp</b></a><br><sub>eaxiumnet</sub></td><td>把閉源的 Wii 遊戲《星際大戰：前線 III》透過靜態重編譯做成能在 PC 上原生執行的程式。需要自己的光碟。</td></tr>
 <tr><td><a href="https://github.com/frootloops-1/resortcompiled"><img src="images/badged/frootloops-1-resortcompiled.webp" alt="frootloops-1/resortcompiled (Windows)" width="160"></a></td><td><a href="https://github.com/frootloops-1/resortcompiled"><b>resortcompiled</b></a><br><sub>frootloops-1</sub></td><td>透過靜態重編譯把 Wii Sports Resort 做成電腦原生版（WiiCompiled + Aurora）。需要自備 PAL 光碟映像。</td></tr>
+<tr><td></td><td><a href="https://github.com/wootbeer/gwgrecomp"><b>gwgrecomp</b></a><br><sub>wootbeer</sub></td><td>把 Wii 上的《幾何戰爭：星系》靜態重編譯成原生 PC 移植，在現代執行環境上執行。需要你自己的光碟轉儲。</td></tr>
 </table>
 
 ### NDS
@@ -581,8 +596,8 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/raulcorreia7/bof3-decomp"><img src="images/bof3-decomp.png" width="160" alt="raulcorreia7/bof3-decomp"></a></td><td><a href="https://github.com/raulcorreia7/bof3-decomp"><b>bof3-decomp</b></a><br><sub>raulcorreia7</sub></td><td>對閉源的 PlayStation 遊戲《龍戰士 III》（美版）進行的匹配反編譯。</td></tr>
 <tr><td><a href="https://github.com/cdlewis/snowboardkidsplus-decomp">預覽暫時無法顯示 · 查看原始專案</a></td><td><a href="https://github.com/cdlewis/snowboardkidsplus-decomp"><b>snowboardkidsplus-decomp</b></a><br><sub>cdlewis</sub></td><td>對閉源的 PlayStation 遊戲《滑雪板小子 Plus》進行的匹配反編譯。</td></tr>
 <tr><td><a href="https://github.com/TheSaltsmith69/chronocross_decomp"><img src="https://upload.wikimedia.org/wikipedia/en/9/9a/Chronocrossbox.jpg" width="160" alt="TheSaltsmith69/chronocross_decomp"></a></td><td><a href="https://github.com/TheSaltsmith69/chronocross_decomp"><b>chronocross_decomp</b></a><br><sub>TheSaltsmith69</sub></td><td>正在進行的、對閉源PS1遊戲《時空之輪》（美版）做位元組級匹配反編譯。目前主程式已經能重建成完全一樣的檔案。需要自備光碟。</td></tr>
-<tr><td></td><td><a href="https://github.com/lunavyqo/persona-decomp"><b>Revelations: Persona decomp</b></a></td><td>從零開始、嚴格潔淨室的專案，把 PS1 遊戲《女神異聞錄》逐位元組還原成能對上原版的 C 原始碼。</td></tr>
 <tr><td><a href="https://github.com/jamescoward/ff8-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/5/5d/Final_Fantasy_8_ntsc-front.jpg" width="160" alt="jamescoward/ff8-decomp"></a></td><td><a href="https://github.com/jamescoward/ff8-decomp"><b>ff8-decomp</b></a><br><sub>jamescoward</sub></td><td>從零重寫經典 PS1 遊戲《最終幻想 VIII》程式碼的開源專案，正在進行反編譯，方便重建和研究。</td></tr>
+<tr><td></td><td><a href="https://github.com/lunavyqo/persona-decomp"><b>Revelations: Persona decomp</b></a></td><td>從零開始、嚴格潔淨室的專案，把 PS1 遊戲《女神異聞錄》逐位元組還原成能對上原版的 C 原始碼。</td></tr>
 </table>
 
 <details>
@@ -783,7 +798,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+16)</summary>
+<summary>查看此分類的所有專案 (+17)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -803,6 +818,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/gw2/armored-core-4-recomp"><b>armored-core-4-recomp</b></a><br><sub>gw2</sub></td><td>用ReXGlue把Xbox 360遊戲《裝甲核心4》靜態重編譯成可以在Windows上直接運行的版本。需要自己有遊戲光碟。裡面還有早期的《裝甲核心：答案》移植。</td></tr>
 <tr><td><a href="https://github.com/Shagg88/COGBox"><img src="images/badged/icons/windows.webp" alt="Shagg88/COGBox (Windows)"></a></td><td><a href="https://github.com/Shagg88/COGBox"><b>COGBox</b></a><br><sub>Shagg88</sub></td><td>把 Xbox 360 上的《戰爭機器 2》《戰爭機器 3》和《戰爭機器：審判》靜態重編譯成可在 Windows PC 上原生執行的免費開源專案（需要自備合法拷貝）。</td></tr>
 <tr><td><a href="https://github.com/Dipshet/GracemeriaRecomp"><img src="images/badged/icons/windows.webp" alt="Dipshet/GracemeriaRecomp (Windows)"></a></td><td><a href="https://github.com/Dipshet/GracemeriaRecomp"><b>GracemeriaRecomp</b></a><br><sub>Dipshet</sub></td><td>把 Xbox 360 上的飛行遊戲《皇牌空戰6》程式碼自動翻譯成現代電腦能直接執行的版本，不用原主機也能玩。</td></tr>
+<tr><td></td><td><a href="https://github.com/vyanhursky/DefJamFFNY-recomp"><b>DefJamFFNY-recomp</b></a><br><sub>vyanhursky</sub></td><td>把原版 Xbox 格鬥遊戲《Def Jam: Fight for NY》靜態重編譯成現代 Windows、macOS 和 Linux 移植，支援更高解析度和模組。</td></tr>
 </table>
 
 </details>
@@ -851,8 +867,8 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"><img src="images/badged/Grand-Theft-Auto-2-Recompiled.webp" alt="Grand-Theft-Auto-2-Recompiled (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"><b>Grand-Theft-Auto-2-Recompiled</b></a></td><td>把閉源的 PC 版俠盜獵車手 2 靜態重編譯成帶 Vulkan 渲染的原生 Linux/Windows/Android 版本。</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/th08"><img src="https://raw.githubusercontent.com/N0zoM1z0/th08/main/resources/title-screen.png" width="160" alt="N0zoM1z0/th08"></a></td><td><a href="https://github.com/N0zoM1z0/th08"><b>th08</b></a><br><sub>N0zoM1z0</sub></td><td>東方永夜抄，重建成原始碼</td></tr>
 <tr><td><a href="https://github.com/sebsebseb1982/crusader-no-remorse-decomp"><img src="images/crusader-no-remorse-og.jpg" width="160" alt="Crusader: No Remorse DECOMP"></a></td><td><a href="https://github.com/sebsebseb1982/crusader-no-remorse-decomp"><b>Crusader: No Remorse DECOMP</b></a></td><td>從零重寫的開源引擎，對應 1995 年 Origin 出品的閉源等距射擊遊戲《Crusader: No Remorse》，用自己的原版資料就能在現代 Windows 和 Linux 上完整遊玩，還加了 3D 光照和手把支援等現代功能。</td></tr>
-<tr><td><a href="https://github.com/AdventureT/OpenToshi"><img src="images/opentoshi-og.jpg" width="160" alt="OpenToshi"></a></td><td><a href="https://github.com/AdventureT/OpenToshi"><b>OpenToshi</b></a></td><td>對閉源的 Toshi 遊戲引擎（用於《de Blob》等 Blue Tongue Entertainment 遊戲）的持續反編譯，把原版程式碼還原出來供研究和可能的移植使用。</td></tr>
 <tr><td><a href="https://github.com/macielrecomp/triunit-recomp"><img src="images/badged/macielrecomp-triunit-recomp.webp" alt="macielrecomp/triunit-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/macielrecomp/triunit-recomp"><b>triunit-recomp</b></a><br><sub>macielrecomp</sub></td><td>面向 TMS34010 街機板（T-Unit、Wolf Unit）的靜態重編譯器。把你自己 ROM 裡的程式變成能在 Windows 上原生執行的 C++。不包含任何遊戲檔案。</td></tr>
+<tr><td><a href="https://github.com/AdventureT/OpenToshi"><img src="images/opentoshi-og.jpg" width="160" alt="OpenToshi"></a></td><td><a href="https://github.com/AdventureT/OpenToshi"><b>OpenToshi</b></a></td><td>對閉源的 Toshi 遊戲引擎（用於《de Blob》等 Blue Tongue Entertainment 遊戲）的持續反編譯，把原版程式碼還原出來供研究和可能的移植使用。</td></tr>
 <tr><td><a href="https://github.com/Jstar269/Nakagawa-Recomp"><img src="images/badged/Jstar269-Nakagawa-Recomp.webp" alt="Jstar269/Nakagawa-Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/Jstar269/Nakagawa-Recomp"><b>Nakagawa-Recomp</b></a><br><sub>Jstar269</sub></td><td>把你自己擁有的 PSP 遊戲透過靜態重編譯變成能在 Windows 上原生執行的程式。需要自己的光碟映像，不包含任何遊戲資料。</td></tr>
 <tr><td><a href="https://github.com/Dryxio/samp-source"><img src="https://opengraph.githubassets.com/1/Dryxio/samp-source" width="160" alt="Dryxio/samp-source"></a></td><td><a href="https://github.com/Dryxio/samp-source"><b>samp-source</b></a><br><sub>Dryxio</sub></td><td>用AI輔助對SA-MP 0.3.7 R5的samp.dll進行匹配重建，目標是從源碼編譯出與原版完全一致的二進制。</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/th04"><img src="https://raw.githubusercontent.com/N0zoM1z0/th04/main/resources/title-screen.png" width="160" alt="N0zoM1z0/th04"></a></td><td><a href="https://github.com/N0zoM1z0/th04"><b>th04</b></a><br><sub>N0zoM1z0</sub></td><td>東方幻想鄉（PC-98）的可讀原始碼，並以原版編譯器驗證</td></tr>
@@ -952,8 +968,8 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/mr-finster/vf3-recomp"><img src="images/badged/mr-finster-vf3-recomp.webp" alt="mr-finster/vf3-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/mr-finster/vf3-recomp"><b>vf3-recomp</b></a><br><sub>mr-finster</sub></td><td>把 1996 年閉源的世嘉 Model 3 街機遊戲《VR 戰士 3》（Virtua Fighter 3）的 PowerPC 程式靜態重編譯成原生 PC 程式碼，支援最高 6 倍解析度和 120 幀。需要自備 ROM。</td></tr>
 <tr><td><a href="https://github.com/psi29a/d2decomped"><img src="images/d2decomped-widescreen.png" width="160" alt="psi29a/d2decomped"></a></td><td><a href="https://github.com/psi29a/d2decomped"><b>d2decomped</b></a><br><sub>psi29a</sub></td><td>從零重寫了一個類似《暗黑破壞神2》的免費開源引擎，讓你能在 Linux 等系統上原生玩這款經典遊戲（需要自己的遊戲檔案）。</td></tr>
 <tr><td><a href="https://github.com/axx0/Civ2-clone"><img src="https://opengraph.githubassets.com/7dfdf9294fa6d4c34a64ff75b01b2dbc9c07f2d8e17ecc743a1aadd801d6ba99/axx0/Civ2-clone" width="160" alt="axx0/Civ2-clone"></a></td><td><a href="https://github.com/axx0/Civ2-clone"><b>Civ2-clone</b></a><br><sub>axx0</sub></td><td>從零重寫的免費開源《文明II》重製版，用 C# 寫的策略遊戲</td></tr>
-<tr><td><a href="https://github.com/Mava-b/folklore-decomp"><img src="images/badged/Mava-b-folklore-decomp.webp" alt="Mava-b/folklore-decomp (Windows)" width="160"></a></td><td><a href="https://github.com/Mava-b/folklore-decomp"><b>folklore-decomp</b></a><br><sub>Mava-b</sub></td><td>把 2007 年 PS3 遊戲《Folklore》靜態重編譯成可在 Windows 上原生執行的版本（支援 60 幀、超寬螢幕）</td></tr>
 <tr><td><a href="https://github.com/gminustwo/RondoRecomp"><img src="images/badged/gminustwo-RondoRecomp.webp" alt="gminustwo/RondoRecomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/gminustwo/RondoRecomp"><b>RondoRecomp</b></a><br><sub>gminustwo</sub></td><td>把經典的 PC Engine 遊戲《惡魔城：血之輪迴》靜態重編譯成原生 Windows 或 Linux 程式，你提供自己的光碟映像即可。支援倒帶、存檔和 RetroAchievements。</td></tr>
+<tr><td><a href="https://github.com/Mava-b/folklore-decomp"><img src="images/badged/Mava-b-folklore-decomp.webp" alt="Mava-b/folklore-decomp (Windows)" width="160"></a></td><td><a href="https://github.com/Mava-b/folklore-decomp"><b>folklore-decomp</b></a><br><sub>Mava-b</sub></td><td>把 2007 年 PS3 遊戲《Folklore》靜態重編譯成可在 Windows 上原生執行的版本（支援 60 幀、超寬螢幕）</td></tr>
 <tr><td><a href="https://github.com/bhuiyah/infamous2-recomp"><img src="images/badged/bhuiyah-infamous2-recomp.webp" alt="bhuiyah/infamous2-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/bhuiyah/infamous2-recomp"><b>infamous2-recomp</b></a><br><sub>bhuiyah</sub></td><td>把 PS3 上的《inFamous 2》遊戲翻譯成能直接在 Windows 電腦上跑的原生程式，不用模擬器。你需要自己有遊戲光碟和更新。</td></tr>
 <tr><td><a href="https://github.com/vahokif/I26"><img src="https://upload.wikimedia.org/wikipedia/en/b/b3/Interstate_%2776_Coverart.png" width="160" alt="vahokif/I26"></a></td><td><a href="https://github.com/vahokif/I26"><b>I26</b></a><br><sub>vahokif</sub></td><td>用 Godot 從零重寫的 1997 年汽車戰鬥遊戲 Interstate &#x27;76，支援現代畫面和多人連線。</td></tr>
 <tr><td><a href="https://github.com/Moxnatiy/OpenBattlefield2"><img src="images/badged/Moxnatiy-OpenBattlefield2.webp" alt="Moxnatiy/OpenBattlefield2 (Windows, macOS)" width="160"></a></td><td><a href="https://github.com/Moxnatiy/OpenBattlefield2"><b>OpenBattlefield2</b></a><br><sub>Moxnatiy</sub></td><td>戰地風雲 2 引擎的 C++20 淨室重寫（讀取你自己的遊戲檔案）</td></tr>
@@ -965,8 +981,8 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/AsyncFinn/rook"><img src="https://opengraph.githubassets.com/1/AsyncFinn/rook" width="160" alt="AsyncFinn/rook"></a></td><td><a href="https://github.com/AsyncFinn/rook"><b>rook</b></a><br><sub>AsyncFinn</sub></td><td>以 Rust 寫成的 Roblox 相容引擎，對照 Studio 測試</td></tr>
 <tr><td><a href="https://github.com/oliverjessner/OpenEmperor"><img src="images/badged/oliverjessner-OpenEmperor.webp" alt="oliverjessner/OpenEmperor (macOS)" width="160"></a></td><td><a href="https://github.com/oliverjessner/OpenEmperor"><b>OpenEmperor</b></a><br><sub>oliverjessner</sub></td><td>從零重寫的開源《皇帝：龍之崛起》城市建造遊戲引擎，用 C++20 和 SDL3 寫的乾淨室重實現，優先支援蘋果晶片 macOS。需要自己的原版遊戲資料。</td></tr>
 <tr><td><a href="https://github.com/PocketLucho/Virtua-Tennis---Recompilation"><img src="images/badged/PocketLucho-Virtua-Tennis---Recompilation.webp" alt="PocketLucho/Virtua-Tennis---Recompilation (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/PocketLucho/Virtua-Tennis---Recompilation"><b>Virtua-Tennis---Recompilation</b></a><br><sub>PocketLucho</sub></td><td>用靜態重編譯把街機《VR網球》和《VR網球2》（Sega NAOMI）做成能在 Windows 和 Linux 上原生執行的版本。需要自己的 ROM。</td></tr>
-<tr><td><a href="https://github.com/a-barzanti/ai-rebuilds"><img src="images/badged/icons/web.webp" alt="a-barzanti/ai-rebuilds (Web / HTML5)"></a></td><td><a href="https://github.com/a-barzanti/ai-rebuilds"><b>ai-rebuilds</b></a><br><sub>a-barzanti</sub></td><td>被遺棄的老遊戲重回瀏覽器，不含任何原版檔案</td></tr>
 <tr><td><a href="https://github.com/eendor/battle-realms-recomp"><img src="images/badged/icons/windows-android.webp" alt="eendor/battle-realms-recomp (Windows, Android)"></a></td><td><a href="https://github.com/eendor/battle-realms-recomp"><b>battle-realms-recomp</b></a><br><sub>eendor</sub></td><td>把閉源的 PC 遊戲《戰神》（Battle Realms）透過程式碼翻譯變成能在安卓上跑的原生程式</td></tr>
+<tr><td><a href="https://github.com/a-barzanti/ai-rebuilds"><img src="images/badged/icons/web.webp" alt="a-barzanti/ai-rebuilds (Web / HTML5)"></a></td><td><a href="https://github.com/a-barzanti/ai-rebuilds"><b>ai-rebuilds</b></a><br><sub>a-barzanti</sub></td><td>被遺棄的老遊戲重回瀏覽器，不含任何原版檔案</td></tr>
 <tr><td><a href="https://github.com/ccbury/MGSPOStaticRecomp"><img src="images/badged/ccbury-MGSPOStaticRecomp.webp" alt="ccbury/MGSPOStaticRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/ccbury/MGSPOStaticRecomp"><b>MGSPOStaticRecomp</b></a><br><sub>ccbury</sub></td><td>把 PSP 遊戲《合金裝備：掌上行動》靜態重編譯成原生 Windows 程式，不用模擬器就能跑。目前已經能進遊戲。</td></tr>
 <tr><td><a href="https://github.com/egeozcan/glasnost"><img src="images/badged/egeozcan-glasnost.webp" alt="egeozcan/glasnost (Web / HTML5)" width="160"></a></td><td><a href="https://github.com/egeozcan/glasnost"><b>glasnost</b></a><br><sub>egeozcan</sub></td><td>一個免費開源的潔淨室引擎重製，讓你用自己擁有的遊戲檔案在瀏覽器或桌面端玩《命令與征服：尤里的復仇》。</td></tr>
 <tr><td><a href="https://github.com/nynjardin/motorstorm-apocalypse-recomp"><img src="images/badged/nynjardin-motorstorm-apocalypse-recomp.webp" alt="nynjardin/motorstorm-apocalypse-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/nynjardin/motorstorm-apocalypse-recomp"><b>motorstorm-apocalypse-recomp</b></a><br><sub>nynjardin</sub></td><td>用靜態重編譯把閉源的 PS3 版《摩托風暴：天啟》變成可以在 Windows 上原生執行的程式（需自備光碟和韌體）。</td></tr>
@@ -1067,8 +1083,8 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/glauberlima/open-scrantic"><img src="images/badged/glauberlima-open-scrantic.webp" alt="glauberlima/open-scrantic (Windows, Linux, macOS)" width="160"></a></td><td><a href="https://github.com/glauberlima/open-scrantic"><b>open-scrantic</b></a><br><sub>glauberlima</sub></td><td>用 REA 逆向並重寫的 1992 年 Johnny Castaway 螢幕保護程式（Rust）</td></tr>
 <tr><td><a href="https://github.com/Berny23/slingshot-animals-recomp"><img src="images/badged/icons/linux-macos-android.webp" alt="Berny23/slingshot-animals-recomp (Linux, macOS, Android)"></a></td><td><a href="https://github.com/Berny23/slingshot-animals-recomp"><b>slingshot-animals-recomp</b></a><br><sub>Berny23</sub></td><td>把經典的 Android《憤怒的小鳥》系列遊戲重新編譯成能在現代電腦、手機甚至 Switch 自製系統上直接執行的版本。</td></tr>
 <tr><td><a href="https://github.com/LilZeeCN/zee-rp"><img src="images/badged/LilZeeCN-zee-rp.webp" alt="LilZeeCN/zee-rp (Windows, macOS)" width="160"></a></td><td><a href="https://github.com/LilZeeCN/zee-rp"><b>zee-rp</b></a><br><sub>LilZeeCN</sub></td><td>以命令列或 MCP 讀寫 Axure RP 原型檔</td></tr>
-<tr><td><a href="https://github.com/lxistired/ledger-reborn"><img src="images/badged/lxistired-ledger-reborn.webp" alt="lxistired/ledger-reborn (macOS)" width="160"></a></td><td><a href="https://github.com/lxistired/ledger-reborn"><b>ledger-reborn</b></a><br><sub>lxistired</sub></td><td>本機優先的記帳 App，參考 QuickBooks Mac 版</td></tr>
 <tr><td><a href="https://github.com/daijro/paint.rs"><img src="images/badged/daijro-paint.rs.webp" alt="daijro/paint.rs (Windows, Linux, macOS, Web / HTML5)" width="160"></a></td><td><a href="https://github.com/daijro/paint.rs"><b>paint.rs</b></a><br><sub>daijro</sub></td><td>從零重寫的開源 Paint.NET 替代品，用 Rust 做的乾淨室重實現，支援 Windows、macOS、Linux 和網頁。</td></tr>
+<tr><td><a href="https://github.com/lxistired/ledger-reborn"><img src="images/badged/lxistired-ledger-reborn.webp" alt="lxistired/ledger-reborn (macOS)" width="160"></a></td><td><a href="https://github.com/lxistired/ledger-reborn"><b>ledger-reborn</b></a><br><sub>lxistired</sub></td><td>本機優先的記帳 App，參考 QuickBooks Mac 版</td></tr>
 <tr><td><a href="https://github.com/laaielichter/Reverseport"><img src="https://raw.githubusercontent.com/laaielichter/Reverseport/main/docs/assets/demo.gif" width="160" alt="laaielichter/Reverseport"></a></td><td><a href="https://github.com/laaielichter/Reverseport"><b>Reverseport</b></a><br><sub>laaielichter</sub></td><td>把逆向成果移植到 Godot、Unity、Unreal 或 three.js</td></tr>
 <tr><td><a href="https://github.com/aliasfoxkde/FireCraft"><img src="https://raw.githubusercontent.com/aliasfoxkde/FireCraft/main/docs/img/app-main.png" width="160" alt="aliasfoxkde/FireCraft"></a></td><td><a href="https://github.com/aliasfoxkde/FireCraft"><b>FireCraft</b></a><br><sub>aliasfoxkde</sub></td><td>從零重寫的開源 Adobe Fireworks 替代品，用純 Rust 做的乾淨室重實現。</td></tr>
 <tr><td><a href="https://github.com/cudanexus/vd-streamer-linux"><img src="images/badged/cudanexus-vd-streamer-linux.webp" alt="cudanexus/vd-streamer-linux (Linux)" width="160"></a></td><td><a href="https://github.com/cudanexus/vd-streamer-linux"><b>vd-streamer-linux</b></a><br><sub>cudanexus</sub></td><td>把 Linux 桌面串流到 Quest、Pico 頭戴裝置</td></tr>
@@ -1195,8 +1211,8 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
 <tr><td><a href="https://github.com/Gallopsled/pwntools"><img src="https://raw.githubusercontent.com/Gallopsled/pwntools/stable/docs/source/logo.png?raw=true" width="160" alt="Gallopsled/pwntools"></a></td><td><a href="https://github.com/Gallopsled/pwntools"><b>pwntools</b></a><br><sub>Gallopsled</sub></td><td>Python framework for CTF experiments and binary-analysis automation; component licenses vary.</td></tr>
 <tr><td><a href="https://github.com/mrexodia/ida-pro-mcp"><img src="https://img.youtube.com/vi/iFxNuk3kxhk/0.jpg" width="160" alt="mrexodia/ida-pro-mcp"></a></td><td><a href="https://github.com/mrexodia/ida-pro-mcp"><b>ida-pro-mcp</b></a><br><sub>mrexodia</sub></td><td>IDA Pro MCP 橋接；上游現建議使用 Hex-Rays 官方 HexRaysSA/ida-mcp。</td></tr>
-<tr><td><a href="https://github.com/LaurieWired/GhidraMCP"><img src="https://github.com/user-attachments/assets/4986d702-be3f-4697-acce-aea55cd79ad3" width="160" alt="LaurieWired/GhidraMCP"></a></td><td><a href="https://github.com/LaurieWired/GhidraMCP"><b>GhidraMCP</b></a><br><sub>LaurieWired</sub></td><td>一個橋接工具，讓 AI 助手（比如 Claude）能直接控制免費的逆向工具 Ghidra。AI 可以幫你反編譯程式、給函式改名、分析二進位檔案。</td></tr>
 <tr><td></td><td><a href="https://github.com/Jakeschincariol/replica-skill"><b>replica-skill</b></a><br><sub>Jakeschincariol</sub></td><td>A clean-room product-reconstruction skill suite for researching public interfaces, planning original implementations and checking functional and visual parity.</td></tr>
+<tr><td><a href="https://github.com/LaurieWired/GhidraMCP"><img src="https://github.com/user-attachments/assets/4986d702-be3f-4697-acce-aea55cd79ad3" width="160" alt="LaurieWired/GhidraMCP"></a></td><td><a href="https://github.com/LaurieWired/GhidraMCP"><b>GhidraMCP</b></a><br><sub>LaurieWired</sub></td><td>一個橋接工具，讓 AI 助手（比如 Claude）能直接控制免費的逆向工具 Ghidra。AI 可以幫你反編譯程式、給函式改名、分析二進位檔案。</td></tr>
 <tr><td><a href="https://github.com/dnSpyEx/dnSpy"><img src="https://raw.githubusercontent.com/dnSpyEx/dnSpy/master/images/debug-animated.gif" width="160" alt="dnSpyEx/dnSpy"></a></td><td><a href="https://github.com/dnSpyEx/dnSpy"><b>dnSpy</b></a><br><sub>dnSpyEx</sub></td><td>不需原始碼即可除錯和修改 .NET 組件</td></tr>
 <tr><td><a href="https://github.com/pwndbg/pwndbg"><img src="https://github.com/pwndbg/pwndbg/assets/150354584/77b2e438-898f-416f-a989-4bef30759627" width="160" alt="pwndbg/pwndbg"></a></td><td><a href="https://github.com/pwndbg/pwndbg"><b>pwndbg</b></a><br><sub>pwndbg</sub></td><td>GDB and LLDB extension for low-level debugging and reverse engineering; LLDB support is still early-stage.</td></tr>
 <tr><td></td><td><a href="https://github.com/wtsxdev/reverse-engineering"><b>reverse-engineering</b></a><br><sub>wtsxDev</sub></td><td>經典的逆向工程資源、工具與學習資料精選列表</td></tr>
@@ -1222,8 +1238,8 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/JusticeRage/Gepetto"><img src="https://raw.githubusercontent.com/JusticeRage/Gepetto/main/readme/usage.png?raw=true" width="160" alt="JusticeRage/Gepetto"></a></td><td><a href="https://github.com/JusticeRage/Gepetto"><b>Gepetto</b></a><br><sub>JusticeRage</sub></td><td>IDA Pro 外掛，用語言模型在逆向過程中解釋、重新命名與註解函式。</td></tr>
 <tr><td></td><td><a href="https://github.com/SubmitGame/awesome-decomp-games"><b>awesome-decomp-games</b></a><br><sub>SubmitGame</sub></td><td>評級並自動刷新的遊戲反編譯、靜態重編譯、源碼移植與引擎重製列表</td></tr>
 <tr><td><a href="https://github.com/google/bindiff"><img src="https://zynamics.com/images/bindiff_scr1_s.gif" width="160" alt="google/bindiff"></a></td><td><a href="https://github.com/google/bindiff"><b>bindiff</b></a><br><sub>google</sub></td><td>找出兩個版本的二進位檔之間改了什麼</td></tr>
-<tr><td><a href="https://github.com/j4k0xb/webcrack"><img src="https://user-images.githubusercontent.com/55899582/231488871-e83fb827-1b25-4ec9-a326-b14244677e87.png" width="160" alt="j4k0xb/webcrack"></a></td><td><a href="https://github.com/j4k0xb/webcrack"><b>webcrack</b></a><br><sub>j4k0xb</sub></td><td>JavaScript deobfuscation and bundle-unpacking tool for supported obfuscator.io, webpack and Browserify patterns.</td></tr>
 <tr><td><a href="https://github.com/zinja-coder/jadx-ai-mcp"><img src="https://raw.githubusercontent.com/zinja-coder/jadx-ai-mcp/jadx-ai/docs/assets/img_3.png" width="160" alt="zinja-coder/jadx-ai-mcp"></a></td><td><a href="https://github.com/zinja-coder/jadx-ai-mcp"><b>jadx-ai-mcp</b></a><br><sub>zinja-coder</sub></td><td>JADX 的 MCP 外掛，讓 AI Agent 反編譯並瀏覽 Android APK / DEX。</td></tr>
+<tr><td><a href="https://github.com/j4k0xb/webcrack"><img src="https://user-images.githubusercontent.com/55899582/231488871-e83fb827-1b25-4ec9-a326-b14244677e87.png" width="160" alt="j4k0xb/webcrack"></a></td><td><a href="https://github.com/j4k0xb/webcrack"><b>webcrack</b></a><br><sub>j4k0xb</sub></td><td>JavaScript deobfuscation and bundle-unpacking tool for supported obfuscator.io, webpack and Browserify patterns.</td></tr>
 <tr><td><a href="https://github.com/sai2fast/zword"><img src="images/zword-og.png" width="160" alt="sai2fast/zword"></a></td><td><a href="https://github.com/sai2fast/zword"><b>zword</b></a><br><sub>sai2fast</sub></td><td>專為 AI 代理打造的快速逆向工程引擎：幾秒鐘內反編譯整個二進位檔案，每個答案都有原始位元組作為證據。</td></tr>
 <tr><td></td><td><a href="https://github.com/morluto/awesome-reverse-engineering"><b>awesome-reverse-engineering</b></a><br><sub>morluto</sub></td><td>逆向工具與學習資源的精選入門列表（二進位、應用、韌體、格式、協定）。由 REA 作者維護。</td></tr>
 <tr><td></td><td><a href="https://github.com/P4nda0s/reverse-skills"><b>reverse-skills</b></a><br><sub>P4nda0s</sub></td><td>Skills for interpreting IDA exports, recovering symbols and structures, and Frida/Unicorn-assisted analysis; MIT is claimed only in the README.</td></tr>
@@ -1392,7 +1408,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 此證據標記子集重用上方平台與主題目錄的記錄。本地圖也收錄不依賴 REA 的獨立工具及專案。
 
 <details>
-<summary>展開 68 筆 REA 標記記錄</summary>
+<summary>展開 69 筆 REA 標記記錄</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -1431,9 +1447,9 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/sickpyramid/ReaFuse"><img src="https://opengraph.githubassets.com/1/sickpyramid/ReaFuse" width="160" alt="sickpyramid/ReaFuse"></a></td><td><a href="https://github.com/sickpyramid/ReaFuse"><b>ReaFuse</b></a><br><sub>sickpyramid</sub></td><td>藉助 REA 把兩個 JS/TS 專案合併成一個</td></tr>
 <tr><td><a href="https://github.com/ucodia/desktop-games-nostalgia"><img src="images/badged/ucodia-desktop-games-nostalgia.webp" alt="ucodia/desktop-games-nostalgia (macOS, Web / HTML5)" width="160"></a></td><td><a href="https://github.com/ucodia/desktop-games-nostalgia"><b>desktop-games-nostalgia</b></a><br><sub>ucodia</sub></td><td>再砸一次桌面：Gemtree 2000 年的小玩具登上 macOS 和網頁</td></tr>
 <tr><td><a href="https://github.com/Nowng/rea-mcp"><img src="https://opengraph.githubassets.com/1/Nowng/rea-mcp" width="160" alt="Nowng/rea-mcp"></a></td><td><a href="https://github.com/Nowng/rea-mcp"><b>rea-mcp</b></a><br><sub>Nowng</sub></td><td>在 LM Studio 裡搭配本機模型使用 REA</td></tr>
+<tr><td><a href="https://github.com/B-Howell/soundconnect-desktop"><img src="images/badged/B-Howell-soundconnect-desktop.webp" alt="B-Howell/soundconnect-desktop (Windows)" width="160"></a></td><td><a href="https://github.com/B-Howell/soundconnect-desktop"><b>soundconnect-desktop</b></a><br><sub>B-Howell</sub></td><td>在 Windows 桌面上控制 Sony 藍牙耳機</td></tr>
 <tr><td><a href="https://github.com/OpenRsG/GunZRs"><img src="images/badged/OpenRsG-GunZRs.webp" alt="OpenRsG/GunZRs (Windows, Linux, Web / HTML5)" width="160"></a></td><td><a href="https://github.com/OpenRsG/GunZRs"><b>GunZRs</b></a><br><sub>OpenRsG</sub></td><td>GunZ: The Duel 以 Rust + Bevy 重生</td></tr>
 <tr><td><a href="https://github.com/iammukeshm/hexgrab"><img src="images/badged/iammukeshm-hexgrab.webp" alt="iammukeshm/hexgrab (Windows)" width="160"></a></td><td><a href="https://github.com/iammukeshm/hexgrab"><b>hexgrab</b></a><br><sub>iammukeshm</sub></td><td>迷你 Windows 取色工具，從 PowerToys 二進位檔研究而來</td></tr>
-<tr><td><a href="https://github.com/B-Howell/soundconnect-desktop"><img src="images/badged/B-Howell-soundconnect-desktop.webp" alt="B-Howell/soundconnect-desktop (Windows)" width="160"></a></td><td><a href="https://github.com/B-Howell/soundconnect-desktop"><b>soundconnect-desktop</b></a><br><sub>B-Howell</sub></td><td>在 Windows 桌面上控制 Sony 藍牙耳機</td></tr>
 <tr><td><a href="https://github.com/NullLabTests/OpenBSD_netcat_REA"><img src="https://raw.githubusercontent.com/NullLabTests/OpenBSD_netcat_REA/main/assets/rea-pipeline.png" width="160" alt="NullLabTests/OpenBSD_netcat_REA"></a></td><td><a href="https://github.com/NullLabTests/OpenBSD_netcat_REA"><b>OpenBSD_netcat_REA</b></a><br><sub>NullLabTests</sub></td><td>以 REA + Ghidra 靜態分析 netcat-openbsd</td></tr>
 <tr><td><a href="https://github.com/grisuno/VSL-DSP"><img src="https://opengraph.githubassets.com/1/grisuno/VSL-DSP" width="160" alt="grisuno/VSL-DSP"></a></td><td><a href="https://github.com/grisuno/VSL-DSP"><b>VSL-DSP</b></a><br><sub>grisuno</sub></td><td>PreSonus AudioBox VSL 音效卡的 Linux 核心模組</td></tr>
 <tr><td><a href="https://github.com/tuunanet/rea-ski-or-die-reconstruction"><img src="https://raw.githubusercontent.com/tuunanet/rea-ski-or-die-reconstruction/main/docs/snowball-war.gif" width="160" alt="tuunanet/rea-ski-or-die-reconstruction"></a></td><td><a href="https://github.com/tuunanet/rea-ski-or-die-reconstruction"><b>rea-ski-or-die-reconstruction</b></a><br><sub>tuunanet</sub></td><td>Ski or Die 的雪球大戰，以 Rust + SDL2 重製（素材需自備）</td></tr>
@@ -1464,6 +1480,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://rea.tools/showcase/th04/"><img src="images/showcase-th04.png" width="160" alt="TH04: PC-98 bullet-ring maths"></a></td><td><a href="https://rea.tools/showcase/th04/"><b>TH04: PC-98 bullet-ring maths</b></a></td><td>從 16 位元 DOS 程式碼裡找回東方幻想鄉的彈幕角度演算法</td></tr>
 <tr><td><a href="https://rea.tools/showcase/aegis/"><img src="images/badged/Aegis-TOTP-code-generation.webp" alt="Aegis: TOTP code generation (Android)" width="160"></a></td><td><a href="https://rea.tools/showcase/aegis/"><b>Aegis: TOTP code generation</b></a></td><td>看清 Aegis Android App 究竟如何產生兩步驟驗證碼</td></tr>
 <tr><td><a href="https://rea.tools/showcase/ctf/"><img src="images/showcase-ctf.png" width="160" alt="CTF: flag checker"></a></td><td><a href="https://rea.tools/showcase/ctf/"><b>CTF: flag checker</b></a></td><td>一步步解開 DownUnderCTF 2023 的逆向題</td></tr>
+<tr><td></td><td><a href="https://github.com/MikkoMaggieMore/curious-george-gba-decomp"><b>curious-george-gba-decomp</b></a><br><sub>MikkoMaggieMore</sub></td><td>用 REA 和 Ghidra 把 GBA 遊戲《好奇猴喬治》反編譯成 C++。重編譯版本幾乎完全可玩，能通關。</td></tr>
 </table>
 
 </details>

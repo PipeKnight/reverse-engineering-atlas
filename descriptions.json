@@ -5612,5 +5612,47 @@
     "zh-TW": "把原版 PlayStation 2 格鬥遊戲《鐵拳 4》做成原生 Windows 版本，透過靜態重編譯實現，無需模擬器即可運行，並帶有線上回滾網路代碼。需要自己的光碟映像。",
     "ja": "オリジナルのプレイステーション2格闘ゲーム『鉄拳4』を、静的再コンパイルでネイティブな Windows 版にしたもの。エミュレータなしで動き、オンラインロールバックネットコード付き。自分のディスクイメージが必要。",
     "ko": "원본 플레이스테이션 2 격투 게임 철권 4를 정적 재컴파일로 네이티브 윈도우 버전으로 만든 것. 에뮬레이터 없이 실행되며 온라인 롤백 넷코드 포함. 자신의 디스크 이미지가 필요함."
+  },
+  "SomeComputerGuy/paintsplash-decomp": {
+    "en": "A free open-source project that is turning Paper Mario: Color Splash (Wii U) into readable C++ code so it can run natively on Android.",
+    "zh-CN": "把任天堂 Wii U 上的《纸片马里奥：色彩飞溅》一点点还原成可读的 C++ 代码，用来做原生安卓移植。",
+    "zh-TW": "把任天堂 Wii U 上的《紙片瑪利歐：色彩飛濺》一點一點還原成可讀的 C++ 程式碼，用來做原生安卓移植。",
+    "ja": "Wii U の『ペーパーマリオ カラースプラッシュ』を読みやすい C++ コードに戻して、Android でネイティブに動かすためのプロジェクト。",
+    "ko": "Wii U의 『페이퍼 마리오: 컬러 스플래시』를 읽을 수 있는 C++ 코드로 복원해서 안드로이드 네이티브 포트를 만들기 위한 프로젝트."
+  },
+  "Lucas-blip-png/smg2-pc-recomp": {
+    "en": "A static recompilation that turns Super Mario Galaxy 2 (Switch) into a native PC program that runs without an emulator. Still early—boots to the title screen.",
+    "zh-CN": "把任天堂 Switch 上的《超级马里奥银河 2》静态重编译成原生 PC 程序，不用模拟器就能跑。目前还很早期，能进标题画面。",
+    "zh-TW": "把任天堂 Switch 上的《超級瑪利歐銀河 2》靜態重編譯成原生 PC 程式，不用模擬器就能跑。目前還很早期，能進標題畫面。",
+    "ja": "Switch の『スーパーマリオギャラクシー 2』をエミュレーターなしで動くネイティブ PC プログラムに静的再コンパイルするプロジェクト。まだ初期でタイトル画面まで。",
+    "ko": "Switch의 『슈퍼 마리오 갤럭시 2』를 에뮬레이터 없이 네이티브 PC 프로그램으로 정적 재컴파일하는 프로젝트. 아직 초기라 타이틀 화면까지."
+  },
+  "wootbeer/gwgrecomp": {
+    "en": "A native PC port of the Wii game Geometry Wars: Galaxies made by statically recompiling the original and running it on a modern runtime. Needs your own disc dump.",
+    "zh-CN": "把 Wii 上的《几何战争：星系》静态重编译成原生 PC 移植，在现代运行时上运行。需要你自己的光盘转储。",
+    "zh-TW": "把 Wii 上的《幾何戰爭：星系》靜態重編譯成原生 PC 移植，在現代執行環境上執行。需要你自己的光碟轉儲。",
+    "ja": "Wii の『ジオメトリーウォーズ：ギャラクシーズ』を静的再コンパイルしてモダンなランタイムで動かすネイティブ PC 移植。自分のディスクダンプが必要。",
+    "ko": "Wii의 『지오메트리 워즈: 갤럭시스』를 정적 재컴파일해서 모던 런타임에서 돌리는 네이티브 PC 포트. 본인 디스크 덤프가 필요."
+  },
+  "RetroReversing/new-tetris-n64-decomp": {
+    "en": "A matching decompilation of the Nintendo 64 puzzle game New Tetris. Most functions now compile to exactly the same machine code as the original.",
+    "zh-CN": "任天堂 64 益智游戏《新俄罗斯方块》的匹配反编译。大部分函数现在编译出来的机器码和原版完全一样。",
+    "zh-TW": "任天堂 64 益智遊戲《新俄羅斯方塊》的匹配反編譯。大部分函式現在編譯出來的機器碼和原版完全一樣。",
+    "ja": "N64 のパズルゲーム『ニューテトリス』のマッチング逆コンパイル。ほとんどの関数が元のマシンコードとバイト単位で一致する C になっている。",
+    "ko": "닌텐도 64 퍼즐 게임 『뉴 테트리스』의 매칭 디컴파일. 대부분의 함수가 원본과 바이트 단위로 같은 머신 코드로 컴파일됨."
+  },
+  "vyanhursky/DefJamFFNY-recomp": {
+    "en": "A polished static recompilation that brings the original Xbox fighting game Def Jam: Fight for NY to modern Windows, macOS and Linux with higher resolutions and mod support.",
+    "zh-CN": "把原版 Xbox 格斗游戏《Def Jam: Fight for NY》静态重编译成现代 Windows、macOS 和 Linux 移植，支持更高分辨率和模组。",
+    "zh-TW": "把原版 Xbox 格鬥遊戲《Def Jam: Fight for NY》靜態重編譯成現代 Windows、macOS 和 Linux 移植，支援更高解析度和模組。",
+    "ja": "オリジナル Xbox の格闘ゲーム『Def Jam: Fight for NY』を高解像度と MOD 対応のモダンな Windows / macOS / Linux 移植にする静的再コンパイル。",
+    "ko": "오리지널 Xbox 격투 게임 『Def Jam: Fight for NY』를 고해상도와 모드 지원이 되는 모던 Windows / macOS / Linux 포트로 정적 재컴파일."
+  },
+  "MikkoMaggieMore/curious-george-gba-decomp": {
+    "en": "A decompilation of the Game Boy Advance game Curious George into C++, done with the help of REA and Ghidra. The recompiled version is almost fully playable and can be beaten.",
+    "zh-CN": "用 REA 和 Ghidra 把 GBA 游戏《好奇猴乔治》反编译成 C++。重编译版本几乎完全可玩，能通关。",
+    "zh-TW": "用 REA 和 Ghidra 把 GBA 遊戲《好奇猴喬治》反編譯成 C++。重編譯版本幾乎完全可玩，能通關。",
+    "ja": "REA と Ghidra を使って GBA の『おさるのジョージ』を C++ に逆コンパイル。再コンパイル版はほぼ完全にプレイ可能でクリアできる。",
+    "ko": "REA와 Ghidra를 써서 GBA 게임 『호기심 많은 조지』를 C++로 디컴파일. 재컴파일 버전은 거의 완전히 플레이 가능하고 클리어할 수 있음."
   }
 }

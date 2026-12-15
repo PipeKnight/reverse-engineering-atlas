@@ -6414,5 +6414,53 @@
     "https://github.com/TheWishin/Tekken4Recomp",
     "No",
     "Native Windows port of Tekken 4 (PS2) with rollback netcode; bring your own disc."
+  ],
+  [
+    "wii",
+    "decomp",
+    "SomeComputerGuy/paintsplash-decomp",
+    "https://github.com/SomeComputerGuy/paintsplash-decomp",
+    "No",
+    "Matching decompilation of Paper Mario: Color Splash (Wii U) into C++ for the Paint Splash Android port. Each function is checked against the original game. CC0."
+  ],
+  [
+    "switch",
+    "remake",
+    "Lucas-blip-png/smg2-pc-recomp",
+    "https://github.com/Lucas-blip-png/smg2-pc-recomp",
+    "No",
+    "Static recompilation of Super Mario Galaxy 2 (Switch) to a native PC executable. The game's Vulkan runs on your driver. Boots to title screen. No game files included. GPL-3.0."
+  ],
+  [
+    "wii",
+    "remake",
+    "wootbeer/gwgrecomp",
+    "https://github.com/wootbeer/gwgrecomp",
+    "No",
+    "Native PC port of Geometry Wars: Galaxies (Wii) via static recompilation with DolRecomp and ModernGekko. Needs your own dump. GPL-3.0."
+  ],
+  [
+    "n64",
+    "decomp",
+    "RetroReversing/new-tetris-n64-decomp",
+    "https://github.com/RetroReversing/new-tetris-n64-decomp",
+    "No",
+    "Matching decompilation of New Tetris (N64) started with decompdecomp. About 85% of functions match the original byte-for-byte. Bring your own ROM."
+  ],
+  [
+    "xbox",
+    "remake",
+    "vyanhursky/DefJamFFNY-recomp",
+    "https://github.com/vyanhursky/DefJamFFNY-recomp",
+    "No",
+    "Static recompilation PC port of Def Jam: Fight for NY (original Xbox) for Windows, macOS and Linux. Higher resolution, mods, modern controls. Needs your own USA dump. MIT."
+  ],
+  [
+    "gba",
+    "decomp",
+    "MikkoMaggieMore/curious-george-gba-decomp",
+    "https://github.com/MikkoMaggieMore/curious-george-gba-decomp",
+    "Yes",
+    "Decompilation of Curious George (GBA) into C++ using REA and Ghidra. The recompiled version is nearly fully playable and beatable. Bring your own ROM."
   ]
 ]
