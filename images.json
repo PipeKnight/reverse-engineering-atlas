@@ -2913,5 +2913,25 @@
     "og",
     "images/zoe-recompiled-og.png",
     "GitHub opengraph image for the ZoneOfTheEnders-Recompiled repository"
+  ],
+  "zwaetschge/outlast-android": [
+    "site",
+    "https://opengraph.githubassets.com/9e7326bfe100b36e8db1fe82de313d33d8f40d4fcae074b57f499c732b4bed90/zwaetschge/outlast-android",
+    "GitHub opengraph image"
+  ],
+  "ethannicholas/bluestorm-recomp": [
+    "site",
+    "https://opengraph.githubassets.com/7f84059f3c350e001a9765880f264f9c0b513a6cd9babb1f3fd5623f8c7f603b/ethannicholas/bluestorm-recomp",
+    "GitHub opengraph image"
+  ],
+  "ethannicholas/gcn-recomp": [
+    "site",
+    "https://opengraph.githubassets.com/fd379342e8c0a665b22c940d39f418db70d008dffc5e7790f6bd0178e87e3d19/ethannicholas/gcn-recomp",
+    "GitHub opengraph image"
+  ],
+  "TheWishin/Tekken4Recomp": [
+    "site",
+    "https://opengraph.githubassets.com/0036ad4306709456ff7098b4ab902cff7ea334da37b1f9cb80187ae8240b9a57/TheWishin/Tekken4Recomp",
+    "GitHub opengraph image"
   ]
 }

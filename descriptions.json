@@ -5536,6 +5536,83 @@
     "ja": "旧AlphaServerのクローズドソース Marvel MBM ファームウェアを、ビット単位で同一に再アセンブルできる NASM ソースに逆コンパイルするツール。",
     "ko": "구형 AlphaServer의 클로즈드 소스 Marvel MBM 펌웨어를 비트 단위로 동일하게 재어셈블할 수 있는 NASM 소스로 디컴파일하는 도구."
   },
+  "Gran Turismo 4 ReGPU": {
+    "en": "Play Gran Turismo 4 natively on Windows by compiling its decompiled code and replacing the PS2 hardware with a Direct3D 12 renderer. Bring your own disc.",
+    "zh-CN": "把《GT赛车4》的反编译代码编译成原生 Windows 程序，并用 Direct3D 12 替换 PS2 硬件，自己带光盘就能玩。",
+    "zh-TW": "把《GT賽車4》的反編譯程式碼編譯成原生 Windows 程式，並用 Direct3D 12 替換 PS2 硬體，自己帶光碟就能玩。",
+    "ja": "GT4の逆コンパイルしたコードをコンパイルしてWindowsネイティブで動かし、PS2ハードをDirect3D 12で置き換えたポート。自分のディスクが必要。",
+    "ko": "그란 투리스모 4의 디컴파일된 코드를 컴파일해 Windows에서 네이티브로 실행하고 PS2 하드웨어를 Direct3D 12로 대체한 포트. 본인 디스크 필요."
+  },
+  "thug2-decomp": {
+    "en": "Readable C++ source that rebuilds Tony Hawk's Underground 2 (PC) so you can play it with your own game files, plus modern graphics and tools.",
+    "zh-CN": "用可读的 C++ 重写了《托尼霍克地下滑板2》（PC版），用自己的游戏文件就能编译运行，还加了现代画质和工具。",
+    "zh-TW": "用可讀的 C++ 重寫了《托尼霍克地下滑板2》（PC版），用自己的遊戲檔案就能編譯執行，還加了現代畫質和工具。",
+    "ja": "Tony Hawk's Underground 2（PC）を読みやすいC++で再実装し、自分のゲームデータでビルド・プレイできるようにしたプロジェクト。現代的なグラフィックスも。",
+    "ko": "Tony Hawk's Underground 2(PC)를 읽기 쉬운 C++로 재구현해 자신의 게임 파일로 빌드·플레이할 수 있게 한 프로젝트. 현대적 그래픽도 추가."
+  },
+  "moh-frontline-decomp": {
+    "en": "Byte-matching decompilation of Medal of Honor: Frontline for GameCube, rebuilding the original executable from C source.",
+    "zh-CN": "《荣誉勋章：前线》（GameCube）的逐字节匹配反编译，用 C 源码重建原始可执行文件。",
+    "zh-TW": "《榮譽勳章：前線》（GameCube）的逐位元組匹配反編譯，用 C 原始碼重建原始可執行檔。",
+    "ja": "Medal of Honor: Frontline（GameCube）のバイト一致逆コンパイル。Cソースから元の実行ファイルを再構築。",
+    "ko": "Medal of Honor: Frontline(GameCube)의 바이트 매칭 디컴파일. C 소스로 원본 실행 파일을 재구성."
+  },
+  "yugioh2011decomp": {
+    "en": "Matching decompilation of Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus for Nintendo DS.",
+    "zh-CN": "《游戏王 5D's 世界冠军赛 2011：超越连结》（Nintendo DS）的匹配反编译。",
+    "zh-TW": "《遊戲王 5D's 世界冠軍賽 2011：超越連結》（Nintendo DS）的匹配反編譯。",
+    "ja": "Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus（DS）のマッチング逆コンパイル。",
+    "ko": "Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus(DS)의 매칭 디컴파일."
+  },
+  "Brunswick Bowling N64 decomp": {
+    "en": "AI-assisted matching decompilation of Brunswick Bowling for the Nintendo 64, started with decompdecomp.",
+    "zh-CN": "用 decompdecomp 辅助的《Brunswick Bowling》（N64）逐字节匹配反编译。",
+    "zh-TW": "用 decompdecomp 輔助的《Brunswick Bowling》（N64）逐位元組匹配反編譯。",
+    "ja": "decompdecompを使ったBrunswick Bowling（N64）のAI支援マッチング逆コンパイル。",
+    "ko": "decompdecomp로 시작한 Brunswick Bowling(N64) AI 지원 매칭 디컴파일."
+  },
+  "Jackie Chan GBA decomp": {
+    "en": "AI-assisted matching decompilation of the Jackie Chan Game Boy Advance game, started with decompdecomp.",
+    "zh-CN": "用 decompdecomp 辅助的《成龙》（GBA）逐字节匹配反编译。",
+    "zh-TW": "用 decompdecomp 輔助的《成龍》（GBA）逐位元組匹配反編譯。",
+    "ja": "decompdecompを使ったJackie Chan（GBA）のAI支援マッチング逆コンパイル。",
+    "ko": "decompdecomp로 시작한 Jackie Chan(GBA) AI 지원 매칭 디컴파일."
+  },
+  "A Bug's Life N64 decomp": {
+    "en": "AI-assisted matching decompilation of A Bug's Life for the Nintendo 64, started with decompdecomp.",
+    "zh-CN": "用 decompdecomp 辅助的《虫虫危机》（N64）逐字节匹配反编译。",
+    "zh-TW": "用 decompdecomp 輔助的《蟲蟲危機》（N64）逐位元組匹配反編譯。",
+    "ja": "decompdecompを使ったA Bug's Life（N64）のAI支援マッチング逆コンパイル。",
+    "ko": "decompdecomp로 시작한 A Bug's Life(N64) AI 지원 매칭 디컴파일."
+  },
+  "zwaetschge/outlast-android": {
+    "en": "A free Android app that runs the original Outlast horror game (Unreal Engine 3 Linux version) natively on ARM phones by translating its code on the fly. Bring your own legal copy.",
+    "zh-CN": "一款免费的安卓应用，能让原始的 Outlast 恐怖游戏（虚幻引擎 3 Linux 版）在 ARM 手机上原生运行，通过即时翻译代码实现。需要自己提供合法副本。",
+    "zh-TW": "一款免費的安卓應用，能讓原始的 Outlast 恐怖遊戲（虛幻引擎 3 Linux 版）在 ARM 手機上原生運行，透過即時翻譯程式碼實現。需要自己提供合法副本。",
+    "ja": "オリジナルの Outlast ホラーゲーム（Unreal Engine 3 Linux 版）を ARM スマホ上でネイティブに動かす無料の Android アプリ。コードをその場で翻訳して動かす。自分の合法コピーが必要。",
+    "ko": "원본 Outlast 호러 게임(언리얼 엔진 3 Linux 버전)을 ARM 폰에서 네이티브로 실행하는 무료 안드로이드 앱. 코드를 즉석에서 번역해서 돌림. 자신의 합법 복사본이 필요함."
+  },
+  "ethannicholas/bluestorm-recomp": {
+    "en": "A native PC, Mac, Quest and Vision Pro port of the original GameCube racing game Wave Race: Blue Storm, rebuilt by translating its machine code ahead of time, with VR and motion-simulator support. Bring your own disc.",
+    "zh-CN": "把原版 GameCube 竞速游戏《冲浪赛艇：蓝色风暴》做成原生 PC、Mac、Quest 和 Vision Pro 版本，通过提前翻译机器码实现，支持 VR 和运动模拟器。需要自己的光盘。",
+    "zh-TW": "把原版 GameCube 競速遊戲《衝浪賽艇：藍色風暴》做成原生 PC、Mac、Quest 和 Vision Pro 版本，透過提前翻譯機器碼實現，支援 VR 和運動模擬器。需要自己的光碟。",
+    "ja": "オリジナルのゲームキューブ・レーシングゲーム『ウェーブレース：ブルーストーム』を、マシンコードを事前に翻訳してネイティブな PC・Mac・Quest・Vision Pro 版にしたもの。VR とモーションシミュレーター対応。自分のディスクが必要。",
+    "ko": "원본 게임큐브 레이싱 게임 웨이브 레이스: 블루 스톰을 기계어를 미리 번역해서 네이티브 PC·Mac·Quest·Vision Pro 버전으로 만든 것. VR과 모션 시뮬레이터 지원. 자신의 디스크가 필요함."
+  },
+  "ethannicholas/gcn-recomp": {
+    "en": "A shared toolkit that turns Nintendo GameCube game binaries into native C code and provides the hardware stand-in so multiple GameCube titles can be ported to PC without an emulator.",
+    "zh-CN": "一套共享工具包，把任天堂 GameCube 游戏的二进制文件转成原生 C 代码，并提供硬件替代层，让多个 GameCube 游戏可以不用模拟器直接移植到 PC。",
+    "zh-TW": "一套共享工具包，把任天堂 GameCube 遊戲的二進位檔案轉成原生 C 程式碼，並提供硬體替代層，讓多個 GameCube 遊戲可以不用模擬器直接移植到 PC。",
+    "ja": "任天堂ゲームキューブのゲームのバイナリをネイティブな C コードに変換し、ハードの代わりを提供する共有ツールキット。複数のゲームキューブタイトルをエミュレータなしで PC に移植できる。",
+    "ko": "닌텐도 게임큐브 게임 바이너리를 네이티브 C 코드로 바꾸고 하드웨어 대체층을 제공하는 공유 툴킷. 여러 게임큐브 타이틀을 에뮬레이터 없이 PC로 포팅할 수 있음."
+  },
+  "TheWishin/Tekken4Recomp": {
+    "en": "A native Windows port of the original PlayStation 2 fighting game Tekken 4, rebuilt by static recompilation so it runs without an emulator, with online rollback netcode. Bring your own disc image.",
+    "zh-CN": "把原版 PlayStation 2 格斗游戏《铁拳 4》做成原生 Windows 版本，通过静态重编译实现，无需模拟器即可运行，并带有在线回滚网络代码。需要自己的光盘镜像。",
+    "zh-TW": "把原版 PlayStation 2 格鬥遊戲《鐵拳 4》做成原生 Windows 版本，透過靜態重編譯實現，無需模擬器即可運行，並帶有線上回滾網路代碼。需要自己的光碟映像。",
+    "ja": "オリジナルのプレイステーション2格闘ゲーム『鉄拳4』を、静的再コンパイルでネイティブな Windows 版にしたもの。エミュレータなしで動き、オンラインロールバックネットコード付き。自分のディスクイメージが必要。",
+    "ko": "원본 플레이스테이션 2 격투 게임 철권 4를 정적 재컴파일로 네이티브 윈도우 버전으로 만든 것. 에뮬레이터 없이 실행되며 온라인 롤백 넷코드 포함. 자신의 디스크 이미지가 필요함."
+  },
   "PipeKnight/drig-race-driver": {
     "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
     "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
