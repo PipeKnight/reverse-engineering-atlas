@@ -5738,5 +5738,47 @@
     "zh-TW": "Fission（一個開源的逆向工程和反編譯框架）的 Python 綁定",
     "ja": "オープンなリバースエンジニアリング・デコンパイルフレームワーク Fission の Python バインディング",
     "ko": "오픈소스 역공학·디컴파일 프레임워크 Fission의 Python 바인딩"
+  },
+  "soarqin/dos-recomp": {
+    "en": "Turns classic DOS games like Empire of the Angel II into native apps for PC, web and phones by recompiling their code.",
+    "zh-CN": "把天使帝国 II 等经典 DOS 游戏通过静态重编译，变成能在电脑、网页和手机上原生运行的程序。",
+    "zh-TW": "把天使帝國 II 等經典 DOS 遊戲透過靜態重編譯，變成能在電腦、網頁和手機上原生執行的程式。",
+    "ja": "天使帝国 II などのクラシックな DOS ゲームを静的再コンパイルして、PC・ウェブ・スマホで動くネイティブアプリに。",
+    "ko": "천사제국 II 같은 클래식 DOS 게임을 정적 재컴파일해서 PC, 웹, 휴대폰에서 네이티브로 돌아가게 만듭니다."
+  },
+  "maluramichael/re-freelancer": {
+    "en": "A brand-new engine written from scratch that lets you play the 2003 space game Freelancer on modern Windows using your own copy of the game.",
+    "zh-CN": "从零重写的引擎，让你用自己的《自由空间》（Freelancer，2003）游戏文件在现代 Windows 上玩这款太空模拟游戏。",
+    "zh-TW": "從零重寫的引擎，讓你用自己的《自由空間》（Freelancer，2003）遊戲檔在現代 Windows 上玩這款太空模擬遊戲。",
+    "ja": "2003年の宇宙シミュレーション『Freelancer』を、自分のゲームデータを使って現代の Windows で動かすための、一から書き直したエンジン。",
+    "ko": "2003년 우주 시뮬 『Freelancer』를 자신의 게임 파일로 현대 Windows에서 돌릴 수 있게 처음부터 다시 만든 엔진."
+  },
+  "RetroByteWorks/Mega-Man-8-decompilation": {
+    "en": "Rebuilding the source code of Mega Man 8 (PlayStation) so the recovered C compiles back to exactly the same machine code as the original.",
+    "zh-CN": "正在还原《洛克人 8》（PlayStation）的源代码，目标是让还原出的 C 代码编译后与原版机器码逐字节一致。",
+    "zh-TW": "正在還原《洛克人 8》（PlayStation）的原始碼，目標是讓還原出的 C 程式編譯後與原版機器碼逐位元組一致。",
+    "ja": "PlayStation 版『ロックマン8』のソースコードを復元中。復元した C が元の機械語と完全一致することを目指しています。",
+    "ko": "PlayStation판 『록맨 8』 소스코드를 복원 중. 복원한 C가 원본 기계어와 정확히 일치하도록 만드는 게 목표."
+  },
+  "Erikssen04/pes13-nx": {
+    "en": "Turns the Xbox 360 version of Pro Evolution Soccer 2013 into native Nintendo Switch homebrew that runs at 60 fps in matches.",
+    "zh-CN": "把 Xbox 360 版《实况足球 2013》静态重编译成原生任天堂 Switch 自制软件，比赛中可以跑 60 帧。",
+    "zh-TW": "把 Xbox 360 版《實況足球 2013》靜態重編譯成原生任天堂 Switch 自製軟體，比賽中可以跑 60 幀。",
+    "ja": "Xbox 360 版『ウイニングイレブン 2013』を静的再コンパイルして、試合中 60fps で動くネイティブな Switch 自作ソフトに。",
+    "ko": "Xbox 360판 『위닝 일레븐 2013』를 정적 재컴파일해서 경기 중 60fps로 돌아가는 네이티브 Switch 홈브류로 만듭니다."
+  },
+  "CodaLilitari/psyq-recomp": {
+    "en": "A toolkit that turns PlayStation games made with Sony’s PSY-Q tools into native PC programs by recompiling their code and replacing the old libraries.",
+    "zh-CN": "一套工具箱，把用索尼 PSY-Q 开发的 PlayStation 游戏代码重编译成 C，并用原生 PC 库替换原来的库，从而做成原生 PC 移植。",
+    "zh-TW": "一套工具箱，把用索尼 PSY-Q 開發的 PlayStation 遊戲程式碼重編譯成 C，並用原生 PC 函式庫取代原來的函式庫，從而做成原生 PC 移植。",
+    "ja": "ソニーの PSY-Q で作られた PlayStation ゲームのコードを C に再コンパイルし、古いライブラリをネイティブ PC 実装に置き換えるツールキット。",
+    "ko": "소니 PSY-Q로 만든 PlayStation 게임 코드를 C로 재컴파일하고 옛 라이브러리를 네이티브 PC 구현으로 바꿔 주는 툴킷."
+  },
+  "roxas458/XRay-Rust": {
+    "en": "A from-scratch Rust rewrite of the X-Ray engine that powers the S.T.A.L.K.E.R. games, aiming to run the trilogy on modern platforms.",
+    "zh-CN": "用 Rust 从零重写《潜行者》（S.T.A.L.K.E.R.）三部曲使用的 X-Ray 引擎，目标是在现代平台上运行这些游戏。",
+    "zh-TW": "用 Rust 從零重寫《潛行者》（S.T.A.L.K.E.R.）三部曲使用的 X-Ray 引擎，目標是在現代平台上執行這些遊戲。",
+    "ja": "『S.T.A.L.K.E.R.』三部作を動かす X-Ray エンジンを Rust で一から書き直したプロジェクト。現代のプラットフォームで動かすのが目標。",
+    "ko": "『S.T.A.L.K.E.R.』 3부작을 구동하는 X-Ray 엔진을 Rust로 처음부터 다시 만든 프로젝트. 현대 플랫폼에서 돌리는 게 목표."
   }
 }

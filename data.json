@@ -6558,5 +6558,53 @@
     "https://github.com/fission-systems/fission-python",
     "No",
     "Python bindings and SDK for the Fission reverse engineering framework."
+  ],
+  [
+    "pc",
+    "recomp",
+    "soarqin/dos-recomp",
+    "https://github.com/soarqin/dos-recomp",
+    "No",
+    "Static recompilation of several classic Chinese and Japanese DOS games (Empire of the Angel II, Xuan-Yuan Sword, etc.) to native desktop, web and mobile."
+  ],
+  [
+    "pc",
+    "remake",
+    "maluramichael/re-freelancer",
+    "https://github.com/maluramichael/re-freelancer",
+    "No",
+    "Own C++ engine for the 2003 space sim Freelancer that reads your own game data files and runs on modern Windows (and planned macOS)."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "RetroByteWorks/Mega-Man-8-decompilation",
+    "https://github.com/RetroByteWorks/Mega-Man-8-decompilation",
+    "No",
+    "Matching decompilation of Mega Man 8 (PlayStation USA) aiming to recover readable C that compiles back to the original MIPS instructions."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "Erikssen04/pes13-nx",
+    "https://github.com/Erikssen04/pes13-nx",
+    "No",
+    "Static recompilation of Pro Evolution Soccer 2013 (Xbox 360) into native Nintendo Switch homebrew, with 60 fps in-match and multi-region support."
+  ],
+  [
+    "tooling",
+    "tools",
+    "CodaLilitari/psyq-recomp",
+    "https://github.com/CodaLilitari/psyq-recomp",
+    "No",
+    "Clean-room toolkit that recompiles PSY-Q PlayStation game code to C and replaces Sony libraries with native PC implementations."
+  ],
+  [
+    "pc",
+    "remake",
+    "roxas458/XRay-Rust",
+    "https://github.com/roxas458/XRay-Rust",
+    "No",
+    "Independent Rust reimplementation of the X-Ray engine used by the S.T.A.L.K.E.R. trilogy, targeting Windows, Linux, Android and iOS."
   ]
 ]
