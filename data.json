@@ -6462,5 +6462,101 @@
     "https://github.com/MikkoMaggieMore/curious-george-gba-decomp",
     "Yes",
     "Decompilation of Curious George (GBA) into C++ using REA and Ghidra. The recompiled version is nearly fully playable and beatable. Bring your own ROM."
+  ],
+  [
+    "pc",
+    "decomp",
+    "N0zoM1z0/th18",
+    "https://github.com/N0zoM1z0/th18",
+    "Yes",
+    "Source reconstruction of Touhou 18 Unconnected Marketeers 1.00a; uses REA."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Zekken01/prey95-decomp",
+    "https://github.com/Zekken01/prey95-decomp",
+    "No",
+    "Matching decompilation of the 1995 Prey DOS prototype."
+  ],
+  [
+    "pc",
+    "remake",
+    "CodaLilitari/OpenHellbender",
+    "https://github.com/CodaLilitari/OpenHellbender",
+    "No",
+    "Reverse-engineering and reimplementation of Hellbender (1996) for modern PCs."
+  ],
+  [
+    "app",
+    "remake",
+    "CodaLilitari/OpenVChat",
+    "https://github.com/CodaLilitari/OpenVChat",
+    "No",
+    "Reverse-engineering and reimplementation of Microsoft V-Chat 2.0 (1998)."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "nvd123-YT/CastleCrashersXBLA-Recomp",
+    "https://github.com/nvd123-YT/CastleCrashersXBLA-Recomp",
+    "No",
+    "Native recompilation of Xbox 360 Castle Crashers XBLA using ReXGlue."
+  ],
+  [
+    "ps1",
+    "recomp",
+    "TerpToke/SmashingRecomp",
+    "https://github.com/TerpToke/SmashingRecomp",
+    "No",
+    "The Wild Thornberrys: Animal Adventures (PS1) recompiled to native Windows."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "zapiltar/KungFuPandaRecomp",
+    "https://github.com/zapiltar/KungFuPandaRecomp",
+    "No",
+    "Kung Fu Panda (Xbox 360) static recompilation for Android arm64."
+  ],
+  [
+    "protocol",
+    "",
+    "Echiiiro453/muse-gateway",
+    "https://github.com/Echiiiro453/muse-gateway",
+    "No",
+    "Local API gateway for Muse (Meta) with reverse-engineered Noise XX + protobuf transport."
+  ],
+  [
+    "tooling",
+    "",
+    "EthanBird/ghidra-largefile",
+    "https://github.com/EthanBird/ghidra-largefile",
+    "No",
+    "Tool for preview and headless analysis of huge PE files with Ghidra."
+  ],
+  [
+    "tooling",
+    "",
+    "kotop21/regraph",
+    "https://github.com/kotop21/regraph",
+    "No",
+    "CLI for indexing and navigating binary call graphs from Ghidra, IDA or Binary Ninja."
+  ],
+  [
+    "tooling",
+    "",
+    "jumpeip/rust-fid",
+    "https://github.com/jumpeip/rust-fid",
+    "No",
+    "Ghidra Function ID databases for Rust standard library and crates."
+  ],
+  [
+    "tooling",
+    "",
+    "fission-systems/fission-python",
+    "https://github.com/fission-systems/fission-python",
+    "No",
+    "Python bindings and SDK for the Fission reverse engineering framework."
   ]
 ]

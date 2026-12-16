@@ -5654,5 +5654,89 @@
     "zh-TW": "用 REA 和 Ghidra 把 GBA 遊戲《好奇猴喬治》反編譯成 C++。重編譯版本幾乎完全可玩，能通關。",
     "ja": "REA と Ghidra を使って GBA の『おさるのジョージ』を C++ に逆コンパイル。再コンパイル版はほぼ完全にプレイ可能でクリアできる。",
     "ko": "REA와 Ghidra를 써서 GBA 게임 『호기심 많은 조지』를 C++로 디컴파일. 재컴파일 버전은 거의 완전히 플레이 가능하고 클리어할 수 있음."
+  },
+  "N0zoM1z0/th18": {
+    "en": "Touhou 18: Unconnected Marketeers reconstructed as source code from the original Japanese 1.00a",
+    "zh-CN": "把东方虹龙洞（Touhou 18）原版日文 1.00a 的闭源程序重建成可编译的源代码",
+    "zh-TW": "把東方虹龍洞（Touhou 18）原版日文 1.00a 的閉源程式重建成可編譯的原始碼",
+    "ja": "東方虹龍洞（Touhou 18）の日本語版 1.00a をソースコードとして再構築",
+    "ko": "동방홍룡동(Touhou 18) 일본어 1.00a를 소스 코드로 재구성"
+  },
+  "Zekken01/prey95-decomp": {
+    "en": "Byte-matching decompilation of the 1995 Prey DOS prototype (closed-source 3D Realms game)",
+    "zh-CN": "把 1995 年 Prey 的 DOS 原型（闭源 3D Realms 游戏）逐字节还原成可编译的源代码",
+    "zh-TW": "把 1995 年 Prey 的 DOS 原型（閉源 3D Realms 遊戲）逐位元組還原成可編譯的原始碼",
+    "ja": "1995年の Prey DOS プロトタイプ（クローズドソースの 3D Realms ゲーム）をバイト一致でデコンパイル",
+    "ko": "1995년 Prey DOS 프로토타입(비공개 3D Realms 게임)을 바이트 단위로 디컴파일"
+  },
+  "CodaLilitari/OpenHellbender": {
+    "en": "Open-source reimplementation of the 1996 closed-source game Hellbender for modern PCs",
+    "zh-CN": "从零重写了一个类似 1996 年闭源游戏 Hellbender 的免费开源现代版",
+    "zh-TW": "從零重寫了一個類似 1996 年閉源遊戲 Hellbender 的免費開源現代版",
+    "ja": "1996年のクローズドソースゲーム Hellbender を現代PC向けにオープンソースで再実装",
+    "ko": "1996년 비공개 게임 Hellbender를 현대 PC용으로 오픈소스 재구현"
+  },
+  "CodaLilitari/OpenVChat": {
+    "en": "Open-source reimplementation of Microsoft's closed-source V-Chat 2.0 (1998)",
+    "zh-CN": "从零重写了一个类似微软 1998 年闭源软件 V-Chat 2.0 的免费开源版",
+    "zh-TW": "從零重寫了一個類似微軟 1998 年閉源軟體 V-Chat 2.0 的免費開源版",
+    "ja": "Microsoft のクローズドソース V-Chat 2.0（1998）をオープンソースで再実装",
+    "ko": "마이크로소프트의 비공개 V-Chat 2.0(1998)을 오픈소스 재구현"
+  },
+  "nvd123-YT/CastleCrashersXBLA-Recomp": {
+    "en": "Native PC recompilation of the closed-source Xbox 360 XBLA Castle Crashers using ReXGlue",
+    "zh-CN": "把 Xbox 360 上的闭源游戏城堡破坏者（Castle Crashers）静态重编译成可在现代电脑上原生运行的程序",
+    "zh-TW": "把 Xbox 360 上的閉源遊戲城堡破壞者（Castle Crashers）靜態重編譯成可在現代電腦上原生執行的程式",
+    "ja": "Xbox 360 XBLA のクローズドソース Castle Crashers を ReXGlue でネイティブPC向けに再コンパイル",
+    "ko": "Xbox 360 XBLA의 비공개 Castle Crashers를 ReXGlue로 네이티브 PC용 재컴파일"
+  },
+  "TerpToke/SmashingRecomp": {
+    "en": "Native Windows recompilation of the closed-source PS1 game The Wild Thornberrys: Animal Adventures",
+    "zh-CN": "把 PS1 上的闭源游戏《野生刺毛人：动物冒险》静态重编译成可在 Windows 上原生运行的程序",
+    "zh-TW": "把 PS1 上的閉源遊戲《野生刺毛人：動物冒險》靜態重編譯成可在 Windows 上原生執行的程式",
+    "ja": "PS1 のクローズドソースゲーム The Wild Thornberrys: Animal Adventures をネイティブ Windows 向けに再コンパイル",
+    "ko": "PS1의 비공개 게임 The Wild Thornberrys: Animal Adventures를 네이티브 Windows용 재컴파일"
+  },
+  "zapiltar/KungFuPandaRecomp": {
+    "en": "Android recompilation of the closed-source Xbox 360 Kung Fu Panda game",
+    "zh-CN": "把 Xbox 360 上的闭源游戏《功夫熊猫》静态重编译成可在 Android 上运行的程序",
+    "zh-TW": "把 Xbox 360 上的閉源遊戲《功夫熊貓》靜態重編譯成可在 Android 上執行的程式",
+    "ja": "Xbox 360 のクローズドソース Kung Fu Panda を Android 向けに静的再コンパイル",
+    "ko": "Xbox 360의 비공개 Kung Fu Panda를 Android용 정적 재컴파일"
+  },
+  "Echiiiro453/muse-gateway": {
+    "en": "Local API gateway that reverse-engineers the closed protocol of Meta's Muse AI",
+    "zh-CN": "通过逆向工程还原了 Meta Muse AI 的闭源通信协议，做成了本地可用的 API 网关",
+    "zh-TW": "透過逆向工程還原了 Meta Muse AI 的閉源通訊協定，做成了本地可用的 API 閘道",
+    "ja": "Meta の Muse AI のクローズドプロトコルをリバースエンジニアリングしたローカル API ゲートウェイ",
+    "ko": "Meta Muse AI의 비공개 프로토콜을 역공학한 로컬 API 게이트웨이"
+  },
+  "EthanBird/ghidra-largefile": {
+    "en": "Tool to preview and analyze huge closed-source Windows PE files with Ghidra",
+    "zh-CN": "用 Ghidra 预览和分析超大闭源 Windows PE 文件的工具",
+    "zh-TW": "用 Ghidra 預覽和分析超大閉源 Windows PE 檔案的工具",
+    "ja": "巨大なクローズドソース Windows PE ファイルを Ghidra でプレビュー・分析するツール",
+    "ko": "거대한 비공개 Windows PE 파일을 Ghidra로 미리보기·분석하는 도구"
+  },
+  "kotop21/regraph": {
+    "en": "CLI tool to index and navigate call graphs exported from Ghidra, IDA or Binary Ninja",
+    "zh-CN": "从 Ghidra、IDA 或 Binary Ninja 导出的调用图进行索引和导航的命令行工具",
+    "zh-TW": "從 Ghidra、IDA 或 Binary Ninja 匯出的呼叫圖進行索引和導航的命令列工具",
+    "ja": "Ghidra、IDA、Binary Ninja からエクスポートしたコールグラフをインデックス・ナビゲートする CLI",
+    "ko": "Ghidra, IDA, Binary Ninja에서 내보낸 콜 그래프를 인덱싱·탐색하는 CLI 도구"
+  },
+  "jumpeip/rust-fid": {
+    "en": "Ghidra Function ID databases that help recognize closed-source Rust binaries",
+    "zh-CN": "帮 Ghidra 识别闭源 Rust 程序里常用函数的 Function ID 数据库",
+    "zh-TW": "幫 Ghidra 識別閉源 Rust 程式裡常用函數的 Function ID 資料庫",
+    "ja": "クローズドソースの Rust バイナリを認識しやすくする Ghidra Function ID データベース",
+    "ko": "비공개 Rust 바이너리를 인식하기 쉽게 하는 Ghidra Function ID 데이터베이스"
+  },
+  "fission-systems/fission-python": {
+    "en": "Python bindings for Fission, an open reverse engineering and decompilation framework",
+    "zh-CN": "Fission（一个开源的逆向工程和反编译框架）的 Python 绑定",
+    "zh-TW": "Fission（一個開源的逆向工程和反編譯框架）的 Python 綁定",
+    "ja": "オープンなリバースエンジニアリング・デコンパイルフレームワーク Fission の Python バインディング",
+    "ko": "오픈소스 역공학·디컴파일 프레임워크 Fission의 Python 바인딩"
   }
 }
