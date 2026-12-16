@@ -5613,6 +5613,132 @@
     "ja": "オリジナルのプレイステーション2格闘ゲーム『鉄拳4』を、静的再コンパイルでネイティブな Windows 版にしたもの。エミュレータなしで動き、オンラインロールバックネットコード付き。自分のディスクイメージが必要。",
     "ko": "원본 플레이스테이션 2 격투 게임 철권 4를 정적 재컴파일로 네이티브 윈도우 버전으로 만든 것. 에뮬레이터 없이 실행되며 온라인 롤백 넷코드 포함. 자신의 디스크 이미지가 필요함."
   },
+  "SomeComputerGuy/paintsplash-decomp": {
+    "en": "A free open-source project that is turning Paper Mario: Color Splash (Wii U) into readable C++ code so it can run natively on Android.",
+    "zh-CN": "把任天堂 Wii U 上的《纸片马里奥：色彩飞溅》一点点还原成可读的 C++ 代码，用来做原生安卓移植。",
+    "zh-TW": "把任天堂 Wii U 上的《紙片瑪利歐：色彩飛濺》一點一點還原成可讀的 C++ 程式碼，用來做原生安卓移植。",
+    "ja": "Wii U の『ペーパーマリオ カラースプラッシュ』を読みやすい C++ コードに戻して、Android でネイティブに動かすためのプロジェクト。",
+    "ko": "Wii U의 『페이퍼 마리오: 컬러 스플래시』를 읽을 수 있는 C++ 코드로 복원해서 안드로이드 네이티브 포트를 만들기 위한 프로젝트."
+  },
+  "Lucas-blip-png/smg2-pc-recomp": {
+    "en": "A static recompilation that turns Super Mario Galaxy 2 (Switch) into a native PC program that runs without an emulator. Still early—boots to the title screen.",
+    "zh-CN": "把任天堂 Switch 上的《超级马里奥银河 2》静态重编译成原生 PC 程序，不用模拟器就能跑。目前还很早期，能进标题画面。",
+    "zh-TW": "把任天堂 Switch 上的《超級瑪利歐銀河 2》靜態重編譯成原生 PC 程式，不用模擬器就能跑。目前還很早期，能進標題畫面。",
+    "ja": "Switch の『スーパーマリオギャラクシー 2』をエミュレーターなしで動くネイティブ PC プログラムに静的再コンパイルするプロジェクト。まだ初期でタイトル画面まで。",
+    "ko": "Switch의 『슈퍼 마리오 갤럭시 2』를 에뮬레이터 없이 네이티브 PC 프로그램으로 정적 재컴파일하는 프로젝트. 아직 초기라 타이틀 화면까지."
+  },
+  "wootbeer/gwgrecomp": {
+    "en": "A native PC port of the Wii game Geometry Wars: Galaxies made by statically recompiling the original and running it on a modern runtime. Needs your own disc dump.",
+    "zh-CN": "把 Wii 上的《几何战争：星系》静态重编译成原生 PC 移植，在现代运行时上运行。需要你自己的光盘转储。",
+    "zh-TW": "把 Wii 上的《幾何戰爭：星系》靜態重編譯成原生 PC 移植，在現代執行環境上執行。需要你自己的光碟轉儲。",
+    "ja": "Wii の『ジオメトリーウォーズ：ギャラクシーズ』を静的再コンパイルしてモダンなランタイムで動かすネイティブ PC 移植。自分のディスクダンプが必要。",
+    "ko": "Wii의 『지오메트리 워즈: 갤럭시스』를 정적 재컴파일해서 모던 런타임에서 돌리는 네이티브 PC 포트. 본인 디스크 덤프가 필요."
+  },
+  "RetroReversing/new-tetris-n64-decomp": {
+    "en": "A matching decompilation of the Nintendo 64 puzzle game New Tetris. Most functions now compile to exactly the same machine code as the original.",
+    "zh-CN": "任天堂 64 益智游戏《新俄罗斯方块》的匹配反编译。大部分函数现在编译出来的机器码和原版完全一样。",
+    "zh-TW": "任天堂 64 益智遊戲《新俄羅斯方塊》的匹配反編譯。大部分函式現在編譯出來的機器碼和原版完全一樣。",
+    "ja": "N64 のパズルゲーム『ニューテトリス』のマッチング逆コンパイル。ほとんどの関数が元のマシンコードとバイト単位で一致する C になっている。",
+    "ko": "닌텐도 64 퍼즐 게임 『뉴 테트리스』의 매칭 디컴파일. 대부분의 함수가 원본과 바이트 단위로 같은 머신 코드로 컴파일됨."
+  },
+  "vyanhursky/DefJamFFNY-recomp": {
+    "en": "A polished static recompilation that brings the original Xbox fighting game Def Jam: Fight for NY to modern Windows, macOS and Linux with higher resolutions and mod support.",
+    "zh-CN": "把原版 Xbox 格斗游戏《Def Jam: Fight for NY》静态重编译成现代 Windows、macOS 和 Linux 移植，支持更高分辨率和模组。",
+    "zh-TW": "把原版 Xbox 格鬥遊戲《Def Jam: Fight for NY》靜態重編譯成現代 Windows、macOS 和 Linux 移植，支援更高解析度和模組。",
+    "ja": "オリジナル Xbox の格闘ゲーム『Def Jam: Fight for NY』を高解像度と MOD 対応のモダンな Windows / macOS / Linux 移植にする静的再コンパイル。",
+    "ko": "오리지널 Xbox 격투 게임 『Def Jam: Fight for NY』를 고해상도와 모드 지원이 되는 모던 Windows / macOS / Linux 포트로 정적 재컴파일."
+  },
+  "MikkoMaggieMore/curious-george-gba-decomp": {
+    "en": "A decompilation of the Game Boy Advance game Curious George into C++, done with the help of REA and Ghidra. The recompiled version is almost fully playable and can be beaten.",
+    "zh-CN": "用 REA 和 Ghidra 把 GBA 游戏《好奇猴乔治》反编译成 C++。重编译版本几乎完全可玩，能通关。",
+    "zh-TW": "用 REA 和 Ghidra 把 GBA 遊戲《好奇猴喬治》反編譯成 C++。重編譯版本幾乎完全可玩，能通關。",
+    "ja": "REA と Ghidra を使って GBA の『おさるのジョージ』を C++ に逆コンパイル。再コンパイル版はほぼ完全にプレイ可能でクリアできる。",
+    "ko": "REA와 Ghidra를 써서 GBA 게임 『호기심 많은 조지』를 C++로 디컴파일. 재컴파일 버전은 거의 완전히 플레이 가능하고 클리어할 수 있음."
+  },
+  "N0zoM1z0/th18": {
+    "en": "Touhou 18: Unconnected Marketeers reconstructed as source code from the original Japanese 1.00a",
+    "zh-CN": "把东方虹龙洞（Touhou 18）原版日文 1.00a 的闭源程序重建成可编译的源代码",
+    "zh-TW": "把東方虹龍洞（Touhou 18）原版日文 1.00a 的閉源程式重建成可編譯的原始碼",
+    "ja": "東方虹龍洞（Touhou 18）の日本語版 1.00a をソースコードとして再構築",
+    "ko": "동방홍룡동(Touhou 18) 일본어 1.00a를 소스 코드로 재구성"
+  },
+  "Zekken01/prey95-decomp": {
+    "en": "Byte-matching decompilation of the 1995 Prey DOS prototype (closed-source 3D Realms game)",
+    "zh-CN": "把 1995 年 Prey 的 DOS 原型（闭源 3D Realms 游戏）逐字节还原成可编译的源代码",
+    "zh-TW": "把 1995 年 Prey 的 DOS 原型（閉源 3D Realms 遊戲）逐位元組還原成可編譯的原始碼",
+    "ja": "1995年の Prey DOS プロトタイプ（クローズドソースの 3D Realms ゲーム）をバイト一致でデコンパイル",
+    "ko": "1995년 Prey DOS 프로토타입(비공개 3D Realms 게임)을 바이트 단위로 디컴파일"
+  },
+  "CodaLilitari/OpenHellbender": {
+    "en": "Open-source reimplementation of the 1996 closed-source game Hellbender for modern PCs",
+    "zh-CN": "从零重写了一个类似 1996 年闭源游戏 Hellbender 的免费开源现代版",
+    "zh-TW": "從零重寫了一個類似 1996 年閉源遊戲 Hellbender 的免費開源現代版",
+    "ja": "1996年のクローズドソースゲーム Hellbender を現代PC向けにオープンソースで再実装",
+    "ko": "1996년 비공개 게임 Hellbender를 현대 PC용으로 오픈소스 재구현"
+  },
+  "CodaLilitari/OpenVChat": {
+    "en": "Open-source reimplementation of Microsoft's closed-source V-Chat 2.0 (1998)",
+    "zh-CN": "从零重写了一个类似微软 1998 年闭源软件 V-Chat 2.0 的免费开源版",
+    "zh-TW": "從零重寫了一個類似微軟 1998 年閉源軟體 V-Chat 2.0 的免費開源版",
+    "ja": "Microsoft のクローズドソース V-Chat 2.0（1998）をオープンソースで再実装",
+    "ko": "마이크로소프트의 비공개 V-Chat 2.0(1998)을 오픈소스 재구현"
+  },
+  "nvd123-YT/CastleCrashersXBLA-Recomp": {
+    "en": "Native PC recompilation of the closed-source Xbox 360 XBLA Castle Crashers using ReXGlue",
+    "zh-CN": "把 Xbox 360 上的闭源游戏城堡破坏者（Castle Crashers）静态重编译成可在现代电脑上原生运行的程序",
+    "zh-TW": "把 Xbox 360 上的閉源遊戲城堡破壞者（Castle Crashers）靜態重編譯成可在現代電腦上原生執行的程式",
+    "ja": "Xbox 360 XBLA のクローズドソース Castle Crashers を ReXGlue でネイティブPC向けに再コンパイル",
+    "ko": "Xbox 360 XBLA의 비공개 Castle Crashers를 ReXGlue로 네이티브 PC용 재컴파일"
+  },
+  "TerpToke/SmashingRecomp": {
+    "en": "Native Windows recompilation of the closed-source PS1 game The Wild Thornberrys: Animal Adventures",
+    "zh-CN": "把 PS1 上的闭源游戏《野生刺毛人：动物冒险》静态重编译成可在 Windows 上原生运行的程序",
+    "zh-TW": "把 PS1 上的閉源遊戲《野生刺毛人：動物冒險》靜態重編譯成可在 Windows 上原生執行的程式",
+    "ja": "PS1 のクローズドソースゲーム The Wild Thornberrys: Animal Adventures をネイティブ Windows 向けに再コンパイル",
+    "ko": "PS1의 비공개 게임 The Wild Thornberrys: Animal Adventures를 네이티브 Windows용 재컴파일"
+  },
+  "zapiltar/KungFuPandaRecomp": {
+    "en": "Android recompilation of the closed-source Xbox 360 Kung Fu Panda game",
+    "zh-CN": "把 Xbox 360 上的闭源游戏《功夫熊猫》静态重编译成可在 Android 上运行的程序",
+    "zh-TW": "把 Xbox 360 上的閉源遊戲《功夫熊貓》靜態重編譯成可在 Android 上執行的程式",
+    "ja": "Xbox 360 のクローズドソース Kung Fu Panda を Android 向けに静的再コンパイル",
+    "ko": "Xbox 360의 비공개 Kung Fu Panda를 Android용 정적 재컴파일"
+  },
+  "Echiiiro453/muse-gateway": {
+    "en": "Local API gateway that reverse-engineers the closed protocol of Meta's Muse AI",
+    "zh-CN": "通过逆向工程还原了 Meta Muse AI 的闭源通信协议，做成了本地可用的 API 网关",
+    "zh-TW": "透過逆向工程還原了 Meta Muse AI 的閉源通訊協定，做成了本地可用的 API 閘道",
+    "ja": "Meta の Muse AI のクローズドプロトコルをリバースエンジニアリングしたローカル API ゲートウェイ",
+    "ko": "Meta Muse AI의 비공개 프로토콜을 역공학한 로컬 API 게이트웨이"
+  },
+  "EthanBird/ghidra-largefile": {
+    "en": "Tool to preview and analyze huge closed-source Windows PE files with Ghidra",
+    "zh-CN": "用 Ghidra 预览和分析超大闭源 Windows PE 文件的工具",
+    "zh-TW": "用 Ghidra 預覽和分析超大閉源 Windows PE 檔案的工具",
+    "ja": "巨大なクローズドソース Windows PE ファイルを Ghidra でプレビュー・分析するツール",
+    "ko": "거대한 비공개 Windows PE 파일을 Ghidra로 미리보기·분석하는 도구"
+  },
+  "kotop21/regraph": {
+    "en": "CLI tool to index and navigate call graphs exported from Ghidra, IDA or Binary Ninja",
+    "zh-CN": "从 Ghidra、IDA 或 Binary Ninja 导出的调用图进行索引和导航的命令行工具",
+    "zh-TW": "從 Ghidra、IDA 或 Binary Ninja 匯出的呼叫圖進行索引和導航的命令列工具",
+    "ja": "Ghidra、IDA、Binary Ninja からエクスポートしたコールグラフをインデックス・ナビゲートする CLI",
+    "ko": "Ghidra, IDA, Binary Ninja에서 내보낸 콜 그래프를 인덱싱·탐색하는 CLI 도구"
+  },
+  "jumpeip/rust-fid": {
+    "en": "Ghidra Function ID databases that help recognize closed-source Rust binaries",
+    "zh-CN": "帮 Ghidra 识别闭源 Rust 程序里常用函数的 Function ID 数据库",
+    "zh-TW": "幫 Ghidra 識別閉源 Rust 程式裡常用函數的 Function ID 資料庫",
+    "ja": "クローズドソースの Rust バイナリを認識しやすくする Ghidra Function ID データベース",
+    "ko": "비공개 Rust 바이너리를 인식하기 쉽게 하는 Ghidra Function ID 데이터베이스"
+  },
+  "fission-systems/fission-python": {
+    "en": "Python bindings for Fission, an open reverse engineering and decompilation framework",
+    "zh-CN": "Fission（一个开源的逆向工程和反编译框架）的 Python 绑定",
+    "zh-TW": "Fission（一個開源的逆向工程和反編譯框架）的 Python 綁定",
+    "ja": "オープンなリバースエンジニアリング・デコンパイルフレームワーク Fission の Python バインディング",
+    "ko": "오픈소스 역공학·디컴파일 프레임워크 Fission의 Python 바인딩"
+  },
   "PipeKnight/drig-race-driver": {
     "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
     "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
