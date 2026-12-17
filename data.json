@@ -6606,5 +6606,125 @@
     "https://github.com/roxas458/XRay-Rust",
     "No",
     "Independent Rust reimplementation of the X-Ray engine used by the S.T.A.L.K.E.R. trilogy, targeting Windows, Linux, Android and iOS."
+  ],
+  [
+    "tooling",
+    "",
+    "allthingsida/idasql",
+    "https://github.com/allthingsida/idasql",
+    "No",
+    "SQL interface over a live IDA Pro database so AI agents can query and edit functions, xrefs and pseudocode."
+  ],
+  [
+    "tooling",
+    "",
+    "blacktop/ida-mcp-rs",
+    "https://github.com/blacktop/ida-mcp-rs",
+    "No",
+    "Headless IDA Pro MCP server written in Rust, optimized for Apple targets and dyld shared caches."
+  ],
+  [
+    "tooling",
+    "",
+    "MeroZemory/ida-multi-mcp",
+    "https://github.com/MeroZemory/ida-multi-mcp",
+    "No",
+    "Single MCP endpoint that routes to multiple IDA Pro instances so agents can analyze several binaries at once."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "CodaLilitari/OpenMKSF",
+    "https://github.com/CodaLilitari/OpenMKSF",
+    "No",
+    "Native PC port of Mortal Kombat: Special Forces (PlayStation) built from your own disc using psyq-recomp."
+  ],
+  [
+    "gc",
+    "decomp",
+    "Iska-ni/DigimonBattleChronicleRecomp-Optimize-Mediatek-G100",
+    "https://github.com/Iska-ni/DigimonBattleChronicleRecomp-Optimize-Mediatek-G100",
+    "No",
+    "Native static recompilation of Digimon Battle Chronicle / Digimon Rumble Arena 2 (GameCube) to Windows, Linux and Android."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "Thumos96/ddr-ultramix2-recomp",
+    "https://github.com/Thumos96/ddr-ultramix2-recomp",
+    "No",
+    "Static recompilation of Dance Dance Revolution Ultramix 2 (Xbox) to native code."
+  ],
+  [
+    "pc",
+    "decomp",
+    "ploppable-llama/SimCity4-Decomp",
+    "https://github.com/ploppable-llama/SimCity4-Decomp",
+    "No",
+    "Byte-identical decompilation of the closed-source SimCity 4 (PC, 2003) into readable C++ that rebuilds the original binary. No game files included."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "MoAttic/TimeSplittersDecomp",
+    "https://github.com/MoAttic/TimeSplittersDecomp",
+    "No",
+    "Matching decompilation of the closed-source TimeSplitters (PlayStation 2, 2000) into readable C. Bring your own disc."
+  ],
+  [
+    "n64",
+    "decomp",
+    "MoAttic/BattleTanxDecomp",
+    "https://github.com/MoAttic/BattleTanxDecomp",
+    "No",
+    "Decompilation of the closed-source BattleTanx (Nintendo 64, 1998) into readable C. No ROM included."
+  ],
+  [
+    "3ds",
+    "decomp",
+    "lovinitvernon/oras-decomp",
+    "https://github.com/lovinitvernon/oras-decomp",
+    "No",
+    "Work-in-progress matching decompilation of the closed-source Pokémon Omega Ruby and Alpha Sapphire (Nintendo 3DS) into C++ that compiles to original bytes."
+  ],
+  [
+    "nes",
+    "recomp",
+    "mstan/MegaMan2NESRecomp",
+    "https://github.com/mstan/MegaMan2NESRecomp",
+    "No",
+    "Static recompilation of the closed-source Mega Man 2 (NES) into native PC code using NESRecomp. Bring your own ROM."
+  ],
+  [
+    "3ds",
+    "recomp",
+    "meandmydawgcoco-collab/sonic-generations-pc",
+    "https://github.com/meandmydawgcoco-collab/sonic-generations-pc",
+    "No",
+    "Native Windows port of the closed-source Sonic Generations (Nintendo 3DS) via static recompilation. No game files included."
+  ],
+  [
+    "tooling",
+    "tools",
+    "hmatt1/ds-decomp-more-tools",
+    "https://github.com/hmatt1/ds-decomp-more-tools",
+    "No",
+    "Extra tooling for matching decompilation: offline register-allocator simulator and parallel variant sweep runner."
+  ],
+  [
+    "tooling",
+    "",
+    "mathewsbinny/win2win",
+    "https://github.com/mathewsbinny/win2win",
+    "No",
+    "Win32 (PE32/i386) source reconstruction and native 64-bit widening pipeline for closed-source Windows programs, with differential verification."
+  ],
+  [
+    "pc",
+    "decomp",
+    "consolesplayingconsoles/jet-set-radio-decomp",
+    "https://github.com/consolesplayingconsoles/jet-set-radio-decomp",
+    "No",
+    "Complete decompilation of the closed-source Jet Set Radio (Sega Dreamcast) into readable source. Builds from your own disc; no game code included."
   ]
 ]

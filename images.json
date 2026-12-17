@@ -2933,5 +2933,65 @@
     "site",
     "https://opengraph.githubassets.com/0036ad4306709456ff7098b4ab902cff7ea334da37b1f9cb80187ae8240b9a57/TheWishin/Tekken4Recomp",
     "GitHub opengraph image"
+  ],
+  "allthingsida/idasql": [
+    "readme",
+    "https://opengraph.githubassets.com/a7ac32cbafe06981598fd4c07ab03a682fc7e89243ad012e3f69cedc6e9f646f/allthingsida/idasql",
+    "GitHub OpenGraph image"
+  ],
+  "blacktop/ida-mcp-rs": [
+    "readme",
+    "https://opengraph.githubassets.com/8729f700f6267ca12213d15d55e25f6672c02f157cf8ee6b90047f3319becc44/blacktop/ida-mcp-rs",
+    "GitHub OpenGraph image"
+  ],
+  "MeroZemory/ida-multi-mcp": [
+    "readme",
+    "https://opengraph.githubassets.com/f9283b2f91eeb161ac3ca8ca7947d78352d8edfaf79784b58951987bfdbfdf74/MeroZemory/ida-multi-mcp",
+    "GitHub OpenGraph image"
+  ],
+  "ploppable-llama/SimCity4-Decomp": [
+    "og",
+    "images/simcity4-decomp-og.png",
+    "GitHub opengraph image"
+  ],
+  "MoAttic/TimeSplittersDecomp": [
+    "og",
+    "images/timesplittersdecomp-og.png",
+    "GitHub opengraph image"
+  ],
+  "MoAttic/BattleTanxDecomp": [
+    "og",
+    "images/battletanxdecomp-og.png",
+    "GitHub opengraph image"
+  ],
+  "lovinitvernon/oras-decomp": [
+    "og",
+    "images/oras-decomp-og.png",
+    "GitHub opengraph image"
+  ],
+  "mstan/MegaMan2NESRecomp": [
+    "og",
+    "images/megaman2nesrecomp-og.png",
+    "GitHub opengraph image"
+  ],
+  "meandmydawgcoco-collab/sonic-generations-pc": [
+    "og",
+    "images/sonic-generations-pc-og.png",
+    "GitHub opengraph image"
+  ],
+  "hmatt1/ds-decomp-more-tools": [
+    "og",
+    "images/ds-decomp-more-tools-og.png",
+    "GitHub opengraph image"
+  ],
+  "mathewsbinny/win2win": [
+    "og",
+    "images/win2win-og.png",
+    "GitHub opengraph image"
+  ],
+  "consolesplayingconsoles/jet-set-radio-decomp": [
+    "og",
+    "images/jet-set-radio-decomp-og.png",
+    "GitHub opengraph image"
   ]
 }

@@ -5780,5 +5780,110 @@
     "zh-TW": "用 Rust 從零重寫《潛行者》（S.T.A.L.K.E.R.）三部曲使用的 X-Ray 引擎，目標是在現代平台上執行這些遊戲。",
     "ja": "『S.T.A.L.K.E.R.』三部作を動かす X-Ray エンジンを Rust で一から書き直したプロジェクト。現代のプラットフォームで動かすのが目標。",
     "ko": "『S.T.A.L.K.E.R.』 3부작을 구동하는 X-Ray 엔진을 Rust로 처음부터 다시 만든 프로젝트. 현대 플랫폼에서 돌리는 게 목표."
+  },
+  "allthingsida/idasql": {
+    "en": "Turns a live IDA Pro database into SQL tables so AI agents can ask questions and make changes in plain English.",
+    "zh-CN": "把正在打开的 IDA Pro 数据库变成 SQL 表，让 AI 智能体用日常语言查询和修改。",
+    "zh-TW": "把正在開啟的 IDA Pro 資料庫變成 SQL 表，讓 AI 智慧體用日常語言查詢和修改。",
+    "ja": "開いている IDA Pro のデータベースを SQL テーブルにして、AI エージェントが普通の言葉で質問したり変更したりできるようにする。",
+    "ko": "열려 있는 IDA Pro 데이터베이스를 SQL 테이블로 만들어 AI 에이전트가 일상 언어로 질문하고 수정할 수 있게 함."
+  },
+  "blacktop/ida-mcp-rs": {
+    "en": "A fast headless MCP server that lets AI agents drive IDA Pro without the GUI, especially useful for Apple binaries and shared caches.",
+    "zh-CN": "一个快速的无界面 MCP 服务器，让 AI 智能体不用图形界面就能驱动 IDA Pro，特别适合苹果二进制和共享缓存。",
+    "zh-TW": "一個快速的無介面 MCP 伺服器，讓 AI 智慧體不用圖形介面就能驅動 IDA Pro，特別適合蘋果二進位和共享快取。",
+    "ja": "GUI なしで IDA Pro を AI エージェントから操作できる高速ヘッドレス MCP サーバー。Apple バイナリや共有キャッシュに特に便利。",
+    "ko": "GUI 없이 AI 에이전트가 IDA Pro를 구동할 수 있는 빠른 헤드리스 MCP 서버. Apple 바이너리와 공유 캐시에 특히 유용."
+  },
+  "MeroZemory/ida-multi-mcp": {
+    "en": "One MCP endpoint that talks to several IDA Pro instances at the same time, so an agent can work on multiple binaries together.",
+    "zh-CN": "一个 MCP 端点同时连接多个 IDA Pro 实例，让智能体能同时分析好几份二进制。",
+    "zh-TW": "一個 MCP 端點同時連接多個 IDA Pro 實例，讓智慧體能同時分析好幾份二進位。",
+    "ja": "一つの MCP エンドポイントが複数の IDA Pro インスタンスと同時に話し、エージェントが複数のバイナリを一緒に扱える。",
+    "ko": "하나의 MCP 엔드포인트가 여러 IDA Pro 인스턴스와 동시에 통신하여 에이전트가 여러 바이너리를 함께 분석할 수 있게 함."
+  },
+  "CodaLilitari/OpenMKSF": {
+    "en": "A native PC port of the PlayStation game Mortal Kombat: Special Forces, rebuilt from your own disc using the psyq-recomp toolkit.",
+    "zh-CN": "用 psyq-recomp 工具从你自己的光盘把 PlayStation 游戏《真人快打：特种部队》重写成能在 PC 上原生运行的版本。",
+    "zh-TW": "用 psyq-recomp 工具從你自己的光碟把 PlayStation 遊戲《真人快打：特種部隊》重寫成能在 PC 上原生執行的版本。",
+    "ja": "psyq-recomp ツールキットを使って自分のディスクから PlayStation ゲーム『モータルコンバット：スペシャルフォース』を PC でネイティブに動くように作り直したもの。",
+    "ko": "psyq-recomp 도구로 자신의 디스크에서 PlayStation 게임 《모탈 컴뱃: 스페셜 포스》를 PC에서 네이티브로 실행되게 다시 만든 것."
+  },
+  "Iska-ni/DigimonBattleChronicleRecomp-Optimize-Mediatek-G100": {
+    "en": "Native static recompilation of the GameCube game Digimon Battle Chronicle (Digimon Rumble Arena 2) that runs on Windows, Linux and Android without an emulator.",
+    "zh-CN": "把 GameCube 游戏《数码宝贝格斗编年史》（数码宝贝格斗竞技场2）静态重编译成能在 Windows、Linux 和 Android 上原生运行的版本，不用模拟器。",
+    "zh-TW": "把 GameCube 遊戲《數碼寶貝格鬥編年史》（數碼寶貝格鬥競技場2）靜態重編譯成能在 Windows、Linux 和 Android 上原生執行的版本，不用模擬器。",
+    "ja": "GameCube の『デジモンバトルクロニクル』（デジモンバトルアリーナ2）をエミュレータなしで Windows、Linux、Android 上で動くように静的再コンパイルしたもの。",
+    "ko": "GameCube 게임 《디지몬 배틀 크로니클》(디지몬 럼블 아레나 2)을 에뮬레이터 없이 Windows, Linux, Android에서 네이티브로 실행되게 정적 재컴파일한 것."
+  },
+  "Thumos96/ddr-ultramix2-recomp": {
+    "en": "Static recompilation that turns the Xbox game Dance Dance Revolution Ultramix 2 into native code that can run on modern systems.",
+    "zh-CN": "把 Xbox 游戏《劲舞革命 Ultramix 2》静态重编译成能在现代系统上跑的原生代码。",
+    "zh-TW": "把 Xbox 遊戲《勁舞革命 Ultramix 2》靜態重編譯成能在現代系統上跑的原生程式碼。",
+    "ja": "Xbox の『ダンスダンスレボリューション ウルトラミックス2』を現代のシステムで動くネイティブコードに静的再コンパイルしたもの。",
+    "ko": "Xbox 게임 《댄스 댄스 레볼루션 울트라믹스 2》를 현대 시스템에서 실행되는 네이티브 코드로 정적 재컴파일한 것."
+  },
+  "ploppable-llama/SimCity4-Decomp": {
+    "en": "Byte-identical decompilation of the closed-source SimCity 4 (PC, 2003) into readable C++ that rebuilds the original binary.",
+    "zh-CN": "把闭源的《模拟城市4》（PC，2003）逐字节还原成可读的 C++，重新编译后和原版二进制一致。",
+    "zh-TW": "把閉源的《模擬城市4》（PC，2003）逐位元組還原成可讀的 C++，重新編譯後和原版二進位一致。",
+    "ja": "クローズドソースの『シムシティ4』（PC、2003）をバイト単位で一致する読みやすい C++ に復元。",
+    "ko": "폐쇄 소스인 심시티 4(PC, 2003)를 바이트 단위로 일치하는 읽기 쉬운 C++로 복원."
+  },
+  "MoAttic/TimeSplittersDecomp": {
+    "en": "Matching decompilation of the closed-source TimeSplitters (PlayStation 2, 2000) into readable C.",
+    "zh-CN": "把闭源的《时空分裂者》（PlayStation 2，2000）匹配反编译成可读的 C。",
+    "zh-TW": "把閉源的《時空分裂者》（PlayStation 2，2000）匹配反編譯成可讀的 C。",
+    "ja": "クローズドソースの『TimeSplitters』（PlayStation 2、2000）を読みやすい C にマッチング逆コンパイル。",
+    "ko": "폐쇄 소스인 타임 스플리터스(PlayStation 2, 2000)를 읽기 쉬운 C로 매칭 디컴파일."
+  },
+  "MoAttic/BattleTanxDecomp": {
+    "en": "Decompilation of the closed-source BattleTanx (Nintendo 64, 1998) into readable C.",
+    "zh-CN": "把闭源的《战车》（Nintendo 64，1998）反编译成可读的 C。",
+    "zh-TW": "把閉源的《戰車》（Nintendo 64，1998）反編譯成可讀的 C。",
+    "ja": "クローズドソースの『BattleTanx』（NINTENDO 64、1998）を読みやすい C に逆コンパイル。",
+    "ko": "폐쇄 소스인 배틀탱크스(Nintendo 64, 1998)를 읽기 쉬운 C로 디컴파일."
+  },
+  "lovinitvernon/oras-decomp": {
+    "en": "Work-in-progress matching decompilation of the closed-source Pokémon Omega Ruby and Alpha Sapphire (Nintendo 3DS) into C++ that compiles to the original bytes.",
+    "zh-CN": "正在进行的匹配反编译：把闭源的《宝可梦 欧米伽红宝石/阿尔法蓝宝石》（Nintendo 3DS）还原成能编译出原版字节的 C++。",
+    "zh-TW": "進行中的匹配反編譯：把閉源的《寶可夢 歐米加紅寶石/阿爾法藍寶石》（Nintendo 3DS）還原成能編譯出原版位元組的 C++。",
+    "ja": "クローズドソースの『ポケットモンスター オメガルビー・アルファサファイア』（ニンテンドー3DS）のマッチング逆コンパイル進行中。元のバイトに一致する C++ に。",
+    "ko": "폐쇄 소스인 포켓몬 오메가루비/알파사파이어(Nintendo 3DS)를 원본 바이트와 일치하는 C++로 매칭 디컴파일 중."
+  },
+  "mstan/MegaMan2NESRecomp": {
+    "en": "Static recompilation of the closed-source Mega Man 2 (NES) into native PC code using NESRecomp.",
+    "zh-CN": "用 NESRecomp 把闭源的《洛克人2》（FC/NES）静态重编译成原生 PC 程序。",
+    "zh-TW": "用 NESRecomp 把閉源的《洛克人2》（FC/NES）靜態重編譯成原生 PC 程式。",
+    "ja": "NESRecomp を使ってクローズドソースの『ロックマン2』（ファミコン）をネイティブ PC コードに静的再コンパイル。",
+    "ko": "NESRecomp를 사용해 폐쇄 소스인 메가맨 2(NES)를 네이티브 PC 코드로 정적 재컴파일."
+  },
+  "meandmydawgcoco-collab/sonic-generations-pc": {
+    "en": "Native Windows port of the closed-source Sonic Generations (Nintendo 3DS) via static recompilation.",
+    "zh-CN": "通过静态重编译，把闭源的《索尼克世代》（Nintendo 3DS）做成原生 Windows 程序。",
+    "zh-TW": "透過靜態重編譯，把閉源的《音速小子世代》（Nintendo 3DS）做成原生 Windows 程式。",
+    "ja": "静的再コンパイルでクローズドソースの『ソニックジェネレーションズ』（ニンテンドー3DS）をネイティブ Windows に。",
+    "ko": "정적 재컴파일을 통해 폐쇄 소스인 소닉 제너레이션즈(Nintendo 3DS)를 네이티브 Windows로 포팅."
+  },
+  "hmatt1/ds-decomp-more-tools": {
+    "en": "Extra tooling for matching decompilation work: offline register-allocator simulator and parallel variant sweep runner.",
+    "zh-CN": "为匹配反编译额外准备的工具：离线寄存器分配模拟器和并行变体扫描运行器。",
+    "zh-TW": "為匹配反編譯額外準備的工具：離線暫存器分配模擬器和並行變體掃描執行器。",
+    "ja": "マッチング逆コンパイル用の追加ツール：オフラインレジスタアロケータシミュレータと並列バリアントスイープランナー。",
+    "ko": "매칭 디컴파일을 위한 추가 도구: 오프라인 레지스터 할당 시뮬레이터와 병렬 변형 스윕 러너."
+  },
+  "mathewsbinny/win2win": {
+    "en": "Win32 (PE32/i386) source reconstruction and native 64-bit widening pipeline for closed-source Windows programs, with differential verification.",
+    "zh-CN": "针对闭源 Windows 程序的 Win32（PE32/i386）源码重建与原生 64 位拓宽流水线，带差分验证。",
+    "zh-TW": "針對閉源 Windows 程式的 Win32（PE32/i386）原始碼重建與原生 64 位元拓寬流水線，帶差分驗證。",
+    "ja": "クローズドソースの Windows プログラム向け Win32（PE32/i386）ソース再構成とネイティブ 64 ビット拡張パイプライン（差分検証付き）。",
+    "ko": "폐쇄 소스 Windows 프로그램을 위한 Win32(PE32/i386) 소스 재구성 및 네이티브 64비트 확장 파이프라인(차분 검증 포함)."
+  },
+  "consolesplayingconsoles/jet-set-radio-decomp": {
+    "en": "Complete decompilation of the closed-source Jet Set Radio (Sega Dreamcast) into readable source. Builds from your own disc.",
+    "zh-CN": "把闭源的《喷射电台》（Sega Dreamcast）完整反编译成可读源码。用自己的光盘构建。",
+    "zh-TW": "把閉源的《噴射電台》（Sega Dreamcast）完整反編譯成可讀原始碼。用自己的光碟建置。",
+    "ja": "クローズドソースの『ジェットセットラジオ』（セガ・ドリームキャスト）を読みやすいソースに完全逆コンパイル。自分のディスクからビルド。",
+    "ko": "폐쇄 소스인 제트 셋 라디오(Sega Dreamcast)를 읽기 쉬운 소스로 완전 디컴파일. 자신의 디스크로 빌드."
   }
 }
