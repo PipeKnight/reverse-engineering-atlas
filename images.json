@@ -889,9 +889,9 @@
     "OpenGraph image from the project's GitHub repository"
   ],
   "andrewnakas/recompsoftware": [
-    "card",
-    "images/recompsoftware-og.png",
-    "OpenGraph image from the project's GitHub repository"
+    "readme",
+    "images/recompsoftware.png",
+    "Open Graph image from the GitHub repository"
   ],
   "phobos665/split2-recomp": [
     "card",
@@ -1062,8 +1062,9 @@
     "https://opengraph.githubassets.com/1/lemiur/shsm-decomp"
   ],
   "RetroReversing/decompdecomp": [
-    "card",
-    "https://opengraph.githubassets.com/1/RetroReversing/decompdecomp"
+    "readme",
+    "images/decompdecomp-rr.png",
+    "Open Graph image from the GitHub repository"
   ],
   "dexedrne/txra-decomp": [
     "card",
@@ -2564,9 +2565,9 @@
     "Project screenshot published on the author's site (https://mia-ai.net/). Verified 2026-12-05 (Beijing)."
   ],
   "n-delic/decompdecomp": [
-    "site",
-    "https://decomp.ndelic.com/og.png",
-    "Project site Open Graph image (https://decomp.ndelic.com/). Verified 2026-12-05 (Beijing)."
+    "readme",
+    "images/decompdecomp-ndelic.png",
+    "Open Graph image from the GitHub repository"
   ],
   "islands-of-wakfu-recomp": [
     "wiki",
@@ -2698,5 +2699,320 @@
     "readme",
     "images/SwitchRecomp.png",
     "GitHub opengraph card for SwitchRecomp research"
+  ],
+  "NoRain211/doa2u-re": [
+    "og",
+    "https://opengraph.githubassets.com/4ac4d7696116f0e89c3a08b4c38e60fe3da9b2cd43a796979ee8e5cc126d21ce/NoRain211/doa2u-re",
+    "GitHub OpenGraph image"
+  ],
+  "MormonFTP-hub/gt5-recomp": [
+    "og",
+    "https://opengraph.githubassets.com/288de9bedcbbe4cc4a4e8c1dc84aa94bb01469bff7f803004d9bdc583b44d887/MormonFTP-hub/gt5-recomp",
+    "GitHub OpenGraph image"
+  ],
+  "ArthurReboulSalze/RetroRecomp": [
+    "og",
+    "https://opengraph.githubassets.com/f0b96fd8cd917c32906eac2bbe15fc4baec712f5d10bd3dda9a086f29911704a/ArthurReboulSalze/RetroRecomp",
+    "GitHub OpenGraph image"
+  ],
+  "johnatan28/GabrielRecomp": [
+    "og",
+    "https://opengraph.githubassets.com/39d54dcc98dbecf61ae92e9e67a255992b1c223b2d6fe9d1567b64b486696b50/johnatan28/GabrielRecomp",
+    "GitHub OpenGraph image"
+  ],
+  "llesieur99/rac6-totd-decomp": [
+    "og",
+    "https://opengraph.githubassets.com/2e9ba5d81ef90eb5397ec4e81d8def0d47faf828aaa2eaf8f7653e3565b6c597/llesieur99/rac6-totd-decomp",
+    "GitHub OpenGraph image"
+  ],
+  "alex09x/xref": [
+    "og",
+    "https://repository-images.githubusercontent.com/1441448861/5056fab4-d5ab-4962-a538-c011bedf6948",
+    "GitHub repository image"
+  ],
+  "OpenRAC/OpenRAC": [
+    "readme",
+    "https://raw.githubusercontent.com/OpenRAC/OpenRAC/develop/docs/assets/launcher.gif",
+    "OpenRAC launcher in use"
+  ],
+  "reshaped/sonic-adventure": [
+    "readme",
+    "https://raw.githubusercontent.com/reshaped/sonic-adventure/main/.github/logo.png",
+    "sonic-adventure project logo"
+  ],
+  "psi29a/d2decomped": [
+    "shot",
+    "images/d2decomped-widescreen.png",
+    "Gameplay screenshot from project README (widescreen Rogue Encampment)"
+  ],
+  "afsenovilla/Tombi-Decomp": [
+    "readme",
+    "https://opengraph.githubassets.com/e8a818cb860e92caae4606023350db0f21b2be24026ef34bfde36ed26ff91ce9/afsenovilla/Tombi-Decomp",
+    ""
+  ],
+  "Angle-Brackets/UprisingRecompiled": [
+    "readme",
+    "https://opengraph.githubassets.com/placeholder",
+    ""
+  ],
+  "metroidret/mf": [
+    "og",
+    "https://opengraph.githubassets.com/1/metroidret/mf",
+    "GitHub OpenGraph image"
+  ],
+  "metroidret/mzm": [
+    "og",
+    "https://opengraph.githubassets.com/1/metroidret/mzm",
+    "GitHub OpenGraph image"
+  ],
+  "PotatoRecomp/RE4Wii-Android": [
+    "og",
+    "https://opengraph.githubassets.com/1/PotatoRecomp/RE4Wii-Android",
+    "GitHub OpenGraph image"
+  ],
+  "dashr9230/SA-MP": [
+    "og",
+    "https://opengraph.githubassets.com/1/dashr9230/SA-MP",
+    "GitHub OpenGraph image"
+  ],
+  "Dryxio/samp-source": [
+    "og",
+    "https://opengraph.githubassets.com/1/Dryxio/samp-source",
+    "GitHub OpenGraph image"
+  ],
+  "RetroReversing/shadowman-decomp": [
+    "og",
+    "https://opengraph.githubassets.com/1/RetroReversing/shadowman-decomp",
+    "GitHub OpenGraph image"
+  ],
+  "zWalt01/Country-Box": [
+    "og",
+    "images/country-box-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "machinebreak/mk9-lauta": [
+    "og",
+    "images/mk9-lauta-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "sai2fast/zword": [
+    "og",
+    "images/zword-og.png",
+    "Project OpenGraph / repository image"
+  ],
+  "isledecomp/reprobit": [
+    "og",
+    "images/reprobit-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "sqwu/rea-gems": [
+    "og",
+    "images/rea-gems-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "giacomo-folli/awesome-ai-craft": [
+    "og",
+    "images/awesome-ai-craft-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "finalpantasy/recomp-forge": [
+    "og",
+    "images/recomp-forge-og.png",
+    "GitHub OpenGraph image for the recomp-forge repository"
+  ],
+  "kiiro94/ViperRecomp": [
+    "og",
+    "images/viperrecomp-og.png",
+    "GitHub OpenGraph image for ViperRecomp"
+  ],
+  "sushi-shi/homm3-decomp": [
+    "og",
+    "images/homm3-decomp-og.png",
+    "GitHub OpenGraph image for the homm3-decomp repository"
+  ],
+  "Producdevity/botw-wiiu-decomp": [
+    "og",
+    "images/botw-wiiu-decomp-og.png",
+    "GitHub OpenGraph image for botw-wiiu-decomp"
+  ],
+  "consolesplayingconsoles/crazy-taxi-naomi-decomp": [
+    "og",
+    "images/crazy-taxi-naomi-og.png",
+    "GitHub OpenGraph image for crazy-taxi-naomi-decomp"
+  ],
+  "ProjectHorizons/Horizons": [
+    "og",
+    "images/horizons-og.png",
+    "GitHub OpenGraph image for Project Horizons"
+  ],
+  "Vyzroh/mp7-recomp": [
+    "og",
+    "images/mp7-recomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "rages4calm/g-nome-recomp": [
+    "og",
+    "images/g-nome-recomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "ogdanimal/FFDimensions-Recomp": [
+    "og",
+    "images/ffdimensions-recomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "NivedV1/stranded2-mysteries-of-time-decompilation": [
+    "og",
+    "images/stranded2-decomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "chrisc06/NFS-The-Run-android-Recomp": [
+    "og",
+    "images/nfs-the-run-recomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "amritadyne/White-Knight-Chronicles-2-JP-Byte-Match": [
+    "og",
+    "images/wkc2-jp-decomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "idealcreativebr/gitlab-sonicdcer--starfox64recomp": [
+    "og",
+    "images/starfox64recomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "idealcreativebr/gitlab-sonicdcer--mariokart64recomp": [
+    "og",
+    "images/mariokart64recomp-og.png",
+    "GitHub OpenGraph image"
+  ],
+  "almost-drowned-rat/Orta-Recompiled": [
+    "og",
+    "images/orta-recompiled-og.png",
+    "GitHub opengraph image for the Orta-Recompiled repository"
+  ],
+  "almost-drowned-rat/THPS2X-Recompiled": [
+    "og",
+    "images/thps2x-recompiled-og.png",
+    "GitHub opengraph image for the THPS2X-Recompiled repository"
+  ],
+  "K0NL/B2recomp": [
+    "og",
+    "images/b2recomp-og.png",
+    "GitHub opengraph image for the B2recomp repository"
+  ],
+  "TeamGDB/Yakumo": [
+    "og",
+    "images/yakumo-og.png",
+    "GitHub opengraph image for the Yakumo repository"
+  ],
+  "TheBozos/SoulCaliburIII_Recomp": [
+    "og",
+    "images/sc3-recomp-og.png",
+    "GitHub opengraph image for the SoulCaliburIII_Recomp repository"
+  ],
+  "almost-drowned-rat/ZoneOfTheEnders-Recompiled": [
+    "og",
+    "images/zoe-recompiled-og.png",
+    "GitHub opengraph image for the ZoneOfTheEnders-Recompiled repository"
+  ],
+  "zwaetschge/outlast-android": [
+    "site",
+    "https://opengraph.githubassets.com/9e7326bfe100b36e8db1fe82de313d33d8f40d4fcae074b57f499c732b4bed90/zwaetschge/outlast-android",
+    "GitHub opengraph image"
+  ],
+  "ethannicholas/bluestorm-recomp": [
+    "site",
+    "https://opengraph.githubassets.com/7f84059f3c350e001a9765880f264f9c0b513a6cd9babb1f3fd5623f8c7f603b/ethannicholas/bluestorm-recomp",
+    "GitHub opengraph image"
+  ],
+  "ethannicholas/gcn-recomp": [
+    "site",
+    "https://opengraph.githubassets.com/fd379342e8c0a665b22c940d39f418db70d008dffc5e7790f6bd0178e87e3d19/ethannicholas/gcn-recomp",
+    "GitHub opengraph image"
+  ],
+  "TheWishin/Tekken4Recomp": [
+    "site",
+    "https://opengraph.githubassets.com/0036ad4306709456ff7098b4ab902cff7ea334da37b1f9cb80187ae8240b9a57/TheWishin/Tekken4Recomp",
+    "GitHub opengraph image"
+  ],
+  "allthingsida/idasql": [
+    "readme",
+    "https://opengraph.githubassets.com/a7ac32cbafe06981598fd4c07ab03a682fc7e89243ad012e3f69cedc6e9f646f/allthingsida/idasql",
+    "GitHub OpenGraph image"
+  ],
+  "blacktop/ida-mcp-rs": [
+    "readme",
+    "https://opengraph.githubassets.com/8729f700f6267ca12213d15d55e25f6672c02f157cf8ee6b90047f3319becc44/blacktop/ida-mcp-rs",
+    "GitHub OpenGraph image"
+  ],
+  "MeroZemory/ida-multi-mcp": [
+    "readme",
+    "https://opengraph.githubassets.com/f9283b2f91eeb161ac3ca8ca7947d78352d8edfaf79784b58951987bfdbfdf74/MeroZemory/ida-multi-mcp",
+    "GitHub OpenGraph image"
+  ],
+  "ploppable-llama/SimCity4-Decomp": [
+    "og",
+    "images/simcity4-decomp-og.png",
+    "GitHub opengraph image"
+  ],
+  "MoAttic/TimeSplittersDecomp": [
+    "og",
+    "images/timesplittersdecomp-og.png",
+    "GitHub opengraph image"
+  ],
+  "MoAttic/BattleTanxDecomp": [
+    "og",
+    "images/battletanxdecomp-og.png",
+    "GitHub opengraph image"
+  ],
+  "lovinitvernon/oras-decomp": [
+    "og",
+    "images/oras-decomp-og.png",
+    "GitHub opengraph image"
+  ],
+  "mstan/MegaMan2NESRecomp": [
+    "og",
+    "images/megaman2nesrecomp-og.png",
+    "GitHub opengraph image"
+  ],
+  "meandmydawgcoco-collab/sonic-generations-pc": [
+    "og",
+    "images/sonic-generations-pc-og.png",
+    "GitHub opengraph image"
+  ],
+  "hmatt1/ds-decomp-more-tools": [
+    "og",
+    "images/ds-decomp-more-tools-og.png",
+    "GitHub opengraph image"
+  ],
+  "mathewsbinny/win2win": [
+    "og",
+    "images/win2win-og.png",
+    "GitHub opengraph image"
+  ],
+  "consolesplayingconsoles/jet-set-radio-decomp": [
+    "og",
+    "images/jet-set-radio-decomp-og.png",
+    "GitHub opengraph image"
+  ],
+  "RetroReversing/decomp-repair": [
+    "readme",
+    "images/decomp-repair.png",
+    "Open Graph image from the GitHub repository"
+  ],
+  "walidboulanouar/freefall": [
+    "readme",
+    "https://raw.githubusercontent.com/walidboulanouar/freefall/main/assets/freefall-logo-light.png",
+    "Project logo from the README"
+  ],
+  "batinium/gta-sa-ps2-recompiled": [
+    "readme",
+    "https://raw.githubusercontent.com/batinium/gta-sa-ps2-recompiled/main/docs/images/cover.jpg",
+    "Cover image from the project README"
+  ],
+  "NeverSight/NeverD": [
+    "readme",
+    "https://raw.githubusercontent.com/NeverSight/NeverD/main/docs/assets/neverd-logo-light.svg",
+    "Project logo from the README"
   ]
 }
