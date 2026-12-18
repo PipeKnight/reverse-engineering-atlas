@@ -889,9 +889,9 @@
     "OpenGraph image from the project's GitHub repository"
   ],
   "andrewnakas/recompsoftware": [
-    "card",
-    "images/recompsoftware-og.png",
-    "OpenGraph image from the project's GitHub repository"
+    "readme",
+    "images/recompsoftware.png",
+    "Open Graph image from the GitHub repository"
   ],
   "phobos665/split2-recomp": [
     "card",
@@ -1062,8 +1062,9 @@
     "https://opengraph.githubassets.com/1/lemiur/shsm-decomp"
   ],
   "RetroReversing/decompdecomp": [
-    "card",
-    "https://opengraph.githubassets.com/1/RetroReversing/decompdecomp"
+    "readme",
+    "images/decompdecomp-rr.png",
+    "Open Graph image from the GitHub repository"
   ],
   "dexedrne/txra-decomp": [
     "card",
@@ -2564,9 +2565,9 @@
     "Project screenshot published on the author's site (https://mia-ai.net/). Verified 2026-12-05 (Beijing)."
   ],
   "n-delic/decompdecomp": [
-    "site",
-    "https://decomp.ndelic.com/og.png",
-    "Project site Open Graph image (https://decomp.ndelic.com/). Verified 2026-12-05 (Beijing)."
+    "readme",
+    "images/decompdecomp-ndelic.png",
+    "Open Graph image from the GitHub repository"
   ],
   "islands-of-wakfu-recomp": [
     "wiki",
@@ -2993,5 +2994,10 @@
     "og",
     "images/jet-set-radio-decomp-og.png",
     "GitHub opengraph image"
+  ],
+  "RetroReversing/decomp-repair": [
+    "readme",
+    "images/decomp-repair.png",
+    "Open Graph image from the GitHub repository"
   ]
 }
