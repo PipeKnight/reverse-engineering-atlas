@@ -6726,5 +6726,53 @@
     "https://github.com/consolesplayingconsoles/jet-set-radio-decomp",
     "No",
     "Complete decompilation of the closed-source Jet Set Radio (Sega Dreamcast) into readable source. Builds from your own disc; no game code included."
+  ],
+  [
+    "app",
+    "",
+    "walidboulanouar/freefall",
+    "https://github.com/walidboulanouar/freefall",
+    "No",
+    "Open-source voice and screen desktop agent alternative to OpenAI Skydive."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Torisutan/rayman3-pc-decomp",
+    "https://github.com/Torisutan/rayman3-pc-decomp",
+    "No",
+    "Byte-matching decompilation of Rayman 3: Hoodlum Havoc (PC)."
+  ],
+  [
+    "tooling",
+    "decomp",
+    "NoahBPeterson/MSVC-2012-Decomp",
+    "https://github.com/NoahBPeterson/MSVC-2012-Decomp",
+    "No",
+    "Matching decompilation of Visual C++ 2012 backend (c2.dll 17.00.61030)."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "batinium/gta-sa-ps2-recompiled",
+    "https://github.com/batinium/gta-sa-ps2-recompiled",
+    "No",
+    "Static recompilation of GTA San Andreas (PS2) to native Windows/Mac/Linux; bring your own disc."
+  ],
+  [
+    "tooling",
+    "",
+    "NeverSight/NeverD",
+    "https://github.com/NeverSight/NeverD",
+    "No",
+    "AI-friendly binary analysis and decompilation engine built on LLVM (WIP)."
+  ],
+  [
+    "firmware",
+    "",
+    "palaashatri/vostro-1550-touchpad-driver",
+    "https://github.com/palaashatri/vostro-1550-touchpad-driver",
+    "Yes",
+    "Open-source Windows filter driver for Dell Vostro 1550 Alps touchpad, reverse-engineered with REA from the vendor driver."
   ]
 ]

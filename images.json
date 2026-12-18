@@ -2999,5 +2999,20 @@
     "readme",
     "images/decomp-repair.png",
     "Open Graph image from the GitHub repository"
+  ],
+  "walidboulanouar/freefall": [
+    "readme",
+    "https://raw.githubusercontent.com/walidboulanouar/freefall/main/assets/freefall-logo-light.png",
+    "Project logo from the README"
+  ],
+  "batinium/gta-sa-ps2-recompiled": [
+    "readme",
+    "https://raw.githubusercontent.com/batinium/gta-sa-ps2-recompiled/main/docs/images/cover.jpg",
+    "Cover image from the project README"
+  ],
+  "NeverSight/NeverD": [
+    "readme",
+    "https://raw.githubusercontent.com/NeverSight/NeverD/main/docs/assets/neverd-logo-light.svg",
+    "Project logo from the README"
   ]
 }

@@ -5885,5 +5885,47 @@
     "zh-TW": "把閉源的《噴射電台》（Sega Dreamcast）完整反編譯成可讀原始碼。用自己的光碟建置。",
     "ja": "クローズドソースの『ジェットセットラジオ』（セガ・ドリームキャスト）を読みやすいソースに完全逆コンパイル。自分のディスクからビルド。",
     "ko": "폐쇄 소스인 제트 셋 라디오(Sega Dreamcast)를 읽기 쉬운 소스로 완전 디컴파일. 자신의 디스크로 빌드."
+  },
+  "walidboulanouar/freefall": {
+    "en": "Free open-source desktop agent that sees your screen and follows voice or text commands, like OpenAI Skydive but works with any model.",
+    "zh-CN": "免费开源的桌面智能体，能看屏幕、听语音或文字指令，像 OpenAI Skydive 但可以用任何模型。",
+    "zh-TW": "免費開源的桌面智能體，能看螢幕、聽語音或文字指令，像 OpenAI Skydive 但可以用任何模型。",
+    "ja": "画面を見て音声やテキストの指示に従う無料オープンソースのデスクトップエージェント。OpenAI Skydive のようなものだが任意のモデルで動く。",
+    "ko": "화면을 보고 음성이나 텍스트 명령을 따르는 무료 오픈소스 데스크톱 에이전트. OpenAI Skydive 같지만 아무 모델이나 사용 가능."
+  },
+  "Torisutan/rayman3-pc-decomp": {
+    "en": "Work in progress to turn the closed-source PC version of Rayman 3: Hoodlum Havoc back into readable C code that builds an identical executable.",
+    "zh-CN": "正在把闭源的《雷曼3：强盗入侵》PC 版还原成可读的 C 代码，目标是编译出和原版一模一样的可执行文件。",
+    "zh-TW": "正在把閉源的《雷曼3：強盜入侵》PC 版還原成可讀的 C 程式碼，目標是編譯出和原版一模一樣的執行檔。",
+    "ja": "クローズドソースの『レイマン3 盗賊の侵攻』PC版を、同じ実行ファイルが作れる読みやすい C コードに戻す進行中のプロジェクト。",
+    "ko": "클로즈드 소스인 《레이맨 3: 후드럼 하복》 PC 버전을 동일한 실행 파일이 나오는 읽기 쉬운 C 코드로 되돌리는 진행 중인 프로젝트."
+  },
+  "NoahBPeterson/MSVC-2012-Decomp": {
+    "en": "Matching decompilation of the closed-source Visual C++ 2012 compiler backend (c2.dll) so the generated code matches the original.",
+    "zh-CN": "对闭源的 Visual C++ 2012 编译器后端（c2.dll）做匹配反编译，让生成的代码和原版一致。",
+    "zh-TW": "對閉源的 Visual C++ 2012 編譯器後端（c2.dll）做匹配反編譯，讓產生的程式碼和原版一致。",
+    "ja": "クローズドソースの Visual C++ 2012 コンパイラバックエンド（c2.dll）のマッチング逆コンパイル。生成コードがオリジナルと一致する。",
+    "ko": "클로즈드 소스인 Visual C++ 2012 컴파일러 백엔드(c2.dll)의 매칭 디컴파일. 생성된 코드가 원본과 일치함."
+  },
+  "batinium/gta-sa-ps2-recompiled": {
+    "en": "Turns the closed-source PS2 version of GTA San Andreas into a native Windows/Mac/Linux program. You need your own disc; no game files included.",
+    "zh-CN": "把闭源的《侠盗猎车手：圣安地列斯》PS2 版重编译成原生 Windows/Mac/Linux 程序。需要自备光盘，不含游戏文件。",
+    "zh-TW": "把閉源的《俠盜獵車手：聖安地列斯》PS2 版重編譯成原生 Windows/Mac/Linux 程式。需要自備光碟，不含遊戲檔案。",
+    "ja": "クローズドソースの『GTA サンアンドレアス』PS2版をネイティブの Windows/Mac/Linux プログラムに静的再コンパイル。ディスクは自分で用意（ゲームファイルは含まれない）。",
+    "ko": "클로즈드 소스인 《GTA 산 안드레아스》 PS2 버전을 네이티브 Windows/Mac/Linux 프로그램으로 정적 재컴파일. 디스크는 직접 준비 (게임 파일 미포함)."
+  },
+  "NeverSight/NeverD": {
+    "en": "Work-in-progress open-source tool that analyzes and decompiles closed-source binaries (PE/ELF/Mach-O etc.) into more understandable form, designed to be friendly for AI agents.",
+    "zh-CN": "开源工具（开发中），能分析并反编译闭源二进制文件（PE/ELF/Mach-O 等），设计成对 AI 智能体友好。",
+    "zh-TW": "開源工具（開發中），能分析並反編譯閉源二進位檔（PE/ELF/Mach-O 等），設計成對 AI 智能體友好。",
+    "ja": "クローズドソースのバイナリ（PE/ELF/Mach-O など）を解析・逆コンパイルするオープンソースツール（開発中）。AI エージェントに優しい設計。",
+    "ko": "클로즈드 소스 바이너리(PE/ELF/Mach-O 등)를 분석하고 디컴파일하는 오픈소스 도구(개발 중). AI 에이전트에 친화적으로 설계됨."
+  },
+  "palaashatri/vostro-1550-touchpad-driver": {
+    "en": "Open-source Windows driver for the closed-source Dell Vostro 1550 Alps touchpad, reverse-engineered with REA from the vendor driver and tested on real hardware.",
+    "zh-CN": "戴尔 Vostro 1550 闭源 Alps 触控板的开源 Windows 驱动，用 REA 从厂商驱动逆向而来，已在真机测试。",
+    "zh-TW": "戴爾 Vostro 1550 閉源 Alps 觸控板的開源 Windows 驅動，用 REA 從廠商驅動逆向而來，已在真機測試。",
+    "ja": "クローズドソースの Dell Vostro 1550 Alps タッチパッド用オープンソース Windows ドライバー。REA でベンダードライバーから逆解析し、実機でテスト済み。",
+    "ko": "클로즈드 소스인 Dell Vostro 1550 Alps 터치패드용 오픈소스 Windows 드라이버. REA로 벤더 드라이버에서 역공학했으며 실제 하드웨어에서 테스트됨."
   }
 }
