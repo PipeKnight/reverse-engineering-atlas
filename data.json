@@ -6561,6 +6561,422 @@
   ],
   [
     "pc",
+    "recomp",
+    "soarqin/dos-recomp",
+    "https://github.com/soarqin/dos-recomp",
+    "No",
+    "Static recompilation of several classic Chinese and Japanese DOS games (Empire of the Angel II, Xuan-Yuan Sword, etc.) to native desktop, web and mobile."
+  ],
+  [
+    "pc",
+    "remake",
+    "maluramichael/re-freelancer",
+    "https://github.com/maluramichael/re-freelancer",
+    "No",
+    "Own C++ engine for the 2003 space sim Freelancer that reads your own game data files and runs on modern Windows (and planned macOS)."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "RetroByteWorks/Mega-Man-8-decompilation",
+    "https://github.com/RetroByteWorks/Mega-Man-8-decompilation",
+    "No",
+    "Matching decompilation of Mega Man 8 (PlayStation USA) aiming to recover readable C that compiles back to the original MIPS instructions."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "Erikssen04/pes13-nx",
+    "https://github.com/Erikssen04/pes13-nx",
+    "No",
+    "Static recompilation of Pro Evolution Soccer 2013 (Xbox 360) into native Nintendo Switch homebrew, with 60 fps in-match and multi-region support."
+  ],
+  [
+    "tooling",
+    "tools",
+    "CodaLilitari/psyq-recomp",
+    "https://github.com/CodaLilitari/psyq-recomp",
+    "No",
+    "Clean-room toolkit that recompiles PSY-Q PlayStation game code to C and replaces Sony libraries with native PC implementations."
+  ],
+  [
+    "pc",
+    "remake",
+    "roxas458/XRay-Rust",
+    "https://github.com/roxas458/XRay-Rust",
+    "No",
+    "Independent Rust reimplementation of the X-Ray engine used by the S.T.A.L.K.E.R. trilogy, targeting Windows, Linux, Android and iOS."
+  ],
+  [
+    "tooling",
+    "",
+    "allthingsida/idasql",
+    "https://github.com/allthingsida/idasql",
+    "No",
+    "SQL interface over a live IDA Pro database so AI agents can query and edit functions, xrefs and pseudocode."
+  ],
+  [
+    "tooling",
+    "",
+    "blacktop/ida-mcp-rs",
+    "https://github.com/blacktop/ida-mcp-rs",
+    "No",
+    "Headless IDA Pro MCP server written in Rust, optimized for Apple targets and dyld shared caches."
+  ],
+  [
+    "tooling",
+    "",
+    "MeroZemory/ida-multi-mcp",
+    "https://github.com/MeroZemory/ida-multi-mcp",
+    "No",
+    "Single MCP endpoint that routes to multiple IDA Pro instances so agents can analyze several binaries at once."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "CodaLilitari/OpenMKSF",
+    "https://github.com/CodaLilitari/OpenMKSF",
+    "No",
+    "Native PC port of Mortal Kombat: Special Forces (PlayStation) built from your own disc using psyq-recomp."
+  ],
+  [
+    "gc",
+    "decomp",
+    "Iska-ni/DigimonBattleChronicleRecomp-Optimize-Mediatek-G100",
+    "https://github.com/Iska-ni/DigimonBattleChronicleRecomp-Optimize-Mediatek-G100",
+    "No",
+    "Native static recompilation of Digimon Battle Chronicle / Digimon Rumble Arena 2 (GameCube) to Windows, Linux and Android."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "Thumos96/ddr-ultramix2-recomp",
+    "https://github.com/Thumos96/ddr-ultramix2-recomp",
+    "No",
+    "Static recompilation of Dance Dance Revolution Ultramix 2 (Xbox) to native code."
+  ],
+  [
+    "pc",
+    "decomp",
+    "ploppable-llama/SimCity4-Decomp",
+    "https://github.com/ploppable-llama/SimCity4-Decomp",
+    "No",
+    "Byte-identical decompilation of the closed-source SimCity 4 (PC, 2003) into readable C++ that rebuilds the original binary. No game files included."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "MoAttic/TimeSplittersDecomp",
+    "https://github.com/MoAttic/TimeSplittersDecomp",
+    "No",
+    "Matching decompilation of the closed-source TimeSplitters (PlayStation 2, 2000) into readable C. Bring your own disc."
+  ],
+  [
+    "n64",
+    "decomp",
+    "MoAttic/BattleTanxDecomp",
+    "https://github.com/MoAttic/BattleTanxDecomp",
+    "No",
+    "Decompilation of the closed-source BattleTanx (Nintendo 64, 1998) into readable C. No ROM included."
+  ],
+  [
+    "3ds",
+    "decomp",
+    "lovinitvernon/oras-decomp",
+    "https://github.com/lovinitvernon/oras-decomp",
+    "No",
+    "Work-in-progress matching decompilation of the closed-source Pokémon Omega Ruby and Alpha Sapphire (Nintendo 3DS) into C++ that compiles to original bytes."
+  ],
+  [
+    "nes",
+    "recomp",
+    "mstan/MegaMan2NESRecomp",
+    "https://github.com/mstan/MegaMan2NESRecomp",
+    "No",
+    "Static recompilation of the closed-source Mega Man 2 (NES) into native PC code using NESRecomp. Bring your own ROM."
+  ],
+  [
+    "3ds",
+    "recomp",
+    "meandmydawgcoco-collab/sonic-generations-pc",
+    "https://github.com/meandmydawgcoco-collab/sonic-generations-pc",
+    "No",
+    "Native Windows port of the closed-source Sonic Generations (Nintendo 3DS) via static recompilation. No game files included."
+  ],
+  [
+    "tooling",
+    "tools",
+    "hmatt1/ds-decomp-more-tools",
+    "https://github.com/hmatt1/ds-decomp-more-tools",
+    "No",
+    "Extra tooling for matching decompilation: offline register-allocator simulator and parallel variant sweep runner."
+  ],
+  [
+    "tooling",
+    "",
+    "mathewsbinny/win2win",
+    "https://github.com/mathewsbinny/win2win",
+    "No",
+    "Win32 (PE32/i386) source reconstruction and native 64-bit widening pipeline for closed-source Windows programs, with differential verification."
+  ],
+  [
+    "pc",
+    "decomp",
+    "consolesplayingconsoles/jet-set-radio-decomp",
+    "https://github.com/consolesplayingconsoles/jet-set-radio-decomp",
+    "No",
+    "Complete decompilation of the closed-source Jet Set Radio (Sega Dreamcast) into readable source. Builds from your own disc; no game code included."
+  ],
+  [
+    "app",
+    "",
+    "walidboulanouar/freefall",
+    "https://github.com/walidboulanouar/freefall",
+    "No",
+    "Open-source voice and screen desktop agent alternative to OpenAI Skydive."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Torisutan/rayman3-pc-decomp",
+    "https://github.com/Torisutan/rayman3-pc-decomp",
+    "No",
+    "Byte-matching decompilation of Rayman 3: Hoodlum Havoc (PC)."
+  ],
+  [
+    "tooling",
+    "decomp",
+    "NoahBPeterson/MSVC-2012-Decomp",
+    "https://github.com/NoahBPeterson/MSVC-2012-Decomp",
+    "No",
+    "Matching decompilation of Visual C++ 2012 backend (c2.dll 17.00.61030)."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "batinium/gta-sa-ps2-recompiled",
+    "https://github.com/batinium/gta-sa-ps2-recompiled",
+    "No",
+    "Static recompilation of GTA San Andreas (PS2) to native Windows/Mac/Linux; bring your own disc."
+  ],
+  [
+    "tooling",
+    "",
+    "NeverSight/NeverD",
+    "https://github.com/NeverSight/NeverD",
+    "No",
+    "AI-friendly binary analysis and decompilation engine built on LLVM (WIP)."
+  ],
+  [
+    "firmware",
+    "",
+    "palaashatri/vostro-1550-touchpad-driver",
+    "https://github.com/palaashatri/vostro-1550-touchpad-driver",
+    "Yes",
+    "Open-source Windows filter driver for Dell Vostro 1550 Alps touchpad, reverse-engineered with REA from the vendor driver."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Rainbow Six 3 and Black Arrow XBE Recomp",
+    "https://github.com/PepperBelly01/RS3-XBERecomp",
+    "No",
+    "Native PC ports of the Xbox versions of Rainbow Six 3 and Black Arrow, made by translating the original code with Xbox XBE Recomp. Bring your own game files."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Tekken 5 Native Recomp",
+    "https://github.com/Isaaki87/Tekken5NativeRecomp",
+    "No",
+    "Tekken 5 (PS2 PAL) statically recompiled to native Windows x86-64 code. The game is built on your PC from your own disc; nothing of the game is included."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Ghost Squad Recomp",
+    "https://github.com/KG2G/ghostsquad-recomp",
+    "No",
+    "Static recompilation of Ghost Squad (Sega Chihiro arcade) to native Windows and Linux, with widescreen, higher resolution and modern controls. No game data included."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Alien Front Online Recomp",
+    "https://github.com/artem03r/alien-front-recomp",
+    "No",
+    "Clean-room static recompilation of Alien Front Online (Dreamcast) to native Windows, with Vulkan renderer and experimental online support. Bring your own disc."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Final Fantasy IV: The After Years Recomp",
+    "https://github.com/ff4tay-pixel/ff4tay-recomp",
+    "No",
+    "Native Windows version of Final Fantasy IV: The After Years (WiiWare), made by recompiling the original code. Uses your own copy; adds options, bestiary and more."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Friday the 13th NES Recomp",
+    "https://github.com/fredwurd/Friday13thRecomp",
+    "No",
+    "Native Windows port of Friday the 13th (NES USA), made by static recompilation with NESRecomp. No ROM included; supports save states and modern controllers."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Face-Off Amiga to PC Port",
+    "https://github.com/acortes085/faceoff-port-pc",
+    "No",
+    "Native Windows port of the Amiga ice hockey game Face-Off (1991), written in C from the original 68000 code. Emulates just enough Amiga hardware to look and sound the same."
+  ],
+  [
+    "gba",
+    "decomp",
+    "Crash Bandicoot Blast Decomp",
+    "https://github.com/Sonic1908/crashblast-decomp",
+    "No",
+    "Matching decompilation of Crash Bandicoot Blast (GBA). About 25% of the code is matched; rebuilds the binary identically from your own ROM."
+  ],
+  [
+    "tooling",
+    "",
+    "decomp.me MCP Server",
+    "https://github.com/NL-Retro-Decomps/decomp-mcp",
+    "No",
+    "MCP server for a decomp.me instance. Lets an AI agent fetch, compile, search and create decompilation scratches."
+  ],
+  [
+    "security",
+    "",
+    "VM Forensics RE Lab",
+    "https://github.com/yyy1093884946-dev/vm-forensics-re-lab",
+    "No",
+    "Isolated Windows VM toolkit for reverse engineering samples, dynamic forensics and memory reconstruction, with an MCP server for AI control. MIT licensed."
+  ],
+  [
+    "pc",
+    "decomp",
+    "rethiocantalt/DrugDealerSim1Decomp",
+    "https://github.com/rethiocantalt/DrugDealerSim1Decomp",
+    "No",
+    "Matching decompilation of Drug Dealer Simulator 1 (UE4 PC); byte-exact or semantic verification. MIT."
+  ],
+  [
+    "wii",
+    "decomp",
+    "Xzyrian/NSMBW_Static_Decompilation_C",
+    "https://github.com/Xzyrian/NSMBW_Static_Decompilation_C",
+    "No",
+    "Static decompilation of New Super Mario Bros. Wii into C (PowerPC to C, ~89%)."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "PrdnID/NSV3-Android",
+    "https://github.com/PrdnID/NSV3-Android",
+    "No",
+    "Static recompilation of NBA Street V3 (Xbox) to Android (Vulkan + SDL3). GPL-3.0."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "Simon3Sarkis/graw-pc-recomp",
+    "https://github.com/Simon3Sarkis/graw-pc-recomp",
+    "No",
+    "Static recompilation of Ghost Recon Advanced Warfighter (Xbox 360) to native Windows. GPL-3.0."
+  ],
+  [
+    "tooling",
+    "",
+    "SonnevCo/zrea",
+    "https://github.com/SonnevCo/zrea",
+    "No",
+    "Zero-bloat RE MCP (5 tools) + CLI for agents: probe, query, trace, diff, verify clean-room. MIT."
+  ],
+  [
+    "tooling",
+    "tools",
+    "evonar543/ASSETMCP",
+    "https://github.com/evonar543/ASSETMCP",
+    "No",
+    "MCP server for searching, downloading, extracting and inspecting game assets safely."
+  ],
+  [
+    "tooling",
+    "",
+    "doritoman90000/universal-game-modder",
+    "https://github.com/doritoman90000/universal-game-modder",
+    "No",
+    "MCP server for AI agents to inspect and mod games (engine detection + native binary tools)."
+  ],
+  [
+    "pc",
+    "decomp",
+    "TheSaltySorcerer/bl2_decomp",
+    "https://github.com/TheSaltySorcerer/bl2_decomp",
+    "No",
+    "Community byte-accurate C++ decompilation of Borderlands 2 (PC Steam v1.8.5)."
+  ],
+  [
+    "ds",
+    "remake",
+    "rockenrooster/Smash64DS_Port",
+    "https://github.com/rockenrooster/Smash64DS_Port",
+    "No",
+    "Nintendo DS source port of Super Smash Bros. 64 built on the BattleShip decomp."
+  ],
+  [
+    "firmware",
+    "",
+    "rwjblue/ft-891-firmware-study",
+    "https://github.com/rwjblue/ft-891-firmware-study",
+    "No",
+    "Open-source Yaesu FT-891 firmware study with clean-room H8SX dual-MCU simulator and WebAssembly demo."
+  ],
+  [
+    "pc",
+    "remake",
+    "loremipsum1077/NSD3Recomp",
+    "https://github.com/loremipsum1077/NSD3Recomp",
+    "No",
+    "Diablo III: Eternal Collection rebuilt from decompiled source for native platforms."
+  ],
+  [
+    "tooling",
+    "",
+    "koute/ghidra-decompiler",
+    "https://github.com/koute/ghidra-decompiler",
+    "No",
+    "Pure Rust port of the Ghidra decompiler with no C/C++/Java dependencies."
+  ],
+  [
+    "ps1",
+    "remake",
+    "Cloudiny/orb-ps5-recomp",
+    "https://github.com/Cloudiny/orb-ps5-recomp",
+    "No",
+    "PS5 static recompilation port (no game files included)."
+  ],
+  [
+    "app",
+    "",
+    "kvthweatt/IDEKA",
+    "https://github.com/kvthweatt/IDEKA",
+    "No",
+    "Self-hosted systems programming language described as reverse-engineered ouroboros language."
+  ],
+  [
+    "tooling",
+    "",
+    "MooPuu/droid-recomp",
+    "https://github.com/MooPuu/droid-recomp",
+    "No",
+    "Catalog and launcher for native Android game recompilations, source ports and emulators."
+  ],
+  [
+    "pc",
     "remake",
     "PipeKnight/drig-race-driver",
     "https://github.com/PipeKnight/drig-race-driver",
