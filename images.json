@@ -3014,5 +3014,10 @@
     "readme",
     "https://raw.githubusercontent.com/NeverSight/NeverD/main/docs/assets/neverd-logo-light.svg",
     "Project logo from the README"
+  ],
+  "Face-Off Amiga to PC Port": [
+    "readme",
+    "https://raw.githubusercontent.com/acortes085/faceoff-port-pc/main/docs/menu.png",
+    "Main menu screenshot from the project README"
   ]
 }

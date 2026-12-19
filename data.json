@@ -6774,5 +6774,85 @@
     "https://github.com/palaashatri/vostro-1550-touchpad-driver",
     "Yes",
     "Open-source Windows filter driver for Dell Vostro 1550 Alps touchpad, reverse-engineered with REA from the vendor driver."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Rainbow Six 3 and Black Arrow XBE Recomp",
+    "https://github.com/PepperBelly01/RS3-XBERecomp",
+    "No",
+    "Native PC ports of the Xbox versions of Rainbow Six 3 and Black Arrow, made by translating the original code with Xbox XBE Recomp. Bring your own game files."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Tekken 5 Native Recomp",
+    "https://github.com/Isaaki87/Tekken5NativeRecomp",
+    "No",
+    "Tekken 5 (PS2 PAL) statically recompiled to native Windows x86-64 code. The game is built on your PC from your own disc; nothing of the game is included."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Ghost Squad Recomp",
+    "https://github.com/KG2G/ghostsquad-recomp",
+    "No",
+    "Static recompilation of Ghost Squad (Sega Chihiro arcade) to native Windows and Linux, with widescreen, higher resolution and modern controls. No game data included."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Alien Front Online Recomp",
+    "https://github.com/artem03r/alien-front-recomp",
+    "No",
+    "Clean-room static recompilation of Alien Front Online (Dreamcast) to native Windows, with Vulkan renderer and experimental online support. Bring your own disc."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Final Fantasy IV: The After Years Recomp",
+    "https://github.com/ff4tay-pixel/ff4tay-recomp",
+    "No",
+    "Native Windows version of Final Fantasy IV: The After Years (WiiWare), made by recompiling the original code. Uses your own copy; adds options, bestiary and more."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Friday the 13th NES Recomp",
+    "https://github.com/fredwurd/Friday13thRecomp",
+    "No",
+    "Native Windows port of Friday the 13th (NES USA), made by static recompilation with NESRecomp. No ROM included; supports save states and modern controllers."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Face-Off Amiga to PC Port",
+    "https://github.com/acortes085/faceoff-port-pc",
+    "No",
+    "Native Windows port of the Amiga ice hockey game Face-Off (1991), written in C from the original 68000 code. Emulates just enough Amiga hardware to look and sound the same."
+  ],
+  [
+    "gba",
+    "decomp",
+    "Crash Bandicoot Blast Decomp",
+    "https://github.com/Sonic1908/crashblast-decomp",
+    "No",
+    "Matching decompilation of Crash Bandicoot Blast (GBA). About 25% of the code is matched; rebuilds the binary identically from your own ROM."
+  ],
+  [
+    "tooling",
+    "",
+    "decomp.me MCP Server",
+    "https://github.com/NL-Retro-Decomps/decomp-mcp",
+    "No",
+    "MCP server for a decomp.me instance. Lets an AI agent fetch, compile, search and create decompilation scratches."
+  ],
+  [
+    "security",
+    "",
+    "VM Forensics RE Lab",
+    "https://github.com/yyy1093884946-dev/vm-forensics-re-lab",
+    "No",
+    "Isolated Windows VM toolkit for reverse engineering samples, dynamic forensics and memory reconstruction, with an MCP server for AI control. MIT licensed."
   ]
 ]
