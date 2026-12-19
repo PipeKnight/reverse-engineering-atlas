@@ -5997,5 +5997,110 @@
     "zh-TW": "在隔離的 Windows 虛擬機裡逆向分析惡意樣本的工具集。包含動態取證、記憶體重建，以及一個 MCP 伺服器讓 AI 代理控制整個實驗室。",
     "ja": "隔離された Windows VM 内でマルウェアサンプルをリバースエンジニアリングするツールキット。動的フォレンジック、メモリ再構成、AI エージェントがラボを制御できる MCP サーバーを含む。",
     "ko": "격리된 Windows VM 안에서 악성코드 샘플을 리버스 엔지니어링하는 툴킷. 동적 포렌식, 메모리 재구성, AI 에이전트가 랩을 제어할 수 있는 MCP 서버 포함."
+  },
+  "rethiocantalt/DrugDealerSim1Decomp": {
+    "en": "Matching decompilation that turns Drug Dealer Simulator 1 (a closed-source UE4 PC game) back into readable C++ that matches the original binary byte-for-byte or by behavior",
+    "zh-CN": "把闭源的《毒贩模拟器1》（UE4 PC 游戏）还原成可读的 C++ 源码，目标是逐字节匹配原二进制或行为一致",
+    "zh-TW": "把閉源的《毒販模擬器1》（UE4 PC 遊戲）還原成可讀的 C++ 源碼，目標是逐位元組匹配原二進位或行為一致",
+    "ja": "クローズドソースの『Drug Dealer Simulator 1』（UE4 PCゲーム）を、元のバイナリとバイト一致または動作一致する読みやすい C++ に復元するプロジェクト",
+    "ko": "폐쇄 소스인 Drug Dealer Simulator 1(UE4 PC 게임)을 원본 바이너리와 바이트 단위로 일치하거나 동작이 같은 읽기 쉬운 C++로 복원하는 프로젝트"
+  },
+  "Xzyrian/NSMBW_Static_Decompilation_C": {
+    "en": "Static decompilation that turns New Super Mario Bros. Wii (a closed-source Wii game) into C code by translating its PowerPC instructions",
+    "zh-CN": "把闭源的《新超级马里奥兄弟 Wii》通过静态反编译，把 PowerPC 指令翻译成 C 代码",
+    "zh-TW": "把閉源的《新超級瑪利歐兄弟 Wii》透過靜態反編譯，把 PowerPC 指令翻譯成 C 程式碼",
+    "ja": "クローズドソースの『New Super Mario Bros. Wii』を静的デコンパイルし、PowerPC 命令を C コードに翻訳するプロジェクト",
+    "ko": "폐쇄 소스인 New Super Mario Bros. Wii를 정적 디컴파일로 PowerPC 명령어를 C 코드로 번역하는 프로젝트"
+  },
+  "PrdnID/NSV3-Android": {
+    "en": "Static recompilation that turns NBA Street V3 (a closed-source Xbox game) into a native Android app using Vulkan and SDL3 (bring your own disc)",
+    "zh-CN": "用静态重编译把闭源的《NBA Street V3》（Xbox 游戏）变成可在 Android 上原生运行的程序（Vulkan + SDL3，需要自备正版光盘）",
+    "zh-TW": "用靜態重編譯把閉源的《NBA Street V3》（Xbox 遊戲）變成可在 Android 上原生執行的程式（Vulkan + SDL3，需要自備正版光碟）",
+    "ja": "クローズドソースの『NBA Street V3』（Xbox）を静的リコンパイルして、Vulkan と SDL3 で動くネイティブ Android アプリにする（ディスク持参）",
+    "ko": "폐쇄 소스인 NBA Street V3(Xbox)를 정적 리컴파일로 Vulkan과 SDL3를 사용하는 네이티브 Android 앱으로 만드는 프로젝트(정품 디스크 필요)"
+  },
+  "Simon3Sarkis/graw-pc-recomp": {
+    "en": "Static recompilation that turns Ghost Recon Advanced Warfighter (a closed-source Xbox 360 game) into a native Windows PC program",
+    "zh-CN": "用静态重编译把闭源的《幽灵行动：高级战士》（Xbox 360 游戏）变成可在 Windows 上原生运行的程序",
+    "zh-TW": "用靜態重編譯把閉源的《幽靈行動：高級戰士》（Xbox 360 遊戲）變成可在 Windows 上原生執行的程式",
+    "ja": "クローズドソースの『Ghost Recon Advanced Warfighter』（Xbox 360）を静的リコンパイルしてネイティブ Windows プログラムにする",
+    "ko": "폐쇄 소스인 Ghost Recon Advanced Warfighter(Xbox 360)를 정적 리컴파일로 네이티브 Windows 프로그램으로 만드는 프로젝트"
+  },
+  "SonnevCo/zrea": {
+    "en": "A tiny MCP server and CLI that lets AI agents reverse-engineer apps and binaries with only 5 tools, local redaction, and clean-room verification",
+    "zh-CN": "一个极小的 MCP 服务器和命令行工具，只提供 5 个工具，让 AI 智能体逆向分析应用和二进制，并支持本地脱敏与净室验证",
+    "zh-TW": "一個極小的 MCP 伺服器和命令列工具，只提供 5 個工具，讓 AI 智慧體逆向分析應用程式和二進位，並支援本機脫敏與淨室驗證",
+    "ja": "AI エージェントがアプリやバイナリを逆向できるようにする、わずか 5 ツールの超軽量 MCP サーバーと CLI（ローカル秘匿とクリーンルーム検証付き）",
+    "ko": "AI 에이전트가 앱과 바이너리를 리버스 엔지니어링할 수 있게 해주는 단 5개 도구의 초경량 MCP 서버와 CLI(로컬 마스킹과 클린룸 검증 지원)"
+  },
+  "evonar543/ASSETMCP": {
+    "en": "An MCP server that helps AI agents safely search, download, extract, and inspect free game assets from public sources",
+    "zh-CN": "一个 MCP 服务器，帮助 AI 智能体安全地搜索、下载、解压和检查来自公开来源的免费游戏素材",
+    "zh-TW": "一個 MCP 伺服器，幫助 AI 智慧體安全地搜尋、下載、解壓縮和檢查來自公開來源的免費遊戲素材",
+    "ja": "AI エージェントが公開ソースから無料のゲームアセットを安全に検索・ダウンロード・展開・検査できる MCP サーバー",
+    "ko": "AI 에이전트가 공개 소스에서 무료 게임 에셋을 안전하게 검색, 다운로드, 추출, 검사할 수 있게 해주는 MCP 서버"
+  },
+  "doritoman90000/universal-game-modder": {
+    "en": "An MCP server that lets AI agents automatically detect a game's engine and analyze or patch its binaries for modding",
+    "zh-CN": "一个 MCP 服务器，让 AI 智能体自动识别游戏引擎，并分析或修补其二进制文件来制作 Mod",
+    "zh-TW": "一個 MCP 伺服器，讓 AI 智慧體自動識別遊戲引擎，並分析或修補其二進位檔案來製作 Mod",
+    "ja": "AI エージェントがゲームのエンジンを自動検出して、バイナリを解析・パッチして Mod を作れるようにする MCP サーバー",
+    "ko": "AI 에이전트가 게임 엔진을 자동으로 감지하고 바이너리를 분석하거나 패치해서 모드를 만들 수 있게 해주는 MCP 서버"
+  },
+  "TheSaltySorcerer/bl2_decomp": {
+    "en": "A community project that rebuilds Borderlands 2 (the closed-source PC shooter) as accurate C++ source that matches the original binary byte for byte.",
+    "zh-CN": "社区项目，把闭源的《无主之地2》（PC版）从二进制还原成精确的 C++ 源码，能逐字节匹配原版。",
+    "zh-TW": "社群專案，把閉源的《邊緣禁地2》（PC版）從二進位還原成精確的 C++ 原始碼，能逐位元組比對原版。",
+    "ja": "コミュニティによるプロジェクト。クローズドソースの『ボーダーランズ2』（PC版）をバイナリから正確な C++ ソースに復元し、元のバイナリとバイト単位で一致させる。",
+    "ko": "커뮤니티 프로젝트로, 클로즈드 소스인 《보더랜드 2》(PC판)를 바이너리에서 정확한 C++ 소스로 복원하여 원본과 바이트 단위로 일치시킵니다."
+  },
+  "rockenrooster/Smash64DS_Port": {
+    "en": "A Nintendo DS source port of Super Smash Bros. 64 (the closed-source N64 fighter), built on top of the existing BattleShip decompilation.",
+    "zh-CN": "基于已有的 BattleShip 反编译，把闭源的《超级马力欧兄弟64》移植到任天堂 DS 的源码移植版。",
+    "zh-TW": "基於已有的 BattleShip 反編譯，把閉源的《超級瑪利歐兄弟64》移植到任天堂 DS 的原始碼移植版。",
+    "ja": "既存の BattleShip デコンパイレーションを基に、クローズドソースの『大乱闘スマッシュブラザーズ』（N64）をニンテンドーDS向けにソース移植したプロジェクト。",
+    "ko": "기존 BattleShip 디컴파일레이션을 기반으로, 클로즈드 소스인 《슈퍼 스매시 브라더스》(N64)를 닌텐도 DS로 소스 포팅한 프로젝트입니다."
+  },
+  "rwjblue/ft-891-firmware-study": {
+    "en": "An open-source study of the Yaesu FT-891 amateur radio firmware (closed-source), with a clean-room H8SX dual-MCU simulator and live WebAssembly demo comparing stock vs patched behavior.",
+    "zh-CN": "对闭源的八重洲 FT-891 业余无线电固件的开源研究，包含清洁室实现的 H8SX 双 MCU 模拟器，以及对比原版与补丁版行为的 WebAssembly 实时演示。",
+    "zh-TW": "對閉源的八重洲 FT-891 業餘無線電韌體的開源研究，包含清潔室實作的 H8SX 雙 MCU 模擬器，以及對比原版與修補版行為的 WebAssembly 即時演示。",
+    "ja": "クローズドソースの八重洲 FT-891 アマチュア無線ファームウェアのオープンソース研究。クリーンルーム実装の H8SX デュアルMCUシミュレータと、ストック版とパッチ版の動作を比較する WebAssembly ライブデモ付き。",
+    "ko": "클로즈드 소스인 야에수 FT-891 아마추어 무선 펌웨어에 대한 오픈소스 연구. 클린룸 구현 H8SX 듀얼 MCU 시뮬레이터와 원본 vs 패치 동작을 비교하는 WebAssembly 라이브 데모 포함."
+  },
+  "loremipsum1077/NSD3Recomp": {
+    "en": "A native rebuild of Diablo III: Eternal Collection (the closed-source Blizzard ARPG) from its decompiled source code, targeting modern platforms.",
+    "zh-CN": "从反编译出的源码重新构建闭源的《暗黑破坏神III：永恒之战收藏版》（暴雪的动作角色扮演游戏），支持现代平台。",
+    "zh-TW": "從反編譯出的原始碼重新建構閉源的《暗黑破壞神III：永恆之戰收藏版》（暴雪的動作角色扮演遊戲），支援現代平台。",
+    "ja": "デコンパイルされたソースコードから、クローズドソースの『ディアブロIII：エターナルコレクション』（ブリザードのARPG）をネイティブに再構築したプロジェクト。",
+    "ko": "디컴파일된 소스 코드에서 클로즈드 소스인 《디아블로 III: 이터널 컬렉션》(블리자드 ARPG)을 네이티브로 재구축한 프로젝트입니다."
+  },
+  "koute/ghidra-decompiler": {
+    "en": "A pure Rust port of the Ghidra decompiler (the open-source NSA reverse-engineering framework's decompiler component), with no C, C++ or Java dependencies.",
+    "zh-CN": "把 Ghidra（NSA 开源的逆向工程框架）的反编译器纯用 Rust 重写，不依赖任何 C/C++/Java。",
+    "zh-TW": "把 Ghidra（NSA 開源的逆向工程框架）的反編譯器純用 Rust 重寫，不依賴任何 C/C++/Java。",
+    "ja": "Ghidra（NSA のオープンソース逆向エンジニアリングフレームワーク）のデコンパイラを純粋な Rust で移植したもの。C/C++/Java への依存なし。",
+    "ko": "Ghidra(NSA 오픈소스 리버스 엔지니어링 프레임워크)의 디컴파일러를 순수 Rust로 포팅한 것. C/C++/Java 의존성 없음."
+  },
+  "Cloudiny/orb-ps5-recomp": {
+    "en": "A static recompilation project that turns a PS5 game (closed-source console title) into a native PC port. No game files, keys or firmware are included—you must supply your own dump.",
+    "zh-CN": "静态重编译项目，把闭源的 PS5 游戏转成原生 PC 移植。不含任何游戏文件、密钥或固件，需自行提供合法转储。",
+    "zh-TW": "靜態重編譯專案，把閉源的 PS5 遊戲轉成原生 PC 移植。不含任何遊戲檔案、金鑰或韌體，需自行提供合法轉儲。",
+    "ja": "クローズドソースの PS5 ゲームをネイティブ PC ポートに変換する静的リコンパイルプロジェクト。ゲームファイル、キー、ファームウェアは含まれないため、自分でダンプを用意する必要がある。",
+    "ko": "클로즈드 소스 PS5 게임을 네이티브 PC 포트로 변환하는 정적 리컴파일 프로젝트. 게임 파일, 키, 펌웨어는 포함되지 않으므로 직접 덤프를 제공해야 합니다."
+  },
+  "kvthweatt/IDEKA": {
+    "en": "A self-hosted systems programming language whose author describes it as a reverse-engineered ouroboros language. Includes a native compiler, LSP and package manager.",
+    "zh-CN": "作者自称是逆向工程出来的衔尾蛇语言的自托管系统编程语言。包含原生编译器、语言服务器和包管理器。",
+    "zh-TW": "作者自稱是逆向工程出來的銜尾蛇語言的自託管系統程式語言。包含原生編譯器、語言伺服器和套件管理器。",
+    "ja": "作者が「リバースエンジニアリングされたウロボロス言語」と称する自己ホスト型システムプログラミング言語。ネイティブコンパイラ、LSP、パッケージマネージャを含む。",
+    "ko": "저자가 리버스 엔지니어링된 우로보로스 언어라고 설명하는 셀프 호스팅 시스템 프로그래밍 언어. 네이티브 컴파일러, LSP, 패키지 매니저 포함."
+  },
+  "MooPuu/droid-recomp": {
+    "en": "A catalog, launcher and hub for native Android game recompilations, source ports and verified emulators. Indexes hundreds of projects that rebuild closed-source console/PC games to run natively on Android.",
+    "zh-CN": "原生 Android 游戏重编译、源码移植和已验证模拟器的目录与启动器。收录数百个把闭源主机/PC 游戏重编译为可在 Android 上原生运行的项目。",
+    "zh-TW": "原生 Android 遊戲重編譯、原始碼移植和已驗證模擬器的目錄與啟動器。收錄數百個把閉源主機/PC 遊戲重編譯為可在 Android 上原生運行的專案。",
+    "ja": "ネイティブ Android 向けゲームリコンパイル、ソースポート、検証済みエミュレータのカタログ兼ランチャー。クローズドソースのコンソール/PCゲームを Android でネイティブに動かす数百のプロジェクトを索引化。",
+    "ko": "네이티브 안드로이드 게임 리컴파일, 소스 포트, 검증된 에뮬레이터를 위한 카탈로그 및 런처. 클로즈드 소스 콘솔/PC 게임을 안드로이드에서 네이티브로 실행하도록 재구축한 수백 개 프로젝트를 색인합니다."
   }
 }

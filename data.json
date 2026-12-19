@@ -6854,5 +6854,125 @@
     "https://github.com/yyy1093884946-dev/vm-forensics-re-lab",
     "No",
     "Isolated Windows VM toolkit for reverse engineering samples, dynamic forensics and memory reconstruction, with an MCP server for AI control. MIT licensed."
+  ],
+  [
+    "pc",
+    "decomp",
+    "rethiocantalt/DrugDealerSim1Decomp",
+    "https://github.com/rethiocantalt/DrugDealerSim1Decomp",
+    "No",
+    "Matching decompilation of Drug Dealer Simulator 1 (UE4 PC); byte-exact or semantic verification. MIT."
+  ],
+  [
+    "wii",
+    "decomp",
+    "Xzyrian/NSMBW_Static_Decompilation_C",
+    "https://github.com/Xzyrian/NSMBW_Static_Decompilation_C",
+    "No",
+    "Static decompilation of New Super Mario Bros. Wii into C (PowerPC to C, ~89%)."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "PrdnID/NSV3-Android",
+    "https://github.com/PrdnID/NSV3-Android",
+    "No",
+    "Static recompilation of NBA Street V3 (Xbox) to Android (Vulkan + SDL3). GPL-3.0."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "Simon3Sarkis/graw-pc-recomp",
+    "https://github.com/Simon3Sarkis/graw-pc-recomp",
+    "No",
+    "Static recompilation of Ghost Recon Advanced Warfighter (Xbox 360) to native Windows. GPL-3.0."
+  ],
+  [
+    "tooling",
+    "",
+    "SonnevCo/zrea",
+    "https://github.com/SonnevCo/zrea",
+    "No",
+    "Zero-bloat RE MCP (5 tools) + CLI for agents: probe, query, trace, diff, verify clean-room. MIT."
+  ],
+  [
+    "tooling",
+    "tools",
+    "evonar543/ASSETMCP",
+    "https://github.com/evonar543/ASSETMCP",
+    "No",
+    "MCP server for searching, downloading, extracting and inspecting game assets safely."
+  ],
+  [
+    "tooling",
+    "",
+    "doritoman90000/universal-game-modder",
+    "https://github.com/doritoman90000/universal-game-modder",
+    "No",
+    "MCP server for AI agents to inspect and mod games (engine detection + native binary tools)."
+  ],
+  [
+    "pc",
+    "decomp",
+    "TheSaltySorcerer/bl2_decomp",
+    "https://github.com/TheSaltySorcerer/bl2_decomp",
+    "No",
+    "Community byte-accurate C++ decompilation of Borderlands 2 (PC Steam v1.8.5)."
+  ],
+  [
+    "ds",
+    "remake",
+    "rockenrooster/Smash64DS_Port",
+    "https://github.com/rockenrooster/Smash64DS_Port",
+    "No",
+    "Nintendo DS source port of Super Smash Bros. 64 built on the BattleShip decomp."
+  ],
+  [
+    "firmware",
+    "",
+    "rwjblue/ft-891-firmware-study",
+    "https://github.com/rwjblue/ft-891-firmware-study",
+    "No",
+    "Open-source Yaesu FT-891 firmware study with clean-room H8SX dual-MCU simulator and WebAssembly demo."
+  ],
+  [
+    "pc",
+    "remake",
+    "loremipsum1077/NSD3Recomp",
+    "https://github.com/loremipsum1077/NSD3Recomp",
+    "No",
+    "Diablo III: Eternal Collection rebuilt from decompiled source for native platforms."
+  ],
+  [
+    "tooling",
+    "",
+    "koute/ghidra-decompiler",
+    "https://github.com/koute/ghidra-decompiler",
+    "No",
+    "Pure Rust port of the Ghidra decompiler with no C/C++/Java dependencies."
+  ],
+  [
+    "ps1",
+    "remake",
+    "Cloudiny/orb-ps5-recomp",
+    "https://github.com/Cloudiny/orb-ps5-recomp",
+    "No",
+    "PS5 static recompilation port (no game files included)."
+  ],
+  [
+    "app",
+    "",
+    "kvthweatt/IDEKA",
+    "https://github.com/kvthweatt/IDEKA",
+    "No",
+    "Self-hosted systems programming language described as reverse-engineered ouroboros language."
+  ],
+  [
+    "tooling",
+    "",
+    "MooPuu/droid-recomp",
+    "https://github.com/MooPuu/droid-recomp",
+    "No",
+    "Catalog and launcher for native Android game recompilations, source ports and emulators."
   ]
 ]

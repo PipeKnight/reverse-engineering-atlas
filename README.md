@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**857 catalog entries · 851 GitHub repositories · 10 skill workflows · 5 README languages**
+**864 catalog entries · 858 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -504,6 +504,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/Cenzo239/radiant-dawn-decomp"><img src="https://opengraph.githubassets.com/1/Cenzo239/radiant-dawn-decomp" width="160" alt="Cenzo239/radiant-dawn-decomp"></a></td><td><a href="https://github.com/Cenzo239/radiant-dawn-decomp"><b>radiant-dawn-decomp</b></a><br><sub>Cenzo239</sub></td><td>Matching decompilation project for the closed-source Wii game Fire Emblem: Radiant Dawn, aiming to reconstruct its original source code byte-for-byte from the retail ROM.</td></tr>
 <tr><td><a href="https://github.com/Producdevity/botw-wiiu-decomp"><img src="images/botw-wiiu-decomp-og.png" width="160" alt="Producdevity/botw-wiiu-decomp"></a></td><td><a href="https://github.com/Producdevity/botw-wiiu-decomp"><b>botw-wiiu-decomp</b></a><br><sub>Producdevity</sub></td><td>A community project that reconstructs the code of The Legend of Zelda: Breath of the Wild for the Wii U version into matching C++, with tools to help AI agents contribute.</td></tr>
 <tr><td></td><td><a href="https://github.com/SomeComputerGuy/paintsplash-decomp"><b>paintsplash-decomp</b></a><br><sub>SomeComputerGuy</sub></td><td>A free open-source project that is turning Paper Mario: Color Splash (Wii U) into readable C++ code so it can run natively on Android.</td></tr>
+<tr><td></td><td><a href="https://github.com/Xzyrian/NSMBW_Static_Decompilation_C"><b>NSMBW_Static_Decompilation_C</b></a><br><sub>Xzyrian</sub></td><td>Static decompilation that turns New Super Mario Bros. Wii (a closed-source Wii game) into C code by translating its PowerPC instructions</td></tr>
 <tr><td><a href="https://github.com/lemiur/shsm-decomp">Preview unavailable · view original project</a></td><td><a href="https://github.com/lemiur/shsm-decomp"><b>shsm-decomp</b></a><br><sub>lemiur</sub></td><td>From-scratch matching decompilation of the Wii horror game Silent Hill: Shattered Memories, so the original compiler produces identical code.</td></tr>
 <tr><td><a href="https://github.com/persecom/fe10-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/d/d4/Fire_Emblem_Radiant_Dawn_Box_Art.jpg" width="160" alt="persecom/fe10-decomp"></a></td><td><a href="https://github.com/persecom/fe10-decomp"><b>fe10-decomp</b></a><br><sub>persecom</sub></td><td>Matching decompilation of the closed-source Wii game Fire Emblem: Radiant Dawn, rebuilding it byte-for-byte from your own dump.</td></tr>
 </table>
@@ -864,7 +865,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+69)</summary>
+<summary>Browse the complete category (+70)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -927,6 +928,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/Zekken01/prey-decomp"><b>prey-decomp</b></a><br><sub>Zekken01</sub></td><td>A byte-matching decompilation of the 2006 game Prey, specifically the Mac i386 version of the closed-source original.</td></tr>
 <tr><td></td><td><a href="https://github.com/consolesplayingconsoles/jet-set-radio-decomp"><b>jet-set-radio-decomp</b></a><br><sub>consolesplayingconsoles</sub></td><td>Complete decompilation of the closed-source Jet Set Radio (Sega Dreamcast) into readable source. Builds from your own disc.</td></tr>
 <tr><td></td><td><a href="https://github.com/Torisutan/rayman3-pc-decomp"><b>rayman3-pc-decomp</b></a><br><sub>Torisutan</sub></td><td>Work in progress to turn the closed-source PC version of Rayman 3: Hoodlum Havoc back into readable C code that builds an identical executable.</td></tr>
+<tr><td></td><td><a href="https://github.com/rethiocantalt/DrugDealerSim1Decomp"><b>DrugDealerSim1Decomp</b></a><br><sub>rethiocantalt</sub></td><td>Matching decompilation that turns Drug Dealer Simulator 1 (a closed-source UE4 PC game) back into readable C++ that matches the original binary byte-for-byte or by behavior</td></tr>
 <tr><td><a href="https://github.com/albovsky/nd-blackmoor-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/7/7e/Curse_of_Blackmoor_Manor_Coverart.png" width="160" alt="albovsky/nd-blackmoor-decomp"></a></td><td><a href="https://github.com/albovsky/nd-blackmoor-decomp"><b>nd-blackmoor-decomp</b></a><br><sub>albovsky</sub></td><td>Reverse-engineering project that reconstructs the PC adventure game Nancy Drew: Curse of Blackmoor Manor from its executable into matching native C code, plus a macOS ARM64 port.</td></tr>
 <tr><td><a href="https://github.com/smurflabs/league_decomp"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/League_of_Legends_2019_vector.svg/960px-League_of_Legends_2019_vector.svg.png" width="160" alt="smurflabs/league_decomp"></a></td><td><a href="https://github.com/smurflabs/league_decomp"><b>league_decomp</b></a><br><sub>smurflabs</sub></td><td>Decompilation of the old League of Legends client (patch 4.20) into matching C/C++ source that rebuilds byte-for-byte. CC0.</td></tr>
 <tr><td><a href="https://github.com/Syn34/openTIT"><img src="https://upload.wikimedia.org/wikipedia/en/4/40/Sly_Cooper_-_Thieves_in_Time_Cover_Art.jpg" width="160" alt="Syn34/openTIT"></a></td><td><a href="https://github.com/Syn34/openTIT"><b>openTIT</b></a><br><sub>Syn34</sub></td><td>Decompilation of the PS3 game Sly Cooper: Thieves in Time into readable C++ that can build as a PC app. Progress around 29%. No game data.</td></tr>
@@ -1237,7 +1239,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+187)</summary>
+<summary>Browse the complete category (+190)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -1363,10 +1365,12 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/Nowng/rea-mcp"><img src="https://opengraph.githubassets.com/1/Nowng/rea-mcp" width="160" alt="Nowng/rea-mcp"></a></td><td><a href="https://github.com/Nowng/rea-mcp"><b>rea-mcp</b></a><br><sub>Nowng</sub></td><td>Run REA with local models in LM Studio</td></tr>
 <tr><td><a href="https://github.com/DanimanX/Taitof3Decomp"><img src="images/taitof3-banner.png" width="160" alt="DanimanX/Taitof3Decomp"></a></td><td><a href="https://github.com/DanimanX/Taitof3Decomp"><b>Taitof3Decomp</b></a><br><sub>DanimanX</sub></td><td>A framework to turn Taito F3 arcade games (like Darius Gaiden) back into readable matching C code, using Ghidra and live MAME checks.</td></tr>
 <tr><td></td><td><a href="https://github.com/agioracle/rea-unity-game"><b>rea-unity-game</b></a><br><sub>agioracle</sub></td><td>Agent workflow for reverse engineering Unity games</td></tr>
+<tr><td></td><td><a href="https://github.com/evonar543/ASSETMCP"><b>ASSETMCP</b></a><br><sub>evonar543</sub></td><td>An MCP server that helps AI agents safely search, download, extract, and inspect free game assets from public sources</td></tr>
 <tr><td><a href="https://github.com/jaenster/ghidra-reconstruct"><img src="https://opengraph.githubassets.com/1/jaenster/ghidra-reconstruct" width="160" alt="jaenster/ghidra-reconstruct"></a></td><td><a href="https://github.com/jaenster/ghidra-reconstruct"><b>ghidra-reconstruct</b></a><br><sub>jaenster</sub></td><td>Takes the messy decompiled code that Ghidra spits out and turns it into clean, organized C++ source that you can actually compile and build.</td></tr>
 <tr><td></td><td><a href="https://github.com/andrewnakas/recompsoftware"><b>recompsoftware</b></a><br><sub>andrewnakas</sub></td><td>A live website that tracks thousands of decompilation, recompilation and clean-room rebuild projects</td></tr>
 <tr><td></td><td><a href="https://github.com/sandraschi/reversing-mcp"><b>reversing-mcp</b></a></td><td>A FastMCP server that gives AI agents a unified way to do static reverse engineering on apps and hardware using tools like Ghidra and IDA.</td></tr>
 <tr><td><a href="https://github.com/alex09x/xref"><img src="https://repository-images.githubusercontent.com/1441448861/5056fab4-d5ab-4962-a538-c011bedf6948" width="160" alt="alex09x/xref"></a></td><td><a href="https://github.com/alex09x/xref"><b>xref</b></a><br><sub>alex09x</sub></td><td>A blazing-fast reverse engineering tool that analyzes x86-64 Linux and macOS binaries to show cross-references, call graphs and readable pseudo-C, built for both humans and AI agents.</td></tr>
+<tr><td></td><td><a href="https://github.com/doritoman90000/universal-game-modder"><b>universal-game-modder</b></a><br><sub>doritoman90000</sub></td><td>An MCP server that lets AI agents automatically detect a game&#x27;s engine and analyze or patch its binaries for modding</td></tr>
 <tr><td><a href="https://github.com/zhaofeng130/dsh-rea"><img src="https://opengraph.githubassets.com/1/zhaofeng130/dsh-rea" width="160" alt="zhaofeng130/dsh-rea"></a></td><td><a href="https://github.com/zhaofeng130/dsh-rea"><b>dsh-rea</b></a><br><sub>zhaofeng130</sub></td><td>Add the REA Skill and tools to DeepSeek Harness</td></tr>
 <tr><td><a href="https://github.com/pablodiazjorge/rea-casebook"><img src="https://raw.githubusercontent.com/pablodiazjorge/rea-casebook/main/media/session-dark.png" width="160" alt="pablodiazjorge/rea-casebook"></a></td><td><a href="https://github.com/pablodiazjorge/rea-casebook"><b>rea-casebook</b></a><br><sub>pablodiazjorge</sub></td><td>Make Claude Code cite real REA evidence for every conclusion</td></tr>
 <tr><td></td><td><a href="https://github.com/jaenster/setup-msvc"><b>setup-msvc</b></a><br><sub>jaenster</sub></td><td>A helper that installs exact historical Microsoft Visual C++ toolchains (from 6.0 to 2010) in CI, so decompilation and recompilation projects can match the original compiler byte-for-byte.</td></tr>
@@ -1428,6 +1432,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/CodaLilitari/psyq-recomp"><b>psyq-recomp</b></a><br><sub>CodaLilitari</sub></td><td>A toolkit that turns PlayStation games made with Sony’s PSY-Q tools into native PC programs by recompiling their code and replacing the old libraries.</td></tr>
 <tr><td></td><td><a href="https://github.com/mathewsbinny/win2win"><b>win2win</b></a><br><sub>mathewsbinny</sub></td><td>Win32 (PE32/i386) source reconstruction and native 64-bit widening pipeline for closed-source Windows programs, with differential verification.</td></tr>
 <tr><td></td><td><a href="https://github.com/NL-Retro-Decomps/decomp-mcp"><b>decomp.me MCP Server</b></a></td><td>An MCP server that lets AI coding agents talk to a decomp.me instance. Agents can fetch existing decompilation scratches, compile them, search, and create new ones.</td></tr>
+<tr><td></td><td><a href="https://github.com/SonnevCo/zrea"><b>zrea</b></a><br><sub>SonnevCo</sub></td><td>A tiny MCP server and CLI that lets AI agents reverse-engineer apps and binaries with only 5 tools, local redaction, and clean-room verification</td></tr>
 </table>
 
 </details>

@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 857개 · GitHub 저장소 851개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 864개 · GitHub 저장소 858개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -504,6 +504,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/Cenzo239/radiant-dawn-decomp"><img src="https://opengraph.githubassets.com/1/Cenzo239/radiant-dawn-decomp" width="160" alt="Cenzo239/radiant-dawn-decomp"></a></td><td><a href="https://github.com/Cenzo239/radiant-dawn-decomp"><b>radiant-dawn-decomp</b></a><br><sub>Cenzo239</sub></td><td>클로즈드 소스 Wii 게임 『파이어 엠블렘: 새벽의 여신』의 리테일 ROM에서 바이트 단위로 원본 소스 코드를 복원하는 매칭 디컴파일 프로젝트.</td></tr>
 <tr><td><a href="https://github.com/Producdevity/botw-wiiu-decomp"><img src="images/botw-wiiu-decomp-og.png" width="160" alt="Producdevity/botw-wiiu-decomp"></a></td><td><a href="https://github.com/Producdevity/botw-wiiu-decomp"><b>botw-wiiu-decomp</b></a><br><sub>Producdevity</sub></td><td>젤다의 전설: 브레스 오브 더 와일드 Wii U 버전의 코드를 매칭되는 C++로 재구성하는 커뮤니티 프로젝트로, AI 에이전트 기여를 돕는 도구가 포함되어 있습니다.</td></tr>
 <tr><td></td><td><a href="https://github.com/SomeComputerGuy/paintsplash-decomp"><b>paintsplash-decomp</b></a><br><sub>SomeComputerGuy</sub></td><td>Wii U의 『페이퍼 마리오: 컬러 스플래시』를 읽을 수 있는 C++ 코드로 복원해서 안드로이드 네이티브 포트를 만들기 위한 프로젝트.</td></tr>
+<tr><td></td><td><a href="https://github.com/Xzyrian/NSMBW_Static_Decompilation_C"><b>NSMBW_Static_Decompilation_C</b></a><br><sub>Xzyrian</sub></td><td>폐쇄 소스인 New Super Mario Bros. Wii를 정적 디컴파일로 PowerPC 명령어를 C 코드로 번역하는 프로젝트</td></tr>
 <tr><td><a href="https://github.com/lemiur/shsm-decomp">미리보기를 표시할 수 없음 · 원본 프로젝트 보기</a></td><td><a href="https://github.com/lemiur/shsm-decomp"><b>shsm-decomp</b></a><br><sub>lemiur</sub></td><td>Wii 공포 게임 사일런트 힐: 섀터드 메모리즈를 처음부터 매칭 디컴파일하여 원래 컴파일러가 동일한 코드를 만들게 함.</td></tr>
 <tr><td><a href="https://github.com/persecom/fe10-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/d/d4/Fire_Emblem_Radiant_Dawn_Box_Art.jpg" width="160" alt="persecom/fe10-decomp"></a></td><td><a href="https://github.com/persecom/fe10-decomp"><b>fe10-decomp</b></a><br><sub>persecom</sub></td><td>클로즈드 소스인 Wii 게임 《파이어 엠블렘: 새벽의 여신》을 자신의 덤프에서 바이트 단위로 일치하는 소스로 되돌리는 디컴파일.</td></tr>
 </table>
@@ -864,7 +865,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+69)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+70)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -927,6 +928,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td></td><td><a href="https://github.com/Zekken01/prey-decomp"><b>prey-decomp</b></a><br><sub>Zekken01</sub></td><td>2006년 게임 Prey의 바이트 매칭 디컴파일. 원본 클로즈드 소스 게임의 Mac i386 버전을 대상으로 함.</td></tr>
 <tr><td></td><td><a href="https://github.com/consolesplayingconsoles/jet-set-radio-decomp"><b>jet-set-radio-decomp</b></a><br><sub>consolesplayingconsoles</sub></td><td>폐쇄 소스인 제트 셋 라디오(Sega Dreamcast)를 읽기 쉬운 소스로 완전 디컴파일. 자신의 디스크로 빌드.</td></tr>
 <tr><td></td><td><a href="https://github.com/Torisutan/rayman3-pc-decomp"><b>rayman3-pc-decomp</b></a><br><sub>Torisutan</sub></td><td>클로즈드 소스인 《레이맨 3: 후드럼 하복》 PC 버전을 동일한 실행 파일이 나오는 읽기 쉬운 C 코드로 되돌리는 진행 중인 프로젝트.</td></tr>
+<tr><td></td><td><a href="https://github.com/rethiocantalt/DrugDealerSim1Decomp"><b>DrugDealerSim1Decomp</b></a><br><sub>rethiocantalt</sub></td><td>폐쇄 소스인 Drug Dealer Simulator 1(UE4 PC 게임)을 원본 바이너리와 바이트 단위로 일치하거나 동작이 같은 읽기 쉬운 C++로 복원하는 프로젝트</td></tr>
 <tr><td><a href="https://github.com/albovsky/nd-blackmoor-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/7/7e/Curse_of_Blackmoor_Manor_Coverart.png" width="160" alt="albovsky/nd-blackmoor-decomp"></a></td><td><a href="https://github.com/albovsky/nd-blackmoor-decomp"><b>nd-blackmoor-decomp</b></a><br><sub>albovsky</sub></td><td>PC 어드벤처 게임 낸시 드류: 블랙무어 저택의 저주를 실행 파일에서 매칭되는 네이티브 C 코드로 재구성하고 macOS ARM64 포트도 제공하는 프로젝트.</td></tr>
 <tr><td><a href="https://github.com/smurflabs/league_decomp"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/League_of_Legends_2019_vector.svg/960px-League_of_Legends_2019_vector.svg.png" width="160" alt="smurflabs/league_decomp"></a></td><td><a href="https://github.com/smurflabs/league_decomp"><b>league_decomp</b></a><br><sub>smurflabs</sub></td><td>구버전 리그 오브 레전드 클라이언트(패치 4.20)를 바이트 단위로 일치하는 C/C++ 소스로 되돌린 디컴파일. CC0.</td></tr>
 <tr><td><a href="https://github.com/Syn34/openTIT"><img src="https://upload.wikimedia.org/wikipedia/en/4/40/Sly_Cooper_-_Thieves_in_Time_Cover_Art.jpg" width="160" alt="Syn34/openTIT"></a></td><td><a href="https://github.com/Syn34/openTIT"><b>openTIT</b></a><br><sub>Syn34</sub></td><td>PS3 게임 《Sly Cooper: Thieves in Time》를 읽기 쉬운 C++로 되돌리고 PC에서 빌드해 실행할 수 있게 하는 디컴파일. 진행률 약 29%. 게임 데이터 없음.</td></tr>
@@ -1237,7 +1239,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+187)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+190)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -1363,10 +1365,12 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/Nowng/rea-mcp"><img src="https://opengraph.githubassets.com/1/Nowng/rea-mcp" width="160" alt="Nowng/rea-mcp"></a></td><td><a href="https://github.com/Nowng/rea-mcp"><b>rea-mcp</b></a><br><sub>Nowng</sub></td><td>LM Studio 로컬 모델로 REA 사용</td></tr>
 <tr><td><a href="https://github.com/DanimanX/Taitof3Decomp"><img src="images/taitof3-banner.png" width="160" alt="DanimanX/Taitof3Decomp"></a></td><td><a href="https://github.com/DanimanX/Taitof3Decomp"><b>Taitof3Decomp</b></a><br><sub>DanimanX</sub></td><td>Taito F3 아케이드 게임(Darius Gaiden 등)을 원본 바이트와 일치하는 읽기 쉬운 C 코드로 되돌리는 프레임워크. Ghidra와 실시간 MAME 검증 사용.</td></tr>
 <tr><td></td><td><a href="https://github.com/agioracle/rea-unity-game"><b>rea-unity-game</b></a><br><sub>agioracle</sub></td><td>에이전트로 Unity 게임을 역공학하는 워크플로</td></tr>
+<tr><td></td><td><a href="https://github.com/evonar543/ASSETMCP"><b>ASSETMCP</b></a><br><sub>evonar543</sub></td><td>AI 에이전트가 공개 소스에서 무료 게임 에셋을 안전하게 검색, 다운로드, 추출, 검사할 수 있게 해주는 MCP 서버</td></tr>
 <tr><td><a href="https://github.com/jaenster/ghidra-reconstruct"><img src="https://opengraph.githubassets.com/1/jaenster/ghidra-reconstruct" width="160" alt="jaenster/ghidra-reconstruct"></a></td><td><a href="https://github.com/jaenster/ghidra-reconstruct"><b>ghidra-reconstruct</b></a><br><sub>jaenster</sub></td><td>Ghidra가 출력한 지저분한 디컴파일 코드를 깔끔하고 네임스페이스가 정리된 컴파일 가능한 C++ 소스로 바꿉니다.</td></tr>
 <tr><td></td><td><a href="https://github.com/andrewnakas/recompsoftware"><b>recompsoftware</b></a><br><sub>andrewnakas</sub></td><td>수천 개의 디컴파일, 리컴파일 및 클린룸 재구현 프로젝트를 추적하는 실시간 웹사이트</td></tr>
 <tr><td></td><td><a href="https://github.com/sandraschi/reversing-mcp"><b>reversing-mcp</b></a></td><td>Ghidra, IDA 같은 도구로 앱과 하드웨어의 정적 리버스 엔지니어링을 AI 에이전트에게 통합적으로 제공하는 FastMCP 서버.</td></tr>
 <tr><td><a href="https://github.com/alex09x/xref"><img src="https://repository-images.githubusercontent.com/1441448861/5056fab4-d5ab-4962-a538-c011bedf6948" width="160" alt="alex09x/xref"></a></td><td><a href="https://github.com/alex09x/xref"><b>xref</b></a><br><sub>alex09x</sub></td><td>x86-64 Linux와 macOS 바이너리를 초고속으로 분석해 크로스 레퍼런스, 콜 그래프, 읽기 쉬운 의사 C를 보여주는 리버스 엔지니어링 도구. 사람과 AI 에이전트 모두에 적합.</td></tr>
+<tr><td></td><td><a href="https://github.com/doritoman90000/universal-game-modder"><b>universal-game-modder</b></a><br><sub>doritoman90000</sub></td><td>AI 에이전트가 게임 엔진을 자동으로 감지하고 바이너리를 분석하거나 패치해서 모드를 만들 수 있게 해주는 MCP 서버</td></tr>
 <tr><td><a href="https://github.com/zhaofeng130/dsh-rea"><img src="https://opengraph.githubassets.com/1/zhaofeng130/dsh-rea" width="160" alt="zhaofeng130/dsh-rea"></a></td><td><a href="https://github.com/zhaofeng130/dsh-rea"><b>dsh-rea</b></a><br><sub>zhaofeng130</sub></td><td>DeepSeek Harness에 REA 스킬과 도구 추가</td></tr>
 <tr><td><a href="https://github.com/pablodiazjorge/rea-casebook"><img src="https://raw.githubusercontent.com/pablodiazjorge/rea-casebook/main/media/session-dark.png" width="160" alt="pablodiazjorge/rea-casebook"></a></td><td><a href="https://github.com/pablodiazjorge/rea-casebook"><b>rea-casebook</b></a><br><sub>pablodiazjorge</sub></td><td>Claude Code의 모든 결론에 실제 REA 증거를 인용하게</td></tr>
 <tr><td></td><td><a href="https://github.com/jaenster/setup-msvc"><b>setup-msvc</b></a><br><sub>jaenster</sub></td><td>CI에서 정확한 역사적 Microsoft Visual C++ 툴체인(6.0~2010)을 설치해주는 도우미. 디컴파일/재컴파일 프로젝트가 원본 컴파일러와 바이트 단위로 일치할 수 있게 함.</td></tr>
@@ -1428,6 +1432,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td></td><td><a href="https://github.com/CodaLilitari/psyq-recomp"><b>psyq-recomp</b></a><br><sub>CodaLilitari</sub></td><td>소니 PSY-Q로 만든 PlayStation 게임 코드를 C로 재컴파일하고 옛 라이브러리를 네이티브 PC 구현으로 바꿔 주는 툴킷.</td></tr>
 <tr><td></td><td><a href="https://github.com/mathewsbinny/win2win"><b>win2win</b></a><br><sub>mathewsbinny</sub></td><td>폐쇄 소스 Windows 프로그램을 위한 Win32(PE32/i386) 소스 재구성 및 네이티브 64비트 확장 파이프라인(차분 검증 포함).</td></tr>
 <tr><td></td><td><a href="https://github.com/NL-Retro-Decomps/decomp-mcp"><b>decomp.me MCP Server</b></a></td><td>AI 코딩 에이전트가 decomp.me 인스턴스와 대화할 수 있는 MCP 서버. 기존 디컴파일 스크래치를 가져오고 컴파일하고 검색하며 새로 만들 수 있음.</td></tr>
+<tr><td></td><td><a href="https://github.com/SonnevCo/zrea"><b>zrea</b></a><br><sub>SonnevCo</sub></td><td>AI 에이전트가 앱과 바이너리를 리버스 엔지니어링할 수 있게 해주는 단 5개 도구의 초경량 MCP 서버와 CLI(로컬 마스킹과 클린룸 검증 지원)</td></tr>
 </table>
 
 </details>
