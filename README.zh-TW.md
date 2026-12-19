@@ -6,7 +6,7 @@
 
 依目標、平台與技術整理逆向專案、工具及 Agent 工作流程。開始實作前先查看既有成果：遊戲反編譯與重編譯、應用程式重新實作、Android 與 JavaScript 分析、協定、韌體及配套工具。
 
-**864 筆目錄記錄 · 858 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
+**872 筆目錄記錄 · 866 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
 
 Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內沿用累計 Star 快照排序，並非即時趨勢；原快照未記錄擷取時間，缺少數據者排在最後。所有項目皆保留。
 
@@ -552,6 +552,13 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/xabier2012/yugioh2011decomp"><b>yugioh2011decomp</b></a></td><td>《遊戲王 5D&#x27;s 世界冠軍賽 2011：超越連結》（Nintendo DS）的匹配反編譯。</td></tr>
 </table>
 
+#### 重製 / 移植
+
+<table>
+<tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
+<tr><td><a href="https://github.com/rockenrooster/Smash64DS_Port"><img src="https://opengraph.githubassets.com/1/rockenrooster/Smash64DS_Port" width="160" alt="rockenrooster/Smash64DS_Port"></a></td><td><a href="https://github.com/rockenrooster/Smash64DS_Port"><b>Smash64DS_Port</b></a><br><sub>rockenrooster</sub></td><td>基於已有的 BattleShip 反編譯，把閉源的《超級瑪利歐兄弟64》移植到任天堂 DS 的原始碼移植版。</td></tr>
+</table>
+
 ### 3DS
 
 #### 反編譯 / 重編譯
@@ -632,6 +639,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/aoxzh/digimon-rumble-arena-recomp"><img src="images/badged/aoxzh-digimon-rumble-arena-recomp.webp" alt="aoxzh/digimon-rumble-arena-recomp (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/aoxzh/digimon-rumble-arena-recomp"><b>digimon-rumble-arena-recomp</b></a><br><sub>aoxzh</sub></td><td>把原版 PlayStation 的《數碼寶貝格鬥競技場》（以及日版《數碼寶貝馴獸師：戰鬥進化》）的程式碼靜態重編譯成可在 Windows、Linux 和 Android 上原生執行的遊戲。不需要模擬器，自己提供光碟映像即可。</td></tr>
 <tr><td><a href="https://github.com/carlhako/puchicarat-recomp"><img src="images/badged/carlhako-puchicarat-recomp.webp" alt="carlhako/puchicarat-recomp (Linux)" width="160"></a></td><td><a href="https://github.com/carlhako/puchicarat-recomp"><b>puchicarat-recomp</b></a><br><sub>carlhako</sub></td><td>把閉源PSX益智遊戲《Puchi Carat》透過靜態重編譯做成原生Linux版。包含MIPS轉C重編譯器和PSX硬體執行環境。不含遊戲資料。</td></tr>
 <tr><td></td><td><a href="https://github.com/ADHD-TISM/N2O-Nitrous-Oxide-Recomp"><b>N2O-Nitrous-Oxide-Recomp</b></a><br><sub>ADHD-TISM</sub></td><td>把老的PlayStation遊戲《N2O: Nitrous Oxide》做成可以在電腦上直接運行的開源專案，不用模擬器。需要自己有遊戲光碟。</td></tr>
+<tr><td><a href="https://github.com/Cloudiny/orb-ps5-recomp"><img src="https://opengraph.githubassets.com/1/Cloudiny/orb-ps5-recomp" width="160" alt="Cloudiny/orb-ps5-recomp"></a></td><td><a href="https://github.com/Cloudiny/orb-ps5-recomp"><b>orb-ps5-recomp</b></a><br><sub>Cloudiny</sub></td><td>靜態重編譯專案，把閉源的 PS5 遊戲轉成原生 PC 移植。不含任何遊戲檔案、金鑰或韌體，需自行提供合法轉儲。</td></tr>
 </table>
 
 ### PS2
@@ -865,7 +873,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+70)</summary>
+<summary>查看此分類的所有專案 (+71)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -939,6 +947,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/N0zoM1z0/th18"><b>th18</b></a><br><sub>N0zoM1z0</sub></td><td>把東方虹龍洞（Touhou 18）原版日文 1.00a 的閉源程式重建成可編譯的原始碼</td></tr>
 <tr><td></td><td><a href="https://github.com/Zekken01/prey95-decomp"><b>prey95-decomp</b></a><br><sub>Zekken01</sub></td><td>把 1995 年 Prey 的 DOS 原型（閉源 3D Realms 遊戲）逐位元組還原成可編譯的原始碼</td></tr>
 <tr><td><a href="https://github.com/acortes085/faceoff-port-pc"><img src="https://raw.githubusercontent.com/acortes085/faceoff-port-pc/main/docs/menu.png" width="160" alt="Face-Off Amiga to PC Port"></a></td><td><a href="https://github.com/acortes085/faceoff-port-pc"><b>Face-Off Amiga to PC Port</b></a></td><td>1991 年 Amiga 冰球遊戲《Face-Off》的原生 Windows 移植版。68000 程式碼被用 C 重寫，只模擬了必要的 Amiga 硬體（螢幕、Blitter、聲音），看起來和聽起來一樣。</td></tr>
+<tr><td><a href="https://github.com/TheSaltySorcerer/bl2_decomp"><img src="https://opengraph.githubassets.com/1/TheSaltySorcerer/bl2_decomp" width="160" alt="TheSaltySorcerer/bl2_decomp"></a></td><td><a href="https://github.com/TheSaltySorcerer/bl2_decomp"><b>bl2_decomp</b></a><br><sub>TheSaltySorcerer</sub></td><td>社群專案，把閉源的《邊緣禁地2》（PC版）從二進位還原成精確的 C++ 原始碼，能逐位元組比對原版。</td></tr>
 </table>
 
 </details>
@@ -966,7 +975,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+70)</summary>
+<summary>查看此分類的所有專案 (+71)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -1040,6 +1049,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/CodaLilitari/OpenHellbender"><b>OpenHellbender</b></a><br><sub>CodaLilitari</sub></td><td>從零重寫了一個類似 1996 年閉源遊戲 Hellbender 的免費開源現代版</td></tr>
 <tr><td></td><td><a href="https://github.com/maluramichael/re-freelancer"><b>re-freelancer</b></a><br><sub>maluramichael</sub></td><td>從零重寫的引擎，讓你用自己的《自由空間》（Freelancer，2003）遊戲檔在現代 Windows 上玩這款太空模擬遊戲。</td></tr>
 <tr><td></td><td><a href="https://github.com/roxas458/XRay-Rust"><b>XRay-Rust</b></a><br><sub>roxas458</sub></td><td>用 Rust 從零重寫《潛行者》（S.T.A.L.K.E.R.）三部曲使用的 X-Ray 引擎，目標是在現代平台上執行這些遊戲。</td></tr>
+<tr><td><a href="https://github.com/loremipsum1077/NSD3Recomp"><img src="https://opengraph.githubassets.com/1/loremipsum1077/NSD3Recomp" width="160" alt="loremipsum1077/NSD3Recomp"></a></td><td><a href="https://github.com/loremipsum1077/NSD3Recomp"><b>NSD3Recomp</b></a><br><sub>loremipsum1077</sub></td><td>從反編譯出的原始碼重新建構閉源的《暗黑破壞神III：永恆之戰收藏版》（暴雪的動作角色扮演遊戲），支援現代平台。</td></tr>
 </table>
 
 </details>
@@ -1082,7 +1092,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+36)</summary>
+<summary>查看此分類的所有專案 (+37)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -1122,6 +1132,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/mewisme/file-locksmith"><img src="images/badged/icons/windows.webp" alt="File Locksmith RS (Windows)"></a></td><td><a href="https://github.com/mewisme/file-locksmith"><b>File Locksmith RS</b></a></td><td>用 Rust 從零重寫了微軟 PowerToys 裡的「檔案鎖匠」工具：能查出哪個行程佔著檔案不放，還能把它們關掉。</td></tr>
 <tr><td><a href="https://github.com/NivedV1/stranded2-mysteries-of-time-decompilation"><img src="images/stranded2-decomp-og.png" width="160" alt="NivedV1/stranded2-mysteries-of-time-decompilation"></a></td><td><a href="https://github.com/NivedV1/stranded2-mysteries-of-time-decompilation"><b>stranded2-mysteries-of-time-decompilation</b></a><br><sub>NivedV1</sub></td><td>反編譯並分析原本閉源的 J2ME 手機遊戲《擱淺2：時間之謎》，還原它的地圖、精靈和資源。</td></tr>
 <tr><td></td><td><a href="https://github.com/CodaLilitari/OpenVChat"><b>OpenVChat</b></a><br><sub>CodaLilitari</sub></td><td>從零重寫了一個類似微軟 1998 年閉源軟體 V-Chat 2.0 的免費開源版</td></tr>
+<tr><td><a href="https://github.com/kvthweatt/IDEKA"><img src="https://opengraph.githubassets.com/1/kvthweatt/IDEKA" width="160" alt="kvthweatt/IDEKA"></a></td><td><a href="https://github.com/kvthweatt/IDEKA"><b>IDEKA</b></a><br><sub>kvthweatt</sub></td><td>作者自稱是逆向工程出來的銜尾蛇語言的自託管系統程式語言。包含原生編譯器、語言伺服器和套件管理器。</td></tr>
 </table>
 
 </details>
@@ -1185,12 +1196,13 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+2)</summary>
+<summary>查看此分類的所有專案 (+3)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
 <tr><td></td><td><a href="https://github.com/alphalinux/mbm-decompiler"><b>mbm-decompiler</b></a></td><td>把老式 AlphaServer 機器上閉源的 Marvel MBM 韌體反編譯成 NASM 組合語言，重新組譯後和原韌體逐位元組一致，方便在原始碼層面打補丁。</td></tr>
 <tr><td></td><td><a href="https://github.com/palaashatri/vostro-1550-touchpad-driver"><b>vostro-1550-touchpad-driver</b></a><br><sub>palaashatri</sub></td><td>戴爾 Vostro 1550 閉源 Alps 觸控板的開源 Windows 驅動，用 REA 從廠商驅動逆向而來，已在真機測試。</td></tr>
+<tr><td><a href="https://github.com/rwjblue/ft-891-firmware-study"><img src="https://opengraph.githubassets.com/1/rwjblue/ft-891-firmware-study" width="160" alt="rwjblue/ft-891-firmware-study"></a></td><td><a href="https://github.com/rwjblue/ft-891-firmware-study"><b>ft-891-firmware-study</b></a><br><sub>rwjblue</sub></td><td>對閉源的八重洲 FT-891 業餘無線電韌體的開源研究，包含清潔室實作的 H8SX 雙 MCU 模擬器，以及對比原版與修補版行為的 WebAssembly 即時演示。</td></tr>
 </table>
 
 </details>
@@ -1239,7 +1251,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+190)</summary>
+<summary>查看此分類的所有專案 (+192)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -1433,6 +1445,8 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/mathewsbinny/win2win"><b>win2win</b></a><br><sub>mathewsbinny</sub></td><td>針對閉源 Windows 程式的 Win32（PE32/i386）原始碼重建與原生 64 位元拓寬流水線，帶差分驗證。</td></tr>
 <tr><td></td><td><a href="https://github.com/NL-Retro-Decomps/decomp-mcp"><b>decomp.me MCP Server</b></a></td><td>一個 MCP 伺服器，讓 AI 程式代理能和 decomp.me 實例對話。代理可以取得已有的反編譯 scratch、編譯、搜尋，以及建立新的。</td></tr>
 <tr><td></td><td><a href="https://github.com/SonnevCo/zrea"><b>zrea</b></a><br><sub>SonnevCo</sub></td><td>一個極小的 MCP 伺服器和命令列工具，只提供 5 個工具，讓 AI 智慧體逆向分析應用程式和二進位，並支援本機脫敏與淨室驗證</td></tr>
+<tr><td><a href="https://github.com/koute/ghidra-decompiler"><img src="https://opengraph.githubassets.com/1/koute/ghidra-decompiler" width="160" alt="koute/ghidra-decompiler"></a></td><td><a href="https://github.com/koute/ghidra-decompiler"><b>ghidra-decompiler</b></a><br><sub>koute</sub></td><td>把 Ghidra（NSA 開源的逆向工程框架）的反編譯器純用 Rust 重寫，不依賴任何 C/C++/Java。</td></tr>
+<tr><td><a href="https://github.com/MooPuu/droid-recomp"><img src="https://opengraph.githubassets.com/1/MooPuu/droid-recomp" width="160" alt="MooPuu/droid-recomp"></a></td><td><a href="https://github.com/MooPuu/droid-recomp"><b>droid-recomp</b></a><br><sub>MooPuu</sub></td><td>原生 Android 遊戲重編譯、原始碼移植和已驗證模擬器的目錄與啟動器。收錄數百個把閉源主機/PC 遊戲重編譯為可在 Android 上原生運行的專案。</td></tr>
 </table>
 
 </details>

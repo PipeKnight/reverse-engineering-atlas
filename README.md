@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**864 catalog entries · 858 GitHub repositories · 10 skill workflows · 5 README languages**
+**872 catalog entries · 866 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -552,6 +552,13 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/xabier2012/yugioh2011decomp"><b>yugioh2011decomp</b></a></td><td>Matching decompilation of Yu-Gi-Oh! 5D&#x27;s World Championship 2011: Over the Nexus for Nintendo DS.</td></tr>
 </table>
 
+#### Remake / Port
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/rockenrooster/Smash64DS_Port"><img src="https://opengraph.githubassets.com/1/rockenrooster/Smash64DS_Port" width="160" alt="rockenrooster/Smash64DS_Port"></a></td><td><a href="https://github.com/rockenrooster/Smash64DS_Port"><b>Smash64DS_Port</b></a><br><sub>rockenrooster</sub></td><td>A Nintendo DS source port of Super Smash Bros. 64 (the closed-source N64 fighter), built on top of the existing BattleShip decompilation.</td></tr>
+</table>
+
 ### Nintendo 3DS
 
 #### Decompilation / Recomp
@@ -632,6 +639,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/aoxzh/digimon-rumble-arena-recomp"><img src="images/badged/aoxzh-digimon-rumble-arena-recomp.webp" alt="aoxzh/digimon-rumble-arena-recomp (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/aoxzh/digimon-rumble-arena-recomp"><b>digimon-rumble-arena-recomp</b></a><br><sub>aoxzh</sub></td><td>Turns the original PlayStation Digimon Rumble Arena (and its Japanese version Digimon Tamers: Battle Evolution) into a native Windows, Linux and Android game by statically recompiling its code. No emulator needed; you supply your own disc.</td></tr>
 <tr><td><a href="https://github.com/carlhako/puchicarat-recomp"><img src="images/badged/carlhako-puchicarat-recomp.webp" alt="carlhako/puchicarat-recomp (Linux)" width="160"></a></td><td><a href="https://github.com/carlhako/puchicarat-recomp"><b>puchicarat-recomp</b></a><br><sub>carlhako</sub></td><td>Native Linux port of the closed-source PSX puzzle game Puchi Carat via static recompilation. Includes MIPS-to-C recompiler and PSX hardware runtime. No game data included.</td></tr>
 <tr><td></td><td><a href="https://github.com/ADHD-TISM/N2O-Nitrous-Oxide-Recomp"><b>N2O-Nitrous-Oxide-Recomp</b></a><br><sub>ADHD-TISM</sub></td><td>Turns the old PlayStation game N2O: Nitrous Oxide into a native PC program that runs without an emulator. You still need your own game disc.</td></tr>
+<tr><td><a href="https://github.com/Cloudiny/orb-ps5-recomp"><img src="https://opengraph.githubassets.com/1/Cloudiny/orb-ps5-recomp" width="160" alt="Cloudiny/orb-ps5-recomp"></a></td><td><a href="https://github.com/Cloudiny/orb-ps5-recomp"><b>orb-ps5-recomp</b></a><br><sub>Cloudiny</sub></td><td>A static recompilation project that turns a PS5 game (closed-source console title) into a native PC port. No game files, keys or firmware are included—you must supply your own dump.</td></tr>
 </table>
 
 ### PlayStation 2
@@ -865,7 +873,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+70)</summary>
+<summary>Browse the complete category (+71)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -939,6 +947,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/N0zoM1z0/th18"><b>th18</b></a><br><sub>N0zoM1z0</sub></td><td>Touhou 18: Unconnected Marketeers reconstructed as source code from the original Japanese 1.00a</td></tr>
 <tr><td></td><td><a href="https://github.com/Zekken01/prey95-decomp"><b>prey95-decomp</b></a><br><sub>Zekken01</sub></td><td>Byte-matching decompilation of the 1995 Prey DOS prototype (closed-source 3D Realms game)</td></tr>
 <tr><td><a href="https://github.com/acortes085/faceoff-port-pc"><img src="https://raw.githubusercontent.com/acortes085/faceoff-port-pc/main/docs/menu.png" width="160" alt="Face-Off Amiga to PC Port"></a></td><td><a href="https://github.com/acortes085/faceoff-port-pc"><b>Face-Off Amiga to PC Port</b></a></td><td>A native Windows port of the 1991 Amiga ice hockey game Face-Off. The 68000 code was rewritten in C, and only the necessary Amiga hardware (screen, blitter, sound) is emulated so it looks and sounds the same.</td></tr>
+<tr><td><a href="https://github.com/TheSaltySorcerer/bl2_decomp"><img src="https://opengraph.githubassets.com/1/TheSaltySorcerer/bl2_decomp" width="160" alt="TheSaltySorcerer/bl2_decomp"></a></td><td><a href="https://github.com/TheSaltySorcerer/bl2_decomp"><b>bl2_decomp</b></a><br><sub>TheSaltySorcerer</sub></td><td>A community project that rebuilds Borderlands 2 (the closed-source PC shooter) as accurate C++ source that matches the original binary byte for byte.</td></tr>
 </table>
 
 </details>
@@ -966,7 +975,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+70)</summary>
+<summary>Browse the complete category (+71)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -1040,6 +1049,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/CodaLilitari/OpenHellbender"><b>OpenHellbender</b></a><br><sub>CodaLilitari</sub></td><td>Open-source reimplementation of the 1996 closed-source game Hellbender for modern PCs</td></tr>
 <tr><td></td><td><a href="https://github.com/maluramichael/re-freelancer"><b>re-freelancer</b></a><br><sub>maluramichael</sub></td><td>A brand-new engine written from scratch that lets you play the 2003 space game Freelancer on modern Windows using your own copy of the game.</td></tr>
 <tr><td></td><td><a href="https://github.com/roxas458/XRay-Rust"><b>XRay-Rust</b></a><br><sub>roxas458</sub></td><td>A from-scratch Rust rewrite of the X-Ray engine that powers the S.T.A.L.K.E.R. games, aiming to run the trilogy on modern platforms.</td></tr>
+<tr><td><a href="https://github.com/loremipsum1077/NSD3Recomp"><img src="https://opengraph.githubassets.com/1/loremipsum1077/NSD3Recomp" width="160" alt="loremipsum1077/NSD3Recomp"></a></td><td><a href="https://github.com/loremipsum1077/NSD3Recomp"><b>NSD3Recomp</b></a><br><sub>loremipsum1077</sub></td><td>A native rebuild of Diablo III: Eternal Collection (the closed-source Blizzard ARPG) from its decompiled source code, targeting modern platforms.</td></tr>
 </table>
 
 </details>
@@ -1082,7 +1092,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+36)</summary>
+<summary>Browse the complete category (+37)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -1122,6 +1132,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/mewisme/file-locksmith"><img src="images/badged/icons/windows.webp" alt="File Locksmith RS (Windows)"></a></td><td><a href="https://github.com/mewisme/file-locksmith"><b>File Locksmith RS</b></a></td><td>Native Rust rewrite of Microsoft PowerToys’ File Locksmith tool that shows which processes are locking a file and lets you close them.</td></tr>
 <tr><td><a href="https://github.com/NivedV1/stranded2-mysteries-of-time-decompilation"><img src="images/stranded2-decomp-og.png" width="160" alt="NivedV1/stranded2-mysteries-of-time-decompilation"></a></td><td><a href="https://github.com/NivedV1/stranded2-mysteries-of-time-decompilation"><b>stranded2-mysteries-of-time-decompilation</b></a><br><sub>NivedV1</sub></td><td>Decompiles and analyzes the closed-source J2ME mobile game Stranded 2: Mysteries of Time, recovering its maps, sprites and resources.</td></tr>
 <tr><td></td><td><a href="https://github.com/CodaLilitari/OpenVChat"><b>OpenVChat</b></a><br><sub>CodaLilitari</sub></td><td>Open-source reimplementation of Microsoft&#x27;s closed-source V-Chat 2.0 (1998)</td></tr>
+<tr><td><a href="https://github.com/kvthweatt/IDEKA"><img src="https://opengraph.githubassets.com/1/kvthweatt/IDEKA" width="160" alt="kvthweatt/IDEKA"></a></td><td><a href="https://github.com/kvthweatt/IDEKA"><b>IDEKA</b></a><br><sub>kvthweatt</sub></td><td>A self-hosted systems programming language whose author describes it as a reverse-engineered ouroboros language. Includes a native compiler, LSP and package manager.</td></tr>
 </table>
 
 </details>
@@ -1185,12 +1196,13 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+2)</summary>
+<summary>Browse the complete category (+3)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
 <tr><td></td><td><a href="https://github.com/alphalinux/mbm-decompiler"><b>mbm-decompiler</b></a></td><td>Decompiles the closed-source Marvel MBM firmware from old AlphaServer machines into NASM assembly that reassembles bit-for-bit identical, so you can patch it at source level.</td></tr>
 <tr><td></td><td><a href="https://github.com/palaashatri/vostro-1550-touchpad-driver"><b>vostro-1550-touchpad-driver</b></a><br><sub>palaashatri</sub></td><td>Open-source Windows driver for the closed-source Dell Vostro 1550 Alps touchpad, reverse-engineered with REA from the vendor driver and tested on real hardware.</td></tr>
+<tr><td><a href="https://github.com/rwjblue/ft-891-firmware-study"><img src="https://opengraph.githubassets.com/1/rwjblue/ft-891-firmware-study" width="160" alt="rwjblue/ft-891-firmware-study"></a></td><td><a href="https://github.com/rwjblue/ft-891-firmware-study"><b>ft-891-firmware-study</b></a><br><sub>rwjblue</sub></td><td>An open-source study of the Yaesu FT-891 amateur radio firmware (closed-source), with a clean-room H8SX dual-MCU simulator and live WebAssembly demo comparing stock vs patched behavior.</td></tr>
 </table>
 
 </details>
@@ -1239,7 +1251,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+190)</summary>
+<summary>Browse the complete category (+192)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -1433,6 +1445,8 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/mathewsbinny/win2win"><b>win2win</b></a><br><sub>mathewsbinny</sub></td><td>Win32 (PE32/i386) source reconstruction and native 64-bit widening pipeline for closed-source Windows programs, with differential verification.</td></tr>
 <tr><td></td><td><a href="https://github.com/NL-Retro-Decomps/decomp-mcp"><b>decomp.me MCP Server</b></a></td><td>An MCP server that lets AI coding agents talk to a decomp.me instance. Agents can fetch existing decompilation scratches, compile them, search, and create new ones.</td></tr>
 <tr><td></td><td><a href="https://github.com/SonnevCo/zrea"><b>zrea</b></a><br><sub>SonnevCo</sub></td><td>A tiny MCP server and CLI that lets AI agents reverse-engineer apps and binaries with only 5 tools, local redaction, and clean-room verification</td></tr>
+<tr><td><a href="https://github.com/koute/ghidra-decompiler"><img src="https://opengraph.githubassets.com/1/koute/ghidra-decompiler" width="160" alt="koute/ghidra-decompiler"></a></td><td><a href="https://github.com/koute/ghidra-decompiler"><b>ghidra-decompiler</b></a><br><sub>koute</sub></td><td>A pure Rust port of the Ghidra decompiler (the open-source NSA reverse-engineering framework&#x27;s decompiler component), with no C, C++ or Java dependencies.</td></tr>
+<tr><td><a href="https://github.com/MooPuu/droid-recomp"><img src="https://opengraph.githubassets.com/1/MooPuu/droid-recomp" width="160" alt="MooPuu/droid-recomp"></a></td><td><a href="https://github.com/MooPuu/droid-recomp"><b>droid-recomp</b></a><br><sub>MooPuu</sub></td><td>A catalog, launcher and hub for native Android game recompilations, source ports and verified emulators. Indexes hundreds of projects that rebuild closed-source console/PC games to run natively on Android.</td></tr>
 </table>
 
 </details>

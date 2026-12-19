@@ -6,7 +6,7 @@
 
 逆解析プロジェクト、ツール、エージェントのワークフローを対象・プラットフォーム・技術別に整理したカタログです。ゲームの逆コンパイルと再コンパイル、アプリの再実装、Android・JavaScript 解析、プロトコル、ファームウェアの既存成果を探せます。
 
-**864 件の項目 · 858 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
+**872 件の項目 · 866 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
 
 Switch 2 は編集上の優先項目であり、人気の実測順位ではありません。各分類は既存の累計 Star スナップショット順で、リアルタイムのトレンドではありません。取得日時は未記録、件数不明の項目は末尾です。全項目を保持しています。
 
@@ -552,6 +552,13 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/xabier2012/yugioh2011decomp"><b>yugioh2011decomp</b></a></td><td>Yu-Gi-Oh! 5D&#x27;s World Championship 2011: Over the Nexus（DS）のマッチング逆コンパイル。</td></tr>
 </table>
 
+#### リメイク / 移植
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td><a href="https://github.com/rockenrooster/Smash64DS_Port"><img src="https://opengraph.githubassets.com/1/rockenrooster/Smash64DS_Port" width="160" alt="rockenrooster/Smash64DS_Port"></a></td><td><a href="https://github.com/rockenrooster/Smash64DS_Port"><b>Smash64DS_Port</b></a><br><sub>rockenrooster</sub></td><td>既存の BattleShip デコンパイレーションを基に、クローズドソースの『大乱闘スマッシュブラザーズ』（N64）をニンテンドーDS向けにソース移植したプロジェクト。</td></tr>
+</table>
+
 ### ニンテンドー3DS
 
 #### 逆コンパイル / 再コンパイル
@@ -632,6 +639,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/aoxzh/digimon-rumble-arena-recomp"><img src="images/badged/aoxzh-digimon-rumble-arena-recomp.webp" alt="aoxzh/digimon-rumble-arena-recomp (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/aoxzh/digimon-rumble-arena-recomp"><b>digimon-rumble-arena-recomp</b></a><br><sub>aoxzh</sub></td><td>オリジナルの PlayStation 版『デジモンテイマーズ バトルエボリューション』（北米版 Digimon Rumble Arena）のコードを静的に再コンパイルして、Windows・Linux・Android でエミュレータなしにネイティブ実行できるようにしたポート。自分のディスクを用意してください。</td></tr>
 <tr><td><a href="https://github.com/carlhako/puchicarat-recomp"><img src="images/badged/carlhako-puchicarat-recomp.webp" alt="carlhako/puchicarat-recomp (Linux)" width="160"></a></td><td><a href="https://github.com/carlhako/puchicarat-recomp"><b>puchicarat-recomp</b></a><br><sub>carlhako</sub></td><td>クローズドソースのPSXパズルゲーム『プチカラット』を静的リコンパイルでネイティブLinux版に。MIPS→CリコンパイラとPSXハードウェアランタイム付き。ゲームデータなし。</td></tr>
 <tr><td></td><td><a href="https://github.com/ADHD-TISM/N2O-Nitrous-Oxide-Recomp"><b>N2O-Nitrous-Oxide-Recomp</b></a><br><sub>ADHD-TISM</sub></td><td>古いPlayStationゲーム『N2O: Nitrous Oxide』をエミュレーターなしでPC上で動くネイティブプログラムにするオープンソースプロジェクト。自分のゲームディスクが必要です。</td></tr>
+<tr><td><a href="https://github.com/Cloudiny/orb-ps5-recomp"><img src="https://opengraph.githubassets.com/1/Cloudiny/orb-ps5-recomp" width="160" alt="Cloudiny/orb-ps5-recomp"></a></td><td><a href="https://github.com/Cloudiny/orb-ps5-recomp"><b>orb-ps5-recomp</b></a><br><sub>Cloudiny</sub></td><td>クローズドソースの PS5 ゲームをネイティブ PC ポートに変換する静的リコンパイルプロジェクト。ゲームファイル、キー、ファームウェアは含まれないため、自分でダンプを用意する必要がある。</td></tr>
 </table>
 
 ### PlayStation 2
@@ -865,7 +873,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+70)</summary>
+<summary>このカテゴリをすべて表示 (+71)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -939,6 +947,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/N0zoM1z0/th18"><b>th18</b></a><br><sub>N0zoM1z0</sub></td><td>東方虹龍洞（Touhou 18）の日本語版 1.00a をソースコードとして再構築</td></tr>
 <tr><td></td><td><a href="https://github.com/Zekken01/prey95-decomp"><b>prey95-decomp</b></a><br><sub>Zekken01</sub></td><td>1995年の Prey DOS プロトタイプ（クローズドソースの 3D Realms ゲーム）をバイト一致でデコンパイル</td></tr>
 <tr><td><a href="https://github.com/acortes085/faceoff-port-pc"><img src="https://raw.githubusercontent.com/acortes085/faceoff-port-pc/main/docs/menu.png" width="160" alt="Face-Off Amiga to PC Port"></a></td><td><a href="https://github.com/acortes085/faceoff-port-pc"><b>Face-Off Amiga to PC Port</b></a></td><td>1991 年の Amiga アイスホッケーゲーム「Face-Off」のネイティブ Windows 移植。68000 コードを C で書き直し、必要な Amiga ハードウェア（画面、Blitter、サウンド）だけをエミュレートして同じ見た目と音に。</td></tr>
+<tr><td><a href="https://github.com/TheSaltySorcerer/bl2_decomp"><img src="https://opengraph.githubassets.com/1/TheSaltySorcerer/bl2_decomp" width="160" alt="TheSaltySorcerer/bl2_decomp"></a></td><td><a href="https://github.com/TheSaltySorcerer/bl2_decomp"><b>bl2_decomp</b></a><br><sub>TheSaltySorcerer</sub></td><td>コミュニティによるプロジェクト。クローズドソースの『ボーダーランズ2』（PC版）をバイナリから正確な C++ ソースに復元し、元のバイナリとバイト単位で一致させる。</td></tr>
 </table>
 
 </details>
@@ -966,7 +975,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+70)</summary>
+<summary>このカテゴリをすべて表示 (+71)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -1040,6 +1049,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/CodaLilitari/OpenHellbender"><b>OpenHellbender</b></a><br><sub>CodaLilitari</sub></td><td>1996年のクローズドソースゲーム Hellbender を現代PC向けにオープンソースで再実装</td></tr>
 <tr><td></td><td><a href="https://github.com/maluramichael/re-freelancer"><b>re-freelancer</b></a><br><sub>maluramichael</sub></td><td>2003年の宇宙シミュレーション『Freelancer』を、自分のゲームデータを使って現代の Windows で動かすための、一から書き直したエンジン。</td></tr>
 <tr><td></td><td><a href="https://github.com/roxas458/XRay-Rust"><b>XRay-Rust</b></a><br><sub>roxas458</sub></td><td>『S.T.A.L.K.E.R.』三部作を動かす X-Ray エンジンを Rust で一から書き直したプロジェクト。現代のプラットフォームで動かすのが目標。</td></tr>
+<tr><td><a href="https://github.com/loremipsum1077/NSD3Recomp"><img src="https://opengraph.githubassets.com/1/loremipsum1077/NSD3Recomp" width="160" alt="loremipsum1077/NSD3Recomp"></a></td><td><a href="https://github.com/loremipsum1077/NSD3Recomp"><b>NSD3Recomp</b></a><br><sub>loremipsum1077</sub></td><td>デコンパイルされたソースコードから、クローズドソースの『ディアブロIII：エターナルコレクション』（ブリザードのARPG）をネイティブに再構築したプロジェクト。</td></tr>
 </table>
 
 </details>
@@ -1082,7 +1092,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+36)</summary>
+<summary>このカテゴリをすべて表示 (+37)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -1122,6 +1132,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/mewisme/file-locksmith"><img src="images/badged/icons/windows.webp" alt="File Locksmith RS (Windows)"></a></td><td><a href="https://github.com/mewisme/file-locksmith"><b>File Locksmith RS</b></a></td><td>Microsoft PowerToysの「File Locksmith」ツールをRustでゼロから作り直したもの。どのプロセスがファイルを掴んでいるか表示して終了できる。</td></tr>
 <tr><td><a href="https://github.com/NivedV1/stranded2-mysteries-of-time-decompilation"><img src="images/stranded2-decomp-og.png" width="160" alt="NivedV1/stranded2-mysteries-of-time-decompilation"></a></td><td><a href="https://github.com/NivedV1/stranded2-mysteries-of-time-decompilation"><b>stranded2-mysteries-of-time-decompilation</b></a><br><sub>NivedV1</sub></td><td>クローズドソースのJ2MEモバイルゲーム『Stranded 2: Mysteries of Time』をデコンパイルして地図・スプライト・リソースを解析。</td></tr>
 <tr><td></td><td><a href="https://github.com/CodaLilitari/OpenVChat"><b>OpenVChat</b></a><br><sub>CodaLilitari</sub></td><td>Microsoft のクローズドソース V-Chat 2.0（1998）をオープンソースで再実装</td></tr>
+<tr><td><a href="https://github.com/kvthweatt/IDEKA"><img src="https://opengraph.githubassets.com/1/kvthweatt/IDEKA" width="160" alt="kvthweatt/IDEKA"></a></td><td><a href="https://github.com/kvthweatt/IDEKA"><b>IDEKA</b></a><br><sub>kvthweatt</sub></td><td>作者が「リバースエンジニアリングされたウロボロス言語」と称する自己ホスト型システムプログラミング言語。ネイティブコンパイラ、LSP、パッケージマネージャを含む。</td></tr>
 </table>
 
 </details>
@@ -1185,12 +1196,13 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+2)</summary>
+<summary>このカテゴリをすべて表示 (+3)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
 <tr><td></td><td><a href="https://github.com/alphalinux/mbm-decompiler"><b>mbm-decompiler</b></a></td><td>旧AlphaServerのクローズドソース Marvel MBM ファームウェアを、ビット単位で同一に再アセンブルできる NASM ソースに逆コンパイルするツール。</td></tr>
 <tr><td></td><td><a href="https://github.com/palaashatri/vostro-1550-touchpad-driver"><b>vostro-1550-touchpad-driver</b></a><br><sub>palaashatri</sub></td><td>クローズドソースの Dell Vostro 1550 Alps タッチパッド用オープンソース Windows ドライバー。REA でベンダードライバーから逆解析し、実機でテスト済み。</td></tr>
+<tr><td><a href="https://github.com/rwjblue/ft-891-firmware-study"><img src="https://opengraph.githubassets.com/1/rwjblue/ft-891-firmware-study" width="160" alt="rwjblue/ft-891-firmware-study"></a></td><td><a href="https://github.com/rwjblue/ft-891-firmware-study"><b>ft-891-firmware-study</b></a><br><sub>rwjblue</sub></td><td>クローズドソースの八重洲 FT-891 アマチュア無線ファームウェアのオープンソース研究。クリーンルーム実装の H8SX デュアルMCUシミュレータと、ストック版とパッチ版の動作を比較する WebAssembly ライブデモ付き。</td></tr>
 </table>
 
 </details>
@@ -1239,7 +1251,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+190)</summary>
+<summary>このカテゴリをすべて表示 (+192)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -1433,6 +1445,8 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/mathewsbinny/win2win"><b>win2win</b></a><br><sub>mathewsbinny</sub></td><td>クローズドソースの Windows プログラム向け Win32（PE32/i386）ソース再構成とネイティブ 64 ビット拡張パイプライン（差分検証付き）。</td></tr>
 <tr><td></td><td><a href="https://github.com/NL-Retro-Decomps/decomp-mcp"><b>decomp.me MCP Server</b></a></td><td>AI コーディングエージェントが decomp.me インスタンスと対話できる MCP サーバー。既存のデコンパイルスクラッチを取得・コンパイル・検索し、新規作成も可能。</td></tr>
 <tr><td></td><td><a href="https://github.com/SonnevCo/zrea"><b>zrea</b></a><br><sub>SonnevCo</sub></td><td>AI エージェントがアプリやバイナリを逆向できるようにする、わずか 5 ツールの超軽量 MCP サーバーと CLI（ローカル秘匿とクリーンルーム検証付き）</td></tr>
+<tr><td><a href="https://github.com/koute/ghidra-decompiler"><img src="https://opengraph.githubassets.com/1/koute/ghidra-decompiler" width="160" alt="koute/ghidra-decompiler"></a></td><td><a href="https://github.com/koute/ghidra-decompiler"><b>ghidra-decompiler</b></a><br><sub>koute</sub></td><td>Ghidra（NSA のオープンソース逆向エンジニアリングフレームワーク）のデコンパイラを純粋な Rust で移植したもの。C/C++/Java への依存なし。</td></tr>
+<tr><td><a href="https://github.com/MooPuu/droid-recomp"><img src="https://opengraph.githubassets.com/1/MooPuu/droid-recomp" width="160" alt="MooPuu/droid-recomp"></a></td><td><a href="https://github.com/MooPuu/droid-recomp"><b>droid-recomp</b></a><br><sub>MooPuu</sub></td><td>ネイティブ Android 向けゲームリコンパイル、ソースポート、検証済みエミュレータのカタログ兼ランチャー。クローズドソースのコンソール/PCゲームを Android でネイティブに動かす数百のプロジェクトを索引化。</td></tr>
 </table>
 
 </details>

@@ -3019,5 +3019,45 @@
     "readme",
     "https://raw.githubusercontent.com/acortes085/faceoff-port-pc/main/docs/menu.png",
     "Main menu screenshot from the project README"
+  ],
+  "TheSaltySorcerer/bl2_decomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/TheSaltySorcerer/bl2_decomp",
+    ""
+  ],
+  "rockenrooster/Smash64DS_Port": [
+    "readme",
+    "https://opengraph.githubassets.com/1/rockenrooster/Smash64DS_Port",
+    ""
+  ],
+  "rwjblue/ft-891-firmware-study": [
+    "readme",
+    "https://opengraph.githubassets.com/1/rwjblue/ft-891-firmware-study",
+    ""
+  ],
+  "loremipsum1077/NSD3Recomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/loremipsum1077/NSD3Recomp",
+    ""
+  ],
+  "koute/ghidra-decompiler": [
+    "readme",
+    "https://opengraph.githubassets.com/1/koute/ghidra-decompiler",
+    ""
+  ],
+  "Cloudiny/orb-ps5-recomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/Cloudiny/orb-ps5-recomp",
+    ""
+  ],
+  "kvthweatt/IDEKA": [
+    "readme",
+    "https://opengraph.githubassets.com/1/kvthweatt/IDEKA",
+    ""
+  ],
+  "MooPuu/droid-recomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/MooPuu/droid-recomp",
+    ""
   ]
 }
